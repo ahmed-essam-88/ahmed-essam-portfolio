@@ -1,1 +1,1 @@
-if ('serviceWorker' in navigator) addEventListener('load', () => navigator.serviceWorker.register('/service-worker.js').catch(() => {}));
+if ('serviceWorker' in navigator) addEventListener('load', () => { navigator.serviceWorker.register('/service-worker.js').then(reg => reg.update()).catch(err => console.warn('Service worker registration failed', err)); });
