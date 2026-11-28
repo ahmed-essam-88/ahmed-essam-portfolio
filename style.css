@@ -47,3 +47,10 @@ footer{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;paddin
 .reveal{opacity:0;transform:translateY(16px);transition:.6s}.reveal.in{opacity:1;transform:none}
 @media(max-width:800px){.hero{grid-template-columns:1fr;padding-top:40px}.photo-wrap{order:-1}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+.thumb{display:block;margin:-22px -22px 6px;border-radius:18px 18px 0 0;overflow:hidden;background:#0a0f20;aspect-ratio:16/10;border-bottom:1px solid var(--line)}
+.thumb img{width:100%;height:100%;object-fit:cover;object-position:top;display:block;transition:.4s}
+a.thumb:hover img{transform:scale(1.04)}
+.thumb.app{display:grid;place-items:center;aspect-ratio:16/8;background:radial-gradient(circle at 50% 40%,#2a3a8a66,#0a0f20)}
+.thumb.app img{width:96px;height:96px;object-fit:contain;border-radius:22px;box-shadow:0 12px 30px #000a;border:1px solid #ffffff2e}
+.contacts{display:flex;gap:12px;flex-wrap:wrap}
