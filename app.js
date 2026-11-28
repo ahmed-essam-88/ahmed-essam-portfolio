@@ -26,20 +26,39 @@ const apps=[
 ];
 const T={en:{nav_about:'About',nav_platforms:'Platforms',nav_apps:'Apps',nav_contact:'Contact',eyebrow:'Developer · Egypt',lead:'I build complete, free and open-source software: web platforms you can open right now and Android apps for safety, health, faith, learning and energy.',cta_live:'See live platforms',stat_web:'live web platforms',stat_apps:'Android apps',stat_free:'free and open source',about_h:'About',about_p1:'I am Ahmed, a student developer from Egypt. I like turning an idea into something real that people can use, from the first screen to the database behind it.',about_p2:'Everything here is built with free tools and published openly. When something cannot work for free, I say so instead of faking it.',plat_h:'Web platforms',plat_sub:'Nine full platforms with accounts, dashboards and real databases. Open them live. Data on the demos is sample data.',apps_h:'Android apps',apps_sub:'Flutter apps, each with its own open repository and downloadable APK in Releases.',contact_h:'Contact',contact_p:'Reach me by email, WhatsApp or Facebook, and see all my code on GitHub.',foot:'Built with free tools.',live:'Open live',code:'Code',apk:'APK / Releases',btn:'العربية'},
 ar:{nav_about:'نبذة',nav_platforms:'المنصات',nav_apps:'التطبيقات',nav_contact:'تواصل',eyebrow:'مطوّر · مصر',lead:'أبني برامج كاملة ومجانية ومفتوحة المصدر: منصات ويب تقدر تفتحها دلوقتي وتطبيقات أندرويد للأمان والصحة والدين والتعلّم والطاقة.',cta_live:'شوف المنصات الحيّة',stat_web:'منصة ويب حيّة',stat_apps:'تطبيق أندرويد',stat_free:'مجاني ومفتوح المصدر',about_h:'نبذة',about_p1:'أنا أحمد، مطوّر طالب من مصر. بحب أحوّل الفكرة لحاجة حقيقية الناس تستخدمها، من أول شاشة لحد قاعدة البيانات.',about_p2:'كل حاجة هنا مبنية بأدوات مجانية ومنشورة للجميع. ولما حاجة متنفعش تشتغل مجانًا بقول ده بصراحة ومبزوّرش.',plat_h:'منصات الويب',plat_sub:'تسع منصات كاملة فيها حسابات ولوحات تحكم وقواعد بيانات حقيقية. افتحها مباشرة. البيانات في النسخ التجريبية بيانات عيّنة.',apps_h:'تطبيقات أندرويد',apps_sub:'تطبيقات Flutter، ولكل تطبيق مستودع مفتوح وملف APK للتحميل في Releases.',contact_h:'تواصل',contact_p:'أفضل طريقة للوصول لي ولرؤية كل الكود هي GitHub.',foot:'مبني بأدوات مجانية.',live:'افتح الموقع',code:'الكود',apk:'APK / الإصدارات',btn:'English'}};
+Object.assign(T.en,{nav_cta:'Say hello',hero_pre:'Hi, I\u2019m',cta_code:'View GitHub',scroll:'Scroll',work_h:'Selected work',marq:'Open source · Free forever · Arabic + English · Built from scratch',about_k:'About me',stack_h:'Stack I work with',about_stat1:'Platforms live on the web',about_stat2:'Android apps with APKs',about_stat3:'Languages: Arabic + English (RTL)',all:'All',contact_big:'Let\u2019s build something together.',contact_k:'Contact',up:'Back to top'});
+Object.assign(T.ar,{nav_cta:'تواصل معايا',hero_pre:'أنا',cta_code:'شوف GitHub',scroll:'انزل',work_h:'أعمال مختارة',marq:'مفتوح المصدر · مجاني دايمًا · عربي + إنجليزي · مبني من الصفر',about_k:'عني',stack_h:'التقنيات اللي بشتغل بيها',about_stat1:'منصة حيّة على الويب',about_stat2:'تطبيق أندرويد بملفات APK',about_stat3:'لغات: عربي + إنجليزي (RTL)',all:'الكل',contact_big:'تعالى نبني حاجة مع بعض.',contact_k:'تواصل',up:'لأعلى'});
 let lang=localStorage.getItem('lang')||'en';
-function card(n,repo,live,en,ar,tags,isApp){const d=document.createElement('div');d.className='card reveal';
-const th=isApp?`<div class="thumb app"><img src="assets/icons/${repo}.png" alt="${n} icon" loading="lazy"></div>`:`<a class="thumb" href="${live}" target="_blank" rel="noopener"><img src="assets/shots/${repo}.jpg" alt="${n} first page" loading="lazy"></a>`;
-d.innerHTML=th+`<h3><span class="dot">${n[0]}</span>${n}</h3><p data-en="${en}" data-ar="${ar}"></p><div class="tags">${tags.map(t=>`<span>${t}</span>`).join('')}</div><div class="links">${live?`<a class="live" href="${live}" target="_blank" rel="noopener" data-k="live"></a>`:''}<a href="${GH}${repo}" target="_blank" rel="noopener" data-k="code"></a>${isApp?`<a href="${GH}${repo}/releases" target="_blank" rel="noopener" data-k="apk"></a>`:''}</div>`;return d}
-const pg=document.getElementById('platGrid'),ag=document.getElementById('appGrid');
-platforms.forEach(p=>pg.append(card(p[0],p[1],p[2],p[3],p[4],p[5],false)));
-apps.forEach(a=>ag.append(card(a[0],a[1],null,a[2],a[3],a[4],true)));
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+const arrow='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8 7h9v9"/></svg>';
+function card(n,repo,live,en,ar,tags,isApp,i){const d=document.createElement('article');d.className='card reveal';d.style.setProperty('--d',(i%3)*80+'ms');
+const num=String(i+1).padStart(2,'0');
+const th=isApp?`<div class="thumb app"><img src="assets/icons/${repo}.png" alt="${n} icon" loading="lazy" width="96" height="96"></div>`:`<a class="thumb" href="${live}" target="_blank" rel="noopener" aria-label="${n}"><div class="bar"><i></i><i></i><i></i><em>${live.replace('https://','')}</em></div><img src="assets/shots/${repo}.jpg" alt="${n} first page" loading="lazy" width="800" height="500"></a>`;
+d.innerHTML=th+`<div class="cbody"><div class="ctop"><h3>${n}</h3><span class="num">${num}</span></div><p data-en="${en}" data-ar="${ar}"></p><div class="tags">${tags.map(t=>`<span>${t}</span>`).join('')}</div><div class="links">${live?`<a class="live" href="${live}" target="_blank" rel="noopener"><span data-k="live"></span>${arrow}</a>`:''}<a href="${GH}${repo}" target="_blank" rel="noopener" data-k="code"></a>${isApp?`<a href="${GH}${repo}/releases" target="_blank" rel="noopener" data-k="apk"></a>`:''}</div></div>`;return d}
+const pg=$('#platGrid'),ag=$('#appGrid');
+platforms.forEach((p,i)=>pg.append(card(p[0],p[1],p[2],p[3],p[4],p[5],false,i)));
+apps.forEach((a,i)=>ag.append(card(a[0],a[1],null,a[2],a[3],a[4],true,i)));
 function apply(){const t=T[lang];document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
-document.querySelectorAll('[data-i18n]').forEach(e=>e.textContent=t[e.dataset.i18n]);
-document.querySelectorAll('[data-k]').forEach(e=>e.textContent=t[e.dataset.k]);
-document.querySelectorAll('[data-en]').forEach(e=>e.textContent=e.dataset[lang]);
-document.getElementById('lang').textContent=t.btn;}
-document.getElementById('lang').onclick=()=>{lang=lang==='en'?'ar':'en';localStorage.setItem('lang',lang);apply()};
-document.getElementById('yr').textContent=new Date().getFullYear();
+$$('[data-i18n]').forEach(e=>e.textContent=t[e.dataset.i18n]);
+$$('[data-k]').forEach(e=>e.textContent=t[e.dataset.k]);
+$$('[data-en]').forEach(e=>e.textContent=e.dataset[lang]);
+$('#lang').textContent=t.btn;}
+$('#lang').onclick=()=>{lang=lang==='en'?'ar':'en';localStorage.setItem('lang',lang);apply()};
+$('#yr').textContent=new Date().getFullYear();
 apply();
-const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
-document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+// reveal
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08,rootMargin:'0px 0px -40px 0px'});
+$$('.reveal').forEach(e=>io.observe(e));
+// count-up
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const el=e.target,end=+el.dataset.n,suf=el.dataset.s||'';const t0=performance.now();(function f(t){const p=Math.min(1,(t-t0)/1400),v=Math.round(end*(1-Math.pow(1-p,3)));el.textContent=v+suf;if(p<1)requestAnimationFrame(f)})(t0)}),{threshold:.6});
+$$('[data-n]').forEach(e=>co.observe(e));
+// spotlight on cards + tilt-free glow
+$$('.card,.bento>div').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}));
+// scroll progress + nav state + active link
+const bar=$('#progress'),nav=$('.nav'),secs=$$('main section[id]'),links=$$('.nav nav a[href^="#"]');
+function onS(){const h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight);bar.style.transform=`scaleX(${p})`;nav.classList.toggle('stuck',h.scrollTop>20);let cur='';secs.forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)cur=s.id});links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur))}
+addEventListener('scroll',onS,{passive:true});onS();
+// magnetic buttons
+if(matchMedia('(hover:hover)').matches)$$('.btn').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.15}px,${(e.clientY-r.top-r.height/2)*.25}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')});
+// cursor glow
+const glow=$('#glow');if(glow&&matchMedia('(hover:hover)').matches)addEventListener('pointermove',e=>{glow.style.transform=`translate(${e.clientX-300}px,${e.clientY-300}px)`},{passive:true});
