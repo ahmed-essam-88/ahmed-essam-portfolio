@@ -1,6 +1,15 @@
-/* El Messiri Arabic typography and requested shine */
-:lang(ar){--ff:"El Messiri",system-ui,sans-serif;--fh:"El Messiri",system-ui,sans-serif}
+/* El Messiri typography, shine and glow */
+:root{--ff:"El Messiri",system-ui,sans-serif;--fh:"El Messiri",system-ui,sans-serif}
+body{font-family:"El Messiri",system-ui,sans-serif!important}
+h1,h2,h3,h4,h5,h6{font-family:"El Messiri",system-ui,sans-serif!important}
+button,input,textarea,select{font-family:"El Messiri",system-ui,sans-serif!important}
+:lang(ar){font-family:"El Messiri",system-ui,sans-serif!important}
+.hero h1{position:relative;isolation:isolate}
+.hero h1 .grad{filter:drop-shadow(0 0 14px #41d6c4aa)}
+.hero h1 .shine-sweep{position:absolute;inset:0;z-index:2;overflow:hidden;pointer-events:none}
+.hero h1 .shine-sweep:after{content:"";position:absolute;top:-25%;bottom:-25%;left:-45%;width:20%;transform:skewX(-22deg);background:linear-gradient(90deg,transparent,#ffffff55,transparent);animation:portfolio-shine 5s ease-in-out infinite}
+@keyframes portfolio-shine{0%,55%{left:-45%}100%{left:125%}}
 .btn,.card{position:relative;overflow:hidden}
-.btn::after,.card::after{content:"";position:absolute;inset:-120% auto -120% -45%;width:35%;transform:rotate(20deg) translateX(-220%);background:linear-gradient(90deg,transparent,#ffffff25,transparent);pointer-events:none;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
-.btn:hover::after,.card:hover::after{transform:rotate(20deg) translateX(520%)}
-@media(prefers-reduced-motion:reduce){.btn::after,.card::after{transition:none!important}}
+.btn:after,.card:after{content:"";position:absolute;inset:-120% auto -120% -45%;width:35%;transform:rotate(20deg) translateX(-220%);background:linear-gradient(90deg,transparent,#ffffff25,transparent);pointer-events:none;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.btn:hover:after,.card:hover:after{transform:rotate(20deg) translateX(520%)}
+@media(prefers-reduced-motion:reduce){.hero h1 .shine-sweep:after{animation:none}.btn:after,.card:after{transition:none!important}}
