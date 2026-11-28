@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ahmed Essam | Developer Portfolio</title>
+<meta name="description" content="Ahmed Essam, a young developer from Egypt. 9 live web platforms and 12 Android apps, all free and open source.">
+<meta property="og:title" content="Ahmed Essam | Developer Portfolio">
+<meta property="og:description" content="9 live web platforms and 12 Android apps, all free and open source.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="nav">
+  <a class="logo" href="#top">AE<span>.</span></a>
+  <nav>
+    <a href="#about" data-i18n="nav_about">About</a>
+    <a href="#platforms" data-i18n="nav_platforms">Platforms</a>
+    <a href="#apps" data-i18n="nav_apps">Apps</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+    <button id="lang" class="pill" aria-label="Switch language">العربية</button>
+  </nav>
+</header>
+
+<main id="top">
+<section class="hero">
+  <div class="hero-text">
+    <p class="eyebrow" data-i18n="eyebrow">Developer · Egypt</p>
+    <h1>Ahmed <span class="grad">Essam</span></h1>
+    <p class="lead" data-i18n="lead">I build complete, free and open-source software: web platforms you can open right now and Android apps for safety, health, faith, learning and energy.</p>
+    <div class="cta">
+      <a class="btn primary" href="#platforms" data-i18n="cta_live">See live platforms</a>
+      <a class="btn" href="https://github.com/ahmed-essam-88" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <ul class="stats">
+      <li><b>9</b><span data-i18n="stat_web">live web platforms</span></li>
+      <li><b>12</b><span data-i18n="stat_apps">Android apps</span></li>
+      <li><b>100%</b><span data-i18n="stat_free">free and open source</span></li>
+    </ul>
+  </div>
+  <div class="photo-wrap">
+    <!-- Photo slot: put a picture at assets/photo.jpg and it appears here. -->
+    <div class="photo" id="photo">
+      <img src="assets/photo.jpg" alt="Ahmed Essam" onerror="this.parentNode.classList.add('empty');this.remove()">
+      <div class="initials">AE</div>
+    </div>
+  </div>
+</section>
+
+<section id="about" class="section">
+  <h2 data-i18n="about_h">About</h2>
+  <div class="about">
+    <p data-i18n="about_p1">I am Ahmed, a student developer from Egypt. I like turning an idea into something real that people can use, from the first screen to the database behind it.</p>
+    <p data-i18n="about_p2">Everything here is built with free tools and published openly. When something cannot work for free, I say so instead of faking it.</p>
+    <div class="chips">
+      <span>Next.js</span><span>React</span><span>TypeScript</span><span>FastAPI</span><span>PostgreSQL</span><span>Flutter</span><span>Firebase</span><span>Arabic + English (RTL)</span>
+    </div>
+  </div>
+</section>
+
+<section id="platforms" class="section">
+  <h2 data-i18n="plat_h">Web platforms</h2>
+  <p class="sub" data-i18n="plat_sub">Nine full platforms with accounts, dashboards and real databases. Open them live. Data on the demos is sample data.</p>
+  <div class="grid" id="platGrid"></div>
+</section>
+
+<section id="apps" class="section">
+  <h2 data-i18n="apps_h">Android apps</h2>
+  <p class="sub" data-i18n="apps_sub">Flutter apps, each with its own open repository and downloadable APK in Releases.</p>
+  <div class="grid" id="appGrid"></div>
+</section>
+
+<section id="contact" class="section">
+  <h2 data-i18n="contact_h">Contact</h2>
+  <p class="sub" data-i18n="contact_p">The best way to reach me and see all my code is on GitHub.</p>
+  <a class="btn primary" href="https://github.com/ahmed-essam-88" target="_blank" rel="noopener">github.com/ahmed-essam-88</a>
+</section>
+</main>
+
+<footer>
+  <span>© <span id="yr"></span> Ahmed Essam</span>
+  <span data-i18n="foot">Built with free tools.</span>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
