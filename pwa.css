@@ -1,0 +1,6 @@
+/* El Messiri Arabic typography and requested shine */
+:lang(ar){--ff:"El Messiri",system-ui,sans-serif;--fh:"El Messiri",system-ui,sans-serif}
+.btn,.card{position:relative;overflow:hidden}
+.btn::after,.card::after{content:"";position:absolute;inset:-120% auto -120% -45%;width:35%;transform:rotate(20deg) translateX(-220%);background:linear-gradient(90deg,transparent,#ffffff25,transparent);pointer-events:none;transition:transform .8s cubic-bezier(.2,.8,.2,1)}
+.btn:hover::after,.card:hover::after{transform:rotate(20deg) translateX(520%)}
+@media(prefers-reduced-motion:reduce){.btn::after,.card::after{transition:none!important}}
