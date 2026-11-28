@@ -1,5 +1,5 @@
-const CACHE = 'ahmed-portfolio-shell-v1';
-const SHELL = ['/', '/index.html', '/style.css', '/app.js', '/manifest.webmanifest', '/assets/pwa/icon-192.png', '/assets/pwa/icon-512.png'];
+const CACHE = 'ahmed-portfolio-shell-v2';
+const SHELL = ['/', '/index.html', '/style.css', '/app.js', '/pwa.css', '/manifest.webmanifest', '/assets/pwa/icon-192.svg', '/assets/pwa/icon-512.svg'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));
 });
@@ -16,11 +16,5 @@ self.addEventListener('fetch', event => {
     }).catch(() => caches.match(request).then(cached => cached || caches.match('/'))));
     return;
   }
-  event.respondWith(caches.match(request).then(cached => {
-    const update = fetch(request).then(response => {
-      if (response.ok) caches.open(CACHE).then(cache => cache.put(request, response.clone()));
-      return response;
-    });
-    return cached || update;
-  }));
+  event.respondWith(caches.match(request).then(cached => cached || fetch(request)));
 });
