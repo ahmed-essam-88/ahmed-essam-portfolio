@@ -350,8 +350,8 @@
         var r = lean.getBoundingClientRect();
         var px2 = (lx - r.left) / r.width - .5, py2 = (ly - r.top) / r.height - .5;
         if (lean.classList.contains('card')) {
-          lean.style.setProperty('--tx', (-py2 * 7).toFixed(2) + 'deg');
-          lean.style.setProperty('--ty', (px2 * 9).toFixed(2) + 'deg');
+          lean.style.setProperty('--tx', (-py2 * 4).toFixed(2) + 'deg');
+          lean.style.setProperty('--ty', (px2 * 6).toFixed(2) + 'deg');
         } else {
           lean.style.transform = 'perspective(900px) rotateX(' + (-py2 * 9).toFixed(2) + 'deg) rotateY(' + (px2 * 11).toFixed(2) + 'deg) translateZ(14px)';
         }
@@ -389,10 +389,10 @@
       if (r.bottom < -200 || r.top > vh + 200) continue;
       var mid = r.top + r.height / 2;
       var d = (mid - vh / 2) / vh;
-      var deg = Math.max(-13, Math.min(13, d * 26));
+      var deg = Math.max(-4.5, Math.min(4.5, d * 9));
       var horiz = (r.left + r.width / 2 - innerWidth / 2) / innerWidth;
       c.style.setProperty('--cx', deg.toFixed(2) + 'deg');
-      c.style.setProperty('--cy', (-horiz * 14).toFixed(2) + 'deg');
+      c.style.setProperty('--cy', (-horiz * 7).toFixed(2) + 'deg');
     }
     var hero = document.querySelector('.hero');
     if (hero) {

@@ -294,7 +294,7 @@ footer{border-block-start:1px solid var(--line);padding:22px var(--pad);font-siz
 .sec-head .kicker,.sec-head .sub{transform:translateZ(0)}
 .num-bg{transform-style:preserve-3d}
 .card,.btn,.bento>div,.dir-col,.contacts a{
-  transform-style:preserve-3d;
+  transform-style:flat;
   transition:transform .45s cubic-bezier(.2,.8,.2,1),box-shadow .45s,border-color .3s,opacity .7s
 }
 .card.reveal{opacity:0;transform:perspective(1200px) rotateX(26deg) translateY(54px) translateZ(-90px)}
@@ -343,10 +343,10 @@ footer{transform-style:preserve-3d}
 
 /* ---------- cards ride a 3D curve as you scroll ---------- */
 .grid .card.reveal.in{
-  transform:perspective(1100px) rotateX(calc(var(--cx,0deg) + var(--tx,0deg))) rotateY(calc(var(--cy,0deg) + var(--ty,0deg))) translateZ(var(--tz,0px));
-  transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .45s,border-color .3s
+  transform:perspective(1400px) rotateX(calc(var(--cx,0deg) + var(--tx,0deg))) rotateY(calc(var(--cy,0deg) + var(--ty,0deg))) translateZ(var(--tz,0px));
+  transition:transform .16s linear,box-shadow .45s,border-color .3s
 }
-.grid .card.reveal.in:hover{--tz:26px;transition-duration:.18s}
+.grid .card.reveal.in:hover{--tz:18px}
 .hero{transform:translate3d(0,var(--hy,0px),0) scale(calc(1 - var(--hs,0) * .07));opacity:calc(1 - var(--hs,0) * .95)}
 .sec-head h2{transform-origin:50% 100%;transform:rotateX(calc((1 - var(--sp,1)) * 16deg)) translateZ(calc((1 - var(--sp,1)) * -34px)) scale(calc(1 + (1 - var(--sp,1)) * .12))}
 @media (prefers-reduced-motion:reduce){#intro{display:none}.hero{transform:none;opacity:1}}
