@@ -11,6 +11,7 @@ const platforms=[
 ['PETORA','petora','https://petora-app.vercel.app','Pet care: health records, vet booking, adoption, marketplace and role dashboards.','رعاية الحيوانات الأليفة: سجلات صحية وحجز بيطري وتبنّي وسوق ولوحات للأدوار.',['Next.js','Turso']]
 ];
 const apps=[
+['SAFAR','safar','Packing checklist with trip templates, grouped items and a free-AI "what people forget" button. Arabic and English, offline.','قائمة شنطة السفر مع قوالب جاهزة وتقسيم للبنود، وزر ذكاء اصطناعي مجاني يقول الحاجات اللي بتتنسي. عربي وإنجليزي، بدون إنترنت.',['Flutter','Travel','AI']],
 ['MUDHAKKIRA','mudhakkira','Notes that stay on your phone, with a free AI summary and action items in Arabic or English.','مذكرات محفوظة على جهازك، مع تلخيص مجاني بالذكاء الاصطناعي واستخراج المهام بالعربي أو الإنجليزي.',['Flutter','Notes','AI']],
 ['RAYY','rayy','Water and sleep tracker: daily glass goal, sleep hours, 7-day chart. Arabic and English, offline.','متتبع مياه ونوم: هدف أكواب يومي، ساعات النوم، ورسم لآخر 7 أيام. عربي وإنجليزي، بدون إنترنت.',['Flutter','Health']],
 ['WAHDA','wahda','Unit converter for length, weight, temperature, area, volume, speed, data and time, with a free AI that answers in Arabic or English.','محول وحدات للطول والوزن والحرارة والمساحة والحجم والسرعة والبيانات والوقت، مع ذكاء اصطناعي مجاني يجاوب بالعربي أو الإنجليزي.',['Flutter','Tools','AI']],
