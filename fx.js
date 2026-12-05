@@ -28,13 +28,13 @@
     '  vec3 c3 = vec3(0.20, 0.90, 0.80);',
     '  vec3 col = mix(c1, c2, 0.5 + 0.5 * sin(a * 1.4 + t * 2.2));',
     '  col = mix(col, c3, glow * 0.75);',
-    '  float grid = line * smoothstep(1.15, 0.15, r) * 0.42;',
+    '  float grid = line * smoothstep(1.15, 0.15, r) * 0.26;',
     '  vec2 sp = uv * 140.0 + vec2(t * 6.0, t * 2.0);',
     '  float h = hash(floor(sp));',
     '  float star = pow(h, 34.0) * (0.55 + 0.45 * sin(u_time * 1.7 + h * 28.0));',
-    '  vec3 outc = col * grid + vec3(0.75, 0.85, 1.0) * star * 0.9;',
+    '  vec3 outc = col * grid + vec3(0.75, 0.85, 1.0) * star * 0.5;',
     '  outc *= 1.0 - 0.62 * smoothstep(0.15, 1.05, r);',
-    '  outc *= 0.82;',
+    '  outc *= 0.62;',
     '  gl_FragColor = vec4(outc, 1.0);',
     '}'
   ].join('\n');
@@ -106,6 +106,7 @@
     gl.uniform2f(uMouse, mx, my);
     gl.drawArrays(gl.TRIANGLES, 0, 3);
     drawn = true;
+    cv.style.opacity = String(Math.max(0.18, 1 - scroll / 900));
     if(!RM) requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);

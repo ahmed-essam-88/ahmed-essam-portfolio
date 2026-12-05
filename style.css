@@ -154,7 +154,7 @@ h1 .grad>span{background:linear-gradient(100deg,var(--cyan) 0%,var(--blue) 45%,v
 @keyframes slide{to{transform:translateX(-50%)}}
 
 /* ---------- sections ---------- */
-.section{position:relative;z-index:2;max-width:var(--max);margin:0 auto;padding:clamp(56px,9vh,110px) var(--pad) clamp(20px,4vh,40px)}
+.section{position:relative;z-index:2;background:linear-gradient(180deg,rgba(4,5,10,.86),rgba(4,5,10,.94));max-width:var(--max);margin:0 auto;padding:clamp(56px,9vh,110px) var(--pad) clamp(20px,4vh,40px)}
 .kicker{font-family:var(--sans);font-size:11px;letter-spacing:.3em;text-transform:uppercase;color:var(--cyan);margin-bottom:12px}
 h2{font-family:var(--sans);font-weight:600;letter-spacing:-.03em;line-height:1.02;font-size:clamp(30px,5vw,58px)}
 h2.big{max-width:22ch;background:linear-gradient(100deg,#fff 30%,var(--cyan) 80%);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -270,7 +270,7 @@ html[dir="rtl"] .corner.bl{border-width:0 1px 1px 0}
 
 
 /* ---------- index directory ---------- */
-.directory{position:relative;z-index:2;max-width:var(--max);margin:0 auto;padding:clamp(28px,5vh,56px) var(--pad) clamp(10px,2vh,20px)}
+.directory{position:relative;z-index:2;background:linear-gradient(180deg,rgba(4,5,10,.55),rgba(4,5,10,.82));max-width:var(--max);margin:0 auto;padding:clamp(28px,5vh,56px) var(--pad) clamp(10px,2vh,20px)}
 .dir-head{display:flex;align-items:baseline;gap:14px;border-block-end:1px solid var(--line);padding-bottom:14px;margin-bottom:clamp(14px,2.4vw,24px)}
 .dir-title{font-family:var(--sans);font-size:clamp(18px,2.2vw,24px);font-weight:600;letter-spacing:-.01em;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
 .dir-title span{font-family:var(--sans);font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--muted);font-weight:400}
