@@ -385,3 +385,8 @@ footer{transform-style:preserve-3d}
   .grid.cards-rail>.card{flex-basis:min(84vw,320px)}
   .rail-btn{display:none}
 }
+/* RTL: flip the arrow chevrons so prev points right and next points left */
+html[dir=rtl] .rail-btn{transform:scaleX(-1)}
+html[dir=rtl] .rail-btn:hover{transform:scaleX(-1) scale(1.06)}
+html[dir=rtl] .rail-btn:disabled{transform:scaleX(-1)}
+
