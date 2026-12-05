@@ -11,6 +11,7 @@ const platforms=[
 ['PETORA','petora','https://petora-app.vercel.app','Pet care: health records, vet booking, adoption, marketplace and role dashboards.','رعاية الحيوانات الأليفة: سجلات صحية وحجز بيطري وتبنّي وسوق ولوحات للأدوار.',['Next.js','Turso']]
 ];
 const apps=[
+['FATTOORA','fattoora','Invoice maker for Nova Studio: line items, VAT, totals, copy as text. Arabic and English, offline.','صانع فواتير لـ Nova Studio: بنود، ضريبة، إجماليات، ونسخ كنص. عربي وإنجليزي، بدون إنترنت.',['Flutter','Business']],
 ['AADA','aada','Habit tracker with streaks and a 7-day grid. One tap a day, Arabic and English, fully offline.','متتبع عادات مع سلسلة أيام وشبكة 7 أيام. ضغطة واحدة كل يوم، عربي وإنجليزي، بدون إنترنت.',['Flutter','Habits']],
 ['MASROOFI','masroofi','Offline expense tracker: daily spending, category breakdown, monthly total. Arabic and English, no account.','متتبع مصروفات بدون إنترنت: مصاريف يومية، تفصيل بالفئات، وإجمالي الشهر. عربي وإنجليزي، بدون حساب.',['Flutter','Finance']],
 ['StudyFlow','studyflow','Focus timer with an exam countdown and a daily streak. Free, offline, Arabic and English.','مؤقت تركيز مع عدّاد للامتحان وسلسلة أيام. مجاني، بدون إنترنت، عربي وإنجليزي.',['Flutter','Study']],
