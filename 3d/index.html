@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ahmed Essam — 40 projects in 3D</title>
+<meta name="theme-color" content="#04050a">
+<style>
+  :root{--cyan:#41e6d0;--violet:#8b7dff}
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:#04050a;color:#eef2ff;font-family:"Space Grotesk",system-ui,sans-serif;overscroll-behavior:none}
+  #wrap{position:fixed;inset:0}
+  canvas{display:block;width:100%;height:100%;touch-action:pan-y}
+  .hud{position:fixed;z-index:5;pointer-events:none;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#9fb0d0}
+  .hud.tl{top:18px;inset-inline-start:20px}
+  .hud.tr{top:18px;inset-inline-end:20px;color:var(--cyan)}
+  .hud.bl{bottom:18px;inset-inline-start:20px;color:#6f7b96}
+  .hud.bc{bottom:18px;inset-inline-start:50%;translate:-50% 0;color:#6f7b96}
+  #name{position:fixed;left:50%;bottom:64px;translate:-50% 0;z-index:6;font-size:13px;letter-spacing:.3em;text-transform:uppercase;
+    background:rgba(8,12,20,.8);border:1px solid rgba(65,230,208,.45);border-radius:999px;padding:7px 16px;color:#fff;opacity:0;transition:opacity .2s;pointer-events:none;white-space:nowrap}
+  #name.on{opacity:1}
+  a.back{position:fixed;z-index:6;bottom:18px;inset-inline-end:20px;color:#9fb0d0;text-decoration:none;font-size:11px;letter-spacing:.22em;text-transform:uppercase;border-bottom:1px solid #2a3550;padding-bottom:2px}
+  #fallback{position:fixed;inset:0;display:none;place-items:center;text-align:center;padding:30px;z-index:10}
+  #fallback p{max-width:34ch;color:#a9b3cc;line-height:1.6}
+  #fallback a{color:var(--cyan)}
+  #bar{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--cyan),var(--violet));z-index:7}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="c"></canvas></div>
+<div id="track" style="height:700vh"></div>
+<div id="bar"></div>
+<div class="hud tl">Ahmed Essam · 40 projects</div>
+<div class="hud tr"><b>20</b> web · <b>20</b> android</div>
+<div class="hud bl">Scroll to fly</div>
+<div class="hud bc">Drag to look</div>
+<div id="name"></div>
+<a class="back" href="/">Main page</a>
+<div id="fallback">
+  <div>
+    <p>This 3D view needs WebGL, which this browser has turned off. The full portfolio works without it.</p>
+    <p><a href="/">Open the portfolio</a></p>
+  </div>
+</div>
+<script src="../assets/three.min.js"></script>
+<script src="scene.js"></script>
+</body>
+</html>
