@@ -23,7 +23,7 @@
   scene.fog = new THREE.FogExp2(0x04050a, 0.032);
 
   var camera = new THREE.PerspectiveCamera(58, innerWidth / innerHeight, 0.1, 400);
-  camera.position.set(0, 0, 9);
+  camera.position.set(0, 0, 12);
 
   /* ---------- lights ---------- */
   scene.add(new THREE.AmbientLight(0x2a3350, 1.1));
@@ -49,7 +49,7 @@
   scene.add(new THREE.Points(starGeo, new THREE.PointsMaterial({ color: 0xbfd4ff, size: 0.14, sizeAttenuation: true, transparent: true, opacity: 0.75 })));
 
   /* ---------- the 40 objects ---------- */
-  var GAP = 7.2, R = 5.2, list = [], hovered = null;
+  var GAP = 8.4, R = 4.2, list = [], hovered = null;
   var geos = [
     new THREE.IcosahedronGeometry(0.95, 0),
     new THREE.BoxGeometry(1.25, 1.25, 1.25),
@@ -86,7 +86,7 @@
         metalness: 0.65, roughness: 0.28, flatShading: i % 2 === 0
       });
       var m = new THREE.Mesh(geos[i % geos.length], mat);
-      m.position.set(Math.cos(a) * R, Math.sin(a * 0.9) * 2.6, -i * GAP - 12);
+      m.position.set(Math.cos(a) * R, Math.sin(a * 0.9) * 2.2, -i * GAP - 16);
       m.rotation.set(i * 0.4, i * 0.7, i * 0.2);
       m.userData = { name: item.name, kind: item.kind, base: col, spin: 0.15 + (i % 5) * 0.05 };
       scene.add(m);
@@ -171,16 +171,12 @@
     yaw += (tYaw - yaw) * Math.min(1, dt * 5);
     pitch += (tPitch - pitch) * Math.min(1, dt * 5);
 
-    var z = 9 - scrollP * (list.length * GAP - 2);
+    var z = 12 - scrollP * (list.length * GAP - 2);
     camera.position.z = z;
-    camera.position.x = Math.sin(scrollP * Math.PI * 3) * 1.6;
-    camera.position.y = Math.cos(scrollP * Math.PI * 2) * 1.1;
+    camera.position.x = Math.sin(scrollP * Math.PI * 3) * 0.8;
+    camera.position.y = Math.cos(scrollP * Math.PI * 2) * 0.7;
 
-    look.set(
-      Math.sin(scrollP * Math.PI * 3 + 0.5) * 2.2 + yaw * 6,
-      Math.cos(scrollP * Math.PI * 2 + 0.5) * 1.4 + pitch * 5,
-      z - 12
-    );
+    look.set(yaw * 6, pitch * 5, z - 14);
     camera.lookAt(look);
 
     for (var i = 0; i < list.length; i++) {
