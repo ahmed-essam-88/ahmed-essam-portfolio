@@ -9,7 +9,7 @@
     var el = document.getElementById(id);
     if (!el || el.dataset.rail) return;
     el.dataset.rail = '1';
-    el.classList.add('rail');
+    el.classList.add('cards-rail');
     el.setAttribute('tabindex', '0');
 
     var wrap = document.createElement('div');
