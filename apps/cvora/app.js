@@ -1,0 +1,15 @@
+// CVORA - config for the shared kit.
+const CFG = {
+  fields: [{"id": "role", "type": "text", "label": {"en": "Job you are applying for", "ar": "الوظيفة اللي بتقدم عليها"}, "ph": {"en": "junior web developer", "ar": "مطوّر ويب مبتدئ"}}, {"id": "exp", "type": "textarea", "label": {"en": "Your experience, in rough notes", "ar": "خبرتك، بنقط سريعة"}, "ph": {"en": "built a school project site, learned JS, 3 months freelance...", "ar": "عملت موقع مشروع مدرسة، اتعلمت JS، ٣ شهور شغل حر..."}}, {"id": "skills", "type": "text", "label": {"en": "Skills", "ar": "المهارات"}, "ph": {"en": "JavaScript, React, Figma", "ar": "JavaScript, React, Figma"}}, {"id": "tone", "type": "select", "label": {"en": "Tone", "ar": "الأسلوب"}, "options": [{"v": "formal and direct", "label": {"en": "Formal and direct", "ar": "رسمي ومباشر"}}, {"v": "confident and warm", "label": {"en": "Confident and warm", "ar": "واثق ودافئ"}, "sel": true}, {"v": "humble and eager to learn", "label": {"en": "Humble, eager to learn", "ar": "متواضع ومتحمس للتعلّم"}}]}, {"id": "lang", "type": "select", "label": {"en": "Output language", "ar": "لغة المخرجات"}, "options": [{"v": "English", "label": {"en": "English", "ar": "إنجليزي"}, "sel": true}, {"v": "Arabic", "label": {"en": "Arabic", "ar": "عربي"}}]}],
+  submit: {"en": "Write my CV", "ar": "اكتبلي الـCV"},
+  again: {"en": "Another version", "ar": "نسخة تانية"},
+  loading: {"en": "Writing...", "ar": "بكتب..."},
+  error: {"en": "Could not write it right now.", "ar": "مش قادر أكتب دلوقتي."},
+  note: {"en": "Only claims that come from your notes. Check every line before you send it.", "ar": "بس الحقائق اللي انت كتبتها. راجع كل سطر قبل ما تبعته."},
+  system: "You are CVORA, a professional CV writer for students and early-career applicants. Write in first person without exaggeration: never invent employers, dates, degrees or numbers that the user did not give. Use strong action verbs and keep bullets to one line. The cover letter must name the role and be under 250 words. Output sections: 'CV summary', 'Experience bullets', 'Skills', 'Cover letter'. Put the cover letter in cards with the full text in p. Reply with JSON only, in the language the user asked for, exactly in this shape: {\"title\":\"short title\",\"summary\":\"1-2 sentences\",\"sections\":[{\"h\":\"heading\",\"p\":\"optional paragraph\",\"list\":[\"optional bullet\"],\"cards\":[{\"title\":\"\",\"sub\":\"\",\"lines\":[\"\"],\"p\":\"\"}],\"kv\":[{\"k\":\"\",\"v\":\"\"}]}],\"plain\":[\"optional preformatted lines, one per array item\"],\"closing\":\"optional short note\"} Omit keys you do not need. Never invent facts about the person that they did not give.",
+  temp: 0.6,
+  maxTokens: 1700,
+  build: (v) => `Target role: ${v.role}. Experience notes: ${v.exp}. Skills: ${v.skills}. Tone: ${v.tone}. Language: ${v.lang}.`,
+  validate: (v) => { const need = ["role", "exp"]; const miss = need.find((k) => !String(v[k] || '').trim()); return miss ? (window.lang === 'ar' ? "اكتب الوظيفة وخبرتك الأول." : "Add the role and your experience notes first.") : ''; },
+};
+document.addEventListener('DOMContentLoaded', () => Kit.mount(CFG));
