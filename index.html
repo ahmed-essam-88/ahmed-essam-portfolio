@@ -4,32 +4,31 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Ahmed Essam | Developer Portfolio</title>
-<meta name="description" content="Ahmed Essam, a young developer from Egypt. 20 live web apps with working AI, and 20 Android apps, all free and open source.">
+<meta name="description" content="Ahmed Essam, a young developer from Egypt. 20 live web apps and 20 Android apps, all free and open source.">
 <meta property="og:title" content="Ahmed Essam | Developer Portfolio">
-<meta property="og:description" content="20 live web apps with working AI and 20 Android apps, all free and open source.">
-<meta name="theme-color" content="#05060a">
+<meta property="og:description" content="20 live web apps and 20 Android apps, all free and open source.">
+<meta name="theme-color" content="#04050a">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=20">
+<link rel="stylesheet" href="style.css?v=30">
 </head>
 <body>
 <div id="progress" aria-hidden="true"></div>
-<canvas id="field" aria-hidden="true"></canvas>
-<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div class="vignette" aria-hidden="true"></div>
 <div id="glow" aria-hidden="true"></div>
 
 <header class="nav">
   <a class="logo" href="#top" aria-label="Ahmed Essam">AE<span>.</span></a>
   <nav aria-label="Sections">
+    <a href="#web" data-i18n="nav_labs">Web apps</a>
+    <a href="#apps" data-i18n="nav_apps">Android apps</a>
     <a href="#about" data-i18n="nav_about">About</a>
-    <a href="#platforms" data-i18n="nav_platforms">Platforms</a>
-    <a href="#labs" data-i18n="nav_labs">AI apps</a>
-    <a href="#apps" data-i18n="nav_apps">Apps</a>
     <a href="#contact" data-i18n="nav_contact">Contact</a>
   </nav>
-  <span class="live-pill"><i></i>AI ONLINE</span>
+  <span class="live-pill"><i></i><b>20</b> web · <b>20</b> android</span>
   <button id="lang" class="pill" aria-label="Switch language">العربية</button>
 </header>
 
@@ -41,8 +40,8 @@
       <p class="fullname" lang="ar">احمد عصام محمد توفيق حسن</p>
       <p class="lead" data-i18n="lead">I build complete, free and open-source software: web platforms you can open right now and Android apps for safety, health, faith, learning and energy.</p>
       <div class="cta">
-        <a class="btn primary" href="#platforms" data-i18n="cta_live">See live platforms</a>
-        <a class="btn" href="https://github.com/ahmed-essam-88" target="_blank" rel="noopener" data-i18n="cta_code">View GitHub</a>
+        <a class="btn primary" href="#web"><b>20</b> <span data-i18n="nav_labs">Web apps</span> ↓</a>
+        <a class="btn" href="#apps"><b>20</b> <span data-i18n="nav_apps">Android apps</span> ↓</a>
       </div>
       <ul class="hero-stats">
         <li><b data-n="20">20</b><span data-i18n="stat_web">live web apps</span></li>
@@ -57,42 +56,67 @@
           <span class="scan" aria-hidden="true"></span>
           <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
         </div>
-        <div class="chip c1"><b>20</b><span data-i18n="stat_web">live web apps</span></div>
-        <div class="chip c2"><b>20</b><span data-i18n="stat_apps">Android apps</span></div>
+        <div class="chip c1"><b>20</b><span data-i18n="nav_labs">Web apps</span></div>
+        <div class="chip c2"><b>20</b><span data-i18n="nav_apps">Android apps</span></div>
         <div class="chip c3"><i></i>FREE · OPEN SOURCE</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="directory" aria-label="All projects">
+    <div class="dir-head">
+      <h2 class="dir-title">Index<span>40 projects, all live</span></h2>
+    </div>
+    <div class="dir-cols">
+      <div class="dir-col">
+        <p class="dir-k"><b>20</b> web apps</p>
+        <ol class="dir-list" id="dirWeb"></ol>
+      </div>
+      <div class="dir-col">
+        <p class="dir-k"><b>20</b> Android apps</p>
+        <ol class="dir-list" id="dirApps"></ol>
       </div>
     </div>
   </section>
 
   <div class="marquee" aria-hidden="true"><div class="track"><span data-i18n="marq">Open source · Free forever · Arabic + English · Built from scratch</span><span data-i18n="marq">Open source · Free forever · Arabic + English · Built from scratch</span></div></div>
 
+  <section id="web" class="section">
+    <header class="sec-head">
+      <p class="kicker">01 — <span data-i18n="nav_labs">Web apps</span></p>
+      <h2 data-i18n="labs_h">Web apps</h2>
+      <p class="sub" data-i18n="labs_sub">Twenty web apps you can open right now, free and without an account.</p>
+      <p class="count"><b>20</b> live</p>
+    </header>
+    <div class="grid" id="webGrid"></div>
+  </section>
+
+  <section id="apps" class="section">
+    <header class="sec-head">
+      <p class="kicker">02 — <span data-i18n="nav_apps">Android apps</span></p>
+      <h2 data-i18n="apps_h">Android apps</h2>
+      <p class="sub" data-i18n="apps_sub">Flutter apps, each with its own open repository and a downloadable APK in Releases.</p>
+      <p class="count"><b>20</b> with APK</p>
+    </header>
+    <div class="grid" id="appGrid"></div>
+  </section>
+
   <section id="about" class="section">
-    <p class="kicker" data-i18n="about_k">About me</p>
-    <h2 data-i18n="about_h">About</h2>
+    <header class="sec-head">
+      <p class="kicker">03 — <span data-i18n="about_k">About me</span></p>
+      <h2 data-i18n="about_h">About</h2>
+    </header>
     <div class="bento reveal">
       <div class="b-main"><p data-i18n="about_p1">I am Ahmed, a student developer from Egypt. I like turning an idea into something real that people can use, from the first screen to the database behind it.</p><p data-i18n="about_p2">Everything here is built with free tools and published openly. When something cannot work for free, I say so instead of faking it.</p></div>
       <div class="b-stack"><h3 data-i18n="stack_h">Stack I work with</h3><div class="chips"><span>Next.js</span><span>React</span><span>TypeScript</span><span>FastAPI</span><span>PostgreSQL</span><span>Turso</span><span>Flutter</span><span>Firebase</span><span data-i18n="about_stat3">Languages: Arabic + English (RTL)</span></div></div>
     </div>
   </section>
 
-  <section id="platforms" class="section">
-    <p class="kicker">01</p><h2 data-i18n="plat_h">Web platforms</h2><p class="sub" data-i18n="plat_sub">Nine full platforms.</p>
-    <div class="grid" id="platGrid"></div>
-  </section>
-
-  <section id="labs" class="section">
-    <p class="kicker">02</p><h2 data-i18n="labs_h">New AI apps</h2><p class="sub" data-i18n="labs_sub">Eleven small apps built this week. Each one runs on a real, live AI model, free, with no account.</p>
-    <div class="grid" id="labsGrid"></div>
-  </section>
-
-  <section id="apps" class="section">
-    <p class="kicker">03</p><h2 data-i18n="apps_h">Android apps</h2><p class="sub" data-i18n="apps_sub">Flutter apps.</p>
-    <div class="grid" id="appGrid"></div>
-  </section>
-
   <section id="contact" class="section contact">
-    <p class="kicker" data-i18n="contact_k">Contact</p>
-    <h2 class="big" data-i18n="contact_big">Let’s build something together.</h2>
+    <header class="sec-head">
+      <p class="kicker">04 — <span data-i18n="contact_k">Contact</span></p>
+      <h2 class="big" data-i18n="contact_big">Let’s build something together.</h2>
+    </header>
     <p class="sub" data-i18n="contact_p">The best way to reach me and see all my code is on GitHub.</p>
     <div class="contacts">
       <a class="btn primary" href="mailto:hmada12hoka@gmail.com">hmada12hoka@gmail.com</a>
@@ -109,8 +133,8 @@
   <a href="#top" data-i18n="up">Back to top</a>
 </footer>
 
-<script src="app.js?v=20"></script>
-<script src="fx.js?v=20"></script>
+<script src="app.js?v=30"></script>
+<script src="fx.js?v=30"></script>
 <script src="pwa-init.js"></script>
 </body>
 </html>
