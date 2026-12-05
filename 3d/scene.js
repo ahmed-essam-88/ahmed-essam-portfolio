@@ -203,12 +203,45 @@
       if (v) els[i].innerHTML = v;
     }
     labels.forEach(drawLabel);
+    if (soundBtn) soundBtn.textContent = soundOn ? (l === 'ar' ? 'الصوت: يعمل' : 'sound on') : (l === 'ar' ? 'الصوت: مغلق' : 'sound off');
     var lb = document.getElementById('lang');
     if (lb) lb.textContent = l === 'en' ? 'عربي' : 'EN';
     if (hovered) pill(hovered);
   }
   var langBtn = document.getElementById('lang');
   if (langBtn) langBtn.addEventListener('click', function () { applyLang(lang === 'en' ? 'ar' : 'en'); });
+
+
+  /* ---------- sound (off until the visitor turns it on) ---------- */
+  var audio = null, soundOn = false, soundBtn = document.getElementById('sound');
+  function initAudio() {
+    if (audio) return audio;
+    var AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) return null;
+    audio = new AC();
+    var master = audio.createGain(); master.gain.value = 0; master.connect(audio.destination);
+    var o1 = audio.createOscillator(); o1.type = 'sine'; o1.frequency.value = 52;
+    var o2 = audio.createOscillator(); o2.type = 'triangle'; o2.frequency.value = 78;
+    var g2 = audio.createGain(); g2.gain.value = 0.22;
+    o1.connect(master); o2.connect(g2); g2.connect(master); o1.start(); o2.start();
+    var len = Math.floor(audio.sampleRate * 2);
+    var buf = audio.createBuffer(1, len, audio.sampleRate);
+    var d = buf.getChannelData(0);
+    for (var i = 0; i < len; i++) d[i] = (Math.random() * 2 - 1) * 0.6;
+    var src = audio.createBufferSource(); src.buffer = buf; src.loop = true;
+    var bp = audio.createBiquadFilter(); bp.type = 'bandpass'; bp.frequency.value = 380; bp.Q.value = 0.9;
+    var ng = audio.createGain(); ng.gain.value = 0;
+    src.connect(bp); bp.connect(ng); ng.connect(master); src.start();
+    audio._m = master; audio._bp = bp; audio._ng = ng;
+    return audio;
+  }
+  if (soundBtn) soundBtn.addEventListener('click', function () {
+    var a = initAudio(); if (!a) return;
+    if (a.state === 'suspended') a.resume();
+    soundOn = !soundOn;
+    soundBtn.textContent = soundOn ? (lang === 'ar' ? 'الصوت: يعمل' : 'sound on') : (lang === 'ar' ? 'الصوت: مغلق' : 'sound off');
+    soundBtn.classList.toggle('on', soundOn);
+  });
 
   /* ---------- interaction ---------- */
   var scrollP = 0, targetP = 0, yaw = 0, pitch = 0, tYaw = 0, tPitch = 0;
@@ -281,7 +314,7 @@
   });
 
   /* ---------- loop ---------- */
-  var t = 0, running = true, look = new THREE.Vector3();
+  var t = 0, running = true, look = new THREE.Vector3(), prevP = 0, speed = 0;
   document.addEventListener('visibilitychange', function () { running = !document.hidden; });
   var clock = new THREE.Clock();
 
@@ -328,6 +361,17 @@
     dustA.position.z = z * 0.15;
     dustB.position.z = z * 0.1;
     for (var q = 0; q < nebulas.length; q++) nebulas[q].material.opacity = (0.09 + 0.05 * Math.sin(t * 0.4 + q)) + 0.04;
+
+    speed += (Math.min(1, Math.abs(scrollP - prevP) * 42) - speed) * Math.min(1, dt * 6);
+    prevP = scrollP;
+    if (audio && soundOn) {
+      var now = audio.currentTime;
+      audio._m.gain.setTargetAtTime(0.16, now, 0.25);
+      audio._ng.gain.setTargetAtTime(0.03 + speed * 0.5, now, 0.18);
+      audio._bp.frequency.setTargetAtTime(320 + speed * 2400, now, 0.18);
+    } else if (audio) {
+      audio._m.gain.setTargetAtTime(0, audio.currentTime, 0.2);
+    }
 
     grid.position.z = z - 120;
     cyanL.position.z = z - 8;
