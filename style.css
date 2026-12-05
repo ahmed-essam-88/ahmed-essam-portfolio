@@ -60,13 +60,14 @@ html[dir="rtl"] #progress{transform-origin:right}
   background:rgba(243,239,227,.92);backdrop-filter:blur(6px);
   border-block-end:1px solid var(--rule-strong);
 }
-.mark{font-family:var(--serif);font-weight:900;font-size:26px;letter-spacing:-.02em}
+.mark{font-family:var(--serif);font-weight:900;font-size:26px;letter-spacing:-.02em;order:1}
 .mark span{color:var(--accent)}
-.index-nav{display:flex;gap:clamp(10px,2vw,28px);flex:1;flex-wrap:wrap}
+.index-nav{display:flex;gap:clamp(10px,2vw,28px);flex:1;flex-wrap:wrap;order:3}
 .index-nav a{display:flex;align-items:baseline;gap:7px;font-family:var(--mono);font-size:11.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-2);padding-bottom:2px;border-block-end:1px solid transparent;transition:color .2s,border-color .2s}
 .index-nav a i{font-style:normal;color:var(--muted);font-size:9.5px}
 .index-nav a:hover,.index-nav a.on{color:var(--ink);border-block-end-color:var(--accent)}
 .lang-btn{
+  order:2;margin-inline-start:auto;
   font-family:var(--mono);font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;
   background:none;border:1px solid var(--rule-strong);color:var(--ink);
   padding:7px 12px;cursor:pointer;transition:background .2s,color .2s
@@ -206,7 +207,8 @@ html[dir="rtl"] .contact-list a:hover{padding-inline-start:4px;padding-inline-en
   :root{--spine:0px}
   .spine{display:none}
   .masthead{margin:0;padding-inline:var(--pad);gap:12px;flex-wrap:wrap;padding-block:10px}
-  .index-nav{order:3;width:100%;gap:12px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+  .index-nav{order:3;width:100%;flex:0 0 100%;gap:12px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
+  .mark{font-size:23px}
   .index-nav::-webkit-scrollbar{display:none}
   .index-nav a{white-space:nowrap;font-size:10.5px}
   .opening,.entry,.ticker,.colophon{margin-inline:0!important}
