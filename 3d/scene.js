@@ -49,7 +49,7 @@
   scene.add(new THREE.Points(starGeo, new THREE.PointsMaterial({ color: 0xbfd4ff, size: 0.14, sizeAttenuation: true, transparent: true, opacity: 0.75 })));
 
   /* ---------- the 40 objects ---------- */
-  var GAP = 8.4, R = 4.2, list = [], hovered = null;
+  var GAP = 8.4, R = 5.6, list = [], hovered = null;
   var geos = [
     new THREE.IcosahedronGeometry(0.95, 0),
     new THREE.BoxGeometry(1.25, 1.25, 1.25),
@@ -86,7 +86,7 @@
         metalness: 0.65, roughness: 0.28, flatShading: i % 2 === 0
       });
       var m = new THREE.Mesh(geos[i % geos.length], mat);
-      m.position.set(Math.cos(a) * R, Math.sin(a * 0.9) * 2.2, -i * GAP - 16);
+      m.position.set(Math.cos(a) * R, Math.sin(a * 0.9) * 2.4, -i * GAP - 16);
       m.rotation.set(i * 0.4, i * 0.7, i * 0.2);
       m.userData = { name: item.name, kind: item.kind, base: col, spin: 0.15 + (i % 5) * 0.05 };
       scene.add(m);
