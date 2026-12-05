@@ -49,7 +49,7 @@
   scene.add(new THREE.Points(starGeo, new THREE.PointsMaterial({ color: 0xbfd4ff, size: 0.14, sizeAttenuation: true, transparent: true, opacity: 0.75 })));
 
   /* ---------- the 40 objects ---------- */
-  var GAP = 8.4, R = mobile ? 3.9 : 5.6, list = [], hovered = null;
+  var GAP = 8.4, R = mobile ? 4.9 : 5.6, list = [], hovered = null;
   var geos = [
     new THREE.IcosahedronGeometry(0.95, 0),
     new THREE.BoxGeometry(1.25, 1.25, 1.25),
@@ -70,7 +70,7 @@
     var tex = new THREE.CanvasTexture(c);
     tex.minFilter = THREE.LinearFilter;
     var sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, transparent: true, opacity: 0.92, depthWrite: false }));
-    sp.scale.set(4.6, 0.86, 1);
+    sp.scale.set(mobile ? 3.2 : 4.6, mobile ? 0.6 : 0.86, 1);
     return sp;
   }
 
