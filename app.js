@@ -11,6 +11,7 @@ const platforms=[
 ['PETORA','petora','https://petora-app.vercel.app','Pet care: health records, vet booking, adoption, marketplace and role dashboards.','رعاية الحيوانات الأليفة: سجلات صحية وحجز بيطري وتبنّي وسوق ولوحات للأدوار.',['Next.js','Turso']]
 ];
 const apps=[
+['WAHDA','wahda','Unit converter for length, weight, temperature, area, volume, speed, data and time, with a free AI that answers in Arabic or English.','محول وحدات للطول والوزن والحرارة والمساحة والحجم والسرعة والبيانات والوقت، مع ذكاء اصطناعي مجاني يجاوب بالعربي أو الإنجليزي.',['Flutter','Tools','AI']],
 ['FATTOORA','fattoora','Invoice maker for Nova Studio: line items, VAT, totals, copy as text. Arabic and English, offline.','صانع فواتير لـ Nova Studio: بنود، ضريبة، إجماليات، ونسخ كنص. عربي وإنجليزي، بدون إنترنت.',['Flutter','Business']],
 ['AADA','aada','Habit tracker with streaks and a 7-day grid. One tap a day, Arabic and English, fully offline.','متتبع عادات مع سلسلة أيام وشبكة 7 أيام. ضغطة واحدة كل يوم، عربي وإنجليزي، بدون إنترنت.',['Flutter','Habits']],
 ['MASROOFI','masroofi','Offline expense tracker: daily spending, category breakdown, monthly total. Arabic and English, no account.','متتبع مصروفات بدون إنترنت: مصاريف يومية، تفصيل بالفئات، وإجمالي الشهر. عربي وإنجليزي، بدون حساب.',['Flutter','Finance']],
