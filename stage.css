@@ -358,3 +358,30 @@ footer{transform-style:preserve-3d}
   .grid .card.reveal.in{transform:none}
   .grid .card.reveal.in:hover{--tz:0px}
 }
+
+/* ---------- horizontal card rails (web + android) ---------- */
+.rail-wrap{position:relative}
+.grid.rail{
+  display:flex;flex-wrap:nowrap;overflow-x:auto;overflow-y:hidden;grid-template-columns:none;
+  gap:clamp(12px,1.6vw,20px);scroll-snap-type:x mandatory;scroll-behavior:smooth;
+  padding:8px 2px 22px;scrollbar-width:none;-ms-overflow-style:none;cursor:grab;
+  overscroll-behavior-x:contain
+}
+.grid.rail::-webkit-scrollbar{display:none}
+.grid.rail.dragging{cursor:grabbing;scroll-snap-type:none;scroll-behavior:auto;user-select:none}
+.grid.rail:focus-visible{outline:1px solid rgba(65,230,208,.5);outline-offset:8px;border-radius:16px}
+.grid.rail>.card{flex:0 0 clamp(280px,31vw,400px);scroll-snap-align:start;min-width:0}
+.rail-btn{
+  position:absolute;top:calc(50% - 20px);z-index:6;width:40px;height:40px;display:grid;place-items:center;
+  border-radius:50%;border:1px solid rgba(120,160,220,.35);background:rgba(8,12,22,.8);color:#dfe9ff;
+  cursor:pointer;backdrop-filter:blur(6px);transition:opacity .2s,transform .2s,border-color .2s,color .2s
+}
+.rail-btn:hover{border-color:rgba(65,230,208,.7);color:#fff;transform:scale(1.06)}
+.rail-btn:disabled{opacity:.22;cursor:default;transform:none}
+.rail-btn.prev{inset-inline-start:-8px}
+.rail-btn.next{inset-inline-end:-8px}
+@media (max-width:1100px){.grid.rail>.card{flex-basis:clamp(250px,42vw,340px)}}
+@media (max-width:900px){
+  .grid.rail>.card{flex-basis:min(84vw,320px)}
+  .rail-btn{display:none}
+}
