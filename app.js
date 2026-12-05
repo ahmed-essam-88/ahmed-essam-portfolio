@@ -11,6 +11,7 @@ const platforms=[
 ['PETORA','petora','https://petora-app.vercel.app','Pet care: health records, vet booking, adoption, marketplace and role dashboards.','رعاية الحيوانات الأليفة: سجلات صحية وحجز بيطري وتبنّي وسوق ولوحات للأدوار.',['Next.js','Turso']]
 ];
 const apps=[
+['AADA','aada','Habit tracker with streaks and a 7-day grid. One tap a day, Arabic and English, fully offline.','متتبع عادات مع سلسلة أيام وشبكة 7 أيام. ضغطة واحدة كل يوم، عربي وإنجليزي، بدون إنترنت.',['Flutter','Habits']],
 ['MASROOFI','masroofi','Offline expense tracker: daily spending, category breakdown, monthly total. Arabic and English, no account.','متتبع مصروفات بدون إنترنت: مصاريف يومية، تفصيل بالفئات، وإجمالي الشهر. عربي وإنجليزي، بدون حساب.',['Flutter','Finance']],
 ['StudyFlow','studyflow','Focus timer with an exam countdown and a daily streak. Free, offline, Arabic and English.','مؤقت تركيز مع عدّاد للامتحان وسلسلة أيام. مجاني، بدون إنترنت، عربي وإنجليزي.',['Flutter','Study']],
 ['Smart Guardian AI','smart-guardian-ai','Fire-risk monitoring and early-warning app with a transparent risk engine and emergency numbers.','تطبيق مراقبة وإنذار مبكر لمخاطر الحريق بمحرك مخاطر واضح وأرقام طوارئ.',['Flutter','Safety']],
