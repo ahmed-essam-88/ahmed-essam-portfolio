@@ -320,6 +320,52 @@
       ticking = false;
     });
   }
+  /* section progress drives the 3D entrance of every heading */
+  var secs = [].slice.call(document.querySelectorAll('.section'));
+  function secProgress() {
+    var vh = innerHeight;
+    secs.forEach(function (sec) {
+      var r = sec.getBoundingClientRect();
+      var p = (vh - r.top) / Math.min(r.height, vh * 1.2);
+      sec.style.setProperty('--sp', Math.max(0, Math.min(1, p)).toFixed(3));
+    });
+  }
+  addEventListener('scroll', secProgress, { passive: true });
+  secProgress();
+
+  /* pointer-driven 3D: cards, buttons, panels lean towards the cursor */
+  if (HOVER && !RM) {
+    var lean = null, lx = 0, ly = 0, pending = false;
+    document.addEventListener('pointermove', function (e) {
+      var t = e.target.closest ? e.target.closest('.card,.btn,.bento>div,.dir-col,.contacts a') : null;
+      if (lean && lean !== t) { lean.style.transform = ''; lean.style.removeProperty('--tz'); }
+      lean = t;
+      if (!t) return;
+      lx = e.clientX; ly = e.clientY;
+      if (pending) return;
+      pending = true;
+      requestAnimationFrame(function () {
+        pending = false;
+        if (!lean) return;
+        var r = lean.getBoundingClientRect();
+        var px2 = (lx - r.left) / r.width - .5, py2 = (ly - r.top) / r.height - .5;
+        lean.style.transform = 'perspective(900px) rotateX(' + (-py2 * 9).toFixed(2) + 'deg) rotateY(' + (px2 * 11).toFixed(2) + 'deg) translateZ(14px)';
+      });
+    }, { passive: true });
+
+    /* the whole constellation leans with the pointer */
+    var orb = document.querySelector('.orbit');
+    if (orb) {
+      var heroStage = orb.closest('.hero-stage') || orb.parentNode;
+      heroStage.addEventListener('pointermove', function (e) {
+        var r = heroStage.getBoundingClientRect();
+        var x = (e.clientX - r.left) / r.width - .5, y = (e.clientY - r.top) / r.height - .5;
+        orb.style.transform = 'perspective(1100px) rotateY(' + (x * 9).toFixed(2) + 'deg) rotateX(' + (-y * 7).toFixed(2) + 'deg)';
+      }, { passive: true });
+      heroStage.addEventListener('pointerleave', function () { orb.style.transform = ''; });
+    }
+  }
+
   addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 })();
