@@ -350,3 +350,11 @@ footer{transform-style:preserve-3d}
 .hero{transform:translate3d(0,var(--hy,0px),0) scale(calc(1 - var(--hs,0) * .07));opacity:calc(1 - var(--hs,0) * .95)}
 .sec-head h2{transform-origin:50% 100%;transform:rotateX(calc((1 - var(--sp,1)) * 16deg)) translateZ(calc((1 - var(--sp,1)) * -34px)) scale(calc(1 + (1 - var(--sp,1)) * .12))}
 @media (prefers-reduced-motion:reduce){#intro{display:none}.hero{transform:none;opacity:1}}
+
+/* phones: keep the entrance gentle so cards never jump or leave gaps */
+@media (max-width:900px){
+  .card.reveal{transform:translateY(24px) scale(.99)}
+  .card.reveal.in{transform:none}
+  .grid .card.reveal.in{transform:none}
+  .grid .card.reveal.in:hover{--tz:0px}
+}
