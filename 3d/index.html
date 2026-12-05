@@ -16,9 +16,11 @@
   .hud.tr{top:18px;inset-inline-end:20px;color:var(--cyan)}
   .hud.bl{bottom:18px;inset-inline-start:20px;color:#6f7b96}
   .hud.bc{bottom:18px;inset-inline-start:50%;translate:-50% 0;color:#6f7b96}
-  #name{position:fixed;left:50%;bottom:64px;translate:-50% 0;z-index:6;font-size:13px;letter-spacing:.3em;text-transform:uppercase;
+  #name{position:fixed;left:0;top:0;z-index:6;font-size:13px;letter-spacing:.3em;text-transform:uppercase;
     background:rgba(8,12,20,.8);border:1px solid rgba(65,230,208,.45);border-radius:999px;padding:7px 16px;color:#fff;opacity:0;transition:opacity .2s;pointer-events:none;white-space:nowrap}
   #name.on{opacity:1}
+  #lang{position:fixed;z-index:6;bottom:18px;inset-inline-end:118px;background:none;border:1px solid #2a3550;border-radius:999px;color:#9fb0d0;font:inherit;font-size:11px;letter-spacing:.18em;padding:4px 12px;cursor:pointer}
+  #lang:hover{color:#fff;border-color:rgba(65,230,208,.55)}
   a.back{position:fixed;z-index:6;bottom:18px;inset-inline-end:20px;color:#9fb0d0;text-decoration:none;font-size:11px;letter-spacing:.22em;text-transform:uppercase;border-bottom:1px solid #2a3550;padding-bottom:2px}
   #fallback{position:fixed;inset:0;display:none;place-items:center;text-align:center;padding:30px;z-index:10}
   #fallback p{max-width:34ch;color:#a9b3cc;line-height:1.6}
@@ -30,12 +32,13 @@
 <div id="wrap"><canvas id="c"></canvas></div>
 <div id="track" style="height:700vh"></div>
 <div id="bar"></div>
-<div class="hud tl">Ahmed Essam · 40 projects</div>
-<div class="hud tr"><b>20</b> web · <b>20</b> android</div>
-<div class="hud bl">Scroll to fly</div>
-<div class="hud bc">Drag to look</div>
+<div class="hud tl" data-en="Ahmed Essam · 40 projects" data-ar="أحمد عصام · 40 مشروع">Ahmed Essam · 40 projects</div>
+<div class="hud tr" data-en="<b>20</b> web · <b>20</b> android" data-ar="<b>20</b> ويب · <b>20</b> أندرويد"><b>20</b> web · <b>20</b> android</div>
+<div class="hud bl" data-en="Scroll to fly · click to open" data-ar="مرّر للطيران · اضغط للفتح">Scroll to fly · click to open</div>
+<div class="hud bc" data-en="Drag to look" data-ar="اسحب للنظر">Drag to look</div>
 <div id="name"></div>
-<a class="back" href="/">Main page</a>
+<button id="lang" type="button" aria-label="Language">عربي</button>
+<a class="back" href="/" data-en="Main page" data-ar="الصفحة الرئيسية">Main page</a>
 <div id="fallback">
   <div>
     <p>This 3D view needs WebGL, which this browser has turned off. The full portfolio works without it.</p>
@@ -52,7 +55,8 @@
   .hud.bc{display:none}
   .hud.bl{bottom:14px;left:12px}
   .back{font-size:10px;letter-spacing:.1em;bottom:14px;right:12px;padding:6px 10px}
-  #name{font-size:13px;padding:6px 10px;max-width:70vw}
+  #name{font-size:12px;padding:6px 10px;max-width:70vw}
+  #lang{bottom:14px;inset-inline-end:104px;font-size:10px;padding:3px 10px}
   #fallback{font-size:13px}
 }
 </style>
