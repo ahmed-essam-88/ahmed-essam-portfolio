@@ -10,10 +10,10 @@
   var small = innerWidth < 760;
 
   /* ---------- data ---------- */
-  var web = [], apps = [];
-  if (typeof platforms !== 'undefined') web = web.concat(platforms.map(function (p) { return { name: p[0], id: p[1], kind: 'web' }; }));
-  if (typeof labs !== 'undefined') web = web.concat(labs.map(function (p) { return { name: p[0], id: p[1], kind: 'web' }; }));
-  if (typeof apps !== 'undefined') apps = apps.map(function (p) { return { name: p[0], id: p[1], kind: 'app' }; });
+  var webList = [], appList = [];
+  if (typeof platforms !== 'undefined') webList = webList.concat(platforms.map(function (p) { return { name: p[0], id: p[1], kind: 'web' }; }));
+  if (typeof labs !== 'undefined') webList = webList.concat(labs.map(function (p) { return { name: p[0], id: p[1], kind: 'web' }; }));
+  if (typeof apps !== 'undefined') appList = apps.map(function (p) { return { name: p[0], id: p[1], kind: 'app' }; });
 
   var nodes = [];
   function sphere(list, radius, offset) {
@@ -31,8 +31,8 @@
       });
     });
   }
-  sphere(web, 1.0, 0.4);
-  sphere(apps, 1.62, 1.9);
+  sphere(webList, 1.0, 0.4);
+  sphere(appList, 1.62, 1.9);
   if (!nodes.length) cv.style.display = 'none';
 
   /* ---------- state ---------- */
@@ -241,8 +241,8 @@
     var html = list.map(function (x) { return '<b>' + x.name + '</b><i>·</i>'; }).join('');
     el.innerHTML = html + html;
   }
-  if (rowA) fill(rowA, web);
-  if (rowB) fill(rowB, apps);
+  if (rowA) fill(rowA, webList);
+  if (rowB) fill(rowB, appList);
 
   /* ---------- custom cursor ---------- */
   if (HOVER && !RM) {
