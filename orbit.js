@@ -338,7 +338,7 @@
     var lean = null, lx = 0, ly = 0, pending = false;
     document.addEventListener('pointermove', function (e) {
       var t = e.target.closest ? e.target.closest('.card,.btn,.bento>div,.dir-col,.contacts a') : null;
-      if (lean && lean !== t) { lean.style.transform = ''; lean.style.removeProperty('--tz'); }
+      if (lean && lean !== t) { lean.style.transform = ''; lean.style.removeProperty('--tx'); lean.style.removeProperty('--ty'); }
       lean = t;
       if (!t) return;
       lx = e.clientX; ly = e.clientY;
@@ -349,7 +349,12 @@
         if (!lean) return;
         var r = lean.getBoundingClientRect();
         var px2 = (lx - r.left) / r.width - .5, py2 = (ly - r.top) / r.height - .5;
-        lean.style.transform = 'perspective(900px) rotateX(' + (-py2 * 9).toFixed(2) + 'deg) rotateY(' + (px2 * 11).toFixed(2) + 'deg) translateZ(14px)';
+        if (lean.classList.contains('card')) {
+          lean.style.setProperty('--tx', (-py2 * 7).toFixed(2) + 'deg');
+          lean.style.setProperty('--ty', (px2 * 9).toFixed(2) + 'deg');
+        } else {
+          lean.style.transform = 'perspective(900px) rotateX(' + (-py2 * 9).toFixed(2) + 'deg) rotateY(' + (px2 * 11).toFixed(2) + 'deg) translateZ(14px)';
+        }
       });
     }, { passive: true });
 
@@ -365,6 +370,39 @@
       heroStage.addEventListener('pointerleave', function () { orb.style.transform = ''; });
     }
   }
+
+  /* cinematic intro: hand over to the page */
+  var intro = document.getElementById('intro');
+  if (intro) {
+    var kill = function () { intro.classList.add('done'); setTimeout(function () { intro.remove(); }, 1300); };
+    if (RM) { intro.remove(); } else { setTimeout(kill, 1500); }
+  }
+
+  /* cards ride a 3D curve: left of centre leans one way, right the other */
+  var cards = [].slice.call(document.querySelectorAll('.card'));
+  function curve() {
+    var vh = innerHeight;
+    for (var i = 0; i < cards.length; i++) {
+      var c = cards[i];
+      if (!c.classList.contains('in')) continue;
+      var r = c.getBoundingClientRect();
+      if (r.bottom < -200 || r.top > vh + 200) continue;
+      var mid = r.top + r.height / 2;
+      var d = (mid - vh / 2) / vh;
+      var deg = Math.max(-13, Math.min(13, d * 26));
+      var horiz = (r.left + r.width / 2 - innerWidth / 2) / innerWidth;
+      c.style.setProperty('--cx', deg.toFixed(2) + 'deg');
+      c.style.setProperty('--cy', (-horiz * 14).toFixed(2) + 'deg');
+    }
+    var hero = document.querySelector('.hero');
+    if (hero) {
+      var hr = hero.getBoundingClientRect();
+      document.documentElement.style.setProperty('--hs', Math.max(0, Math.min(1, -hr.top / (hr.height || 1))).toFixed(3));
+    }
+  }
+  addEventListener('scroll', curve, { passive: true });
+  addEventListener('resize', curve, { passive: true });
+  curve();
 
   addEventListener('scroll', onScroll, { passive: true });
   onScroll();
