@@ -193,8 +193,6 @@ html[lang="ar"] .card p{font-size:15px;line-height:1.8}
 .colophon [dir="rtl"]{font-family:var(--ar);font-size:15px}
 
 /* ---------- RTL ---------- */
-html[dir="rtl"] .spine{inset-inline-start:auto;inset-inline-end:0;border-inline-end:0;border-inline-start:1px solid var(--rule)}
-html[dir="rtl"] .masthead,html[dir="rtl"] .opening,html[dir="rtl"] .entry,html[dir="rtl"] .ticker,html[dir="rtl"] .colophon{margin-inline-start:0;margin-inline-end:var(--spine)}
 html[dir="rtl"] .crop.tl{border-width:1px 1px 0 0}
 html[dir="rtl"] .contact-list a:hover{padding-inline-start:4px;padding-inline-end:14px}
 
