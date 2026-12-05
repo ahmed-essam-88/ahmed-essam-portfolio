@@ -144,7 +144,8 @@
       var geo = geos[i % geos.length];
       var mat = new THREE.MeshStandardMaterial({
         color: 0x0b1220, metalness: 0.62, roughness: 0.28,
-        emissive: col, emissiveIntensity: 0.42, flatShading: true
+        emissive: col, emissiveIntensity: 0.42, flatShading: true,
+        transparent: true, opacity: 1
       });
       var m = new THREE.Mesh(geo, mat);
       m.position.set(Math.cos(a) * R, Math.sin(a * 0.9) * 2.4, -i * GAP - 16 - (i % 3) * 1.1);
@@ -314,6 +315,9 @@
         var w = m.userData.labelData.w, hh = m.userData.labelData.h;
         lab.scale.set(w * k, hh * k, 1);
       }
+      var dd = camera.position.distanceTo(m.position);
+      m.material.opacity = Math.min(1, Math.max(0, (dd - 2.4) / 3.4));
+      m.visible = dd > 1.6;
       var hh2 = m.userData.halo;
       if (hh2) hh2.material.opacity = (m === hovered ? 0.85 : 0.30) + Math.sin(t * 1.4 + i) * 0.05;
     }
