@@ -326,7 +326,7 @@
     var vh = innerHeight;
     secs.forEach(function (sec) {
       var r = sec.getBoundingClientRect();
-      var p = (vh - r.top) / Math.min(r.height, vh * 1.2);
+      var p = (vh * 0.92 - r.top) / (vh * 0.55);
       sec.style.setProperty('--sp', Math.max(0, Math.min(1, p)).toFixed(3));
     });
   }

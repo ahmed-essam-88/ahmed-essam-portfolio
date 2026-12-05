@@ -115,9 +115,9 @@ h1 .grad>span{
   background:radial-gradient(circle at 50% 30%,rgba(120,200,255,.10),transparent 58%)
 }
 .core::before{
-  content:"";position:absolute;inset:-9px;border-radius:50%;
+  content:"";position:absolute;inset:-7px;border-radius:50%;
   background:conic-gradient(from 0deg,transparent,rgba(65,230,208,.85),transparent 42%,rgba(139,125,255,.85),transparent 78%);
-  animation:spin 9s linear infinite;-webkit-mask:radial-gradient(circle,transparent 66%,#000 67%);mask:radial-gradient(circle,transparent 66%,#000 67%)
+  animation:spin 9s linear infinite;-webkit-mask:radial-gradient(circle,transparent 62%,#000 64%);mask:radial-gradient(circle,transparent 62%,#000 64%)
 }
 .core::after{
   content:"";position:absolute;inset:-30px;border-radius:50%;border:1px dashed rgba(150,200,255,.18);
@@ -289,8 +289,7 @@ footer{border-block-start:1px solid var(--line);padding:22px var(--pad);font-siz
 .sec-head{transform-style:preserve-3d}
 .sec-head h2{
   transform-origin:50% 100%;
-  transform:rotateX(calc((1 - var(--sp,1)) * 34deg)) translateZ(calc((1 - var(--sp,1)) * -60px));
-  opacity:calc(.25 + var(--sp,1) * .75)
+  transform:rotateX(calc((1 - var(--sp,1)) * 16deg)) translateZ(calc((1 - var(--sp,1)) * -34px))
 }
 .sec-head .kicker,.sec-head .sub{transform:translateZ(0)}
 .num-bg{transform-style:preserve-3d}
