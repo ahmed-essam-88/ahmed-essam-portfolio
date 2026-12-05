@@ -22,7 +22,7 @@
   var scene = new THREE.Scene();
   scene.fog = new THREE.FogExp2(0x04050a, 0.032);
 
-  var camera = new THREE.PerspectiveCamera(58, innerWidth / innerHeight, 0.1, 400);
+  var camera = new THREE.PerspectiveCamera(mobile ? 72 : 58, innerWidth / innerHeight, 0.1, 400);
   camera.position.set(0, 0, 12);
 
   /* ---------- lights ---------- */
@@ -49,7 +49,7 @@
   scene.add(new THREE.Points(starGeo, new THREE.PointsMaterial({ color: 0xbfd4ff, size: 0.14, sizeAttenuation: true, transparent: true, opacity: 0.75 })));
 
   /* ---------- the 40 objects ---------- */
-  var GAP = 8.4, R = mobile ? 5.6 : 6.6, list = [], hovered = null;
+  var GAP = mobile ? 12 : 8.4, R = mobile ? 2.4 : 6.6, list = [], hovered = null;
   var geos = [
     new THREE.IcosahedronGeometry(0.95, 0),
     new THREE.BoxGeometry(1.25, 1.25, 1.25),
