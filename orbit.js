@@ -384,8 +384,11 @@
     var vh = innerHeight;
     for (var i = 0; i < cards.length; i++) {
       var c = cards[i];
-      if (!c.classList.contains('in')) continue;
       var r = c.getBoundingClientRect();
+      if (!c.classList.contains('in')) {
+        if (r.top < vh * 0.98 && r.bottom > 0) c.classList.add('in');
+        else continue;
+      }
       if (r.bottom < -200 || r.top > vh + 200) continue;
       var mid = r.top + r.height / 2;
       var d = (mid - vh / 2) / vh;
