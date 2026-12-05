@@ -233,6 +233,7 @@
     var ng = audio.createGain(); ng.gain.value = 0;
     src.connect(bp); bp.connect(ng); ng.connect(master); src.start();
     audio._m = master; audio._bp = bp; audio._ng = ng;
+    window.__audio = audio;
     return audio;
   }
   if (soundBtn) soundBtn.addEventListener('click', function () {
