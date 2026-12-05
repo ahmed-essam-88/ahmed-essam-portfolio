@@ -1,4 +1,4 @@
-const CACHE = 'ahmed-portfolio-shell-v3';
+const CACHE = 'ahmed-portfolio-shell-v4';
 const SHELL = ['/', '/index.html', '/style.css', '/app.js', '/pwa.css', '/fx.css', '/fx.js', '/manifest.webmanifest', '/assets/pwa/icon-192.svg', '/assets/pwa/icon-512.svg'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));

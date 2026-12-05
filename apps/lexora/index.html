@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LEXORA — AI contract explainer | Ahmed Essam</title>
+<meta name="description" content="Paste any contract, lease or terms of service and LEXORA explains it in plain language, flags the risky clauses and writes the questions to ask. Built by Ahmed Essam.">
+<meta name="theme-color" content="#0b0d15">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/app.css">
+<style>:root{--a:#7c8cff;--b:#4cc9f0;--c:#8b5cf6}</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div><div class="gridbg" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><span class="dot"></span>LEXORA<span class="mini">· by Ahmed Essam</span></a>
+    <div class="right"><a class="pill" href="/" data-i18n="back">Portfolio</a><button class="pill" id="lang">العربية</button></div>
+  </header>
+
+  <section class="hero">
+    <p class="kicker"><i class="pulse"></i><span data-i18n="kick">Contract explainer</span></p>
+    <h1><span data-i18n="h1a">Read the small print</span> <span class="g" data-i18n="h1b">in plain words</span></h1>
+    <p class="lead" data-i18n="lead">Paste a lease, a job contract, a loan or a terms-of-service page. LEXORA gives you a plain summary, the clauses that could cost you money, and the exact questions to ask before you sign. Nothing is stored on a server.</p>
+  </section>
+
+  <section class="card">
+    <div class="row">
+      <div><label class="f" for="kind" data-i18n="l_kind">Document type</label>
+        <select id="kind">
+          <option value="rental lease" data-i18n="k1">Rental lease</option>
+          <option value="employment contract" data-i18n="k2">Employment contract</option>
+          <option value="freelance or client agreement" data-i18n="k3">Freelance / client agreement</option>
+          <option value="terms of service or app policy" data-i18n="k4">Terms of service</option>
+          <option value="loan or financing" data-i18n="k5">Loan / financing</option>
+          <option value="other agreement" data-i18n="k6">Other agreement</option>
+        </select></div>
+      <div><label class="f" for="who" data-i18n="l_who">You are</label>
+        <select id="who">
+          <option value="the tenant / employee / client (the weaker side)" data-i18n="w1">The tenant / employee / client</option>
+          <option value="the owner / employer / provider" data-i18n="w2">The owner / employer / provider</option>
+        </select></div>
+    </div>
+    <label class="f" for="text" style="margin-top:16px" data-i18n="l_text">Contract text</label>
+    <textarea id="text" data-i18n-ph="ph_text" placeholder="Paste the contract text here. Arabic and English both work."></textarea>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+      <button class="btn primary" id="go" data-i18n="btn">Explain it</button>
+      <button class="btn" id="again" data-i18n="again" hidden>Another reading</button>
+    </div>
+    <p class="mini" style="margin-top:12px" data-i18n="disc">LEXORA explains and flags. It is not a lawyer and this is not legal advice. For anything expensive, have a lawyer read it.</p>
+  </section>
+
+  <div class="out" id="out"></div>
+
+  <footer class="foot">
+    <span data-i18n="foot">LEXORA · built by Ahmed Essam · free AI, no account</span>
+    <span><a href="/" data-i18n="back">Portfolio</a></span>
+  </footer>
+</div>
+<script>
+window.T={en:{},ar:{
+back:'البورتفوليو',kick:'شرح العقود',
+h1a:'اقرا الحروف الصغيرة',h1b:'بلغة واضحة',
+lead:'الصق عقد إيجار أو عقد عمل أو قرض أو شروط خدمة، وLEXORA يديك ملخص بسيط، والبنود اللي ممكن تكلفك فلوس، والأسئلة اللي تسألها قبل ما توقّع. مفيش حاجة بتتخزن على السيرفر.',
+l_kind:'نوع المستند',k1:'عقد إيجار',k2:'عقد عمل',k3:'اتفاق عمل حر / عميل',k4:'شروط خدمة',k5:'قرض / تمويل',k6:'اتفاق تاني',
+l_who:'انت',w1:'المستأجر / الموظف / العميل',w2:'المالك / صاحب العمل / المزوّد',
+l_text:'نص العقد',ph_text:'الصق نص العقد هنا. العربي والإنجليزي الاتنين شغالين.',
+btn:'اشرحهولي',again:'قراءة تانية',
+disc:'LEXORA بيشرح وينبّه، ومش محامي وده مش استشارة قانونية. لأي حاجة غالية خلي محامي يقراها.',
+foot:'LEXORA · من تطوير أحمد عصام · ذكاء اصطناعي مجاني بدون حساب',
+summary:'الملخص',terms:'أهم البنود',risks:'بنود خطرة',questions:'اسأل قبل ما توقّع',missing:'ناقص في العقد',loading:'بقرا العقد...',none:'مفيش'}};
+</script>
+<script src="../shared/app.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

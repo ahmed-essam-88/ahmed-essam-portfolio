@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CHEFORA — cook from what you already have | Ahmed Essam</title>
+<meta name="description" content="Type what is in your fridge and CHEFORA writes three real recipes with steps and timings, using a free AI model. Built by Ahmed Essam.">
+<meta name="theme-color" content="#0b0d15">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/app.css">
+<style>:root{--a:#ffb020;--b:#35e0b8;--c:#ff7a45}
+.tag{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:99px;background:#ffffff10;border:1px solid var(--line2);font-size:.88rem;animation:pop .25s both}
+.tag button{background:none;border:0;color:var(--mut);cursor:pointer;font-size:.95rem;line-height:1;padding:0}
+.tag button:hover{color:#ff8fa3}
+@keyframes pop{from{opacity:0;transform:scale(.85)}}
+.rec h3{margin:0}
+.meta{display:flex;gap:8px;flex-wrap:wrap;margin:6px 0 10px}
+.steps{counter-reset:s;list-style:none;padding:0;margin:8px 0 0}
+.steps li{counter-increment:s;position:relative;padding-inline-start:30px;margin:7px 0;color:#cfd3e6}
+.steps li::before{content:counter(s);position:absolute;inset-inline-start:0;top:1px;width:21px;height:21px;border-radius:50%;background:#ffffff14;color:var(--tx);font-size:.72rem;display:grid;place-items:center;font-weight:700}
+</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div><div class="gridbg" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><span class="dot"></span>CHEFORA<span class="mini">· by Ahmed Essam</span></a>
+    <div class="right"><a class="pill" href="/" data-i18n="back">Portfolio</a><button class="pill" id="lang">العربية</button></div>
+  </header>
+
+  <section class="hero">
+    <p class="kicker"><i class="pulse"></i><span data-i18n="kick">Cook what you have</span></p>
+    <h1><span data-i18n="h1a">Open the fridge,</span> <span class="g" data-i18n="h1b">get three dinners</span></h1>
+    <p class="lead" data-i18n="lead">Add the ingredients you actually have. CHEFORA writes three recipes that use them, with steps, timings and a cook's tip, and it never asks you to buy something you did not list.</p>
+  </section>
+
+  <section class="card">
+    <label class="f" for="ing" data-i18n="l_ing">Your ingredients</label>
+    <div style="display:flex;gap:8px">
+      <input type="text" id="ing" data-i18n-ph="ph_ing" placeholder="eggs, rice, tomato... then press Enter">
+      <button class="btn" id="add" data-i18n="add">Add</button>
+    </div>
+    <div class="chips" id="tags"></div>
+    <div class="chips" id="quick"></div>
+    <div class="row" style="margin-top:18px">
+      <div><label class="f" for="serv" data-i18n="l_serv">Servings</label>
+        <select id="serv"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>6</option></select></div>
+      <div><label class="f" for="diet" data-i18n="l_diet">Kitchen</label>
+        <select id="diet">
+          <option value="no restriction" data-i18n="d1">No restriction</option>
+          <option value="vegetarian" data-i18n="d2">Vegetarian</option>
+          <option value="halal" data-i18n="d3">Halal</option>
+          <option value="high protein, low carb" data-i18n="d4">High protein, low carb</option>
+        </select></div>
+      <div><label class="f" for="time" data-i18n="l_time">Time you have</label>
+        <select id="time"><option value="15 minutes">15</option><option value="30 minutes" selected>30</option><option value="45 minutes">45</option><option value="an hour">60</option></select></div>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+      <button class="btn primary" id="go" data-i18n="btn">Give me three recipes</button>
+      <button class="btn" id="again" data-i18n="again" hidden>Different three</button>
+    </div>
+    <p class="mini" style="margin-top:12px" data-i18n="disc">Cook meat and eggs properly. If you have an allergy, check every ingredient yourself.</p>
+  </section>
+
+  <div class="out" id="out"></div>
+
+  <footer class="foot">
+    <span data-i18n="foot">CHEFORA · built by Ahmed Essam · free AI, no account</span>
+    <span><a href="/" data-i18n="back">Portfolio</a></span>
+  </footer>
+</div>
+<script>
+window.T={en:{},ar:{
+back:'البورتفوليو',kick:'اطبخ اللي عندك',
+h1a:'افتح التلاجة',h1b:'وطلع ٣ عشوات',
+lead:'ضيف المكونات اللي عندك فعلًا. CHEFORA بيكتبلك ٣ وصفات بتستخدمها، بخطوات ووقت ونصيحة من الشيف، ومش هيطلب منك تشتري حاجة مش موجودة في القائمة.',
+l_ing:'المكونات اللي عندك',ph_ing:'بيض، رز، طماطم... وبعدين Enter',add:'ضيف',
+l_serv:'عدد الأفراد',l_diet:'المطبخ',d1:'بدون قيود',d2:'نباتي',d3:'حلال',d4:'بروتين عالي، كارب قليل',l_time:'الوقت المتاح',
+btn:'اديني ٣ وصفات',again:'٣ تانيين',
+disc:'اطبخ اللحمة والبيض كويس. لو عندك حساسية راجع كل مكون بنفسك.',
+foot:'CHEFORA · من تطوير أحمد عصام · ذكاء اصطناعي مجاني بدون حساب',
+ing_h:'الوصفات',min:'دقيقة',serv:'أفراد',ingredients:'المكونات',steps:'الخطوات',tip:'نصيحة الشيف',
+loading:'بجهّز الوصفات...',need:'ضيف مكونين على الأقل الأول.',quick:'مكونات شائعة'}};
+</script>
+<script src="../shared/app.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PULSE — AI fitness coach | Ahmed Essam</title>
+<meta name="description" content="PULSE builds a personal training week from your goal, level and equipment, using a free AI model. Built by Ahmed Essam.">
+<meta name="theme-color" content="#0b0d15">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/app.css">
+<style>:root{--a:#ff6b6b;--b:#ffb020;--c:#ff4d6d}</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div><div class="gridbg" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><span class="dot"></span>PULSE<span class="mini">· by Ahmed Essam</span></a>
+    <div class="right"><a class="pill" href="/" data-i18n="back">Portfolio</a><button class="pill" id="lang">العربية</button></div>
+  </header>
+
+  <section class="hero">
+    <p class="kicker"><i class="pulse"></i><span data-i18n="kick">AI fitness coach</span></p>
+    <h1><span data-i18n="h1a">A training week</span> <span class="g" data-i18n="h1b">built for you</span></h1>
+    <p class="lead" data-i18n="lead">Tell PULSE your goal, your level and what you have to train with. It writes a real weekly plan with sets, reps and rest, plus simple nutrition habits. Free, no account, nothing stored on a server.</p>
+  </section>
+
+  <section class="card">
+    <div class="row">
+      <div><label class="f" for="goal" data-i18n="l_goal">Goal</label>
+        <select id="goal">
+          <option value="lose fat" data-i18n="g1">Lose fat</option>
+          <option value="build muscle" data-i18n="g2">Build muscle</option>
+          <option value="get stronger" data-i18n="g3">Get stronger</option>
+          <option value="general fitness" data-i18n="g4">General fitness</option>
+          <option value="endurance" data-i18n="g5">Endurance</option>
+        </select></div>
+      <div><label class="f" for="level" data-i18n="l_level">Level</label>
+        <select id="level">
+          <option value="beginner" data-i18n="v1">Beginner</option>
+          <option value="intermediate" data-i18n="v2">Intermediate</option>
+          <option value="advanced" data-i18n="v3">Advanced</option>
+        </select></div>
+      <div><label class="f" for="days" data-i18n="l_days">Days per week</label>
+        <select id="days"><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option></select></div>
+      <div><label class="f" for="mins" data-i18n="l_mins">Minutes per session</label>
+        <select id="mins"><option>20</option><option selected>40</option><option>60</option><option>75</option></select></div>
+      <div><label class="f" for="gear" data-i18n="l_gear">Equipment</label>
+        <select id="gear">
+          <option value="bodyweight only" data-i18n="e1">Bodyweight only</option>
+          <option value="dumbbells at home" data-i18n="e2">Dumbbells at home</option>
+          <option value="full gym" data-i18n="e3">Full gym</option>
+          <option value="bands and a pull-up bar" data-i18n="e4">Bands + pull-up bar</option>
+        </select></div>
+      <div><label class="f" for="notes" data-i18n="l_notes">Anything to respect</label>
+        <input type="text" id="notes" data-i18n-ph="ph_notes" placeholder="knee pain, no jumping, 2 exams this week..."></div>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px">
+      <button class="btn primary" id="go" data-i18n="btn">Build my week</button>
+      <button class="btn" id="again" data-i18n="again" hidden>Another version</button>
+    </div>
+    <p class="mini" style="margin-top:12px" data-i18n="disc">General fitness guidance, not medical advice. Stop if something hurts and check with a doctor.</p>
+  </section>
+
+  <div class="out" id="out"></div>
+
+  <footer class="foot">
+    <span data-i18n="foot">PULSE · built by Ahmed Essam · free AI, no account</span>
+    <span><a href="/" data-i18n="back">Portfolio</a></span>
+  </footer>
+</div>
+<script>
+window.T={en:{},ar:{
+back:'البورتفوليو',kick:'مدرب لياقة بالذكاء الاصطناعي',
+h1a:'أسبوع تدريب',h1b:'مصمم ليك',
+lead:'قول لـ PULSE هدفك ومستواك والأدوات اللي عندك، وهو يكتبلك خطة أسبوعية حقيقية بالمجموعات والتكرارات والراحة، مع عادات تغذية بسيطة. مجاني، بدون حساب، ومفيش حاجة بتتخزن على السيرفر.',
+l_goal:'الهدف',g1:'خسارة دهون',g2:'بناء عضل',g3:'زيادة القوة',g4:'لياقة عامة',g5:'تحمّل',
+l_level:'المستوى',v1:'مبتدئ',v2:'متوسط',v3:'متقدم',l_days:'أيام في الأسبوع',l_mins:'دقايق التمرين',l_gear:'الأدوات',
+e1:'وزن الجسم بس',e2:'دمبل في البيت',e3:'جيم كامل',e4:'أستيك + عقلة',
+l_notes:'حاجات لازم تراعيها',ph_notes:'ألم في الركبة، بدون نط، عندي امتحانات...',
+btn:'اعمللي الأسبوع',again:'نسخة تانية',
+disc:'إرشاد لياقة عام، مش نصيحة طبية. لو حسيت بألم وقف وراجع دكتور.',
+foot:'PULSE · من تطوير أحمد عصام · ذكاء اصطناعي مجاني بدون حساب',
+sum:'الخلاصة',week:'الأسبوع',nutrition:'عادات تغذية',cautions:'خد بالك',day:'يوم',min:'دقيقة',loading:'بجهّز خطتك...',err:'مش عارف أجهز الخطة دلوقتي. جرّب تاني بعد لحظة.'}};
+</script>
+<script src="../shared/app.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
