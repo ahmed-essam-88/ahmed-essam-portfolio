@@ -58,7 +58,7 @@ body.cur-hot #curRing{width:60px;height:60px;margin:-30px 0 0 -30px;border-color
 }
 @media (min-width:1100px){.rail{display:block}}
 
-.hero-text{position:relative;z-index:2;min-width:0}
+.hero-text{position:relative;z-index:2;min-width:0;transform:translate3d(0,var(--hy,0px),0)}
 .eyebrow{font-size:10.5px;letter-spacing:.24em}
 h1{
   font-family:var(--sans);font-weight:700;
@@ -87,7 +87,7 @@ h1 .grad>span{
 .hero-stats b{font-size:clamp(22px,2.5vw,30px)}
 
 /* ---------- orbit stage ---------- */
-.hero-stage{position:relative;z-index:1;min-width:0;display:grid;place-items:center}
+.hero-stage{position:relative;z-index:1;min-width:0;display:grid;place-items:center;transform:translate3d(0,calc(var(--hy,0px) * -.6),0)}
 .orbit{
   position:relative;width:min(100%,620px);aspect-ratio:1/1;
   display:grid;place-items:center
@@ -104,9 +104,11 @@ h1 .grad>span{
   display:grid;place-items:center;pointer-events:none
 }
 .core img{
-  width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 22%;
-  filter:saturate(1.06) contrast(1.04);
-  box-shadow:0 0 0 1px rgba(160,200,255,.5),0 0 60px rgba(74,168,255,.5),0 0 130px rgba(139,125,255,.28)
+  width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 26%;
+  filter:saturate(1.08) contrast(1.05) brightness(.98);
+  -webkit-mask-image:radial-gradient(circle at 50% 44%,#000 46%,rgba(0,0,0,.75) 62%,transparent 76%);
+  mask-image:radial-gradient(circle at 50% 44%,#000 46%,rgba(0,0,0,.75) 62%,transparent 76%);
+  box-shadow:0 0 70px 10px rgba(74,168,255,.35),0 0 150px 30px rgba(139,125,255,.22)
 }
 .core::before{
   content:"";position:absolute;inset:-9px;border-radius:50%;

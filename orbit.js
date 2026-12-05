@@ -35,6 +35,22 @@
   sphere(appList, 1.62, 1.9);
   if (!nodes.length) cv.style.display = 'none';
 
+  /* each node linked to its two closest neighbours, computed once */
+  var pairs = [];
+  for (var a1 = 0; a1 < nodes.length; a1++) {
+    var best = [], na = nodes[a1];
+    for (var b1 = 0; b1 < nodes.length; b1++) {
+      if (a1 === b1) continue;
+      var nb = nodes[b1];
+      var d2 = (na.x - nb.x) * (na.x - nb.x) + (na.y - nb.y) * (na.y - nb.y) + (na.z - nb.z) * (na.z - nb.z);
+      best.push([d2, b1]);
+    }
+    best.sort(function (p, q) { return p[0] - q[0]; });
+    for (var e1 = 0; e1 < 2 && e1 < best.length; e1++) {
+      if (best[e1][1] > a1) pairs.push([a1, best[e1][1]]);
+    }
+  }
+
   /* ---------- state ---------- */
   var rx = -0.28, ry = 0.4, vx = 0, vy = 0;
   var drag = false, lastX = 0, lastY = 0, moved = 0, px = 0, py = 0, hovered = null;
@@ -153,8 +169,8 @@
     ctx.clearRect(0, 0, w, h);
     ctx.globalCompositeOperation = 'lighter';
 
-    ring(1.0, 0.0, 0.10);
-    ring(1.62, 0.0, 0.07);
+    ring(1.0, 0.0, 0.13);
+    ring(1.62, 0.0, 0.09);
 
     nodes.forEach(project);
     nodes.sort(function (a, b) { return a.sz - b.sz; });
@@ -167,8 +183,20 @@
       ctx.beginPath();
       ctx.moveTo(cx, cy);
       ctx.lineTo(n.sx, n.sy);
-      ctx.strokeStyle = rgba(n.kind === 'web' ? WEB : APP, (near ? 0.5 : 0.05 + fade * 0.10));
+      ctx.strokeStyle = rgba(n.kind === 'web' ? WEB : APP, (near ? 0.55 : 0.07 + fade * 0.13));
       ctx.lineWidth = near ? 1.4 : 0.7;
+      ctx.stroke();
+    }
+
+    /* constellation: nearest neighbours, a star map rather than a wheel */
+    for (var s1 = 0; s1 < pairs.length; s1++) {
+      var pa = pairs[s1][0], pb = pairs[s1][1];
+      var depth = Math.max(0, Math.min(1, (Math.min(pa.sz, pb.sz) + 1.4) / 2.6));
+      ctx.beginPath();
+      ctx.moveTo(pa.sx, pa.sy);
+      ctx.lineTo(pb.sx, pb.sy);
+      ctx.strokeStyle = 'rgba(150,190,255,' + (0.05 + depth * 0.10).toFixed(3) + ')';
+      ctx.lineWidth = 0.6;
       ctx.stroke();
     }
 
@@ -177,14 +205,14 @@
       var m = nodes[j], col = m.kind === 'web' ? WEB : APP;
       var near2 = hovered === m;
       var a = Math.max(0.12, Math.min(1, (m.sz + 1.5) / 2.6));
-      var rr = (near2 ? 5.2 : 2.6) * m.sc * (small ? 1.05 : 1);
+      var rr = (near2 ? 6.4 : 3.3) * m.sc * (small ? 1.08 : 1);
       ctx.beginPath();
       ctx.arc(m.sx, m.sy, rr * 3.1, 0, 6.2832);
-      ctx.fillStyle = rgba(col, 0.10 * a);
+      ctx.fillStyle = rgba(col, 0.16 * a);
       ctx.fill();
       ctx.beginPath();
       ctx.arc(m.sx, m.sy, rr, 0, 6.2832);
-      ctx.fillStyle = rgba(col, (near2 ? 1 : 0.55) * a + 0.15);
+      ctx.fillStyle = rgba(col, (near2 ? 1 : 0.7) * a + 0.2);
       ctx.fill();
     }
 
@@ -268,6 +296,7 @@
 
   /* ---------- scroll: numerals drift, sections wake ---------- */
   var nums = [].slice.call(document.querySelectorAll('[data-num]'));
+  var heroText = document.querySelector('.hero-text');
   var bands = [].slice.call(document.querySelectorAll('.band'));
   var ticking = false;
   function onScroll() {
@@ -280,6 +309,10 @@
         var p = (vh - r.top) / (vh + r.height);
         el.style.setProperty('--p', Math.max(0, Math.min(1, p)).toFixed(3));
       });
+      if (heroText) {
+        var y = Math.min(innerHeight, scrollY);
+        document.documentElement.style.setProperty('--hy', (-y * 0.06).toFixed(1) + 'px');
+      }
       bands.forEach(function (b) {
         var r = b.getBoundingClientRect();
         b.style.setProperty('--in', (1 - Math.max(0, Math.min(1, r.top / vh))).toFixed(3));
