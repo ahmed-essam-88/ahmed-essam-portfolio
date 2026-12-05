@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>PULSE — AI fitness coach | Ahmed Essam</title>
-<meta name="description" content="PULSE builds a personal training week from your goal, level and equipment, using a free AI model. Built by Ahmed Essam.">
+<title>PULSE — fitness coach | Ahmed Essam</title>
+<meta name="description" content="PULSE builds a personal training week from your goal, level and equipment, using a free hosted model. Built by Ahmed Essam.">
 <meta name="theme-color" content="#0b0d15">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/app.css">
+<link rel="stylesheet" href="../shared/app.css?v=2">
 <style>:root{--a:#ff6b6b;--b:#ffb020;--c:#ff4d6d}</style>
 </head>
 <body>
@@ -21,7 +21,7 @@
   </header>
 
   <section class="hero">
-    <p class="kicker"><i class="pulse"></i><span data-i18n="kick">AI fitness coach</span></p>
+    <p class="kicker"><i class="pulse"></i><span data-i18n="kick">fitness coach</span></p>
     <h1><span data-i18n="h1a">A training week</span> <span class="g" data-i18n="h1b">built for you</span></h1>
     <p class="lead" data-i18n="lead">Tell PULSE your goal, your level and what you have to train with. It writes a real weekly plan with sets, reps and rest, plus simple nutrition habits. Free, no account, nothing stored on a server.</p>
   </section>
@@ -60,19 +60,19 @@
       <button class="btn primary" id="go" data-i18n="btn">Build my week</button>
       <button class="btn" id="again" data-i18n="again" hidden>Another version</button>
     </div>
-    <p class="mini" style="margin-top:12px" data-i18n="disc">General fitness guidance, not medical advice. Stop if something hurts and check with a doctor.</p>
+    <p class="mini" style="margin-top:12px" data-i18n="disc">General fitness guidance, not medical advice. Stop if something hurts and check with a doctor. This is a free public demo: what you type is sent to a free shared service. Use sample details, not real personal data.</p>
   </section>
 
   <div class="out" id="out"></div>
 
   <footer class="foot">
-    <span data-i18n="foot">PULSE · built by Ahmed Essam · free AI, no account</span>
+    <span data-i18n="foot">PULSE · built by Ahmed Essam · free, no account</span>
     <span><a href="/" data-i18n="back">Portfolio</a></span>
   </footer>
 </div>
 <script>
 window.T={en:{},ar:{
-back:'البورتفوليو',kick:'مدرب لياقة بالذكاء الاصطناعي',
+back:'البورتفوليو',kick:'مدرب لياقة',
 h1a:'أسبوع تدريب',h1b:'مصمم ليك',
 lead:'قول لـ PULSE هدفك ومستواك والأدوات اللي عندك، وهو يكتبلك خطة أسبوعية حقيقية بالمجموعات والتكرارات والراحة، مع عادات تغذية بسيطة. مجاني، بدون حساب، ومفيش حاجة بتتخزن على السيرفر.',
 l_goal:'الهدف',g1:'خسارة دهون',g2:'بناء عضل',g3:'زيادة القوة',g4:'لياقة عامة',g5:'تحمّل',
@@ -81,10 +81,10 @@ e1:'وزن الجسم بس',e2:'دمبل في البيت',e3:'جيم كامل',e
 l_notes:'حاجات لازم تراعيها',ph_notes:'ألم في الركبة، بدون نط، عندي امتحانات...',
 btn:'اعمللي الأسبوع',again:'نسخة تانية',
 disc:'إرشاد لياقة عام، مش نصيحة طبية. لو حسيت بألم وقف وراجع دكتور.',
-foot:'PULSE · من تطوير أحمد عصام · ذكاء اصطناعي مجاني بدون حساب',
+foot:'PULSE · من تطوير أحمد عصام · مجاني بدون حساب',
 sum:'الخلاصة',week:'الأسبوع',nutrition:'عادات تغذية',cautions:'خد بالك',day:'يوم',min:'دقيقة',loading:'بجهّز خطتك...',err:'مش عارف أجهز الخطة دلوقتي. جرّب تاني بعد لحظة.'}};
 </script>
-<script src="../shared/app.js"></script>
+<script src="../shared/app.js?v=2"></script>
 <script src="app.js"></script>
 </body>
 </html>

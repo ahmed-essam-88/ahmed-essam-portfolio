@@ -1,5 +1,6 @@
 // INTERVORA - config for the shared kit.
 const CFG = {
+  sample: true,
   fields: [{"id": "role", "type": "text", "label": {"en": "Role", "ar": "الوظيفة"}, "ph": {"en": "junior data analyst", "ar": "محلل بيانات مبتدئ"}}, {"id": "type", "type": "select", "label": {"en": "Interview type", "ar": "نوع المقابلة"}, "options": [{"v": "general and behavioural", "label": {"en": "General / behavioural", "ar": "عامة وسلوكية"}, "sel": true}, {"v": "technical", "label": {"en": "Technical", "ar": "تقنية"}}, {"v": "school or university admission", "label": {"en": "School / university admission", "ar": "قبول مدرسة أو جامعة"}}]}, {"id": "level", "type": "select", "label": {"en": "Level", "ar": "المستوى"}, "options": [{"v": "first job, little experience", "label": {"en": "First job", "ar": "أول شغل"}, "sel": true}, {"v": "some experience", "label": {"en": "Some experience", "ar": "فيه خبرة"}}, {"v": "senior", "label": {"en": "Senior", "ar": "خبير"}}]}, {"id": "lang", "type": "select", "label": {"en": "Language", "ar": "اللغة"}, "options": [{"v": "English", "label": {"en": "English", "ar": "إنجليزي"}, "sel": true}, {"v": "Arabic", "label": {"en": "Arabic", "ar": "عربي"}}]}],
   submit: {"en": "Give me the questions", "ar": "هات الأسئلة"},
   again: {"en": "Another set", "ar": "أسئلة تانية"},

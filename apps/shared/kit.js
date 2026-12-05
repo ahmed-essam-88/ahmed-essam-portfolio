@@ -3,6 +3,13 @@
   const L = (v) => (v && typeof v === "object" ? v[window.lang] || v.en : v);
   let cfg = null;
 
+  const NOTICE = (sample) => ({
+    en: (sample ? "Sample data only. " : "") + "This is a free public demo: what you type is sent to a free shared service. Use sample details, not real personal data.",
+    ar: (sample ? "بيانات تجريبية بس. " : "") + "دي نسخة تجريبية مجانية: اللي بتكتبه بيتبعت لخدمة مشتركة مجانية. استخدم بيانات تجريبية مش بياناتك الحقيقية.",
+  });
+  const SAMPLE = { en: "Sample data only", ar: "بيانات تجريبية بس" };
+
+
   function fieldHtml(f) {
     const id = f.id;
     const lab = '<label class="f" for="' + id + '">' + L(f.label) + "</label>";
@@ -27,7 +34,8 @@
       '<div class="row">' + cfg.fields.map(fieldHtml).join("") + "</div>" +
       '<div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:18px"><button class="btn primary" id="go">' + L(cfg.submit) + '</button>' +
       '<button class="btn" id="again" hidden>' + L(cfg.again) + "</button></div>" +
-      (cfg.note ? '<p class="mini" style="margin-top:12px">' + L(cfg.note) + "</p>" : "");
+      (cfg.note ? '<p class="mini" style="margin-top:12px">' + L(cfg.note) + "</p>" : "") +
+      '<p class="mini" style="margin-top:6px;opacity:.72">' + L(NOTICE(cfg.sample)) + "</p>";
     document.getElementById("go").onclick = run;
     document.getElementById("again").onclick = run;
   }

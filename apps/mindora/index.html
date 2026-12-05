@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>MINDORA — a private mood journal with AI insight | Ahmed Essam</title>
-<meta name="description" content="MINDORA keeps a private daily journal on your device and turns it into a gentle weekly reflection with a free AI model. Built by Ahmed Essam.">
+<title>MINDORA — a private mood journal with a weekly reflection | Ahmed Essam</title>
+<meta name="description" content="MINDORA keeps a private daily journal on your device and turns it into a gentle weekly reflection with a free hosted model. Built by Ahmed Essam.">
 <meta name="theme-color" content="#0b0d15">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/app.css">
+<link rel="stylesheet" href="../shared/app.css?v=2">
 <style>:root{--a:#c26bff;--b:#35e0b8;--c:#8b5cf6}
 .moods{display:flex;gap:10px;flex-wrap:wrap;margin:6px 0 4px}
 .mood{flex:1 1 64px;min-width:64px;padding:12px 6px;border-radius:16px;border:1px solid var(--line2);background:#ffffff08;cursor:pointer;text-align:center;transition:.2s;font-size:1.5rem;line-height:1}
@@ -43,10 +43,10 @@
     <textarea id="note" data-i18n-ph="ph_note" placeholder="Anything: what you did, what was heavy, what was good. Nobody else reads this."></textarea>
     <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
       <button class="btn primary" id="save" data-i18n="btn_save">Save today</button>
-      <button class="btn" id="reflect" data-i18n="btn_reflect">Reflect with AI</button>
+      <button class="btn" id="reflect" data-i18n="btn_reflect">Reflect</button>
       <button class="btn" id="week" data-i18n="btn_week">This week's insight</button>
     </div>
-    <p class="mini" style="margin-top:12px" data-i18n="disc">Entries stay in this browser only. The AI sees the text you send when you press a button, nothing else. MINDORA is not therapy; if things get heavy, talk to someone you trust or a professional.</p>
+    <p class="mini" style="margin-top:12px" data-i18n="disc">Entries stay in this browser only. The text you send when you press a button goes to a free public service; nothing else is shared. MINDORA is not therapy; if things get heavy, talk to someone you trust or a professional. This is a free public demo: what you type is sent to a free shared service. Use sample details, not real personal data.</p>
   </section>
 
   <div class="out" id="out"></div>
@@ -68,14 +68,14 @@ h1a:'اكتب يومك',h1b:'وافهمه',
 lead:'مزاج واحد وكام سطر بصراحة. MINDORA بيحفظ كل حاجة على جهازك انت، ويحوّل الأسبوع لتأمل قصير: إيه اللي ساعدك، وإيه اللي استنزفك، وخطوة صغيرة واحدة.',
 l_mood:'يومك كان عامل إيه؟',l_note:'إيه اللي حصل، بكلامك',
 ph_note:'أي حاجة: عملت إيه، وإيه اللي كان تقيل، وإيه اللي كان حلو. محدش تاني بيقرا ده.',
-btn_save:'احفظ اليوم',btn_reflect:'تأمل بالذكاء الاصطناعي',btn_week:'تحليل الأسبوع',
-disc:'اليوميات بتتخزن في المتصفح بس. الذكاء الاصطناعي بيشوف النص اللي بتبعته وقت ما تدوس الزرار، ومش أكتر. MINDORA مش علاج، ولو الأمور تقلت اتكلم مع حد تثق فيه أو مختص.',
+btn_save:'احفظ اليوم',btn_reflect:'تأمل',btn_week:'تحليل الأسبوع',
+disc:'اليوميات بتتخزن في المتصفح بس. النص اللي بتبعته وقت ما تدوس الزرار بيروح لخدمة عامة مجانية، ومش أكتر من كده. MINDORA مش علاج، ولو الأمور تقلت اتكلم مع حد تثق فيه أو مختص. دي نسخة تجريبية مجانية: اللي بتكتبه بيتبعت لخدمة مشتركة مجانية. استخدم بيانات تجريبية مش بياناتك الحقيقية.',
 hist:'يومياتك',foot:'MINDORA · من تطوير أحمد عصام · خصوصيتك أولًا',
 m1:'سيء',m2:'مش حلو',m3:'عادي',m4:'كويس',m5:'جميل',pattern:'اللي لاحظته',
 reflect_h:'تأمل النهارده',week_h:'الأسبوع',saved:'اتحفظ ✓',empty:'لسه مفيش يوميات. اكتب أول واحدة.',
 step:'خطوة صغيرة',loading:'بفكر معاك...'}};
 </script>
-<script src="../shared/app.js"></script>
+<script src="../shared/app.js?v=2"></script>
 <script src="app.js"></script>
 </body>
 </html>

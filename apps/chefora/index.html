@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>CHEFORA — cook from what you already have | Ahmed Essam</title>
-<meta name="description" content="Type what is in your fridge and CHEFORA writes three real recipes with steps and timings, using a free AI model. Built by Ahmed Essam.">
+<meta name="description" content="Type what is in your fridge and CHEFORA writes three real recipes with steps and timings, using a free hosted model. Built by Ahmed Essam.">
 <meta name="theme-color" content="#0b0d15">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../shared/app.css">
+<link rel="stylesheet" href="../shared/app.css?v=2">
 <style>:root{--a:#ffb020;--b:#35e0b8;--c:#ff7a45}
 .tag{display:inline-flex;align-items:center;gap:8px;padding:7px 12px;border-radius:99px;background:#ffffff10;border:1px solid var(--line2);font-size:.88rem;animation:pop .25s both}
 .tag button{background:none;border:0;color:var(--mut);cursor:pointer;font-size:.95rem;line-height:1;padding:0}
@@ -61,13 +61,13 @@
       <button class="btn primary" id="go" data-i18n="btn">Give me three recipes</button>
       <button class="btn" id="again" data-i18n="again" hidden>Different three</button>
     </div>
-    <p class="mini" style="margin-top:12px" data-i18n="disc">Cook meat and eggs properly. If you have an allergy, check every ingredient yourself.</p>
+    <p class="mini" style="margin-top:12px" data-i18n="disc">Cook meat and eggs properly. If you have an allergy, check every ingredient yourself. This is a free public demo: what you type is sent to a free shared service. Use sample details, not real personal data.</p>
   </section>
 
   <div class="out" id="out"></div>
 
   <footer class="foot">
-    <span data-i18n="foot">CHEFORA · built by Ahmed Essam · free AI, no account</span>
+    <span data-i18n="foot">CHEFORA · built by Ahmed Essam · free, no account</span>
     <span><a href="/" data-i18n="back">Portfolio</a></span>
   </footer>
 </div>
@@ -80,11 +80,11 @@ l_ing:'المكونات اللي عندك',ph_ing:'بيض، رز، طماطم...
 l_serv:'عدد الأفراد',l_diet:'المطبخ',d1:'بدون قيود',d2:'نباتي',d3:'حلال',d4:'بروتين عالي، كارب قليل',l_time:'الوقت المتاح',
 btn:'اديني ٣ وصفات',again:'٣ تانيين',
 disc:'اطبخ اللحمة والبيض كويس. لو عندك حساسية راجع كل مكون بنفسك.',
-foot:'CHEFORA · من تطوير أحمد عصام · ذكاء اصطناعي مجاني بدون حساب',
+foot:'CHEFORA · من تطوير أحمد عصام · مجاني بدون حساب',
 ing_h:'الوصفات',min:'دقيقة',serv:'أفراد',ingredients:'المكونات',steps:'الخطوات',tip:'نصيحة الشيف',
 loading:'بجهّز الوصفات...',need:'ضيف مكونين على الأقل الأول.',quick:'مكونات شائعة'}};
 </script>
-<script src="../shared/app.js"></script>
+<script src="../shared/app.js?v=2"></script>
 <script src="app.js"></script>
 </body>
 </html>

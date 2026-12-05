@@ -1,5 +1,6 @@
 // BUDGETORA - config for the shared kit.
 const CFG = {
+  sample: true,
   fields: [{"id": "income", "type": "number", "label": {"en": "Monthly income", "ar": "الدخل الشهري"}, "value": "0"}, {"id": "cur", "type": "select", "label": {"en": "Currency", "ar": "العملة"}, "options": [{"v": "EGP", "label": {"en": "EGP", "ar": "جنيه"}, "sel": true}, {"v": "USD", "label": {"en": "USD", "ar": "دولار"}}, {"v": "SAR", "label": {"en": "SAR", "ar": "ريال"}}, {"v": "AED", "label": {"en": "AED", "ar": "درهم"}}]}, {"id": "fixed", "type": "textarea", "label": {"en": "Fixed costs (one per line)", "ar": "مصاريف ثابتة (سطر لكل واحدة)"}, "ph": {"en": "rent 3000\nphone 200\nbus 400", "ar": "إيجار ٣٠٠٠\nتليفون ٢٠٠\nمواصلات ٤٠٠"}}, {"id": "variable", "type": "textarea", "label": {"en": "Variable spending (one per line)", "ar": "مصاريف متغيرة (سطر لكل واحدة)"}, "ph": {"en": "food 2500\ncoffee 600\nsubscriptions 300", "ar": "أكل ٢٥٠٠\nقهوة ٦٠٠\nاشتراكات ٣٠٠"}}, {"id": "goal", "type": "text", "label": {"en": "What you are saving for", "ar": "بتوفّر لماذا"}, "ph": {"en": "a laptop, or an emergency fund", "ar": "لابتوب، أو صندوق طوارئ"}}],
   submit: {"en": "Build my budget", "ar": "اعمل الميزانية"},
   again: {"en": "Another plan", "ar": "خطة تانية"},
