@@ -81,10 +81,10 @@ $$('[data-n]').forEach(e=>co.observe(e));
 // spotlight on cards + tilt-free glow
 $$('.card,.bento>div').forEach(c=>c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect();c.style.setProperty('--mx',e.clientX-r.left+'px');c.style.setProperty('--my',e.clientY-r.top+'px')}));
 // scroll progress + nav state + active link
-const bar=$('#progress'),nav=$('.masthead'),secs=$$('main section[id]'),links=$$('.index-nav a');
-function onS(){const h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight);if(bar)bar.style.transform=`scaleX(${p})`;if(nav)nav.classList.toggle('stuck',h.scrollTop>20);let cur='';secs.forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)cur=s.id});links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur))}
+const bar=$('#progress'),nav=$('.nav'),secs=$$('main section[id]'),links=$$('.nav nav a[href^="#"]');
+function onS(){const h=document.documentElement,p=h.scrollTop/(h.scrollHeight-h.clientHeight);bar.style.transform=`scaleX(${p})`;nav.classList.toggle('stuck',h.scrollTop>20);let cur='';secs.forEach(s=>{if(s.getBoundingClientRect().top<innerHeight*.4)cur=s.id});links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur))}
 addEventListener('scroll',onS,{passive:true});onS();
 // magnetic buttons
-if(matchMedia('(hover:hover)').matches)$$('.ul').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.15}px,${(e.clientY-r.top-r.height/2)*.25}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')});
+if(matchMedia('(hover:hover)').matches)$$('.btn').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform=`translate(${(e.clientX-r.left-r.width/2)*.15}px,${(e.clientY-r.top-r.height/2)*.25}px)`});b.addEventListener('pointerleave',()=>b.style.transform='')});
 // cursor glow
 const glow=$('#glow');if(glow&&matchMedia('(hover:hover)').matches)addEventListener('pointermove',e=>{glow.style.transform=`translate(${e.clientX-300}px,${e.clientY-300}px)`},{passive:true});

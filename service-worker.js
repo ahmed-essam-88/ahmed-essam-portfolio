@@ -1,5 +1,5 @@
-const CACHE = 'ahmed-portfolio-shell-v5';
-const SHELL = ['/', '/index.html', '/style.css?v=6', '/app.js?v=6', '/manifest.webmanifest', '/assets/pwa/icon-192.svg', '/assets/pwa/icon-512.svg'];
+const CACHE = 'ahmed-portfolio-shell-v6';
+const SHELL = ['/', '/index.html', '/style.css', '/app.js', '/pwa.css', '/fx.css', '/fx.js', '/manifest.webmanifest', '/assets/pwa/icon-192.svg', '/assets/pwa/icon-512.svg'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(SHELL)).then(() => self.skipWaiting()));
 });
@@ -16,12 +16,5 @@ self.addEventListener('fetch', event => {
     }).catch(() => caches.match(request).then(cached => cached || caches.match('/'))));
     return;
   }
-  // stale-while-revalidate: serve fast, refresh quietly
-  event.respondWith(caches.match(request).then(cached => {
-    const network = fetch(request).then(response => {
-      if (response.ok) caches.open(CACHE).then(cache => cache.put(request, response.clone()));
-      return response;
-    }).catch(() => cached);
-    return cached || network;
-  }));
+  event.respondWith(caches.match(request).then(cached => cached || fetch(request)));
 });
