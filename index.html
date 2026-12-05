@@ -7,30 +7,110 @@
 <meta name="description" content="Ahmed Essam, a young developer from Egypt. 20 live web apps with working AI, and 20 Android apps, all free and open source.">
 <meta property="og:title" content="Ahmed Essam | Developer Portfolio">
 <meta property="og:description" content="20 live web apps with working AI and 20 Android apps, all free and open source.">
-<meta name="theme-color" content="#07080d">
+<meta name="theme-color" content="#05060a">
 <link rel="manifest" href="/manifest.webmanifest">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="pwa.css">
-<link rel="stylesheet" href="fx.css">
+<link rel="stylesheet" href="style.css?v=20">
 </head>
 <body>
-<div id="progress"></div>
-<div class="bg" aria-hidden="true"><i class="o o1"></i><i class="o o2"></i><i class="o o3"></i><div class="grid-bg"></div></div>
+<div id="progress" aria-hidden="true"></div>
+<canvas id="field" aria-hidden="true"></canvas>
+<div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
 <div id="glow" aria-hidden="true"></div>
-<header class="nav"><a class="logo" href="#top">AE<span>.</span></a><nav><a href="#about" data-i18n="nav_about">About</a><a href="#platforms" data-i18n="nav_platforms">Platforms</a><a href="#labs" data-i18n="nav_labs">AI apps</a><a href="#apps" data-i18n="nav_apps">Apps</a><a href="#contact" data-i18n="nav_contact">Contact</a><button id="lang" class="pill" aria-label="Switch language">العربية</button></nav></header>
+
+<header class="nav">
+  <a class="logo" href="#top" aria-label="Ahmed Essam">AE<span>.</span></a>
+  <nav aria-label="Sections">
+    <a href="#about" data-i18n="nav_about">About</a>
+    <a href="#platforms" data-i18n="nav_platforms">Platforms</a>
+    <a href="#labs" data-i18n="nav_labs">AI apps</a>
+    <a href="#apps" data-i18n="nav_apps">Apps</a>
+    <a href="#contact" data-i18n="nav_contact">Contact</a>
+  </nav>
+  <span class="live-pill"><i></i>AI ONLINE</span>
+  <button id="lang" class="pill" aria-label="Switch language">العربية</button>
+</header>
+
 <main id="top">
-<section class="hero"><div class="hero-text"><p class="eyebrow"><i class="pulse"></i><span data-i18n="eyebrow">Developer · Egypt</span></p><h1><span class="pre" data-i18n="hero_pre">Hi, I’m</span><span class="line"><span>Ahmed</span></span> <span class="line grad"><span>Essam</span></span><i class="shine-sweep" aria-hidden="true"></i></h1><p class="fullname" lang="ar" style="margin:.5rem 0 1rem;font-size:1.25rem;opacity:.9;text-align:start;unicode-bidi:isolate">احمد عصام محمد توفيق حسن</p><p class="lead" data-i18n="lead">I build complete, free and open-source software: web platforms you can open right now and Android apps for safety, health, faith, learning and energy.</p><div class="cta"><a class="btn primary" href="#platforms" data-i18n="cta_live">See live platforms</a><a class="btn" href="https://github.com/ahmed-essam-88" target="_blank" rel="noopener" data-i18n="cta_code">View GitHub</a></div></div><div class="photo-wrap"><div class="photo" id="photo"><img src="assets/photo.jpg" alt="Ahmed Essam" width="600" height="800" onerror="this.parentNode.classList.add('empty');this.remove()"><div class="initials">AE</div></div><div class="badge b1"><b>20</b> <span data-i18n="stat_web">live web apps</span></div><div class="badge b2"><b>20</b> <span data-i18n="stat_apps">Android apps</span></div></div></section>
-<div class="marquee" aria-hidden="true"><div class="track"><span data-i18n="marq">Open source</span><span data-i18n="marq">Open source</span><span data-i18n="marq">Open source</span><span data-i18n="marq">Open source</span></div></div>
-<section id="about" class="section"><p class="kicker" data-i18n="about_k">About me</p><h2 data-i18n="about_h">About</h2><div class="bento reveal"><div class="b-main"><p data-i18n="about_p1">I am Ahmed, a student developer from Egypt. I like turning an idea into something real that people can use, from the first screen to the database behind it.</p><p data-i18n="about_p2">Everything here is built with free tools and published openly. When something cannot work for free, I say so instead of faking it.</p></div><div class="b-stat"><b data-n="20">20</b><span data-i18n="about_stat1">Web apps live right now</span></div><div class="b-stat"><b data-n="20">20</b><span data-i18n="about_stat2">Android apps with APKs</span></div><div class="b-stat"><b data-n="100" data-s="%">100%</b><span data-i18n="stat_free">free and open source</span></div><div class="b-stack"><h3 data-i18n="stack_h">Stack I work with</h3><div class="chips"><span>Next.js</span><span>React</span><span>TypeScript</span><span>FastAPI</span><span>PostgreSQL</span><span>Flutter</span><span>Firebase</span><span>Arabic + English (RTL)</span></div></div></div></section>
-<section id="platforms" class="section"><p class="kicker">01</p><h2 data-i18n="plat_h">Web platforms</h2><p class="sub" data-i18n="plat_sub">Nine full platforms.</p><div class="grid" id="platGrid"></div></section>
-<section id="labs" class="section"><p class="kicker">02</p><h2 data-i18n="labs_h">New AI apps</h2><p class="sub" data-i18n="labs_sub">Eleven small apps built this week. Each one runs on a real, live AI model, free, with no account.</p><div class="grid" id="labsGrid"></div></section>
-<section id="apps" class="section"><p class="kicker">03</p><h2 data-i18n="apps_h">Android apps</h2><p class="sub" data-i18n="apps_sub">Flutter apps.</p><div class="grid" id="appGrid"></div></section>
-<section id="contact" class="section contact"><p class="kicker" data-i18n="contact_k">Contact</p><h2 class="big" data-i18n="contact_big">Let’s build something together.</h2><p class="sub" data-i18n="contact_p">The best way to reach me and see all my code is on GitHub.</p><div class="contacts"><a class="btn primary" href="mailto:hmada12hoka@gmail.com">hmada12hoka@gmail.com</a><a class="btn" href="https://wa.me/201203151804" target="_blank" rel="noopener">WhatsApp</a><a class="btn" href="https://www.facebook.com/share/1CNZLou1Cs/" target="_blank" rel="noopener">Facebook</a><a class="btn" href="https://github.com/ahmed-essam-88" target="_blank" rel="noopener">GitHub</a></div></section>
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow"><i class="pulse"></i><span data-i18n="eyebrow">Developer · Egypt</span></p>
+      <h1><span class="pre" data-i18n="hero_pre">Hi, I’m</span><span class="line"><span>Ahmed</span></span><span class="line grad"><span>Essam</span></span></h1>
+      <p class="fullname" lang="ar">احمد عصام محمد توفيق حسن</p>
+      <p class="lead" data-i18n="lead">I build complete, free and open-source software: web platforms you can open right now and Android apps for safety, health, faith, learning and energy.</p>
+      <div class="cta">
+        <a class="btn primary" href="#platforms" data-i18n="cta_live">See live platforms</a>
+        <a class="btn" href="https://github.com/ahmed-essam-88" target="_blank" rel="noopener" data-i18n="cta_code">View GitHub</a>
+      </div>
+      <ul class="hero-stats">
+        <li><b data-n="20">20</b><span data-i18n="stat_web">live web apps</span></li>
+        <li><b data-n="20">20</b><span data-i18n="stat_apps">Android apps</span></li>
+        <li><b data-n="100" data-s="%">100%</b><span data-i18n="stat_free">free and open source</span></li>
+      </ul>
+    </div>
+    <div class="hero-stage">
+      <div class="holo">
+        <div class="holo-inner">
+          <div class="photo" id="photo"><img src="assets/photo.jpg" alt="Ahmed Essam" width="600" height="800" onerror="this.parentNode.classList.add('empty');this.remove()"><div class="initials">AE</div></div>
+          <span class="scan" aria-hidden="true"></span>
+          <span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>
+        </div>
+        <div class="chip c1"><b>20</b><span data-i18n="stat_web">live web apps</span></div>
+        <div class="chip c2"><b>20</b><span data-i18n="stat_apps">Android apps</span></div>
+        <div class="chip c3"><i></i>FREE · OPEN SOURCE</div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="track"><span data-i18n="marq">Open source · Free forever · Arabic + English · Built from scratch</span><span data-i18n="marq">Open source · Free forever · Arabic + English · Built from scratch</span></div></div>
+
+  <section id="about" class="section">
+    <p class="kicker" data-i18n="about_k">About me</p>
+    <h2 data-i18n="about_h">About</h2>
+    <div class="bento reveal">
+      <div class="b-main"><p data-i18n="about_p1">I am Ahmed, a student developer from Egypt. I like turning an idea into something real that people can use, from the first screen to the database behind it.</p><p data-i18n="about_p2">Everything here is built with free tools and published openly. When something cannot work for free, I say so instead of faking it.</p></div>
+      <div class="b-stack"><h3 data-i18n="stack_h">Stack I work with</h3><div class="chips"><span>Next.js</span><span>React</span><span>TypeScript</span><span>FastAPI</span><span>PostgreSQL</span><span>Turso</span><span>Flutter</span><span>Firebase</span><span data-i18n="about_stat3">Languages: Arabic + English (RTL)</span></div></div>
+    </div>
+  </section>
+
+  <section id="platforms" class="section">
+    <p class="kicker">01</p><h2 data-i18n="plat_h">Web platforms</h2><p class="sub" data-i18n="plat_sub">Nine full platforms.</p>
+    <div class="grid" id="platGrid"></div>
+  </section>
+
+  <section id="labs" class="section">
+    <p class="kicker">02</p><h2 data-i18n="labs_h">New AI apps</h2><p class="sub" data-i18n="labs_sub">Eleven small apps built this week. Each one runs on a real, live AI model, free, with no account.</p>
+    <div class="grid" id="labsGrid"></div>
+  </section>
+
+  <section id="apps" class="section">
+    <p class="kicker">03</p><h2 data-i18n="apps_h">Android apps</h2><p class="sub" data-i18n="apps_sub">Flutter apps.</p>
+    <div class="grid" id="appGrid"></div>
+  </section>
+
+  <section id="contact" class="section contact">
+    <p class="kicker" data-i18n="contact_k">Contact</p>
+    <h2 class="big" data-i18n="contact_big">Let’s build something together.</h2>
+    <p class="sub" data-i18n="contact_p">The best way to reach me and see all my code is on GitHub.</p>
+    <div class="contacts">
+      <a class="btn primary" href="mailto:hmada12hoka@gmail.com">hmada12hoka@gmail.com</a>
+      <a class="btn" href="https://wa.me/201203151804" target="_blank" rel="noopener">WhatsApp</a>
+      <a class="btn" href="https://github.com/ahmed-essam-88" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn" href="https://www.facebook.com/share/1CNZLou1Cs/" target="_blank" rel="noopener">Facebook</a>
+    </div>
+  </section>
 </main>
-<footer><span>© <span id="yr"></span> <span dir="rtl" lang="ar">احمد عصام محمد توفيق حسن</span></span><span data-i18n="foot">Built with free tools.</span><a href="#top" data-i18n="up">Back to top</a></footer>
-<script src="app.js"></script><script src="fx.js"></script><script src="pwa-init.js"></script>
+
+<footer>
+  <span>© <span id="yr"></span> <span dir="rtl" lang="ar">احمد عصام محمد توفيق حسن</span></span>
+  <span data-i18n="foot">Built with free tools.</span>
+  <a href="#top" data-i18n="up">Back to top</a>
+</footer>
+
+<script src="app.js?v=20"></script>
+<script src="fx.js?v=20"></script>
+<script src="pwa-init.js"></script>
 </body>
 </html>
