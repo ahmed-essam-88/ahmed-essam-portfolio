@@ -40,7 +40,17 @@ const apps=[
 ['KALIMA','kalima','Vocabulary trainer: pick the right meaning, misses come back more often, mastery per word. Arabic and English, offline.','مدرب كلمات: اختار المعنى الصح، الغلط بيرجع أكتر، وإتقان لكل كلمة. عربي وإنجليزي، بدون إنترنت.',['Flutter','Languages']],
 ['MANHAJ','manhaj','A study plan from the exam date, the topics and the hours you really have, as a day-by-day checklist. Arabic and English, offline.','خطة مذاكرة من يوم الامتحان والمواضيع والساعات اللي عندك فعلًا، في صورة قائمة يوم بيوم. عربي وإنجليزي، بدون إنترنت.',['Flutter','Study']],
 ['BASMA','basma','Mood and gratitude journal with a 30-day strip, a streak and a note for each day. Arabic and English, offline.','يوميات مزاج وامتنان مع شريط ٣٠ يوم وسلسلة أيام وسطر لكل يوم. عربي وإنجليزي، بدون إنترنت.',['Flutter','Journal']],
-['HANDASA','handasa','Paint, tile and concrete quantities for a room, with a waste allowance and what to buy. Arabic and English, offline.','كميات دهان وبلاط وخرسانة للأوضة، مع نسبة هدر وقالك تشتري إيه. عربي وإنجليزي، بدون إنترنت.',['Flutter','Tools']]
+['HANDASA','handasa','Paint, tile and concrete quantities for a room, with a waste allowance and what to buy. Arabic and English, offline.','كميات دهان وبلاط وخرسانة للأوضة، مع نسبة هدر وقالك تشتري إيه. عربي وإنجليزي، بدون إنترنت.',['Flutter','Tools']],
+['SANAD','sanad','Document wallet: IDs, passport, licence and insurance with a countdown to each expiry date. Arabic and English, offline.','محفظة مستندات: البطاقة والباسبور والرخصة والتأمين بعدّاد لكل تاريخ انتهاء. عربي وإنجليزي، بدون إنترنت.',['Flutter','Tools']],
+['TAWQEET','tawqeet','World clock for the cities your family is in, with the best hours to call marked. Arabic and English, offline.','ساعة عالمية لمدن أهلك، والمواعيد المناسبة للاتصال متعلّمة. عربي وإنجليزي، بدون إنترنت.',['Flutter','Tools']],
+['HISSA','hissa','Tutoring: one tap per lesson, and what every student owes you. Arabic and English, offline.','دروس خصوصية: ضغطة لكل حصة، واللي على كل طالب. عربي وإنجليزي، بدون إنترنت.',['Flutter','Study']],
+['MADAD','madad','Bills with their day of the month, ticked off as they are paid, with the monthly total. Arabic and English, offline.','فواتير بيومها في الشهر، تتعلّم لما تتدفع، مع إجمالي الشهر. عربي وإنجليزي، بدون إنترنت.',['Flutter','Money']],
+['SILA','sila','The people you mean to check in with, and how long it has been since you did. Arabic and English, offline.','الناس اللي ناوي تطمن عليهم، ومن إمتى كلمتهم آخر مرة. عربي وإنجليزي، بدون إنترنت.',['Flutter','People']],
+['MIZAN','mizan','Debts both ways: what people owe you and what you owe, closed one by one. Arabic and English, offline.','الديون في الاتجاهين: اللي ليك واللي عليك، وتقفلها واحدة واحدة. عربي وإنجليزي، بدون إنترنت.',['Flutter','Money']],
+['SAFHA','safha','Reading log: pages read, how far through each book and what is left. Arabic and English, offline.','سجل قراءة: الصفحات المقروءة وقد إيه خلصت من كل كتاب وفاضل إيه. عربي وإنجليزي، بدون إنترنت.',['Flutter','Books']],
+['TADRIB','tadrib','Workout log: exercise, sets, reps and weight, kept per session. Arabic and English, offline.','سجل تمرين: التمرين والمجموعات والتكرار والوزن، لكل حصة. عربي وإنجليزي، بدون إنترنت.',['Flutter','Fitness']],
+['ZAD','zad','A weekly meal plan that builds its own shopping list from the ingredients you write. Arabic and English, offline.','خطة أكل أسبوعية بتبني قائمة مشترياتها من المكونات اللي تكتبها. عربي وإنجليزي، بدون إنترنت.',['Flutter','Home']],
+['TIJARA','tijara','Small shop: products, stock, sales and profit, in one screen. Arabic and English, offline.','دكان صغير: منتجات ومخزون ومبيعات وربح في شاشة واحدة. عربي وإنجليزي، بدون إنترنت.',['Flutter','Business']]
 ];
 
 const labs=[

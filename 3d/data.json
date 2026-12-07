@@ -418,5 +418,65 @@
   "ar": "جوبورا",
   "kind": "web",
   "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/jobora/"
+ },
+ {
+  "name": "SANAD",
+  "ar": "سند",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/sanad/releases"
+ },
+ {
+  "name": "TAWQEET",
+  "ar": "توقيت",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/tawqeet/releases"
+ },
+ {
+  "name": "HISSA",
+  "ar": "حصة",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/hissa/releases"
+ },
+ {
+  "name": "MADAD",
+  "ar": "مدد",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/madad/releases"
+ },
+ {
+  "name": "SILA",
+  "ar": "صلة",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/sila/releases"
+ },
+ {
+  "name": "MIZAN",
+  "ar": "ميزان",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/mizan/releases"
+ },
+ {
+  "name": "SAFHA",
+  "ar": "صفحة",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/safha/releases"
+ },
+ {
+  "name": "TADRIB",
+  "ar": "تدريب",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/tadrib/releases"
+ },
+ {
+  "name": "ZAD",
+  "ar": "زاد",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/zad/releases"
+ },
+ {
+  "name": "TIJARA",
+  "ar": "تجارة",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/tijara/releases"
  }
 ]
