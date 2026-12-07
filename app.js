@@ -30,7 +30,17 @@ const apps=[
 ['NeuroLearn','neurolearn','Adaptive learning app with spaced repetition and lessons for several roles.','تطبيق تعلّم تكيّفي بالتكرار المتباعد ودروس لعدة أدوار.',['Flutter','Education']],
 ['WattWise','wattwise','Electricity-consumption app that finds ways to use less energy.','تطبيق لتحليل استهلاك الكهرباء واقتراح طرق لتوفير الطاقة.',['Flutter','Energy']],
 ['SignBridge','signbridge-ai','Recognises the 31 Arabic sign-language letters with the camera, on the device.','يتعرف على حروف لغة الإشارة العربية الـ31 بالكاميرا على الجهاز.',['Flutter','Accessibility']],
-['Dawwarha','dawwarha-app','Recycling and environment challenges app with a waste scanner and recycling centres.','تطبيق تحديات البيئة وإعادة التدوير بماسح مخلفات ومراكز تدوير.',['Flutter','Environment']]
+['Dawwarha','dawwarha-app','Recycling and environment challenges app with a waste scanner and recycling centres.','تطبيق تحديات البيئة وإعادة التدوير بماسح مخلفات ومراكز تدوير.',['Flutter','Environment']],
+['WAZNI','wazni','Weight log with a trend chart, the total change and your BMI. Arabic and English, offline.','متتبع وزن مع رسم للاتجاه وإجمالي التغيير ومؤشر كتلة الجسم. عربي وإنجليزي، بدون إنترنت.',['Flutter','Health']],
+['HAFIZA','hafiza','Flashcards with spaced repetition: five boxes, a daily due queue and a mastery bar per card. Arabic and English, offline.','كروت مذاكرة بتكرار متباعد: خمس صناديق وقائمة مستحقة كل يوم وشريط إتقان لكل كارت. عربي وإنجليزي، بدون إنترنت.',['Flutter','Study']],
+['SAHM','sahm','Savings goals with progress bars, the monthly amount and how many months are left. Arabic and English, offline.','أهداف توفير مع شرائط تقدم والمبلغ الشهري وعدد الشهور المتبقية. عربي وإنجليزي، بدون إنترنت.',['Flutter','Money']],
+['SIBAQ','sibaq','Circuit timer: work, rest and rounds, with a beep at every switch. Arabic and English, offline.','مؤقت دوائر: تمرين وراحة وجولات، مع صوت عند كل تبديل. عربي وإنجليزي، بدون إنترنت.',['Flutter','Fitness']],
+['MATBAKH','matbakh','Pantry list with dates that sorts what is about to go off to the top. Arabic and English, offline.','قائمة المطبخ بالتواريخ بترتب اللي قرب يبوظ فوق. عربي وإنجليزي، بدون إنترنت.',['Flutter','Home']],
+['JADWAL','jadwal','Weekly class timetable with rooms, today marked and the next class up front. Arabic and English, offline.','جدول الحصص الأسبوعي بالقاعات، النهاردة متعلّم والحصة الجاية في الأول. عربي وإنجليزي، بدون إنترنت.',['Flutter','Study']],
+['KALIMA','kalima','Vocabulary trainer: pick the right meaning, misses come back more often, mastery per word. Arabic and English, offline.','مدرب كلمات: اختار المعنى الصح، الغلط بيرجع أكتر، وإتقان لكل كلمة. عربي وإنجليزي، بدون إنترنت.',['Flutter','Languages']],
+['MANHAJ','manhaj','A study plan from the exam date, the topics and the hours you really have, as a day-by-day checklist. Arabic and English, offline.','خطة مذاكرة من يوم الامتحان والمواضيع والساعات اللي عندك فعلًا، في صورة قائمة يوم بيوم. عربي وإنجليزي، بدون إنترنت.',['Flutter','Study']],
+['BASMA','basma','Mood and gratitude journal with a 30-day strip, a streak and a note for each day. Arabic and English, offline.','يوميات مزاج وامتنان مع شريط ٣٠ يوم وسلسلة أيام وسطر لكل يوم. عربي وإنجليزي، بدون إنترنت.',['Flutter','Journal']],
+['HANDASA','handasa','Paint, tile and concrete quantities for a room, with a waste allowance and what to buy. Arabic and English, offline.','كميات دهان وبلاط وخرسانة للأوضة، مع نسبة هدر وقالك تشتري إيه. عربي وإنجليزي، بدون إنترنت.',['Flutter','Tools']]
 ];
 
 const labs=[

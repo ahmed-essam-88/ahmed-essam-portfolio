@@ -1,4 +1,4 @@
-const CACHE = 'ahmed-portfolio-shell-v11';
+const CACHE = 'ahmed-portfolio-shell-v12';
 const ASSETS = ['/manifest.webmanifest', '/assets/pwa/icon-192.svg', '/assets/pwa/icon-512.svg', '/assets/favicon.svg'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(ASSETS)).then(() => self.skipWaiting()));

@@ -1,1 +1,362 @@
-[{"name": "NEXORA", "ar": "نيكسورا", "kind": "web", "href": "https://nexora-sigma-self.vercel.app"}, {"name": "CITYMIND", "ar": "سيتي مايند", "kind": "web", "href": "https://citymind-theta.vercel.app"}, {"name": "EDUVERSE", "ar": "إديوفيرس", "kind": "web", "href": "https://eduverse-tau-topaz.vercel.app"}, {"name": "CAREERX", "ar": "كاريير إكس", "kind": "web", "href": "https://careerx-ahmed-essam-88.vercel.app"}, {"name": "VERITAS", "ar": "فيريتاس", "kind": "web", "href": "https://veritas-pearl-seven.vercel.app"}, {"name": "RESTORA", "ar": "ريستورا", "kind": "web", "href": "https://restora-gilt.vercel.app"}, {"name": "TRAVORA", "ar": "ترافورا", "kind": "web", "href": "https://travora-ahmed-essam-88.vercel.app"}, {"name": "VENORA", "ar": "فينورا", "kind": "web", "href": "https://venora-seven.vercel.app"}, {"name": "PETORA", "ar": "بيتورا", "kind": "web", "href": "https://petora-app.vercel.app"}, {"name": "PULSE", "ar": "بالس", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/pulse/"}, {"name": "CVORA", "ar": "سيفورا", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/cvora/"}, {"name": "LEXORA", "ar": "ليكسورا", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/lexora/"}, {"name": "QUIZORA", "ar": "كويزورا", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/quizora/"}, {"name": "WRITORA", "ar": "رايتورا", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/writora/"}, {"name": "SCHOLARA", "ar": "سكولارا", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/scholara/"}, {"name": "BUDGETORA", "ar": "بادجيتورا", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/budgetora/"}, {"name": "INTERVORA", "ar": "إنترفيورا", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/intervora/"}, {"name": "PITCHORA", "ar": "بيتشورا", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/pitchora/"}, {"name": "CHEFORA", "ar": "شيفورا", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/chefora/"}, {"name": "MINDORA", "ar": "مايندورا", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/mindora/"}, {"name": "SAFAR", "ar": "سفر", "kind": "android", "href": "https://github.com/ahmed-essam-88/safar/releases"}, {"name": "MUDHAKKIRA", "ar": "مذكرة", "kind": "android", "href": "https://github.com/ahmed-essam-88/mudhakkira/releases"}, {"name": "RAYY", "ar": "رَيّ", "kind": "android", "href": "https://github.com/ahmed-essam-88/rayy/releases"}, {"name": "WAHDA", "ar": "وحدة", "kind": "android", "href": "https://github.com/ahmed-essam-88/wahda/releases"}, {"name": "FATTOORA", "ar": "فاتورة", "kind": "android", "href": "https://github.com/ahmed-essam-88/fattoora/releases"}, {"name": "AADA", "ar": "عادة", "kind": "android", "href": "https://github.com/ahmed-essam-88/aada/releases"}, {"name": "MASROOFI", "ar": "مصروفي", "kind": "android", "href": "https://github.com/ahmed-essam-88/masroofi/releases"}, {"name": "StudyFlow", "ar": "ستادي فلو", "kind": "android", "href": "https://github.com/ahmed-essam-88/studyflow/releases"}, {"name": "Smart Guardian", "ar": "الحارس الذكي", "kind": "android", "href": "https://github.com/ahmed-essam-88/smart-guardian-ai/releases"}, {"name": "TAKA WAI", "ar": "تكاوي", "kind": "android", "href": "https://github.com/ahmed-essam-88/taka-wai/releases"}, {"name": "Islamic Life", "ar": "حياة إسلامية", "kind": "android", "href": "https://github.com/ahmed-essam-88/islamic-life/releases"}, {"name": "SOS Egypt", "ar": "SOS مصر", "kind": "android", "href": "https://github.com/ahmed-essam-88/sos-egypt/releases"}, {"name": "Egypt Discover", "ar": "اكتشف مصر", "kind": "android", "href": "https://github.com/ahmed-essam-88/egypt-discover/releases"}, {"name": "Basira", "ar": "بصيرة", "kind": "android", "href": "https://github.com/ahmed-essam-88/basira-ai/releases"}, {"name": "MedSense", "ar": "ميدسنس", "kind": "android", "href": "https://github.com/ahmed-essam-88/medsense-ai/releases"}, {"name": "AgriVision", "ar": "أجري فيجن", "kind": "android", "href": "https://github.com/ahmed-essam-88/agrivision/releases"}, {"name": "NeuroLearn", "ar": "نيوروليرن", "kind": "android", "href": "https://github.com/ahmed-essam-88/neurolearn/releases"}, {"name": "WattWise", "ar": "وات وايز", "kind": "android", "href": "https://github.com/ahmed-essam-88/wattwise/releases"}, {"name": "SignBridge", "ar": "جسر الإشارة", "kind": "android", "href": "https://github.com/ahmed-essam-88/signbridge-ai/releases"}, {"name": "Dawwarha", "ar": "دوّرها", "kind": "android", "href": "https://github.com/ahmed-essam-88/dawwarha-app/releases"}, {"name": "NOTARA", "ar": "نوتارا", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/notara/"}, {"name": "REPLYORA", "ar": "ريبلايورا", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/replyora/"}, {"name": "SHOPORA", "ar": "شوبورا", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/shopora/"}, {"name": "GRAMORA", "ar": "جرامورا", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/gramora/"}, {"name": "NAMORA", "ar": "نامورا", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/namora/"}, {"name": "EXPLORA", "ar": "إكسبلورا", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/explora/"}, {"name": "THINKORA", "ar": "ثينكورا", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/thinkora/"}, {"name": "STORYORA", "ar": "ستوريورا", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/storyora/"}, {"name": "TRANSORA", "ar": "ترانسورا", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/transora/"}, {"name": "PLANORA", "ar": "بلانورا", "kind": "web", "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/planora/"}]
+[
+ {
+  "name": "NEXORA",
+  "ar": "نيكسورا",
+  "kind": "web",
+  "href": "https://nexora-sigma-self.vercel.app"
+ },
+ {
+  "name": "CITYMIND",
+  "ar": "سيتي مايند",
+  "kind": "web",
+  "href": "https://citymind-theta.vercel.app"
+ },
+ {
+  "name": "EDUVERSE",
+  "ar": "إديوفيرس",
+  "kind": "web",
+  "href": "https://eduverse-tau-topaz.vercel.app"
+ },
+ {
+  "name": "CAREERX",
+  "ar": "كاريير إكس",
+  "kind": "web",
+  "href": "https://careerx-ahmed-essam-88.vercel.app"
+ },
+ {
+  "name": "VERITAS",
+  "ar": "فيريتاس",
+  "kind": "web",
+  "href": "https://veritas-pearl-seven.vercel.app"
+ },
+ {
+  "name": "RESTORA",
+  "ar": "ريستورا",
+  "kind": "web",
+  "href": "https://restora-gilt.vercel.app"
+ },
+ {
+  "name": "TRAVORA",
+  "ar": "ترافورا",
+  "kind": "web",
+  "href": "https://travora-ahmed-essam-88.vercel.app"
+ },
+ {
+  "name": "VENORA",
+  "ar": "فينورا",
+  "kind": "web",
+  "href": "https://venora-seven.vercel.app"
+ },
+ {
+  "name": "PETORA",
+  "ar": "بيتورا",
+  "kind": "web",
+  "href": "https://petora-app.vercel.app"
+ },
+ {
+  "name": "PULSE",
+  "ar": "بالس",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/pulse/"
+ },
+ {
+  "name": "CVORA",
+  "ar": "سيفورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/cvora/"
+ },
+ {
+  "name": "LEXORA",
+  "ar": "ليكسورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/lexora/"
+ },
+ {
+  "name": "QUIZORA",
+  "ar": "كويزورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/quizora/"
+ },
+ {
+  "name": "WRITORA",
+  "ar": "رايتورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/writora/"
+ },
+ {
+  "name": "SCHOLARA",
+  "ar": "سكولارا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/scholara/"
+ },
+ {
+  "name": "BUDGETORA",
+  "ar": "بادجيتورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/budgetora/"
+ },
+ {
+  "name": "INTERVORA",
+  "ar": "إنترفيورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/intervora/"
+ },
+ {
+  "name": "PITCHORA",
+  "ar": "بيتشورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/pitchora/"
+ },
+ {
+  "name": "CHEFORA",
+  "ar": "شيفورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/chefora/"
+ },
+ {
+  "name": "MINDORA",
+  "ar": "مايندورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/mindora/"
+ },
+ {
+  "name": "SAFAR",
+  "ar": "سفر",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/safar/releases"
+ },
+ {
+  "name": "MUDHAKKIRA",
+  "ar": "مذكرة",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/mudhakkira/releases"
+ },
+ {
+  "name": "RAYY",
+  "ar": "رَيّ",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/rayy/releases"
+ },
+ {
+  "name": "WAHDA",
+  "ar": "وحدة",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/wahda/releases"
+ },
+ {
+  "name": "FATTOORA",
+  "ar": "فاتورة",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/fattoora/releases"
+ },
+ {
+  "name": "AADA",
+  "ar": "عادة",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/aada/releases"
+ },
+ {
+  "name": "MASROOFI",
+  "ar": "مصروفي",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/masroofi/releases"
+ },
+ {
+  "name": "StudyFlow",
+  "ar": "ستادي فلو",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/studyflow/releases"
+ },
+ {
+  "name": "Smart Guardian",
+  "ar": "الحارس الذكي",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/smart-guardian-ai/releases"
+ },
+ {
+  "name": "TAKA WAI",
+  "ar": "تكاوي",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/taka-wai/releases"
+ },
+ {
+  "name": "Islamic Life",
+  "ar": "حياة إسلامية",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/islamic-life/releases"
+ },
+ {
+  "name": "SOS Egypt",
+  "ar": "SOS مصر",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/sos-egypt/releases"
+ },
+ {
+  "name": "Egypt Discover",
+  "ar": "اكتشف مصر",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/egypt-discover/releases"
+ },
+ {
+  "name": "Basira",
+  "ar": "بصيرة",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/basira-ai/releases"
+ },
+ {
+  "name": "MedSense",
+  "ar": "ميدسنس",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/medsense-ai/releases"
+ },
+ {
+  "name": "AgriVision",
+  "ar": "أجري فيجن",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/agrivision/releases"
+ },
+ {
+  "name": "NeuroLearn",
+  "ar": "نيوروليرن",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/neurolearn/releases"
+ },
+ {
+  "name": "WattWise",
+  "ar": "وات وايز",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/wattwise/releases"
+ },
+ {
+  "name": "SignBridge",
+  "ar": "جسر الإشارة",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/signbridge-ai/releases"
+ },
+ {
+  "name": "Dawwarha",
+  "ar": "دوّرها",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/dawwarha-app/releases"
+ },
+ {
+  "name": "NOTARA",
+  "ar": "نوتارا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/notara/"
+ },
+ {
+  "name": "REPLYORA",
+  "ar": "ريبلايورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/replyora/"
+ },
+ {
+  "name": "SHOPORA",
+  "ar": "شوبورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/shopora/"
+ },
+ {
+  "name": "GRAMORA",
+  "ar": "جرامورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/gramora/"
+ },
+ {
+  "name": "NAMORA",
+  "ar": "نامورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/namora/"
+ },
+ {
+  "name": "EXPLORA",
+  "ar": "إكسبلورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/explora/"
+ },
+ {
+  "name": "THINKORA",
+  "ar": "ثينكورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/thinkora/"
+ },
+ {
+  "name": "STORYORA",
+  "ar": "ستوريورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/storyora/"
+ },
+ {
+  "name": "TRANSORA",
+  "ar": "ترانسورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/transora/"
+ },
+ {
+  "name": "PLANORA",
+  "ar": "بلانورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/planora/"
+ },
+ {
+  "name": "WAZNI",
+  "ar": "وزني",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/wazni/releases"
+ },
+ {
+  "name": "HAFIZA",
+  "ar": "حافظة",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/hafiza/releases"
+ },
+ {
+  "name": "SAHM",
+  "ar": "سهم",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/sahm/releases"
+ },
+ {
+  "name": "SIBAQ",
+  "ar": "سباق",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/sibaq/releases"
+ },
+ {
+  "name": "MATBAKH",
+  "ar": "مطبخ",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/matbakh/releases"
+ },
+ {
+  "name": "JADWAL",
+  "ar": "جدول",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/jadwal/releases"
+ },
+ {
+  "name": "KALIMA",
+  "ar": "كلمة",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/kalima/releases"
+ },
+ {
+  "name": "MANHAJ",
+  "ar": "منهج",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/manhaj/releases"
+ },
+ {
+  "name": "BASMA",
+  "ar": "بسمة",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/basma/releases"
+ },
+ {
+  "name": "HANDASA",
+  "ar": "هندسة",
+  "kind": "android",
+  "href": "https://github.com/ahmed-essam-88/handasa/releases"
+ }
+]
