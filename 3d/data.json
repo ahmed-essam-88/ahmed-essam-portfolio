@@ -358,5 +358,65 @@
   "ar": "هندسة",
   "kind": "android",
   "href": "https://github.com/ahmed-essam-88/handasa/releases"
+ },
+ {
+  "name": "DRESSORA",
+  "ar": "دريسورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/dressora/"
+ },
+ {
+  "name": "TRIPOVA",
+  "ar": "تريبوفا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/tripova/"
+ },
+ {
+  "name": "NEGOORA",
+  "ar": "نيجورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/negoora/"
+ },
+ {
+  "name": "HANDORA",
+  "ar": "هاندورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/handora/"
+ },
+ {
+  "name": "CAREORA",
+  "ar": "كيرورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/careora/"
+ },
+ {
+  "name": "MEALORA",
+  "ar": "ميلورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/mealora/"
+ },
+ {
+  "name": "DEBATORA",
+  "ar": "ديباتورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/debatora/"
+ },
+ {
+  "name": "GIFTORA",
+  "ar": "جيفتورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/giftora/"
+ },
+ {
+  "name": "SPEECHORA",
+  "ar": "سبيكورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/speechora/"
+ },
+ {
+  "name": "JOBORA",
+  "ar": "جوبورا",
+  "kind": "web",
+  "href": "https://ahmed-essam-portfolio-tau.vercel.app/apps/jobora/"
  }
 ]
