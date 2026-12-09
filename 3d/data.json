@@ -598,5 +598,65 @@
   "ar": "راندومورا",
   "kind": "web",
   "href": "/apps/randomora/"
+ },
+ {
+  "name": "MISBAHA",
+  "ar": "مسبحة",
+  "kind": "app",
+  "href": "https://github.com/ahmed-essam-88/misbaha/releases/latest"
+ },
+ {
+  "name": "JARDA",
+  "ar": "جردة",
+  "kind": "app",
+  "href": "https://github.com/ahmed-essam-88/jarda/releases/latest"
+ },
+ {
+  "name": "MALAB",
+  "ar": "ملعب",
+  "kind": "app",
+  "href": "https://github.com/ahmed-essam-88/malab/releases/latest"
+ },
+ {
+  "name": "MUDARIS",
+  "ar": "مدرّس",
+  "kind": "app",
+  "href": "https://github.com/ahmed-essam-88/mudaris/releases/latest"
+ },
+ {
+  "name": "JAMAA",
+  "ar": "جماعة",
+  "kind": "app",
+  "href": "https://github.com/ahmed-essam-88/jamaa/releases/latest"
+ },
+ {
+  "name": "GHIDHA",
+  "ar": "غذاء",
+  "kind": "app",
+  "href": "https://github.com/ahmed-essam-88/ghidha/releases/latest"
+ },
+ {
+  "name": "MAHARA",
+  "ar": "مهارة",
+  "kind": "app",
+  "href": "https://github.com/ahmed-essam-88/mahara/releases/latest"
+ },
+ {
+  "name": "MUKHTAR",
+  "ar": "مختار",
+  "kind": "app",
+  "href": "https://github.com/ahmed-essam-88/mukhtar/releases/latest"
+ },
+ {
+  "name": "KAHRA",
+  "ar": "كهربا",
+  "kind": "app",
+  "href": "https://github.com/ahmed-essam-88/kahra/releases/latest"
+ },
+ {
+  "name": "HADIQA",
+  "ar": "حديقة",
+  "kind": "app",
+  "href": "https://github.com/ahmed-essam-88/hadiqa/releases/latest"
  }
 ]
