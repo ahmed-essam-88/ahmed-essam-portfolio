@@ -164,3 +164,26 @@ const glow=$('#glow');if(glow&&matchMedia('(hover:hover)').matches)addEventListe
   if (wb) wb.textContent = webTotal;
   if (ab) ab.textContent = apps.length;
 })();
+
+/* One source of truth for every count on the page: the project arrays. */
+(function () {
+  var webN = (typeof platforms !== 'undefined' ? platforms.length : 0) + (typeof labs !== 'undefined' ? labs.length : 0);
+  var appN = (typeof apps !== 'undefined' ? apps.length : 0);
+  var pill = document.querySelectorAll('.live-pill b');
+  if (pill[0]) pill[0].textContent = webN;
+  if (pill[1]) pill[1].textContent = appN;
+  var cta = document.querySelectorAll('.cta .btn b');
+  if (cta[0]) cta[0].textContent = webN;
+  if (cta[1]) cta[1].textContent = appN;
+  var st = document.querySelectorAll('.hero-stats li b');
+  if (st[0]) { st[0].dataset.n = webN; st[0].textContent = webN; }
+  if (st[1]) { st[1].dataset.n = appN; st[1].textContent = appN; }
+  var dw = document.getElementById('dirWebN'), da = document.getElementById('dirAppsN');
+  if (dw) dw.textContent = webN;
+  if (da) da.textContent = appN;
+  var counts = document.querySelectorAll('.count b');
+  if (counts[0]) counts[0].textContent = webN;
+  if (counts[1]) counts[1].textContent = appN;
+  var orbit = document.querySelector('.orbit-hint');
+  if (orbit) orbit.textContent = orbit.textContent.replace(/\d+ projects/, (webN + appN) + ' projects');
+})();
