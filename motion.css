@@ -1,0 +1,142 @@
+/* =========================================================
+   MOTION LAYER — scroll reveals, hover states, code motifs.
+   Everything here is transform/opacity only, so it never
+   fights the WebGL field or the orbit canvas.
+   ========================================================= */
+
+/* ---------- Arabic UI: El Messiri everywhere, Latin face untouched ---------- */
+html[lang="ar"] body{font-family:"El Messiri","Inter",system-ui,sans-serif}
+html[lang="ar"] body :is(h1,h2,h3,h4,p,li,a,span,em,strong,b,button,label,dt,dd,th,td,summary,figcaption){
+  font-family:"El Messiri","Inter",system-ui,sans-serif;
+}
+html[lang="ar"] .bc-code span,html[lang="ar"] .boot-code span,html[lang="ar"] code,html[lang="ar"] pre{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,
+html[lang="ar"] .kicker,html[lang="ar"] .eyebrow,
+html[lang="ar"] .btn,html[lang="ar"] .pill,html[lang="ar"] .live-pill,
+html[lang="ar"] .card .num,html[lang="ar"] .card .tags span{letter-spacing:0;text-transform:none}
+html[lang="ar"] h1{line-height:1.12;font-size:clamp(46px,9vw,116px)}
+html[lang="ar"] h2{line-height:1.25}
+html[lang="ar"] .fullname{font-weight:600}
+/* numbers and Latin marks keep the Latin display face */
+html[lang="ar"] .logo,html[lang="ar"] .live-pill,html[lang="ar"] .card .num,
+html[lang="ar"] .hero-stats b,html[lang="ar"] .dir-list a i,
+html[lang="ar"] .rail,html[lang="ar"] .orbit-hint,html[lang="ar"] .orbit-label,
+html[lang="ar"] .num-bg{font-family:var(--sans)}
+html[lang="ar"] .hero-text{max-width:min(720px,100%)}
+
+/* ---------- hero entrance once the curtain lifts ---------- */
+html.js body:not(.booted) .hero-text>*{opacity:0;transform:translateY(20px)}
+html.js body.booted .hero-text>*{
+  opacity:1;transform:none;
+  transition:opacity .85s ease,transform .95s cubic-bezier(.2,.8,.2,1);
+}
+html.js body.booted .hero-text>*:nth-child(2){transition-delay:.06s}
+html.js body.booted .hero-text>*:nth-child(3){transition-delay:.14s}
+html.js body.booted .hero-text>*:nth-child(4){transition-delay:.2s}
+html.js body.booted .hero-text>*:nth-child(5){transition-delay:.26s}
+html.js body.booted .hero-text>*:nth-child(6){transition-delay:.32s}
+/* if the boot script never runs, the hero still appears on its own */
+html.js body:not(.booted) .hero-text>*{animation:heroSafe .8s ease 6.2s forwards}
+@keyframes heroSafe{to{opacity:1;transform:none}}
+
+/* ---------- scroll reveal for section heads and blocks ---------- */
+[data-reveal]{opacity:0;transform:translateY(26px)}
+[data-reveal].in{opacity:1;transform:none;transition:opacity .8s ease,transform .9s cubic-bezier(.2,.8,.2,1)}
+
+/* ---------- cards: sheen sweep + lift on hover ---------- */
+.card .thumb{isolation:isolate}
+.card .thumb::after{
+  content:"";position:absolute;inset:-20% -60%;z-index:2;pointer-events:none;
+  background:linear-gradient(112deg,transparent 34%,rgba(255,255,255,.18) 48%,transparent 62%);
+  transform:translateX(-70%);
+}
+.card:hover .thumb::after{animation:sheen .95s cubic-bezier(.3,.7,.3,1)}
+@keyframes sheen{to{transform:translateX(70%)}}
+.card:hover .num{color:var(--cyan)}
+.card:hover h3{color:#fff}
+.card .links a:hover{gap:9px}
+.card{will-change:transform}
+
+/* ---------- buttons ---------- */
+.btn{transition:transform .28s cubic-bezier(.2,.8,.2,1),box-shadow .35s,border-color .3s,background .3s,color .3s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary:hover{box-shadow:0 20px 44px -20px rgba(65,230,208,.6)}
+.btn:active{transform:translateY(0) scale(.99)}
+
+/* ---------- hero life: portrait float, name glow, floating glyphs ---------- */
+.orbit .core img{animation:coreFloat 8s ease-in-out infinite}
+@keyframes coreFloat{50%{transform:translateY(-9px) scale(1.012)}}
+.fullname{animation:nameGlow 7s ease-in-out infinite}
+@keyframes nameGlow{50%{color:#dbe6ff}}
+
+.hero-code{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
+.hero-code span{
+  position:absolute;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+  font-size:var(--fs,13px);color:rgba(74,168,255,.32);
+  opacity:0;animation:glyphFloat var(--t,10s) ease-in-out var(--dl,0s) infinite;
+}
+@keyframes glyphFloat{
+  0%{opacity:0;transform:translateY(14px) rotate(-4deg)}
+  18%{opacity:.85}
+  70%{opacity:.5}
+  100%{opacity:0;transform:translateY(-30px) rotate(4deg)}
+}
+
+/* ---------- animated code block (About) ---------- */
+.b-code{
+  position:relative;display:flex;flex-direction:column;
+  border:1px solid var(--line);border-radius:16px;overflow:hidden;
+  background:rgba(9,13,22,.72);backdrop-filter:blur(8px);
+  box-shadow:0 26px 60px -40px rgba(74,168,255,.55);
+}
+.b-code:hover{border-color:var(--line-2)}
+.bc-bar{display:flex;align-items:center;gap:6px;padding:9px 12px;border-bottom:1px solid var(--line)}
+.bc-bar i{width:8px;height:8px;border-radius:50%;background:#2a3450}
+.bc-bar i:nth-child(1){background:#ff5f57}
+.bc-bar i:nth-child(2){background:#febc2e}
+.bc-bar i:nth-child(3){background:#28c840}
+.bc-bar b{margin-left:8px;font-family:ui-monospace,monospace;font-size:10.5px;font-weight:400;letter-spacing:.06em;color:var(--muted)}
+.bc-code{margin:0;padding:14px 16px;font:12px/1.95 ui-monospace,SFMono-Regular,Menlo,monospace;color:#9fb3d9}
+.bc-code span{display:block;white-space:nowrap;overflow:hidden;max-width:0;animation:typeLine 7.2s steps(34,end) infinite}
+.bc-code span:nth-child(1){animation-delay:.1s}
+.bc-code span:nth-child(2){animation-delay:.45s}
+.bc-code span:nth-child(3){animation-delay:.85s}
+.bc-code span:nth-child(4){animation-delay:1.2s}
+.bc-code b{color:var(--cyan);font-weight:500}
+.bc-code em{color:var(--violet);font-style:normal}
+@keyframes typeLine{0%{max-width:0}45%,92%{max-width:100%}100%{max-width:100%}}
+.bc-icons{display:flex;gap:10px;padding:0 16px 14px}
+.bc-icons .ic{
+  display:grid;place-items:center;width:34px;height:34px;border-radius:10px;
+  border:1px solid var(--line);color:var(--cyan);
+  font-family:ui-monospace,monospace;font-size:13px;
+  transition:transform .35s cubic-bezier(.2,.8,.2,1),border-color .3s,background .3s,color .3s;
+}
+.b-code:hover .bc-icons .ic{transform:translateY(-3px) rotate(-4deg);border-color:rgba(65,230,208,.45);background:rgba(65,230,208,.08)}
+.b-code:hover .bc-icons .ic:nth-child(2){transform:translateY(-3px) rotate(3deg);transition-delay:.05s}
+.b-code:hover .bc-icons .ic:nth-child(3){transform:translateY(-3px) rotate(-2deg);transition-delay:.1s}
+.bc-icons .ic svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.bc-icons .ic svg path{stroke-dasharray:52;stroke-dashoffset:0;transition:stroke-dashoffset .7s ease}
+.b-code:hover .bc-icons .ic svg path{animation:drawIn 1s ease forwards}
+@keyframes drawIn{0%{stroke-dashoffset:52}100%{stroke-dashoffset:0}}
+
+/* ---------- directory columns and contact row ---------- */
+.dir-col{transition:transform .5s cubic-bezier(.2,.8,.2,1)}
+.dir-col:hover{transform:translateY(-3px)}
+.dir-list a{transition:color .25s,padding-inline-start .25s}
+.dir-list a:hover{color:var(--cyan);padding-inline-start:4px}
+
+/* ---------- respect reduced motion ---------- */
+@media (prefers-reduced-motion:reduce){
+  .orbit .core img,h1 .grad>span,.fullname,.hero-code span,.bc-code span{animation:none!important}
+  [data-reveal]{opacity:1;transform:none}
+  html.js body:not(.booted) .hero-text>*{opacity:1;transform:none;animation:none}
+  .card:hover .thumb::after{animation:none}
+}
+
+/* ---------- placement helpers ---------- */
+.hero{position:relative}
+.bento .b-code{grid-column:1/-1}
+@media (max-width:900px){.bento .b-code{grid-column:auto}}

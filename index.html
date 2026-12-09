@@ -12,11 +12,53 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css?v=31">
-<link rel="stylesheet" href="stage.css?v=43">
+<style>
+/* preloader: painted before anything else so the first frame is never blank */
+#boot{position:fixed;inset:0;z-index:200;display:grid;place-items:center;background:radial-gradient(circle at 50% 42%,#0a1220,#04050a 70%);color:#eef2ff;transition:opacity .7s ease,transform .8s cubic-bezier(.7,0,.2,1),visibility 0s .8s}
+#boot.done{opacity:0;transform:scale(1.04);visibility:hidden;pointer-events:none}
+#boot .boot-inner{width:min(560px,88vw);display:flex;flex-direction:column;align-items:center;gap:22px}
+.boot-term{width:100%;border:1px solid rgba(140,160,220,.2);border-radius:14px;background:rgba(10,14,24,.72);box-shadow:0 30px 80px -40px rgba(74,168,255,.6);overflow:hidden}
+.boot-bar{display:flex;gap:6px;padding:10px 12px;border-bottom:1px solid rgba(140,160,220,.14)}
+.boot-bar i{width:9px;height:9px;border-radius:50%;background:#2a3450}
+.boot-bar i:nth-child(1){background:#ff5f57}.boot-bar i:nth-child(2){background:#febc2e}.boot-bar i:nth-child(3){background:#28c840}
+.boot-code{margin:0;padding:14px 16px;min-height:104px;font:12.5px/1.9 ui-monospace,SFMono-Regular,Menlo,monospace;color:#9fb3d9;white-space:pre-wrap}
+.boot-code .ok{color:#41e6d0}.boot-code .pr{color:#8b7dff}
+.boot-cursor{display:inline-block;width:7px;height:14px;background:#41e6d0;translate:0 2px;animation:bootBlink 1s steps(1) infinite}
+@keyframes bootBlink{50%{opacity:0}}
+.boot-brand{display:flex;flex-direction:column;align-items:center;gap:6px}
+.boot-mark{font-family:"Space Grotesk","Inter",system-ui,sans-serif;font-weight:700;font-size:34px;letter-spacing:-.04em;background:linear-gradient(96deg,#fff,#41e6d0 60%,#8b7dff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.boot-name{font-family:"Space Grotesk","Inter",system-ui,sans-serif;font-size:10.5px;letter-spacing:.5em;text-transform:uppercase;color:rgba(190,210,245,.72)}
+.boot-ar{font-family:"El Messiri","Inter",sans-serif;font-size:15px;color:rgba(190,210,245,.82)}
+.boot-meter{width:min(320px,70vw);height:2px;border-radius:99px;overflow:hidden;background:rgba(140,160,220,.18)}
+.boot-meter i{display:block;height:100%;width:0;background:linear-gradient(90deg,#4aa8ff,#41e6d0);transition:width .35s ease}
+.boot-label{font-family:"Space Grotesk","Inter",system-ui,sans-serif;font-size:10px;letter-spacing:.34em;text-transform:uppercase;color:#6f7b96}
+/* if scripts never run, the curtain lifts itself */
+@keyframes bootFailsafe{to{opacity:0;visibility:hidden;pointer-events:none}}
+#boot{animation:bootFailsafe .7s ease 6s forwards}
+html.js body:not(.booted) .hero-text>*{opacity:0}
+</style>
+<script>document.documentElement.classList.add('js')</script>
+
+<link rel="stylesheet" href="style.css?v=32">
+<link rel="stylesheet" href="stage.css?v=44">
+<link rel="stylesheet" href="motion.css?v=1">
 </head>
 <body>
-<div id="intro" aria-hidden="true"><span class="i-mark">AE</span><span class="i-name">Ahmed Essam</span><span class="i-rule"></span></div>
+<div id="boot" role="status" aria-live="polite">
+  <div class="boot-inner">
+    <div class="boot-term" aria-hidden="true">
+      <div class="boot-bar"><i></i><i></i><i></i></div>
+      <pre class="boot-code" id="bootCode"><span class="pr">$ flutter build apk --release</span></pre>
+    </div>
+    <div class="boot-brand">
+      <span class="boot-mark">AE<span style="color:#41e6d0">.</span></span>
+      <span class="boot-name">Ahmed Essam</span>
+      <span class="boot-ar" dir="rtl" lang="ar">احمد عصام محمد توفيق حسن</span>
+    </div>
+    <div class="boot-meter" aria-hidden="true"><i id="bootFill"></i></div>
+    <p class="boot-label" id="bootLabel" data-en="Loading portfolio" data-ar="جاري تحميل الموقع">Loading portfolio</p>
+  </div>
+</div>
 <div id="grain" aria-hidden="true"></div>
 <div id="progress" aria-hidden="true"></div>
 <canvas id="gl" aria-hidden="true"></canvas>
@@ -39,6 +81,15 @@
 
 <main id="top">
   <section class="hero">
+    <div class="hero-code" aria-hidden="true">
+      <span style="--t:11s;--dl:0s;left:5%;top:24%">{ }</span>
+      <span style="--t:13s;--dl:1.4s;left:17%;top:74%">&lt;/&gt;</span>
+      <span style="--t:9.5s;--dl:.6s;left:47%;top:8%">const</span>
+      <span style="--t:12s;--dl:2.2s;left:63%;top:70%">=&gt;</span>
+      <span style="--t:10.5s;--dl:3.1s;left:86%;top:30%">;</span>
+      <span style="--t:14s;--dl:1.9s;left:30%;top:90%">npm run dev</span>
+      <span style="--t:12.5s;--dl:.9s;left:78%;top:86%">flutter build</span>
+    </div>
     <span class="rail" aria-hidden="true">Portfolio · 2026 · Cairo</span>
     <div class="hero-text">
       <p class="eyebrow"><i class="pulse"></i><span data-i18n="eyebrow">Developer · Egypt</span></p>
@@ -75,7 +126,7 @@
   </div>
 
   <section class="directory" aria-label="All projects">
-    <div class="dir-head">
+    <div class="dir-head" data-reveal>
       <h2 class="dir-title"><em data-i18n="dir_h">Every project</em><span data-i18n="dir_sub">One list, all live</span></h2>
     </div>
     <div class="dir-cols">
@@ -94,7 +145,7 @@
 
   <section id="web" class="section">
     <span class="num-bg" data-num aria-hidden="true">01</span>
-    <header class="sec-head">
+    <header class="sec-head" data-reveal>
       <p class="kicker">01 — <span data-i18n="nav_labs">Web apps</span></p>
       <h2 data-i18n="labs_h">Web apps</h2>
       <p class="sub" data-i18n="labs_sub">Sixty web apps you can open right now, free and without an account.</p>
@@ -105,7 +156,7 @@
 
   <section id="apps" class="section">
     <span class="num-bg" data-num aria-hidden="true">02</span>
-    <header class="sec-head">
+    <header class="sec-head" data-reveal>
       <p class="kicker">02 — <span data-i18n="nav_apps">Android apps</span></p>
       <h2 data-i18n="apps_h">Android apps</h2>
       <p class="sub" data-i18n="apps_sub">Flutter apps, each with its own open repository and a downloadable APK in Releases.</p>
@@ -116,24 +167,33 @@
 
   <section id="about" class="section">
     <span class="num-bg" data-num aria-hidden="true">03</span>
-    <header class="sec-head">
+    <header class="sec-head" data-reveal>
       <p class="kicker">03 — <span data-i18n="about_k">About me</span></p>
       <h2 data-i18n="about_h">About</h2>
     </header>
-    <div class="bento reveal">
+    <div class="bento reveal" data-reveal>
       <div class="b-main"><p data-i18n="about_p1">I am Ahmed, a student developer from Egypt. I like turning an idea into something real that people can use, from the first screen to the database behind it.</p><p data-i18n="about_p2">Everything here is built with free tools and published openly. When something cannot work for free, I say so instead of faking it.</p></div>
       <div class="b-stack"><h3 data-i18n="stack_h">Stack I work with</h3><div class="chips"><span>Next.js</span><span>React</span><span>TypeScript</span><span>FastAPI</span><span>PostgreSQL</span><span>Turso</span><span>Flutter</span><span>Firebase</span><span data-i18n="about_stat3">Languages: Arabic + English (RTL)</span></div></div>
+      <div class="b-code" aria-hidden="true">
+        <div class="bc-bar"><i></i><i></i><i></i><b>about.dart</b></div>
+        <pre class="bc-code"><span>class <b>Ahmed</b> {</span><span>  final focus = [<em>'web'</em>, <em>'android'</em>];</span><span>  bool get free =&gt; <em>true</em>;</span><span>}</span></pre>
+        <div class="bc-icons">
+          <span class="ic" title="code"><svg viewBox="0 0 24 24"><path d="M9 6 4 12l5 6M15 6l5 6-5 6"/></svg></span>
+          <span class="ic" title="terminal"><svg viewBox="0 0 24 24"><path d="M4 6h16v12H4zM7 10l2 2-2 2M12 14h4"/></svg></span>
+          <span class="ic" title="branch"><svg viewBox="0 0 24 24"><path d="M7 5v9M7 14a3 3 0 1 0 0 6 3 3 0 0 0 0-6zM7 5a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM17 8a2 2 0 1 1 0 4 2 2 0 0 1 0-4zM17 12v2a3 3 0 0 1-3 3h-4"/></svg></span>
+        </div>
+      </div>
     </div>
   </section>
 
   <section id="contact" class="section contact">
     <span class="num-bg" data-num aria-hidden="true">04</span>
-    <header class="sec-head">
+    <header class="sec-head" data-reveal>
       <p class="kicker">04 — <span data-i18n="contact_k">Contact</span></p>
       <h2 class="big" data-i18n="contact_big">Let’s build something together.</h2>
     </header>
     <p class="sub" data-i18n="contact_p">The best way to reach me and see all my code is on GitHub.</p>
-    <div class="contacts">
+    <div class="contacts" data-reveal>
       <a class="btn primary" href="mailto:hmada12hoka@gmail.com">hmada12hoka@gmail.com</a>
       <a class="btn" href="https://wa.me/201203151804" target="_blank" rel="noopener">WhatsApp</a>
       <a class="btn" href="https://github.com/ahmed-essam-88" target="_blank" rel="noopener">GitHub</a>
@@ -148,10 +208,11 @@
   <a href="#top" data-i18n="up">Back to top</a>
 </footer>
 
-<script src="app.js?v=35"></script>
+<script src="app.js?v=36"></script>
 <script src="rail.js?v=2"></script>
 <script src="orbit.js?v=42"></script>
-<script src="fx.js?v=42"></script>
+<script src="fx.js?v=43"></script>
+<script src="motion.js?v=1" defer></script>
 <script src="pwa-init.js"></script>
 </body>
 </html>

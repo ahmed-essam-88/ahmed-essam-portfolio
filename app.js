@@ -194,6 +194,12 @@ const glow=$('#glow');if(glow&&matchMedia('(hover:hover)').matches)addEventListe
   var counts = document.querySelectorAll('.count b');
   if (counts[0]) counts[0].textContent = webN;
   if (counts[1]) counts[1].textContent = appN;
+  if (typeof T === 'object') {
+    T.en.labs_sub = webN + ' web apps you can open right now, free and without an account.';
+    T.ar.labs_sub = webN + ' تطبيق ويب تقدر تفتحهم دلوقتي، مجانًا وبدون حساب.';
+    var subEl = document.querySelector('#web .sec-head .sub');
+    if (subEl) subEl.textContent = T[document.documentElement.lang === 'ar' ? 'ar' : 'en'].labs_sub;
+  }
   var orbit = document.querySelector('.orbit-hint');
   if (orbit) orbit.textContent = orbit.textContent.replace(/\d+ projects/, (webN + appN) + ' projects');
 })();
