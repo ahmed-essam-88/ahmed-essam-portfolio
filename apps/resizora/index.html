@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RESIZORA — Images | Ahmed Essam</title>
+<meta name="description" content="Pick a photo, choose a maximum width and a quality, and get a smaller file with the before and after sizes. The image never leaves your browser.">
+<meta name="theme-color" content="#0b0d15">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/app.css?v=2">
+<style>:root{--a:#35e0b8;--b:#4cc9f0;--c:#7c8cff}
+input[type=number],input[type=date],input[type=time],input[type=color],input[type=file]{width:100%;background:#0a0c14;border:1px solid var(--line2);color:var(--tx);border-radius:12px;padding:12px 14px;font:inherit;font-size:.95rem;outline:none;transition:.2s}
+input[type=number]:focus,input[type=date]:focus,input[type=time]:focus{border-color:var(--a);box-shadow:0 0 0 4px #7c8cff22}
+input[type=file]{padding:9px 12px;font-size:.85rem}
+input[type=range]{accent-color:var(--a);width:100%}
+input[type=color]{padding:4px;height:46px}
+table td,table th{color:var(--tx)}
+@media print{.bg,.gridbg,header.top,.hero .kicker,.btn,#about,.foot{display:none}body{background:#fff;color:#000}table td,table th,table input{color:#000!important;background:#fff!important;border-color:#999!important}}</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div><div class="gridbg" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><span class="dot"></span>RESIZORA<span class="mini">· by Ahmed Essam</span></a>
+    <div class="right"><a class="pill" href="/" data-i18n="back">Portfolio</a><button class="pill" id="lang">العربية</button></div>
+  </header>
+
+  <section class="hero">
+    <p class="kicker"><i class="pulse"></i><span data-i18n="kick">Images</span></p>
+    <h1><span data-i18n="h1a">Shrink a photo</span> <span class="g" data-i18n="h1b">without the upload</span></h1>
+    <p class="lead" data-i18n="lead">Pick a photo, choose a maximum width and a quality, and get a smaller file with the before and after sizes. The image never leaves your browser.</p>
+  </section>
+
+  <section class="card">
+    <div class="row">
+      <div><label class="f" for="file" data-i18n="f_file">Image</label><input type="file" id="file" accept="image/*"></div>
+      <div><label class="f" for="w" data-i18n="f_w">Max width (px)</label><input type="number" id="w" value="1200" min="100" max="6000"></div>
+      <div><label class="f" for="q" data-i18n="f_q">Quality</label><input type="range" id="q" min="40" max="95" value="80" style="width:100%"></div>
+      <div><label class="f" for="fmt" data-i18n="f_fmt">Format</label><select id="fmt"><option value="image/jpeg">JPEG</option><option value="image/webp">WebP</option></select></div>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><button class="btn primary" id="go" data-i18n="btn">Shrink it</button></div>
+    <p class="mini" style="margin-top:12px" data-i18n="disc">This is a free public demo. It runs entirely in your browser; nothing you type is sent anywhere.</p>
+  </section>
+
+  <div class="out" id="out"></div>
+
+  <section class="card" id="about">
+    <h2 style="font:700 1.25rem var(--fh);margin:0 0 8px" data-i18n="about_h">About this tool</h2>
+    <p data-i18n="about">RESIZORA redraws the image on a canvas at the width you pick and re-encodes it as JPEG or WebP with the quality you set. Nothing is uploaded: the browser does all of it, so it works offline.</p>
+    <p class="mini" style="margin-top:10px" data-i18n="credits">Built by احمد عصام محمد توفيق حسن · 2026 · free, no account, runs entirely in your browser.</p>
+  </section>
+
+  <footer class="foot">
+    <span data-i18n="foot">RESIZORA · built by احمد عصام محمد توفيق حسن · free, no account</span>
+    <span><a href="/" data-i18n="back">Portfolio</a></span>
+  </footer>
+</div>
+<script>window.T={en:{},ar:{"back": "البورتفوليو", "about_h": "عن الأداة", "credits": "من تطوير احمد عصام محمد توفيق حسن · ٢٠٢٦ · مجاني بدون حساب ويعمل كله في المتصفح.", "disc": "دي نسخة تجريبية مجانية بتشتغل كلها في المتصفح. مفيش حاجة بتتبعت لأي سيرفر.", "disc_sample": "بيانات تجريبية بس. اكتب بيانات مثالية مش بياناتك الحقيقية. دي نسخة تجريبية مجانية بتشتغل كلها في المتصفح ومفيش حاجة بتتبعت لأي سيرفر.", "kick": "الصور", "h1a": "صغّر صورة", "h1b": "من غير رفع", "lead": "اختار صورة، حدد أقصى عرض وجودة، وهتاخد ملف أصغر مع حجم قبل وبعد. الصورة مش بتسيب المتصفح خالص.", "about": "ريزايزورا بترسم الصورة على canvas بالعرض اللي تختاره وبتعيد ترميزها JPEG أو WebP بالجودة اللي تحددها. مفيش رفع: المتصفح بيعمل كل حاجة، فبتشتغل أوفلاين.", "foot": "RESIZORA · من تطوير احمد عصام محمد توفيق حسن · مجاني بدون حساب", "f_file": "الصورة", "f_w": "أقصى عرض (بكسل)", "f_q": "الجودة", "f_fmt": "الصيغة", "btn": "صغّرها", "before": "قبل", "after": "بعد", "saved": "اللي اتوفر", "size": "المقاس", "download": "نزّل الصورة", "pick": "اختار صورة الأول."}};</script>
+<script src="../shared/app.js?v=2"></script>
+<script src="app.js"></script>
+</body>
+</html>

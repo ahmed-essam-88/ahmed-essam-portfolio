@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PASSWORDORA — Passwords | Ahmed Essam</title>
+<meta name="description" content="Make a random password with the character sets you choose, then see its real entropy in bits, how long an offline attack would take, and what is weak about it.">
+<meta name="theme-color" content="#0b0d15">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/app.css?v=2">
+<style>:root{--a:#7c8cff;--b:#ff5d8f;--c:#35e0b8}
+input[type=number],input[type=date],input[type=time],input[type=color],input[type=file]{width:100%;background:#0a0c14;border:1px solid var(--line2);color:var(--tx);border-radius:12px;padding:12px 14px;font:inherit;font-size:.95rem;outline:none;transition:.2s}
+input[type=number]:focus,input[type=date]:focus,input[type=time]:focus{border-color:var(--a);box-shadow:0 0 0 4px #7c8cff22}
+input[type=file]{padding:9px 12px;font-size:.85rem}
+input[type=range]{accent-color:var(--a);width:100%}
+input[type=color]{padding:4px;height:46px}
+table td,table th{color:var(--tx)}
+@media print{.bg,.gridbg,header.top,.hero .kicker,.btn,#about,.foot{display:none}body{background:#fff;color:#000}table td,table th,table input{color:#000!important;background:#fff!important;border-color:#999!important}}</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div><div class="gridbg" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><span class="dot"></span>PASSWORDORA<span class="mini">· by Ahmed Essam</span></a>
+    <div class="right"><a class="pill" href="/" data-i18n="back">Portfolio</a><button class="pill" id="lang">العربية</button></div>
+  </header>
+
+  <section class="hero">
+    <p class="kicker"><i class="pulse"></i><span data-i18n="kick">Passwords</span></p>
+    <h1><span data-i18n="h1a">A password you can</span> <span class="g" data-i18n="h1b">actually trust</span></h1>
+    <p class="lead" data-i18n="lead">Make a random password with the character sets you choose, then see its real entropy in bits, how long an offline attack would take, and what is weak about it.</p>
+  </section>
+
+  <section class="card">
+    <div class="row">
+      <div><label class="f" for="len" data-i18n="f_len">Length</label><input type="number" id="len" value="16" min="6" max="64"></div>
+      <div><label class="f" data-i18n="f_sets">Include</label>
+        <div class="chips"><span class="chip on" data-set="lower">abc</span><span class="chip on" data-set="upper">ABC</span><span class="chip on" data-set="digits">123</span><span class="chip on" data-set="symbols">!@#</span></div></div>
+      <div><label class="f" data-i18n="f_no">Avoid</label>
+        <div class="chips"><span class="chip" data-avoid="similar" data-i18n="a_sim">look-alikes</span><span class="chip" data-avoid="ambig" data-i18n="a_amb">brackets and quotes</span></div></div>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><button class="btn primary" id="go" data-i18n="btn">Make a new one</button></div>
+    <p class="mini" style="margin-top:12px" data-i18n="disc">This is a free public demo. It runs entirely in your browser; nothing you type is sent anywhere.</p>
+  </section>
+
+  <div class="out" id="out"></div>
+
+  <section class="card" id="about">
+    <h2 style="font:700 1.25rem var(--fh);margin:0 0 8px" data-i18n="about_h">About this tool</h2>
+    <p data-i18n="about">Randomness comes from the browser's crypto.getRandomValues, never Math.random. Entropy is length times log2 of the alphabet size; the crack time assumes ten billion guesses a second, which is a fast offline attacker.</p>
+    <p class="mini" style="margin-top:10px" data-i18n="credits">Built by احمد عصام محمد توفيق حسن · 2026 · free, no account, runs entirely in your browser.</p>
+  </section>
+
+  <footer class="foot">
+    <span data-i18n="foot">PASSWORDORA · built by احمد عصام محمد توفيق حسن · free, no account</span>
+    <span><a href="/" data-i18n="back">Portfolio</a></span>
+  </footer>
+</div>
+<script>window.T={en:{},ar:{"back": "البورتفوليو", "about_h": "عن الأداة", "credits": "من تطوير احمد عصام محمد توفيق حسن · ٢٠٢٦ · مجاني بدون حساب ويعمل كله في المتصفح.", "disc": "دي نسخة تجريبية مجانية بتشتغل كلها في المتصفح. مفيش حاجة بتتبعت لأي سيرفر.", "disc_sample": "بيانات تجريبية بس. اكتب بيانات مثالية مش بياناتك الحقيقية. دي نسخة تجريبية مجانية بتشتغل كلها في المتصفح ومفيش حاجة بتتبعت لأي سيرفر.", "kick": "كلمات السر", "h1a": "كلمة سر", "h1b": "تقدر تثق فيها", "lead": "اعمل كلمة سر عشوائية بالحروف والأرقام اللي تختارها، وشوف قوتها الحقيقية بالبت، وكام وقت هيكسرها هجوم أوفلاين، وإيه الضعف فيها.", "about": "العشوائية من crypto.getRandomValues بتاع المتصفح، مش Math.random. القوة هي الطول × لوغاريتم ٢ لحجم الحروف؛ ووقت الكسر بيفترض ١٠ مليار محاولة في الثانية، يعني مهاجم أوفلاين سريع.", "foot": "PASSWORDORA · من تطوير احمد عصام محمد توفيق حسن · مجاني بدون حساب", "f_len": "الطول", "f_sets": "تشمل", "f_no": "تجنب", "a_sim": "حروف متشابهة", "a_amb": "أقواس وعلامات تنصيص", "btn": "اعمل واحدة جديدة", "pw": "كلمة السر", "entropy": "القوة", "bits": "بت", "crack": "وقت الكسر التقديري", "strength": "التقييم", "weak": "ضعيفة", "ok": "مقبولة", "strong": "قوية", "vstrong": "قوية جدًا", "inst": "ثواني", "min": "دقايق", "hours": "ساعات", "days": "أيام", "years": "سنين", "cent": "قرون", "copy": "انسخ"}};</script>
+<script src="../shared/app.js?v=2"></script>
+<script src="app.js"></script>
+</body>
+</html>

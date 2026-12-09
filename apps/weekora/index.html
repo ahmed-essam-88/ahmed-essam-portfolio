@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>WEEKORA — Weekly timetable | Ahmed Essam</title>
+<meta name="description" content="Fill the grid with your classes, keep it in this browser, mark today, and print it. Free periods stay visible so you can see the real gaps in your day.">
+<meta name="theme-color" content="#0b0d15">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/app.css?v=2">
+<style>:root{--a:#8b5cf6;--b:#4cc9f0;--c:#35e0b8}
+input[type=number],input[type=date],input[type=time],input[type=color],input[type=file]{width:100%;background:#0a0c14;border:1px solid var(--line2);color:var(--tx);border-radius:12px;padding:12px 14px;font:inherit;font-size:.95rem;outline:none;transition:.2s}
+input[type=number]:focus,input[type=date]:focus,input[type=time]:focus{border-color:var(--a);box-shadow:0 0 0 4px #7c8cff22}
+input[type=file]{padding:9px 12px;font-size:.85rem}
+input[type=range]{accent-color:var(--a);width:100%}
+input[type=color]{padding:4px;height:46px}
+table td,table th{color:var(--tx)}
+@media print{.bg,.gridbg,header.top,.hero .kicker,.btn,#about,.foot{display:none}body{background:#fff;color:#000}table td,table th,table input{color:#000!important;background:#fff!important;border-color:#999!important}}</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div><div class="gridbg" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><span class="dot"></span>WEEKORA<span class="mini">· by Ahmed Essam</span></a>
+    <div class="right"><a class="pill" href="/" data-i18n="back">Portfolio</a><button class="pill" id="lang">العربية</button></div>
+  </header>
+
+  <section class="hero">
+    <p class="kicker"><i class="pulse"></i><span data-i18n="kick">Weekly timetable</span></p>
+    <h1><span data-i18n="h1a">Your week</span> <span class="g" data-i18n="h1b">on one screen</span></h1>
+    <p class="lead" data-i18n="lead">Fill the grid with your classes, keep it in this browser, mark today, and print it. Free periods stay visible so you can see the real gaps in your day.</p>
+  </section>
+
+  <section class="card">
+    <div class="row">
+      <div><label class="f" for="slots" data-i18n="f_slots">Periods per day</label><input type="number" id="slots" value="6" min="3" max="10"></div>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px">
+      <button class="btn primary" id="build" data-i18n="btn">Build the grid</button>
+      <button class="btn" id="save" data-i18n="save">Save</button>
+      <button class="btn" id="print" data-i18n="print">Print</button>
+    </div>
+    <div id="grid" style="margin-top:16px;overflow-x:auto"></div>
+    <p class="mini" style="margin-top:12px" data-i18n="disc">This is a free public demo. It runs entirely in your browser; nothing you type is sent anywhere.</p>
+  </section>
+
+  <div class="out" id="out"></div>
+
+  <section class="card" id="about">
+    <h2 style="font:700 1.25rem var(--fh);margin:0 0 8px" data-i18n="about_h">About this tool</h2>
+    <p data-i18n="about">The timetable is saved in this browser's local storage, so it is still there when you come back and it never leaves your device. Print gives a clean page you can stick on the wall.</p>
+    <p class="mini" style="margin-top:10px" data-i18n="credits">Built by احمد عصام محمد توفيق حسن · 2026 · free, no account, runs entirely in your browser.</p>
+  </section>
+
+  <footer class="foot">
+    <span data-i18n="foot">WEEKORA · built by احمد عصام محمد توفيق حسن · free, no account</span>
+    <span><a href="/" data-i18n="back">Portfolio</a></span>
+  </footer>
+</div>
+<script>window.T={en:{},ar:{"back": "البورتفوليو", "about_h": "عن الأداة", "credits": "من تطوير احمد عصام محمد توفيق حسن · ٢٠٢٦ · مجاني بدون حساب ويعمل كله في المتصفح.", "disc": "دي نسخة تجريبية مجانية بتشتغل كلها في المتصفح. مفيش حاجة بتتبعت لأي سيرفر.", "disc_sample": "بيانات تجريبية بس. اكتب بيانات مثالية مش بياناتك الحقيقية. دي نسخة تجريبية مجانية بتشتغل كلها في المتصفح ومفيش حاجة بتتبعت لأي سيرفر.", "kick": "الجدول الأسبوعي", "h1a": "أسبوعك", "h1b": "في شاشة واحدة", "lead": "املا الشبكة بحصصك، هتتحفظ في المتصفح، النهاردة متعلّم، واطبعها. الحصص الفاضية بتفضل ظاهرة عشان تشوف الفراغات الحقيقية في يومك.", "about": "الجدول بيتحفظ في ذاكرة المتصفح، فبيرجع زي ما هو ومش بيسيب جهازك. زرار الطباعة بيدي صفحة نضيفة تعلقها على الحيطة.", "foot": "WEEKORA · من تطوير احمد عصام محمد توفيق حسن · مجاني بدون حساب", "f_slots": "عدد الحصص في اليوم", "btn": "اعمل الشبكة", "save": "احفظ", "print": "اطبع", "days": "الأيام", "saved": "اتحفظ في المتصفح", "note": "اكتب اسم المادة في الخانة. الفراغ معناه حصة فاضية.", "today": "النهاردة", "reset": "امسح الكل"}};</script>
+<script src="../shared/app.js?v=2"></script>
+<script src="app.js"></script>
+</body>
+</html>

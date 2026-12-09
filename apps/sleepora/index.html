@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SLEEPORA — Sleep timing | Ahmed Essam</title>
+<meta name="description" content="Sleep runs in about ninety minute cycles. Pick a bedtime and get the times to set the alarm so you wake at the end of a cycle, or pick a wake time and see when to be asleep.">
+<meta name="theme-color" content="#0b0d15">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/app.css?v=2">
+<style>:root{--a:#4a5cff;--b:#8b5cf6;--c:#4cc9f0}
+input[type=number],input[type=date],input[type=time],input[type=color],input[type=file]{width:100%;background:#0a0c14;border:1px solid var(--line2);color:var(--tx);border-radius:12px;padding:12px 14px;font:inherit;font-size:.95rem;outline:none;transition:.2s}
+input[type=number]:focus,input[type=date]:focus,input[type=time]:focus{border-color:var(--a);box-shadow:0 0 0 4px #7c8cff22}
+input[type=file]{padding:9px 12px;font-size:.85rem}
+input[type=range]{accent-color:var(--a);width:100%}
+input[type=color]{padding:4px;height:46px}
+table td,table th{color:var(--tx)}
+@media print{.bg,.gridbg,header.top,.hero .kicker,.btn,#about,.foot{display:none}body{background:#fff;color:#000}table td,table th,table input{color:#000!important;background:#fff!important;border-color:#999!important}}</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div><div class="gridbg" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><span class="dot"></span>SLEEPORA<span class="mini">· by Ahmed Essam</span></a>
+    <div class="right"><a class="pill" href="/" data-i18n="back">Portfolio</a><button class="pill" id="lang">العربية</button></div>
+  </header>
+
+  <section class="hero">
+    <p class="kicker"><i class="pulse"></i><span data-i18n="kick">Sleep timing</span></p>
+    <h1><span data-i18n="h1a">Sleep in cycles,</span> <span class="g" data-i18n="h1b">wake up easier</span></h1>
+    <p class="lead" data-i18n="lead">Sleep runs in about ninety minute cycles. Pick a bedtime and get the times to set the alarm so you wake at the end of a cycle, or pick a wake time and see when to be asleep.</p>
+  </section>
+
+  <section class="card">
+    <div class="row">
+      <div><label class="f" for="mode" data-i18n="f_mode">I know</label><select id="mode"><option value="bed" data-i18n="m_bed">My bedtime, tell me the alarm</option><option value="wake" data-i18n="m_wake">My wake time, tell me the bedtime</option></select></div>
+      <div><label class="f" for="time" data-i18n="f_time">Time</label><input type="time" id="time" value="23:00"></div>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><button class="btn primary" id="go" data-i18n="btn">Work it out</button></div>
+    <p class="mini" style="margin-top:12px" data-i18n="disc">Sample data only. Use example details, not real personal data. This is a free public demo: it runs entirely in your browser and nothing you type is sent anywhere.</p>
+  </section>
+
+  <div class="out" id="out"></div>
+
+  <section class="card" id="about">
+    <h2 style="font:700 1.25rem var(--fh);margin:0 0 8px" data-i18n="about_h">About this tool</h2>
+    <p data-i18n="about">The model adds fifteen minutes to fall asleep and then counts 90 minute cycles, which is the usual sleep-cycle estimate. It is a planning aid, not a diagnosis: how you actually feel depends on the night.</p>
+    <p class="mini" style="margin-top:10px" data-i18n="credits">Built by احمد عصام محمد توفيق حسن · 2026 · free, no account, runs entirely in your browser.</p>
+  </section>
+
+  <footer class="foot">
+    <span data-i18n="foot">SLEEPORA · built by احمد عصام محمد توفيق حسن · free, no account</span>
+    <span><a href="/" data-i18n="back">Portfolio</a></span>
+  </footer>
+</div>
+<script>window.T={en:{},ar:{"back": "البورتفوليو", "about_h": "عن الأداة", "credits": "من تطوير احمد عصام محمد توفيق حسن · ٢٠٢٦ · مجاني بدون حساب ويعمل كله في المتصفح.", "disc": "دي نسخة تجريبية مجانية بتشتغل كلها في المتصفح. مفيش حاجة بتتبعت لأي سيرفر.", "disc_sample": "بيانات تجريبية بس. اكتب بيانات مثالية مش بياناتك الحقيقية. دي نسخة تجريبية مجانية بتشتغل كلها في المتصفح ومفيش حاجة بتتبعت لأي سيرفر.", "kick": "وقت النوم", "h1a": "نام بدورات", "h1b": "وصحى أسهل", "lead": "النوم بيمشي في دورات حوالي ٩٠ دقيقة. اختار معاد النوم وشوف أوقات المنبه عشان تصحى في آخر دورة، أو اختار وقت الصحيان وشوف تنام إمتى.", "about": "الحساب بيضيف ربع ساعة للدخول في النوم وبعدها بيعد دورات ٩٠ دقيقة، وده التقدير المعروف لدورات النوم. دي مساعدة للتخطيط مش تشخيص: إحساسك فعلًا بيعتمد على الليلة نفسها.", "foot": "SLEEPORA · من تطوير احمد عصام محمد توفيق حسن · مجاني بدون حساب", "f_mode": "أنا عارف", "m_bed": "معاد نومي، قولي المنبه", "m_wake": "وقت صحيتي، قولي أنام إمتى", "f_time": "الوقت", "btn": "احسب", "alarms": "أوقات المنبه", "bedtimes": "أوقات النوم", "cycles": "دورة", "hours": "ساعات", "note": "كل وقت بيحسب ١٥ دقيقة للدخول في النوم."}};</script>
+<script src="../shared/app.js?v=2"></script>
+<script src="app.js"></script>
+</body>
+</html>

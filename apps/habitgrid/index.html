@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HABITORA — Habit grid | Ahmed Essam</title>
+<meta name="description" content="Add the habits you want to keep, tap a square for every day you did them, and watch the streak and the completion rate. Everything stays in this browser.">
+<meta name="theme-color" content="#0b0d15">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/app.css?v=2">
+<style>:root{--a:#35e0b8;--b:#ffd166;--c:#8b5cf6}
+input[type=number],input[type=date],input[type=time],input[type=color],input[type=file]{width:100%;background:#0a0c14;border:1px solid var(--line2);color:var(--tx);border-radius:12px;padding:12px 14px;font:inherit;font-size:.95rem;outline:none;transition:.2s}
+input[type=number]:focus,input[type=date]:focus,input[type=time]:focus{border-color:var(--a);box-shadow:0 0 0 4px #7c8cff22}
+input[type=file]{padding:9px 12px;font-size:.85rem}
+input[type=range]{accent-color:var(--a);width:100%}
+input[type=color]{padding:4px;height:46px}
+table td,table th{color:var(--tx)}
+@media print{.bg,.gridbg,header.top,.hero .kicker,.btn,#about,.foot{display:none}body{background:#fff;color:#000}table td,table th,table input{color:#000!important;background:#fff!important;border-color:#999!important}}</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div><div class="gridbg" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><span class="dot"></span>HABITORA<span class="mini">· by Ahmed Essam</span></a>
+    <div class="right"><a class="pill" href="/" data-i18n="back">Portfolio</a><button class="pill" id="lang">العربية</button></div>
+  </header>
+
+  <section class="hero">
+    <p class="kicker"><i class="pulse"></i><span data-i18n="kick">Habit grid</span></p>
+    <h1><span data-i18n="h1a">Thirty days,</span> <span class="g" data-i18n="h1b">one tap a day</span></h1>
+    <p class="lead" data-i18n="lead">Add the habits you want to keep, tap a square for every day you did them, and watch the streak and the completion rate. Everything stays in this browser.</p>
+  </section>
+
+  <section class="card">
+    <div class="row">
+      <div><label class="f" for="habit" data-i18n="f_habit">New habit</label><input type="text" id="habit" data-i18n-ph="ph_habit" placeholder="Drink water, read 10 pages, walk 20 minutes..."></div>
+      <div style="display:flex;align-items:flex-end"><button class="btn primary" id="add" data-i18n="add">Add habit</button></div>
+    </div>
+    <div id="grid" style="margin-top:16px"></div>
+    <p class="mini" style="margin-top:12px" data-i18n="disc">This is a free public demo. It runs entirely in your browser; nothing you type is sent anywhere.</p>
+  </section>
+
+  <div class="out" id="out"></div>
+
+  <section class="card" id="about">
+    <h2 style="font:700 1.25rem var(--fh);margin:0 0 8px" data-i18n="about_h">About this tool</h2>
+    <p data-i18n="about">HABITORA keeps a 30-day window in local storage: the habit name, the taps, the current streak and the share of days completed. Nothing is uploaded and there is no account.</p>
+    <p class="mini" style="margin-top:10px" data-i18n="credits">Built by احمد عصام محمد توفيق حسن · 2026 · free, no account, runs entirely in your browser.</p>
+  </section>
+
+  <footer class="foot">
+    <span data-i18n="foot">HABITORA · built by احمد عصام محمد توفيق حسن · free, no account</span>
+    <span><a href="/" data-i18n="back">Portfolio</a></span>
+  </footer>
+</div>
+<script>window.T={en:{},ar:{"back": "البورتفوليو", "about_h": "عن الأداة", "credits": "من تطوير احمد عصام محمد توفيق حسن · ٢٠٢٦ · مجاني بدون حساب ويعمل كله في المتصفح.", "disc": "دي نسخة تجريبية مجانية بتشتغل كلها في المتصفح. مفيش حاجة بتتبعت لأي سيرفر.", "disc_sample": "بيانات تجريبية بس. اكتب بيانات مثالية مش بياناتك الحقيقية. دي نسخة تجريبية مجانية بتشتغل كلها في المتصفح ومفيش حاجة بتتبعت لأي سيرفر.", "kick": "شبكة العادات", "h1a": "تلاتين يوم", "h1b": "ضغطة كل يوم", "lead": "ضيف العادات اللي عايز تحافظ عليها، دوس على مربع كل يوم عملتها، وشوف السلسلة ونسبة الإنجاز. كل حاجة بتفضل في المتصفح.", "about": "هابيتورا بيحفظ ٣٠ يوم في ذاكرة المتصفح: اسم العادة والضغطات والسلسلة الحالية ونسبة الأيام اللي خلصتها. مفيش رفع لأي مكان ومفيش حساب.", "foot": "HABITORA · من تطوير احمد عصام محمد توفيق حسن · مجاني بدون حساب", "f_habit": "عادة جديدة", "ph_habit": "اشرب مياه، اقرا ١٠ صفحات، امشي ٢٠ دقيقة...", "add": "ضيف العادة", "streak": "السلسلة", "rate": "نسبة الإنجاز", "days": "يوم", "remove": "امسح", "empty": "لسه مفيش عادات. ضيف واحدة فوق.", "note": "المربعات من أول الشهر لحد النهاردة. دوس على المربع يتعلّم."}};</script>
+<script src="../shared/app.js?v=2"></script>
+<script src="app.js"></script>
+</body>
+</html>

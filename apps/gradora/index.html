@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>GRADORA — Grades | Ahmed Essam</title>
+<meta name="description" content="Add your marks with their weights and you get the weighted average, the letter grade, and the mark the final exam must carry to reach the target you set.">
+<meta name="theme-color" content="#0b0d15">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/app.css?v=2">
+<style>:root{--a:#8b5cf6;--b:#4cc9f0;--c:#35e0b8}
+input[type=number],input[type=date],input[type=time],input[type=color],input[type=file]{width:100%;background:#0a0c14;border:1px solid var(--line2);color:var(--tx);border-radius:12px;padding:12px 14px;font:inherit;font-size:.95rem;outline:none;transition:.2s}
+input[type=number]:focus,input[type=date]:focus,input[type=time]:focus{border-color:var(--a);box-shadow:0 0 0 4px #7c8cff22}
+input[type=file]{padding:9px 12px;font-size:.85rem}
+input[type=range]{accent-color:var(--a);width:100%}
+input[type=color]{padding:4px;height:46px}
+table td,table th{color:var(--tx)}
+@media print{.bg,.gridbg,header.top,.hero .kicker,.btn,#about,.foot{display:none}body{background:#fff;color:#000}table td,table th,table input{color:#000!important;background:#fff!important;border-color:#999!important}}</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div><div class="gridbg" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><span class="dot"></span>GRADORA<span class="mini">· by Ahmed Essam</span></a>
+    <div class="right"><a class="pill" href="/" data-i18n="back">Portfolio</a><button class="pill" id="lang">العربية</button></div>
+  </header>
+
+  <section class="hero">
+    <p class="kicker"><i class="pulse"></i><span data-i18n="kick">Grades</span></p>
+    <h1><span data-i18n="h1a">Your real average</span> <span class="g" data-i18n="h1b">and what you need next</span></h1>
+    <p class="lead" data-i18n="lead">Add your marks with their weights and you get the weighted average, the letter grade, and the mark the final exam must carry to reach the target you set.</p>
+  </section>
+
+  <section class="card">
+    <div id="rows"></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:12px">
+      <button class="btn" id="add" data-i18n="add">Add a row</button>
+      <button class="btn primary" id="go" data-i18n="btn">Calculate</button>
+    </div>
+    <div class="row" style="margin-top:16px">
+      <div><label class="f" for="target" data-i18n="f_target">Target average (%)</label><input type="number" id="target" value="85" min="0" max="100"></div>
+    </div>
+    <p class="mini" style="margin-top:12px" data-i18n="disc">This is a free public demo. It runs entirely in your browser; nothing you type is sent anywhere.</p>
+  </section>
+
+  <div class="out" id="out"></div>
+
+  <section class="card" id="about">
+    <h2 style="font:700 1.25rem var(--fh);margin:0 0 8px" data-i18n="about_h">About this tool</h2>
+    <p data-i18n="about">GRADORA multiplies each mark by its weight and divides by the total weight. Add a row for the final exam with its weight and the target line tells you the mark you need, or that it is already out of reach.</p>
+    <p class="mini" style="margin-top:10px" data-i18n="credits">Built by احمد عصام محمد توفيق حسن · 2026 · free, no account, runs entirely in your browser.</p>
+  </section>
+
+  <footer class="foot">
+    <span data-i18n="foot">GRADORA · built by احمد عصام محمد توفيق حسن · free, no account</span>
+    <span><a href="/" data-i18n="back">Portfolio</a></span>
+  </footer>
+</div>
+<script>window.T={en:{},ar:{"back": "البورتفوليو", "about_h": "عن الأداة", "credits": "من تطوير احمد عصام محمد توفيق حسن · ٢٠٢٦ · مجاني بدون حساب ويعمل كله في المتصفح.", "disc": "دي نسخة تجريبية مجانية بتشتغل كلها في المتصفح. مفيش حاجة بتتبعت لأي سيرفر.", "disc_sample": "بيانات تجريبية بس. اكتب بيانات مثالية مش بياناتك الحقيقية. دي نسخة تجريبية مجانية بتشتغل كلها في المتصفح ومفيش حاجة بتتبعت لأي سيرفر.", "kick": "الدرجات", "h1a": "متوسطك الحقيقي", "h1b": "وإيه اللي محتاجه بعد كده", "lead": "ضيف درجاتك بأوزانها وهتاخد المتوسط الموزون والتقدير، والدرجة اللي لازم تجيبها في الامتحان النهائي عشان توصل للهدف اللي حاططه.", "about": "جرادورا بيضرب كل درجة في وزنها ويقسم على مجموع الأوزان. ضيف سطر للامتحان النهائي بوزنه وهيقولك الدرجة اللي محتاجها، أو إنها بقت مستحيلة.", "foot": "GRADORA · من تطوير احمد عصام محمد توفيق حسن · مجاني بدون حساب", "add": "ضيف سطر", "btn": "احسب", "f_target": "المتوسط اللي مستهدفه (%)", "name": "اسم المادة", "mark": "الدرجة", "weight": "الوزن", "avg": "المتوسط الموزون", "letter": "التقدير", "need": "الدرجة المطلوبة", "need_txt": "محتاج في الامتحان النهائي", "reach": "الهدف مش ممكن بأي درجة", "done": "الهدف متعدّي أصلًا", "del": "امسح", "note": "الوزن ممكن يكون ساعات أو نسبة، المهم نفس الوحدة لكل سطر."}};</script>
+<script src="../shared/app.js?v=2"></script>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DUEORA — Loans and instalments | Ahmed Essam</title>
+<meta name="description" content="Put in the amount, the yearly interest and the number of months. You get the monthly instalment, the total you will pay, how much of it is interest, and the first year month by month.">
+<meta name="theme-color" content="#0b0d15">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/app.css?v=2">
+<style>:root{--a:#35e0b8;--b:#7c8cff;--c:#ffb020}
+input[type=number],input[type=date],input[type=time],input[type=color],input[type=file]{width:100%;background:#0a0c14;border:1px solid var(--line2);color:var(--tx);border-radius:12px;padding:12px 14px;font:inherit;font-size:.95rem;outline:none;transition:.2s}
+input[type=number]:focus,input[type=date]:focus,input[type=time]:focus{border-color:var(--a);box-shadow:0 0 0 4px #7c8cff22}
+input[type=file]{padding:9px 12px;font-size:.85rem}
+input[type=range]{accent-color:var(--a);width:100%}
+input[type=color]{padding:4px;height:46px}
+table td,table th{color:var(--tx)}
+@media print{.bg,.gridbg,header.top,.hero .kicker,.btn,#about,.foot{display:none}body{background:#fff;color:#000}table td,table th,table input{color:#000!important;background:#fff!important;border-color:#999!important}}</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div><div class="gridbg" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><span class="dot"></span>DUEORA<span class="mini">· by Ahmed Essam</span></a>
+    <div class="right"><a class="pill" href="/" data-i18n="back">Portfolio</a><button class="pill" id="lang">العربية</button></div>
+  </header>
+
+  <section class="hero">
+    <p class="kicker"><i class="pulse"></i><span data-i18n="kick">Loans and instalments</span></p>
+    <h1><span data-i18n="h1a">See the real cost</span> <span class="g" data-i18n="h1b">before you sign</span></h1>
+    <p class="lead" data-i18n="lead">Put in the amount, the yearly interest and the number of months. You get the monthly instalment, the total you will pay, how much of it is interest, and the first year month by month.</p>
+  </section>
+
+  <section class="card">
+    <div class="row">
+      <div><label class="f" for="amt" data-i18n="f_amt">Amount borrowed</label><input type="number" id="amt" value="60000" min="1"></div>
+      <div><label class="f" for="rate" data-i18n="f_rate">Yearly interest (%)</label><input type="number" id="rate" value="18" min="0" max="100" step="0.1"></div>
+      <div><label class="f" for="mon" data-i18n="f_mon">Months</label><input type="number" id="mon" value="24" min="1" max="480"></div>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><button class="btn primary" id="go" data-i18n="btn">Calculate</button></div>
+    <p class="mini" style="margin-top:12px" data-i18n="disc">Sample data only. Use example details, not real personal data. This is a free public demo: it runs entirely in your browser and nothing you type is sent anywhere.</p>
+  </section>
+
+  <div class="out" id="out"></div>
+
+  <section class="card" id="about">
+    <h2 style="font:700 1.25rem var(--fh);margin:0 0 8px" data-i18n="about_h">About this tool</h2>
+    <p data-i18n="about">DUEORA uses the standard annuity formula banks use for fixed instalments, with the rate divided by twelve each month. Real contracts add fees, insurance and early-settlement penalties that are not here, so read the paper too.</p>
+    <p class="mini" style="margin-top:10px" data-i18n="credits">Built by احمد عصام محمد توفيق حسن · 2026 · free, no account, runs entirely in your browser.</p>
+  </section>
+
+  <footer class="foot">
+    <span data-i18n="foot">DUEORA · built by احمد عصام محمد توفيق حسن · free, no account</span>
+    <span><a href="/" data-i18n="back">Portfolio</a></span>
+  </footer>
+</div>
+<script>window.T={en:{},ar:{"back": "البورتفوليو", "about_h": "عن الأداة", "credits": "من تطوير احمد عصام محمد توفيق حسن · ٢٠٢٦ · مجاني بدون حساب ويعمل كله في المتصفح.", "disc": "دي نسخة تجريبية مجانية بتشتغل كلها في المتصفح. مفيش حاجة بتتبعت لأي سيرفر.", "disc_sample": "بيانات تجريبية بس. اكتب بيانات مثالية مش بياناتك الحقيقية. دي نسخة تجريبية مجانية بتشتغل كلها في المتصفح ومفيش حاجة بتتبعت لأي سيرفر.", "kick": "الأقساط والقروض", "h1a": "شوف التكلفة الحقيقية", "h1b": "قبل ما توقّع", "lead": "اكتب المبلغ والفايدة السنوية وعدد الشهور. هتشوف القسط الشهري، وإجمالي اللي هتدفعه، وقد إيه منهم فوايد، وأول سنة شهر بشهر.", "about": "ديورا بيستخدم معادلة الأقساط الثابتة اللي البنوك بتستخدمها، والفايدة بتتقسم على ١٢ كل شهر. العقود الحقيقية فيها مصاريف وتأمين وغرامات سداد مبكر مش موجودة هنا، فاقرا الورق كمان.", "foot": "DUEORA · من تطوير احمد عصام محمد توفيق حسن · مجاني بدون حساب", "f_amt": "المبلغ", "f_rate": "الفايدة السنوية (%)", "f_mon": "عدد الشهور", "btn": "احسب", "monthly": "القسط الشهري", "total": "إجمالي اللي هتدفعه", "interest": "منهم فوايد", "extra": "زيادة عن المبلغ الأصلي", "table": "أول سنة شهر بشهر", "m": "شهر", "pay": "قسط", "int": "فايدة", "left": "الباقي", "none": "بدون فايدة"}};</script>
+<script src="../shared/app.js?v=2"></script>
+<script src="app.js"></script>
+</body>
+</html>

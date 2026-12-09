@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>UNITORA — Unit converter | Ahmed Essam</title>
+<meta name="description" content="Length, weight, temperature, area, volume, speed, data and time, with exact factors and a short working line so you can check the answer yourself.">
+<meta name="theme-color" content="#0b0d15">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/app.css?v=2">
+<style>:root{--a:#4cc9f0;--b:#7c8cff;--c:#35e0b8}
+input[type=number],input[type=date],input[type=time],input[type=color],input[type=file]{width:100%;background:#0a0c14;border:1px solid var(--line2);color:var(--tx);border-radius:12px;padding:12px 14px;font:inherit;font-size:.95rem;outline:none;transition:.2s}
+input[type=number]:focus,input[type=date]:focus,input[type=time]:focus{border-color:var(--a);box-shadow:0 0 0 4px #7c8cff22}
+input[type=file]{padding:9px 12px;font-size:.85rem}
+input[type=range]{accent-color:var(--a);width:100%}
+input[type=color]{padding:4px;height:46px}
+table td,table th{color:var(--tx)}
+@media print{.bg,.gridbg,header.top,.hero .kicker,.btn,#about,.foot{display:none}body{background:#fff;color:#000}table td,table th,table input{color:#000!important;background:#fff!important;border-color:#999!important}}</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div><div class="gridbg" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><span class="dot"></span>UNITORA<span class="mini">· by Ahmed Essam</span></a>
+    <div class="right"><a class="pill" href="/" data-i18n="back">Portfolio</a><button class="pill" id="lang">العربية</button></div>
+  </header>
+
+  <section class="hero">
+    <p class="kicker"><i class="pulse"></i><span data-i18n="kick">Unit converter</span></p>
+    <h1><span data-i18n="h1a">Any unit</span> <span class="g" data-i18n="h1b">to any unit</span></h1>
+    <p class="lead" data-i18n="lead">Length, weight, temperature, area, volume, speed, data and time, with exact factors and a short working line so you can check the answer yourself.</p>
+  </section>
+
+  <section class="card">
+    <div class="row">
+      <div><label class="f" for="cat" data-i18n="f_cat">What are you converting?</label>
+        <select id="cat"></select></div>
+      <div><label class="f" for="val" data-i18n="f_val">Value</label><input type="number" id="val" value="1" step="any"></div>
+      <div><label class="f" for="from" data-i18n="f_from">From</label><select id="from"></select></div>
+      <div><label class="f" for="to" data-i18n="f_to">To</label><select id="to"></select></div>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><button class="btn primary" id="go" data-i18n="btn">Convert</button></div>
+    <p class="mini" style="margin-top:12px" data-i18n="disc">This is a free public demo. It runs entirely in your browser; nothing you type is sent anywhere.</p>
+  </section>
+
+  <div class="out" id="out"></div>
+
+  <section class="card" id="about">
+    <h2 style="font:700 1.25rem var(--fh);margin:0 0 8px" data-i18n="about_h">About this tool</h2>
+    <p data-i18n="about">Every factor is the exact definition where one exists (an inch is 25.4 mm, a mile is 1609.344 m) and the standard rounded value otherwise. Temperature uses formulas, not factors.</p>
+    <p class="mini" style="margin-top:10px" data-i18n="credits">Built by احمد عصام محمد توفيق حسن · 2026 · free, no account, runs entirely in your browser.</p>
+  </section>
+
+  <footer class="foot">
+    <span data-i18n="foot">UNITORA · built by احمد عصام محمد توفيق حسن · free, no account</span>
+    <span><a href="/" data-i18n="back">Portfolio</a></span>
+  </footer>
+</div>
+<script>window.T={en:{},ar:{"back": "البورتفوليو", "about_h": "عن الأداة", "credits": "من تطوير احمد عصام محمد توفيق حسن · ٢٠٢٦ · مجاني بدون حساب ويعمل كله في المتصفح.", "disc": "دي نسخة تجريبية مجانية بتشتغل كلها في المتصفح. مفيش حاجة بتتبعت لأي سيرفر.", "disc_sample": "بيانات تجريبية بس. اكتب بيانات مثالية مش بياناتك الحقيقية. دي نسخة تجريبية مجانية بتشتغل كلها في المتصفح ومفيش حاجة بتتبعت لأي سيرفر.", "kick": "محول وحدات", "h1a": "أي وحدة", "h1b": "لأي وحدة", "lead": "طول ووزن وحرارة ومساحة وحجم وسرعة وبيانات ووقت، بمعاملات دقيقة وسطر شرح قصير تتأكد بيه من الإجابة بنفسك.", "about": "كل معامل هو التعريف الدقيق لو موجود (البوصة ٢٥.٤ مم، الميل ١٦٠٩.٣٤٤ م) والقيمة المعروفة لو مفيش. الحرارة بتستخدم معادلات مش معاملات.", "foot": "UNITORA · من تطوير احمد عصام محمد توفيق حسن · مجاني بدون حساب", "f_cat": "بتحول إيه؟", "f_val": "القيمة", "f_from": "من", "f_to": "إلى", "btn": "حوّل", "res": "النتيجة", "work": "طريقة الحساب", "all": "نفس القيمة بكل الوحدات", "c_length": "طول", "c_mass": "وزن", "c_temp": "حرارة", "c_area": "مساحة", "c_volume": "حجم", "c_speed": "سرعة", "c_data": "بيانات", "c_time": "وقت"}};</script>
+<script src="../shared/app.js?v=2"></script>
+<script src="app.js"></script>
+</body>
+</html>

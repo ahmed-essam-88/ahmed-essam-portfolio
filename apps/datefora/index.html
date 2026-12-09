@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DATEFORA — Dates | Ahmed Essam</title>
+<meta name="description" content="How many days, weeks and months between two dates, what date lands after adding days, and an exact age in years, months and days.">
+<meta name="theme-color" content="#0b0d15">
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=El+Messiri:wght@400;600;700&family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared/app.css?v=2">
+<style>:root{--a:#ffb020;--b:#ff5d8f;--c:#7c8cff}
+input[type=number],input[type=date],input[type=time],input[type=color],input[type=file]{width:100%;background:#0a0c14;border:1px solid var(--line2);color:var(--tx);border-radius:12px;padding:12px 14px;font:inherit;font-size:.95rem;outline:none;transition:.2s}
+input[type=number]:focus,input[type=date]:focus,input[type=time]:focus{border-color:var(--a);box-shadow:0 0 0 4px #7c8cff22}
+input[type=file]{padding:9px 12px;font-size:.85rem}
+input[type=range]{accent-color:var(--a);width:100%}
+input[type=color]{padding:4px;height:46px}
+table td,table th{color:var(--tx)}
+@media print{.bg,.gridbg,header.top,.hero .kicker,.btn,#about,.foot{display:none}body{background:#fff;color:#000}table td,table th,table input{color:#000!important;background:#fff!important;border-color:#999!important}}</style>
+</head>
+<body>
+<div class="bg" aria-hidden="true"><i></i><i></i><i></i></div><div class="gridbg" aria-hidden="true"></div>
+<div class="wrap">
+  <header class="top">
+    <a class="brand" href="/"><span class="dot"></span>DATEFORA<span class="mini">· by Ahmed Essam</span></a>
+    <div class="right"><a class="pill" href="/" data-i18n="back">Portfolio</a><button class="pill" id="lang">العربية</button></div>
+  </header>
+
+  <section class="hero">
+    <p class="kicker"><i class="pulse"></i><span data-i18n="kick">Dates</span></p>
+    <h1><span data-i18n="h1a">Days between</span> <span class="g" data-i18n="h1b">and days after</span></h1>
+    <p class="lead" data-i18n="lead">How many days, weeks and months between two dates, what date lands after adding days, and an exact age in years, months and days.</p>
+  </section>
+
+  <section class="card">
+    <div class="row">
+      <div><label class="f" for="d1" data-i18n="f_from">From</label><input type="date" id="d1"></div>
+      <div><label class="f" for="d2" data-i18n="f_to">To</label><input type="date" id="d2"></div>
+      <div><label class="f" for="plus" data-i18n="f_plus">Add days to the first date</label><input type="number" id="plus" value="30"></div>
+      <div><label class="f" for="birth" data-i18n="f_birth">Birth date (for age)</label><input type="date" id="birth"></div>
+    </div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;margin-top:16px"><button class="btn primary" id="go" data-i18n="btn">Calculate</button></div>
+    <p class="mini" style="margin-top:12px" data-i18n="disc">Sample data only. Use example details, not real personal data. This is a free public demo: it runs entirely in your browser and nothing you type is sent anywhere.</p>
+  </section>
+
+  <div class="out" id="out"></div>
+
+  <section class="card" id="about">
+    <h2 style="font:700 1.25rem var(--fh);margin:0 0 8px" data-i18n="about_h">About this tool</h2>
+    <p data-i18n="about">DATEFORA counts real calendar days, so leap years and month lengths are handled by the browser's own date maths. Weekends are counted separately for planning.</p>
+    <p class="mini" style="margin-top:10px" data-i18n="credits">Built by احمد عصام محمد توفيق حسن · 2026 · free, no account, runs entirely in your browser.</p>
+  </section>
+
+  <footer class="foot">
+    <span data-i18n="foot">DATEFORA · built by احمد عصام محمد توفيق حسن · free, no account</span>
+    <span><a href="/" data-i18n="back">Portfolio</a></span>
+  </footer>
+</div>
+<script>window.T={en:{},ar:{"back": "البورتفوليو", "about_h": "عن الأداة", "credits": "من تطوير احمد عصام محمد توفيق حسن · ٢٠٢٦ · مجاني بدون حساب ويعمل كله في المتصفح.", "disc": "دي نسخة تجريبية مجانية بتشتغل كلها في المتصفح. مفيش حاجة بتتبعت لأي سيرفر.", "disc_sample": "بيانات تجريبية بس. اكتب بيانات مثالية مش بياناتك الحقيقية. دي نسخة تجريبية مجانية بتشتغل كلها في المتصفح ومفيش حاجة بتتبعت لأي سيرفر.", "kick": "التواريخ", "h1a": "الأيام بين تاريخين", "h1b": "والأيام بعد تاريخ", "lead": "كام يوم وأسبوع وشهر بين تاريخين، وإيه التاريخ اللي بعد إضافة أيام، والسن بالظبط بالسنين والشهور والأيام.", "about": "ديتفورا بيعد الأيام الحقيقية في التقويم، فالسنين الكبيسة وطول الشهور بيتحسبوا بمحرك التواريخ بتاع المتصفح. وعيد الأسبوع بيتحسب لوحده للتخطيط.", "foot": "DATEFORA · من تطوير احمد عصام محمد توفيق حسن · مجاني بدون حساب", "f_from": "من", "f_to": "إلى", "f_plus": "ضيف أيام للتاريخ الأول", "f_birth": "تاريخ الميلاد (للسن)", "btn": "احسب", "days": "الأيام", "weeks": "أسابيع", "months": "شهور", "workdays": "أيام عمل (بدون جمعة وسبت)", "result": "التاريخ الناتج", "age": "السن", "yr": "سنة", "mo": "شهر", "dy": "يوم", "note": "العد بيشمل التاريخ الأول ومش بيشمل التاني."}};</script>
+<script src="../shared/app.js?v=2"></script>
+<script src="app.js"></script>
+</body>
+</html>

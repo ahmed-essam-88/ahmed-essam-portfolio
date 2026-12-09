@@ -478,5 +478,125 @@
   "ar": "تجارة",
   "kind": "android",
   "href": "https://github.com/ahmed-essam-88/tijara/releases"
+ },
+ {
+  "name": "FITORA",
+  "ar": "فيتورا",
+  "kind": "web",
+  "href": "/apps/fitora/"
+ },
+ {
+  "name": "DUEORA",
+  "ar": "ديورا",
+  "kind": "web",
+  "href": "/apps/dueora/"
+ },
+ {
+  "name": "UNITORA",
+  "ar": "يونيتورا",
+  "kind": "web",
+  "href": "/apps/unitora/"
+ },
+ {
+  "name": "GRADORA",
+  "ar": "جرادورا",
+  "kind": "web",
+  "href": "/apps/gradora/"
+ },
+ {
+  "name": "DATEFORA",
+  "ar": "ديتفورا",
+  "kind": "web",
+  "href": "/apps/datefora/"
+ },
+ {
+  "name": "SCALORA",
+  "ar": "سكالورا",
+  "kind": "web",
+  "href": "/apps/scalora/"
+ },
+ {
+  "name": "SPLITORA",
+  "ar": "سبليتورا",
+  "kind": "web",
+  "href": "/apps/splitora/"
+ },
+ {
+  "name": "FUELORA",
+  "ar": "فيولورا",
+  "kind": "web",
+  "href": "/apps/fuelora/"
+ },
+ {
+  "name": "PALETTORA",
+  "ar": "باليتورا",
+  "kind": "web",
+  "href": "/apps/palettora/"
+ },
+ {
+  "name": "TIMERA",
+  "ar": "تايمرا",
+  "kind": "web",
+  "href": "/apps/timera/"
+ },
+ {
+  "name": "PASSWORDORA",
+  "ar": "باسوردورا",
+  "kind": "web",
+  "href": "/apps/passwordora/"
+ },
+ {
+  "name": "WORDORA",
+  "ar": "ووردورا",
+  "kind": "web",
+  "href": "/apps/wordora/"
+ },
+ {
+  "name": "WEEKORA",
+  "ar": "ويكورا",
+  "kind": "web",
+  "href": "/apps/weekora/"
+ },
+ {
+  "name": "HABITORA",
+  "ar": "هابيتورا",
+  "kind": "web",
+  "href": "/apps/habitgrid/"
+ },
+ {
+  "name": "MORSEORA",
+  "ar": "مورسورا",
+  "kind": "web",
+  "href": "/apps/morseora/"
+ },
+ {
+  "name": "BINORA",
+  "ar": "بينورا",
+  "kind": "web",
+  "href": "/apps/binora/"
+ },
+ {
+  "name": "PERCENTORA",
+  "ar": "بيرسنتورا",
+  "kind": "web",
+  "href": "/apps/percentora/"
+ },
+ {
+  "name": "SLEEPORA",
+  "ar": "سليبورا",
+  "kind": "web",
+  "href": "/apps/sleepora/"
+ },
+ {
+  "name": "RESIZORA",
+  "ar": "ريزايزورا",
+  "kind": "web",
+  "href": "/apps/resizora/"
+ },
+ {
+  "name": "RANDOMORA",
+  "ar": "راندومورا",
+  "kind": "web",
+  "href": "/apps/randomora/"
  }
 ]
