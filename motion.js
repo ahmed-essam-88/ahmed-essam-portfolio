@@ -84,14 +84,14 @@
     type();
     // hand over as soon as the page is usable, but never hold the curtain long
     addEventListener('load', function () {
-      var wait = Math.max(0, 1000 - (Date.now() - t0));
+      var wait = Math.max(0, 700 - (Date.now() - t0));
       setTimeout(finish, wait);
     });
-    if (document.readyState === 'complete') setTimeout(finish, 900);
-    setTimeout(finish, 2600);
+    if (document.readyState === 'complete') setTimeout(finish, 650);
+    setTimeout(finish, 1800);
   }
   // absolute failsafe, even if something above throws
-  setTimeout(finish, 4200);
+  setTimeout(finish, 3000);
 
   /* ---------- reveal on scroll ---------- */
   var nodes = [].slice.call(document.querySelectorAll('[data-reveal]'));
