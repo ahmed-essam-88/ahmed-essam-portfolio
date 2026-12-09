@@ -13,9 +13,12 @@ html[lang="ar"] .bc-code span,html[lang="ar"] .boot-code span,html[lang="ar"] co
   font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
 }
 html[lang="ar"] h1,html[lang="ar"] h2,html[lang="ar"] h3,
-html[lang="ar"] .kicker,html[lang="ar"] .eyebrow,
+html[lang="ar"] h1 .pre,html[lang="ar"] .kicker,html[lang="ar"] .eyebrow,
 html[lang="ar"] .btn,html[lang="ar"] .pill,html[lang="ar"] .live-pill,
-html[lang="ar"] .card .num,html[lang="ar"] .card .tags span{letter-spacing:0;text-transform:none}
+html[lang="ar"] .card .num,html[lang="ar"] .card .tags span,
+html[lang="ar"] .dir-k,html[lang="ar"] .dir-title span,html[lang="ar"] .count,
+html[lang="ar"] .sec-head .sub,html[lang="ar"] .fullname{letter-spacing:0;text-transform:none}
+html[lang="ar"] h1 .pre{font-family:var(--ar);font-size:clamp(15px,1.8vw,20px);font-weight:600}
 html[lang="ar"] h1{line-height:1.12;font-size:clamp(46px,9vw,116px)}
 html[lang="ar"] h2{line-height:1.25}
 html[lang="ar"] .fullname{font-weight:600}
@@ -71,18 +74,20 @@ html.js body:not(.booted) .hero-text>*{animation:heroSafe .8s ease 6.2s forwards
 .fullname{animation:nameGlow 7s ease-in-out infinite}
 @keyframes nameGlow{50%{color:#dbe6ff}}
 
-.hero-code{position:absolute;inset:0;overflow:hidden;pointer-events:none;z-index:0}
-.hero-code span{
-  position:absolute;font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
-  font-size:var(--fs,13px);color:rgba(74,168,255,.32);
-  opacity:0;animation:glyphFloat var(--t,10s) ease-in-out var(--dl,0s) infinite;
+.code-ribbon{
+  position:relative;z-index:1;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;
+  gap:clamp(16px,3.4vw,56px);padding:2px var(--pad) 22px;pointer-events:none;
 }
-@keyframes glyphFloat{
-  0%{opacity:0;transform:translateY(14px) rotate(-4deg)}
-  18%{opacity:.85}
-  70%{opacity:.5}
-  100%{opacity:0;transform:translateY(-30px) rotate(4deg)}
+.code-ribbon span{
+  font-family:ui-monospace,SFMono-Regular,Menlo,monospace;
+  font-size:12px;color:rgba(74,168,255,.34);opacity:.55;
+  animation:glyphDrift 9s ease-in-out var(--dl,0s) infinite;
 }
+@keyframes glyphDrift{
+  0%,100%{transform:translateY(1px);opacity:.35}
+  50%{transform:translateY(-7px);opacity:.8}
+}
+@media (max-width:760px){.code-ribbon{gap:14px;font-size:11px;opacity:.8}.code-ribbon span:nth-child(n+6){display:none}}
 
 /* ---------- animated code block (About) ---------- */
 .b-code{
@@ -130,13 +135,12 @@ html.js body:not(.booted) .hero-text>*{animation:heroSafe .8s ease 6.2s forwards
 
 /* ---------- respect reduced motion ---------- */
 @media (prefers-reduced-motion:reduce){
-  .orbit .core img,h1 .grad>span,.fullname,.hero-code span,.bc-code span{animation:none!important}
+  .orbit .core img,h1 .grad>span,.fullname,.code-ribbon span,.bc-code span{animation:none!important}
   [data-reveal]{opacity:1;transform:none}
   html.js body:not(.booted) .hero-text>*{opacity:1;transform:none;animation:none}
   .card:hover .thumb::after{animation:none}
 }
 
 /* ---------- placement helpers ---------- */
-.hero{position:relative}
 .bento .b-code{grid-column:1/-1}
 @media (max-width:900px){.bento .b-code{grid-column:auto}}
