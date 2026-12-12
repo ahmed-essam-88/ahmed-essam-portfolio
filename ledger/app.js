@@ -1,4 +1,6 @@
 const GH='https://github.com/ahmed-essam-88/';
+const APK_TAG={'basira-ai':'v1.2.0','egypt-discover':'v1.0.4','medsense-ai':'v0.1.1-build11','signbridge-ai':'v1.0.1-build43','agrivision':'v1.0.1-build9'};
+function apkHref(repo){return GH+repo+'/releases'+(APK_TAG[repo]?'/tag/'+APK_TAG[repo]:'')}
 const platforms=[
 ['NEXORA','nexora','https://nexora-sigma-self.vercel.app','AI workspace: assistants, document and data analysis, projects, sharing and billing.','مساحة عمل بالذكاء الاصطناعي: مساعدون وتحليل مستندات وبيانات ومشاريع ومشاركة وفوترة.',['Next.js','FastAPI']],
 ['CITYMIND','citymind','https://citymind-theta.vercel.app','Smart city platform: residents report issues on a map, managers and field workers handle them.','منصة مدينة ذكية: المواطنون يبلّغون عن المشاكل على خريطة، والمديرون والعمّال يتابعونها.',['Next.js','Postgres','Maps']],
@@ -59,7 +61,7 @@ const arrow='<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke=
 function card(n,repo,live,en,ar,tags,isApp,i){const d=document.createElement('article');d.className='card reveal';d.style.setProperty('--d',(i%3)*80+'ms');
 const num=String(i+1).padStart(2,'0');
 const th=isApp?`<div class="thumb app"><img src="/assets/icons/${repo}.png" alt="${n} icon" loading="lazy" width="96" height="96"></div>`:`<a class="thumb" href="${live}" target="_blank" rel="noopener" aria-label="${n}"><div class="bar"><i></i><i></i><i></i><em>${live.replace('https://','')}</em></div><img src="/assets/shots/${repo}.jpg" alt="${n} first page" loading="lazy" width="800" height="500"></a>`;
-d.innerHTML=th+`<div class="cbody"><div class="ctop"><h3>${n}</h3><span class="num">${num}</span></div><p data-en="${en.replace(/"/g,"&quot;")}" data-ar="${ar.replace(/"/g,"&quot;")}"></p><div class="tags">${tags.map(t=>`<span>${t}</span>`).join('')}</div><div class="links">${live?`<a class="live" href="${live}" target="_blank" rel="noopener"><span data-k="live"></span>${arrow}</a>`:''}<a href="${GH}${repo}" target="_blank" rel="noopener" data-k="code"></a>${isApp?`<a href="${GH}${repo}/releases" target="_blank" rel="noopener" data-k="apk"></a>`:''}</div></div>`;return d}
+d.innerHTML=th+`<div class="cbody"><div class="ctop"><h3>${n}</h3><span class="num">${num}</span></div><p data-en="${en.replace(/"/g,"&quot;")}" data-ar="${ar.replace(/"/g,"&quot;")}"></p><div class="tags">${tags.map(t=>`<span>${t}</span>`).join('')}</div><div class="links">${live?`<a class="live" href="${live}" target="_blank" rel="noopener"><span data-k="live"></span>${arrow}</a>`:''}<a href="${GH}${repo}" target="_blank" rel="noopener" data-k="code"></a>${isApp?`<a href="${apkHref(repo)}" target="_blank" rel="noopener" data-k="apk"></a>`:''}</div></div>`;return d}
 const pg=$('#platGrid'),ag=$('#appGrid');
 platforms.forEach((p,i)=>pg.append(card(p[0],p[1],p[2],p[3],p[4],p[5],false,i)));
 const lg=$('#labsGrid');labs.forEach((l,i)=>lg.append(labCard(l[0],l[1],l[2],l[3],l[4],l[5],i)));
