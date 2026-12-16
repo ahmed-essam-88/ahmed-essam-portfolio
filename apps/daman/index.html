@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DAMAN — warranty and service tracker</title>
+<meta name="description" content="DAMAN keeps every appliance, its warranty end date and its service history in one place, offline, in Arabic and English.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="strip"><span>احمد عصام محمد توفيق حسن</span><span id="stripcontact">Contact 01203151804</span></div>
+<header class="top">
+  <div class="brand"><b>DAMAN</b><span id="brandsub">warranty tracker</span></div>
+  <div class="acts">
+    <button class="ghost" id="lang" type="button">العربية</button>
+    <a class="ghost" href="guide.html" id="navguide">Guide</a>
+  </div>
+</header>
+<main>
+  <section class="stats" id="stats"></section>
+  <section class="panel">
+    <div class="row">
+      <input type="search" id="q" placeholder="Search by item, shop or note">
+      <select id="fcat"></select>
+      <select id="fstat">
+        <option value="all">All statuses</option>
+        <option value="active">In warranty</option>
+        <option value="soon">Ending in 60 days</option>
+        <option value="expired">Expired</option>
+      </select>
+    </div>
+    <div id="list" class="list"></div>
+  </section>
+  <section class="panel">
+    <h2 id="addh">Add an item</h2>
+    <form id="add" class="grid">
+      <label>Item<input name="name" required maxlength="60" placeholder="Washing machine"></label>
+      <label>Category<select name="cat"></select></label>
+      <label>Shop<input name="shop" maxlength="40" placeholder="Tanta home store"></label>
+      <label>Bought on<input name="bought" type="date" required></label>
+      <label>Warranty months<input name="months" type="number" min="0" max="120" value="12" required></label>
+      <label>Price EGP<input name="price" type="number" min="0" step="1" value="0"></label>
+      <label class="wide">Note<textarea name="note" rows="2" maxlength="200" placeholder="Serial number, what the shop promised, where the receipt is"></textarea></label>
+      <div class="wide actions"><button class="btn" type="submit" id="addbtn">Add to the list</button><button class="ghost" type="button" id="export">Download a backup</button><label class="ghost file">Restore a backup<input type="file" id="import" accept="application/json"></label><button class="ghost danger" type="button" id="clear">Clear all</button></div>
+    </form>
+    <p class="note" id="datanote"></p>
+  </section>
+</main>
+<footer class="foot">
+  <div><p class="fname">احمد عصام محمد توفيق حسن</p><p class="fnote" id="fnote">Everything you enter stays in this browser. No account, no server, nothing sent anywhere. 01203151804 is a contact number, not a payment target.</p></div>
+  <div class="fcontact"><p>01203151804</p><p><a href="https://wa.me/201203151804">WhatsApp</a> · <a href="guide.html" id="footguide">How to use DAMAN (PDF)</a></p></div>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

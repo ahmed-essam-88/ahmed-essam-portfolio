@@ -79,6 +79,7 @@ const apps=[
 ];
 
 const labs=[
+['DAMAN','daman','/apps/daman/','Warranty and service tracker: every purchase with its warranty end date worked out, a days-left countdown, the status at a glance, a service log for each item, search and filters that combine, and a JSON backup you keep.','متتبع ضمان وصيانة: كل حاجة بتشتريها وتاريخ نهاية ضمانها محسوب، وعدّاد أيام باقية، وحالة واضحة، وسجل صيانة لكل حاجة، وبحث وفلاتر، ونسخة احتياطية JSON بتاعتك.',['Offline','Utility'],'apps/daman'],
 ['WARSHA','warsha','/sites/warsha/','Repair workshop front: twelve services with real prices and turnaround, search and category filters, a detail page that lists exactly what is done, a booking request that returns a reference and a place in the queue, a queue board and a demo desk that moves each job along.','واجهة ورشة تصليح: اتناشر خدمة بأسعار ووقت شغل حقيقي، وبحث وأقسام، وصفحة خدمة بتفصّل الشغل بالظبط، وطلب حجز بيرجع رقم ومكان في الطابور، ولوحة طابور ومكتب تجريبي بيحرّك كل شغلانة لقدام.',['Static','Service'],'sites/warsha'],
 
 ['PULSE','pulse','/apps/pulse/','A real training week from your goal, level and equipment: sets, reps, rest and nutrition habits.','أسبوع تدريب حقيقي من هدفك ومستواك وأدواتك: مجموعات وتكرارات وراحة وعادات تغذية.',['Health']],
