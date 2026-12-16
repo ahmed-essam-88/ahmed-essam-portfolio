@@ -110,7 +110,7 @@ function render() {
     <div class="readout">
       <p class="big">${r.big}</p>
       <p class="unit">${r.unit}</p>
-      <div class="lines">${r.lines.map(([a, b]) => `<div class="line"><span>${a}</span><b>${b}</b></div>`).join("")}</div>
+      <div class="lines">${r.lines.map(([a, b]) => `<div class="line"><span>${a}</span><b><bdi>${b}</bdi></b></div>`).join("")}</div>
     </div>
     <p class="note">${t("sample")}</p>`;
   document.querySelectorAll("[data-k]").forEach((el) => el.addEventListener("input", () => {
@@ -119,7 +119,7 @@ function render() {
     const big = document.querySelector(".readout .big");
     if (big) big.textContent = rr.big;
     const lines = document.querySelector(".lines");
-    if (lines) lines.innerHTML = rr.lines.map(([a, b]) => `<div class="line"><span>${a}</span><b>${b}</b></div>`).join("");
+    if (lines) lines.innerHTML = rr.lines.map(([a, b]) => `<div class="line"><span>${a}</span><b><bdi>${b}</bdi></b></div>`).join("");
   }));
   renderTray();
 }
