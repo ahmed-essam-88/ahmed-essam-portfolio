@@ -1,0 +1,231 @@
+
+/* WARSHA front-end. Static site: all state lives in this browser. */
+const UI = {
+  search:      { en: "Search a service", ar: "دوّر على خدمة" },
+  all:         { en: "All", ar: "الكل" },
+  from:        { en: "from", ar: "من" },
+  mins:        { en: "min", ar: "دقيقة" },
+  book:        { en: "Book this service", ar: "احجز الخدمة دي" },
+  back:        { en: "Back to services", ar: "رجوع للخدمات" },
+  included:    { en: "What is included", ar: "إيه اللي داخل في الشغل" },
+  price:       { en: "Price from", ar: "السعر من" },
+  turnaround:  { en: "On the bench", ar: "وقت الشغل" },
+  category:    { en: "Category", ar: "القسم" },
+  formTitle:   { en: "Request a slot", ar: "اطلب ميعاد" },
+  name:        { en: "Your name", ar: "اسمك" },
+  phone:       { en: "Phone", ar: "التليفون" },
+  device:      { en: "Device or bike", ar: "الجهاز أو الدراجة" },
+  day:         { en: "Drop-off", ar: "وقت التسليم" },
+  today:       { en: "Today", ar: "النهاردة" },
+  tomorrow:    { en: "Tomorrow", ar: "بكرة" },
+  thisweek:    { en: "This week", ar: "الأسبوع ده" },
+  note:        { en: "What is wrong", ar: "العطل إيه" },
+  send:        { en: "Send the request", ar: "ابعت الطلب" },
+  ticket:      { en: "Your request", ar: "طلبك" },
+  refLabel:    { en: "Reference", ar: "رقم الطلب" },
+  position:    { en: "Place in the queue", ar: "مكانك في الطابور" },
+  again:       { en: "Book another", ar: "احجز تاني" },
+  queue:       { en: "Queue board", ar: "لوحة الطابور" },
+  queueLead:   { en: "Every request in this browser, newest first. The desk moves each one along.", ar: "كل الطلبات اللي في المتصفح ده، الأحدث الأول. المكتب بيحرّك كل طلب لقدام." },
+  admin:       { en: "Workshop desk", ar: "مكتب الورشة" },
+  adminLead:   { en: "Demo desk: it reads and writes only the sample records saved in this browser. No real customer data, no server.", ar: "مكتب تجريبي: بيقرأ ويكتب بس سجلات النموذج المحفوظة في المتصفح ده. مفيش بيانات عملاء حقيقية ولا سيرفر." },
+  status:      { en: "Status", ar: "الحالة" },
+  received:    { en: "Received", ar: "اتسلم" },
+  working:     { en: "On the bench", ar: "على الترابيزة" },
+  ready:       { en: "Ready", ar: "جاهز" },
+  advance:     { en: "Move along", ar: "حرّكه" },
+  reset:       { en: "Reset the sample records", ar: "رجّع سجلات النموذج" },
+  empty:       { en: "Nothing here yet. Book a service and it appears on this board.", ar: "مفيش حاجة هنا لسه. احجز خدمة وهتظهر على اللوحة دي." },
+  service:     { en: "Service", ar: "الخدمة" },
+  customer:    { en: "Customer", ar: "العميل" },
+  when:        { en: "When", ar: "إمتى" },
+  sample:      { en: "Sample workshop: demo records only, no transfer expected, 01203151804 is a contact number.", ar: "ورشة نموذجية: سجلات تجريبية بس، مفيش تحويل مطلوب، و01203151804 رقم للتواصل." }
+};
+const KEY = "warsha.bookings.v1";
+let lang = localStorage.getItem("warsha.lang") || "en";
+let query = "", cat = "all";
+
+const t = (k) => (UI[k] ? UI[k][lang] : k);
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const svc = (id) => SERVICES.find((s) => s.id === id);
+const catName = (id) => (CATS.find((c) => c.id === id) || {})[lang] || id;
+
+function bookings() {
+  try { return JSON.parse(localStorage.getItem(KEY)) || SEED_BOOKINGS.slice(); }
+  catch (e) { return SEED_BOOKINGS.slice(); }
+}
+function save(list) { localStorage.setItem(KEY, JSON.stringify(list)); }
+function statusLabel(s) { return t(s); }
+
+function applyLang() {
+  document.documentElement.lang = lang;
+  document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
+  document.getElementById("lang").textContent = lang === "en" ? "العربية" : "English";
+}
+
+function render() {
+  applyLang();
+  const app = document.getElementById("app");
+  const hash = location.hash.replace(/^#/, "") || "/";
+  const [, route, arg] = hash.split("/");
+  if (route === "service" && arg) return renderService(app, arg);
+  if (route === "book") return renderBook(app, arg);
+  if (route === "queue") return renderQueue(app);
+  if (route === "admin") return renderAdmin(app);
+  return renderHome(app);
+}
+
+function renderHome(app) {
+  const list = SERVICES.filter((s) => (cat === "all" || s.cat === cat) &&
+    (s[lang].name + " " + s[lang].desc).toLowerCase().includes(query.toLowerCase()));
+  app.innerHTML = `
+    <section class="hero">
+      <div>
+        <h1>${lang === "en" ? "Broken things, <em>fixed in the open</em>." : "الحاجة البايظة، <em>بتتصلح قدامك</em>."}</h1>
+        <p>${lang === "en"
+          ? "WARSHA is a workshop front: real service list with prices and turnaround, a booking request that gives you a reference and a place in the queue, and a desk that shows exactly where the work stands."
+          : "ورشة هو واجهة ورشة: قائمة خدمات حقيقية بأسعار ووقت شغل، وحجز بيرجعلك رقم ومكانك في الطابور، ومكتب بيوضح الشغل واصل لفين بالظبط."}</p>
+        <p class="note">${t("sample")}</p>
+      </div>
+      <aside class="stamp">
+        <h3>${lang === "en" ? "How it runs" : "بيشتغل إزاي"}</h3>
+        <ol>${(lang === "en"
+          ? ["Pick a service and read what is included", "Send a request, get a reference code", "Watch your place on the queue board", "The desk moves it: received, on the bench, ready"]
+          : ["اختار خدمة واقرا إيه اللي داخل فيها", "ابعت طلب وخد رقم مرجعي", "تابع مكانك على لوحة الطابور", "المكتب بيحركه: اتسلم، على الترابيزة، جاهز"]
+        ).map((x) => `<li>${x}</li>`).join("")}</ol>
+      </aside>
+    </section>
+    <div class="bar">
+      <input type="search" id="q" placeholder="${t("search")}" value="${esc(query)}">
+      <div class="chips">
+        <button class="chip" data-cat="all" aria-pressed="${cat === "all"}">${t("all")}</button>
+        ${CATS.map((c) => `<button class="chip" data-cat="${c.id}" aria-pressed="${cat === c.id}">${c[lang]}</button>`).join("")}
+      </div>
+    </div>
+    <section class="grid">
+      ${list.length ? list.map((s) => `
+        <a class="tile" href="#/service/${s.id}">
+          <span class="cat">${catName(s.cat)}</span>
+          <h3>${esc(s[lang].name)}</h3>
+          <p>${esc(s[lang].desc)}</p>
+          <div class="meta"><span>${t("from")} EGP ${s.from}</span><span>${s.mins} ${t("mins")}</span></div>
+        </a>`).join("") : `<p class="empty">${lang === "en" ? "No service matches that." : "مفيش خدمة بالاسم ده."}</p>`}
+    </section>`;
+  document.getElementById("q").addEventListener("input", (e) => { query = e.target.value; renderHome(app); document.getElementById("q").focus(); });
+  app.querySelectorAll(".chip").forEach((b) => b.addEventListener("click", () => { cat = b.dataset.cat; render(); }));
+}
+
+function renderService(app, id) {
+  const s = svc(id);
+  if (!s) { location.hash = "#/"; return; }
+  app.innerHTML = `
+    <section class="sheet">
+      <a href="#/" class="chip">${t("back")}</a>
+      <p class="cat" style="margin-top:18px">${catName(s.cat)}</p>
+      <h2>${esc(s[lang].name)}</h2>
+      <p class="lead">${esc(s[lang].desc)}</p>
+      <div class="specs">
+        <div><b>${t("price")}</b>EGP ${s.from}</div>
+        <div><b>${t("turnaround")}</b>${s.mins} ${t("mins")}</div>
+        <div><b>${t("category")}</b>${catName(s.cat)}</div>
+      </div>
+      <h3>${t("included")}</h3>
+      <ul class="inc">${s[lang].inc.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>
+      <p class="note">${t("sample")}</p>
+      <a class="btn" href="#/book/${s.id}">${t("book")}</a>
+    </section>`;
+}
+
+function renderBook(app, id) {
+  const s = svc(id) || SERVICES[0];
+  app.innerHTML = `
+    <section class="sheet">
+      <a href="#/service/${s.id}" class="chip">${t("back")}</a>
+      <h2>${t("formTitle")}</h2>
+      <p class="lead">${esc(s[lang].name)} · ${t("from")} EGP ${s.from}</p>
+      <form class="stack" id="f">
+        <label>${t("name")}<input name="name" required maxlength="60"></label>
+        <label>${t("phone")}<input name="phone" required maxlength="20" inputmode="tel"></label>
+        <label>${t("device")}<input name="device" maxlength="60"></label>
+        <label>${t("day")}<select name="day">
+          <option value="today">${t("today")}</option>
+          <option value="tomorrow">${t("tomorrow")}</option>
+          <option value="thisweek">${t("thisweek")}</option>
+        </select></label>
+        <label>${t("note")}<textarea name="note" rows="3" maxlength="300"></textarea></label>
+        <p class="note">${t("sample")}</p>
+        <button class="btn" type="submit">${t("send")}</button>
+      </form>
+      <div id="out"></div>
+    </section>`;
+  document.getElementById("f").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const f = new FormData(e.target);
+    const list = bookings();
+    const ref = "WR-" + Math.random().toString(36).slice(2, 6).toUpperCase();
+    const rec = {
+      ref, service: s.id,
+      name: String(f.get("name")).slice(0, 60),
+      phone: String(f.get("phone")).slice(0, 20),
+      device: String(f.get("device") || "").slice(0, 60),
+      day: f.get("day"), note: String(f.get("note") || "").slice(0, 300),
+      status: "received", at: new Date().toTimeString().slice(0, 5)
+    };
+    list.unshift(rec); save(list);
+    e.target.style.display = "none";
+    document.getElementById("out").innerHTML = `
+      <div class="ticket">
+        <p class="cat">${t("ticket")}</p>
+        <p class="code">${ref}</p>
+        <p>${esc(s[lang].name)} · ${t("position")}: <b>${list.length}</b></p>
+        <p class="fnote">${lang === "en" ? "Kept in this browser only. Show the code at the desk." : "محفوظ في المتصفح ده بس. ورّي الكود على المكتب."}</p>
+        <a class="btn alt" href="#/queue">${t("queue")}</a>
+        <a class="chip" href="#/">${t("again")}</a>
+      </div>`;
+  });
+}
+
+function renderQueue(app) {
+  const list = bookings();
+  app.innerHTML = `
+    <section class="sheet">
+      <h2>${t("queue")}</h2>
+      <p class="lead">${t("queueLead")}</p>
+      ${list.length ? `<table><thead><tr><th>${t("refLabel")}</th><th>${t("service")}</th><th>${t("when")}</th><th>${t("status")}</th></tr></thead><tbody>
+        ${list.map((b) => `<tr><td><b>${esc(b.ref)}</b></td><td>${esc((svc(b.service) || {})[lang]?.name || b.service)}</td><td>${t(b.day) || b.day} · ${esc(b.at)}</td><td><span class="pill ${b.status}">${statusLabel(b.status)}</span></td></tr>`).join("")}
+      </tbody></table>` : `<p class="empty">${t("empty")}</p>`}
+    </section>`;
+}
+
+function renderAdmin(app) {
+  const list = bookings();
+  app.innerHTML = `
+    <section class="sheet">
+      <h2>${t("admin")}</h2>
+      <p class="lead">${t("adminLead")}</p>
+      ${list.length ? `<table><thead><tr><th>${t("refLabel")}</th><th>${t("customer")}</th><th>${t("service")}</th><th>${t("status")}</th><th></th></tr></thead><tbody>
+        ${list.map((b, i) => `<tr>
+          <td><b>${esc(b.ref)}</b><br><span class="fnote">${esc(b.at)}</span></td>
+          <td>${esc(b.name)}<br><span class="fnote">${esc(b.phone)}${b.device ? " · " + esc(b.device) : ""}</span></td>
+          <td>${esc((svc(b.service) || {})[lang]?.name || b.service)}<br><span class="fnote">${esc(b.note || "")}</span></td>
+          <td><span class="pill ${b.status}">${statusLabel(b.status)}</span></td>
+          <td>${b.status !== "ready" ? `<button class="chip" data-i="${i}">${t("advance")}</button>` : ""}</td>
+        </tr>`).join("")}
+      </tbody></table>` : `<p class="empty">${t("empty")}</p>`}
+      <p><button class="chip" id="reset">${t("reset")}</button></p>
+    </section>`;
+  app.querySelectorAll("[data-i]").forEach((btn) => btn.addEventListener("click", () => {
+    const l = bookings(); const b = l[Number(btn.dataset.i)];
+    b.status = b.status === "received" ? "working" : "ready";
+    save(l); renderAdmin(app);
+  }));
+  document.getElementById("reset").addEventListener("click", () => { localStorage.removeItem(KEY); renderAdmin(app); });
+}
+
+document.getElementById("lang").addEventListener("click", () => {
+  lang = lang === "en" ? "ar" : "en";
+  localStorage.setItem("warsha.lang", lang);
+  render();
+});
+window.addEventListener("hashchange", render);
+render();
