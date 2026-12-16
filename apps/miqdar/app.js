@@ -30,12 +30,12 @@ const UI = {
   volume: ["m³ of concrete", "متر مكعب خرسانة"], cement: ["cement bags (50 kg)", "شكاير أسمنت (٥٠ كجم)"],
   sand: ["sand (m³)", "رمل (م³)"], gravel: ["gravel (m³)", "سن (م³)"],
   wallL: ["Wall length (m)", "طول الحيطة (م)"], wallH: ["Wall height (m)", "ارتفاع الحيطة (م)"],
-  blockCm: ["Block size (cm, L×H)", "مقاس البلوك (سم، طول×ارتفاع)"],
+  blockCm: ["Block size (cm, like 40x20)", "مقاس البلوك (سم، زي 40x20)"],
   priceBlock: ["Price per block", "سعر البلوكة"],
   blockCount: ["blocks", "بلوكة"], mortar: ["mortar bags", "شكاوي مونة"],
   cost: ["Cost estimate", "تقدير التكلفة"],
   sample: ["Estimates only: check with your supplier before ordering.", "تقديرات بس: راجع المورد قبل ما تطلب."],
-  needNums: ["Fill the measurements first.", "اكتب المقاسات الأول."],
+  needNums: ["Fill these first:", "اكتب دول الأول:"],
   per: ["per", "لكل"]
 };
 let lang = localStorage.getItem("miqdar.lang") || "en";
@@ -58,10 +58,21 @@ function fieldsFor(kind) {
   if (kind === "paint") return [["length", 5], ["height", 3], ["coats", 2], ["coverage", 10], ["priceL", 180]];
   if (kind === "tiles") return [["roomL", 4], ["roomW", 3], ["tileCm", 60], ["waste", 10], ["priceTile", 120]];
   if (kind === "concrete") return [["roomL", 4], ["roomW", 3], ["thick", 15], ["priceM3", 2400]];
-  return [["wallL", 4], ["wallH", 2.5], ["blockCm", 40], ["priceBlock", 9]];
+  return [["wallL", 4], ["wallH", 2.5], ["blockCm", "40x20"], ["priceBlock", 9]];
+}
+
+function missing(kind, v) {
+  const need = kind === "paint" ? ["length", "height", "coverage"]
+    : kind === "tiles" ? ["roomL", "roomW", "tileCm"]
+    : kind === "concrete" ? ["roomL", "roomW", "thick"]
+    : ["wallL", "wallH", "blockCm"];
+  const gaps = need.filter((k) => (k === "blockCm" ? !/[0-9]+\s*[x×]\s*[0-9]+/.test(String(v[k] || "")) : !(Number(v[k]) > 0)));
+  return gaps;
 }
 
 function compute(kind, v) {
+  const gaps = missing(kind, v);
+  if (gaps.length) return { error: true, gaps };
   if (kind === "paint") {
     const area = v.length * v.height;
     const litres = (area * v.coats) / (v.coverage || 1);
@@ -81,8 +92,9 @@ function compute(kind, v) {
       lines: [[t("cement"), Math.ceil(vol * 7)], [t("sand"), num(vol * 0.45)], [t("gravel"), num(vol * 0.9)], [t("cost"), money(vol * v.priceM3) + " EGP"]] };
   }
   const area = v.wallL * v.wallH;
-  const [bl, bh] = String(v.blockCm).split("x").map(Number);
-  const blockM2 = ((bl || 40) / 100) * ((bh || 20) / 100);
+  const mm = String(v.blockCm).match(/(\d+(?:\.\d+)?)\s*[x×]\s*(\d+(?:\.\d+)?)/);
+  const bl = mm ? Number(mm[1]) : 40, bh = mm ? Number(mm[2]) : 20;
+  const blockM2 = (bl / 100) * (bh / 100);
   const count = Math.ceil((area / blockM2) * 1.05);
   return { big: count, unit: t("blockCount"),
     lines: [[t("area"), num(area) + " m²"], [t("mortar"), Math.ceil(area * 0.3)], [t("cost"), money(count * v.priceBlock) + " EGP"]] };
@@ -106,18 +118,31 @@ function render() {
   document.getElementById("app").innerHTML = `
     <h1>${t(tool + "H")}</h1>
     <p class="sub">${t(tool + "S")}</p>
-    <div class="grid">${fields.map(([k]) => `<label>${t(k)}<input data-k="${k}" type="number" min="0" step="0.1" value="${v[k]}"></label>`).join("")}</div>
-    <div class="readout">
+    <div class="grid">${fields.map(([k]) => `<label>${t(k)}<input data-k="${k}" type="${k === "blockCm" ? "text" : "number"}" ${k === "blockCm" ? 'inputmode="numeric" maxlength="9"' : 'min="0" step="0.1"'} value="${v[k]}"></label>`).join("")}</div>
+    ${r.error ? `<p class="note" id="err">${t("needNums")} ${r.gaps.map((g) => t(g)).join(" · ")}</p>` : ""}
+    <div class="readout" ${r.error ? 'style="display:none"' : ""}>
       <p class="big">${r.big}</p>
       <p class="unit">${r.unit}</p>
       <div class="lines">${r.lines.map(([a, b]) => `<div class="line"><span>${a}</span><b><bdi>${b}</bdi></b></div>`).join("")}</div>
     </div>
     <p class="note">${t("sample")}</p>`;
   document.querySelectorAll("[data-k]").forEach((el) => el.addEventListener("input", () => {
-    vals[el.dataset.k] = Number(el.value || 0);
+    vals[el.dataset.k] = el.dataset.k === "blockCm" ? el.value : Number(el.value || 0);
     const rr = compute(tool, vals);
+    const box = document.querySelector(".readout");
+    const err = document.getElementById("err");
+    if (rr.error) {
+      if (box) box.style.display = "none";
+      if (err) { err.style.display = "block"; err.textContent = t("needNums") + " " + rr.gaps.map((g) => t(g)).join(" · "); }
+      else if (box) { const p = document.createElement("p"); p.className = "note"; p.id = "err"; p.textContent = t("needNums") + " " + rr.gaps.map((g) => t(g)).join(" · "); box.parentNode.insertBefore(p, box); }
+      return;
+    }
+    if (err) err.remove();
+    if (box) box.style.display = "";
     const big = document.querySelector(".readout .big");
     if (big) big.textContent = rr.big;
+    const unit = document.querySelector(".readout .unit");
+    if (unit) unit.textContent = rr.unit;
     const lines = document.querySelector(".lines");
     if (lines) lines.innerHTML = rr.lines.map(([a, b]) => `<div class="line"><span>${a}</span><b><bdi>${b}</bdi></b></div>`).join("");
   }));
