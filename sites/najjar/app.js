@@ -123,7 +123,7 @@ function renderPiece(app, id) {
     const l = orders();
     l.unshift({ ref, piece: x.id, finish: f.get("finish"), size: String(f.get("size") || "").slice(0, 80),
       name: String(f.get("name")).slice(0, 50), phone: String(f.get("phone")).slice(0, 20), total, stage: "cut",
-      at: new Date().toISOString().slice(0, 10) });
+      at: (() => { const d = new Date(), q = (n) => String(n).padStart(2, "0"); return d.getFullYear() + "-" + q(d.getMonth() + 1) + "-" + q(d.getDate()); })() });
     save(l);
     e.target.style.display = "none";
     document.getElementById("out").innerHTML = `<div class="ticket"><p class="code">${ref}</p>
