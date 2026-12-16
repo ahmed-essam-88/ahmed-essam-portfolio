@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>NOMRA — complete usage guide</title>
+<style>
+@page{size:A4;margin:15mm}
+body{font:11.5px/1.6 "Public Sans","Segoe UI",Arial,sans-serif;color:#14231D;max-width:820px;margin:0 auto;padding:20px;font-variant-numeric:tabular-nums}
+h1{font:700 24px/1.2 "Bricolage Grotesque","Segoe UI",sans-serif;margin:0 0 4px}
+h2{font:700 15px/1.2 "Bricolage Grotesque","Segoe UI",sans-serif;margin:18px 0 6px;border-bottom:2px solid #14231D;padding-bottom:3px;page-break-after:avoid}
+h3{font:700 11px/1.3 "Public Sans",sans-serif;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.1em;color:#0B7A55;page-break-after:avoid}
+.k{font:700 10px/1 "Public Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#FF6B35}
+ol,ul{margin:5px 0 0;padding-inline-start:18px}li{margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin-top:6px;font-size:10.5px}
+th,td{border:1px solid #CBDCD3;padding:4px 6px;text-align:start;vertical-align:top}
+th{background:#EAF3EE}
+code{font:600 10.5px/1.4 ui-monospace,monospace;background:#EAF3EE;padding:1px 4px}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.box{border:1px solid #CBDCD3;border-inline-start:5px solid #0B7A55;background:#F7FBF9;padding:8px 10px;margin:10px 0}
+footer{margin-top:18px;border-top:2px solid #14231D;padding-top:8px;font-size:10.5px;color:#5C736A}
+.pb{page-break-before:always}
+</style></head><body>
+<p class="k">NOMRA · complete usage guide · version 2026-12-17</p>
+<h1>NOMRA — every control in the ticket counter</h1>
+<p>NOMRA is a repair counter that works like a deli: you take a number, the number carries the price and the turnaround, and the queue moves toward a window that repairs one device at a time. This guide names every screen in order, gives the exact rule behind each ticket number and queue position, states what each field accepts, and walks two tickets from tearing to the window.</p>
+<div class="box"><b>Everything here is a demo.</b> Services, prices, tickets and the queue are sample records kept in this browser. No payment is taken and nothing is repaired for real. <b>01203151804</b> is a contact number printed in the strip and footer, not a payment target.</div>
+
+<h2>1 · The screens, in order</h2>
+<h3>1.1 The strip, the rail and the header</h3>
+<ul>
+<li><b>Contact 01203151804</b> and <b>take a number</b> (<b>للتواصل 01203151804</b>, <b>خد نمرة</b>).</li>
+<li>A perforated ticket rail runs down the left edge of every page, and moves to the right edge in Arabic.</li>
+<li><b>NOMRA</b> with <b>نمرة</b> beside it, then four links: <b>Services</b>, <b>Queue</b>, <b>Desk</b>, <b>Guide</b> (<b>الخدمات</b>, <b>الطابور</b>, <b>الشباك</b>, <b>دليل</b>) and the language button.</li>
+</ul>
+<h3>1.2 The services page</h3>
+<ul>
+<li>A headline: <b>Take a number,</b> / <b>watch it reach the window.</b>, a paragraph on how a ticket travels, and the sample note.</li>
+<li>Six tear-off stubs, each with the service name, a one-line note, the price, a stamped turnaround and a <b>Take this ticket</b> button.</li>
+<li>The six are Phone screen (850, same day), Battery (420, 1 hour), Laptop board (1,650, 3 days), Console cleaning (350, 2 hours), Charging port (480, same day) and Watch glass (300, 2 days).</li>
+</ul>
+<h3>1.3 The ticket form</h3>
+<ul>
+<li><b>Back</b>, then <b>The next ticket</b> and a summary line with the service, the price and the turnaround.</li>
+<li>Four fields: <b>Device model</b>, <b>What is wrong</b>, <b>Your name</b>, <b>Phone</b>, then <b>Tear the ticket</b>.</li>
+<li>The form is drawn as a ticket, with a perforated edge along its top.</li>
+</ul>
+<h3>1.4 The issued ticket</h3>
+<p>The ticket tears into place and shows <b>Your number</b>, the number as a large figure such as <b>N-001</b>, the service, the device and the price, <b>Tickets ahead of you</b> with a count, the sample note and a <b>See the queue</b> button.</p>
+<h3>1.5 The queue</h3>
+<ul>
+<li><b>Now repairing</b> (<b>بيتصلح دلوقتي</b>) as a dark window showing the number at the window, the service, the device and the customer, or a dash and <b>Nobody at the window</b>.</li>
+<li>Below it, one card per waiting ticket: a label, the number, the service and the device. The first card carries <b>next</b> and the rest carry <b>+1</b>, <b>+2</b> and so on.</li>
+<li>With nothing waiting the page reads <b>Nothing in the queue. Take a ticket from the services page.</b></li>
+</ul>
+<h3>1.6 The desk</h3>
+<p>A <b>Call the next</b> button, then a table of every ticket: <b>Ticket</b>, <b>Service</b> with the device under it, <b>Customer</b> with the phone under it, <b>Status</b>, and the action for that row — <b>Repair done</b> at the window, <b>Cancel</b> while waiting.</p>
+<h3>1.7 The footer</h3>
+<p>The owner's name, <b>01203151804</b>, <b>WhatsApp</b>, the sample note, <b>How to use NOMRA (PDF)</b> and <b>Offline · Arabic and English</b>.</p>
+
+<h2>2 · Taking a ticket, step by step</h2>
+<ol>
+<li><b>Open the services page.</b> Six stubs with their prices and turnarounds.</li>
+<li><b>Pick a repair.</b> Press <b>Take this ticket</b> on Phone screen. The form opens with <b>850 EGP · same day</b>.</li>
+<li><b>Try it empty.</b> Press <b>Tear the ticket</b> with nothing filled: the browser blocks the submit and points at the device field.</li>
+<li><b>Fill it.</b> Device <code>Redmi Note 12</code>, what is wrong <code>Screen cracked at the corner</code>, name and phone.</li>
+<li><b>Tear it.</b> Press <b>Tear the ticket</b>. The ticket shows <b>N-001</b>, the service, the device, the price and <b>Tickets ahead of you: 0</b>.</li>
+<li><b>Take a second one.</b> Go back and take a ticket for Battery. It reads <b>N-002</b> and <b>Tickets ahead of you: 1</b>.</li>
+<li><b>Look at the queue.</b> Press <b>See the queue</b>: the window is empty and two cards wait, the first marked <b>next</b> and the second <b>+1</b>.</li>
+<li><b>Call the first.</b> At the desk press <b>Call the next</b>: N-001 moves to the window and its status becomes <b>At the window</b>. The button is disabled while a repair is at the window.</li>
+<li><b>Finish it.</b> Press <b>Repair done</b> on N-001: it leaves the table and the window is free again.</li>
+<li><b>Call the second.</b> Press <b>Call the next</b> again: N-002 goes to the window.</li>
+</ol>
+
+<h2>3 · How the numbers and the queue work</h2>
+<ul>
+<li><b>Ticket numbers</b> are issued in order from a counter kept in this browser: N-001, N-002, N-003. The counter only ever goes up, so a cancelled ticket's number is never handed out again.</li>
+<li><b>Tickets ahead of you</b> on the issued ticket is the number of waiting tickets minus your own, so the first ticket shows 0.</li>
+<li><b>The window holds one ticket.</b> Calling the next moves the earliest waiting ticket to the window. While a ticket is at the window the call button is disabled.</li>
+<li><b>Repair done</b> removes the ticket entirely; there is no archive and no history of finished repairs.</li>
+<li><b>Cancel</b> removes a waiting ticket; a ticket at the window has no cancel button.</li>
+<li>Queue order is the order the tickets were torn. Nothing re-sorts by service or by price.</li>
+<li>The prices and turnarounds are printed on the stubs and copied onto the ticket. Nothing totals them and nothing is charged.</li>
+</ul>
+
+<h2>4 · Field reference</h2>
+<table>
+<tr><th>Field</th><th>Limit</th><th>What to type</th><th>When empty or wrong</th></tr>
+<tr><td>Device model</td><td>60 characters, example <b>Redmi Note 12</b></td><td>The phone, laptop or console model</td><td>Required: empty blocks the ticket and the browser points at the field. Longer text is cut at 60.</td></tr>
+<tr><td>What is wrong</td><td>120 characters, example <b>Screen cracked at the corner</b></td><td>A short fault description</td><td>Optional; empty is allowed and the ticket is still issued.</td></tr>
+<tr><td>Your name</td><td>50 characters</td><td>The name on the ticket</td><td>Required: empty blocks the ticket.</td></tr>
+<tr><td>Phone</td><td>20 characters, phone keypad on mobile</td><td>A phone number</td><td>Required. Any text is accepted, including letters.</td></tr>
+</table>
+
+<h2>5 · What each control does</h2>
+<table>
+<tr><th>Control</th><th>The exact result</th></tr>
+<tr><td><b>Take this ticket</b> on a stub</td><td>Opens the ticket form for that service with its price and turnaround.</td></tr>
+<tr><td><b>Tear the ticket</b></td><td>Takes the next number, saves the ticket as waiting, tears the ticket into place with its number and how many are ahead, and hides the form.</td></tr>
+<tr><td><b>See the queue</b></td><td>Opens the queue page with the window and the waiting cards.</td></tr>
+<tr><td><b>Call the next</b></td><td>Moves the earliest waiting ticket to the window and disables the button until that repair is closed. With nothing waiting it does nothing.</td></tr>
+<tr><td><b>Repair done</b></td><td>Removes the ticket at the window, which frees the button again. No confirmation is asked and there is no undo.</td></tr>
+<tr><td><b>Cancel</b></td><td>Removes a waiting ticket at once, without a question.</td></tr>
+<tr><td><b>Back</b></td><td>Returns from the ticket form to the services page.</td></tr>
+<tr><td>The language button</td><td>Switches every label, the service names and notes, the turnarounds, the form, the ticket, the queue, the desk table and the page direction. The language is remembered.</td></tr>
+</table>
+
+<h2>6 · A complete example with real numbers</h2>
+<table>
+<tr><th>Step</th><th>What you do</th><th>What you see</th></tr>
+<tr><td>1</td><td>Tear a ticket for Phone screen: device <code>Redmi Note 12</code>, fault <code>Screen cracked at the corner</code>, name <code>Ahmed</code>, phone <code>01203151804</code></td><td><b>N-001</b> · Phone screen · 850 EGP · Tickets ahead of you: <b>0</b></td></tr>
+<tr><td>2</td><td>Tear a ticket for Battery: device <code>iPhone 12</code>, name <code>Mona</code>, phone <code>01000000000</code></td><td><b>N-002</b> · Battery · 420 EGP · Tickets ahead of you: <b>1</b></td></tr>
+<tr><td>3</td><td>Open the queue</td><td>Window: <b>—</b> and Nobody at the window. Two cards: N-001 marked <b>next</b>, N-002 marked <b>+1</b></td></tr>
+<tr><td>4</td><td>Press <b>Call the next</b></td><td>Window shows <b>N-001</b> · Phone screen · Redmi Note 12 · Ahmed. The button is disabled. The queue shows one card, N-002 marked <b>next</b></td></tr>
+<tr><td>5</td><td>Press <b>Repair done</b></td><td>N-001 leaves the table, the button is enabled and the window is free</td></tr>
+<tr><td>6</td><td>Press <b>Call the next</b></td><td>Window shows <b>N-002</b> · Battery · iPhone 12 · Mona</td></tr>
+<tr><td>7</td><td>Take a third ticket for Watch glass</td><td><b>N-003</b>, Tickets ahead of you: <b>0</b>, because N-002 is at the window and not waiting</td></tr>
+</table>
+
+<h2>7 · Edge cases and what NOMRA does</h2>
+<table>
+<tr><th>Situation</th><th>What happens</th></tr>
+<tr><td>Calling the next while a repair is at the window</td><td>Not possible: the button is disabled until that repair is marked done.</td></tr>
+<tr><td>Calling the next with an empty queue</td><td>Nothing happens; the button stays enabled but there is nothing to call.</td></tr>
+<tr><td>Cancelling the ticket that is next</td><td>Every card behind it moves up one place and the labels change.</td></tr>
+<tr><td>A finished ticket</td><td>It is deleted, not archived, so the desk table keeps only waiting and at-the-window tickets.</td></tr>
+<tr><td>Two tickets for the same device</td><td>Both are kept with their own numbers.</td></tr>
+<tr><td>Refreshing the page</td><td>Tickets and the number counter stay, because both are saved in this browser. A half-filled form is lost.</td></tr>
+<tr><td>Clearing browser data</td><td>Every ticket is lost and the counter restarts at N-001.</td></tr>
+<tr><td>A different browser or device</td><td>A separate counter and an empty queue; nothing syncs.</td></tr>
+<tr><td>Paying</td><td>Nothing is charged. The prices are printed on the stubs and on the ticket and nothing adds them up.</td></tr>
+</table>
+
+<h2>8 · Arabic and English</h2>
+<p>The header button switches the whole page: the strip, the links, the headline and its paragraph, the service names, notes and turnaround stamps, the ticket form and its placeholders, the issued ticket, the window and the queue cards, the desk table and the footer. The page flips to right to left and the perforated rail moves to the right edge; the ticket numbers, prices and dates keep their Latin digits so a printed ticket stays readable.</p>
+
+<div class="pb"></div>
+<p class="k ar">نمرة · دليل الاستخدام الكامل · ٢٠٢٦-١٢-١٧</p>
+<h1 class="ar">نمرة — كل عنصر في شباك التذاكر</h1>
+<div class="ar">
+<p>نمرة شباك صيانة بيشتغل زي شباك الجزارة: بتاخد نمرة، والنمرة بتحمل السعر ومدة الشغل، والطابور بيتحرك ناحية شباك بيصلّح جهاز واحد في المرة. الدليل ده بيسمي كل شاشة بالترتيب، ويدي القاعدة اللي ورا كل رقم نمرة وكل ترتيب في الطابور، ويقول كل خانة بتاخد إيه، وبياخد تذكرتين من القطع لحد الشباك.</p>
+<div class="box"><b>كل حاجة هنا تجريبية.</b> الخدمات والأسعار والتذاكر والطابور سجلات نموذجية محفوظة في المتصفح ده. مفيش فلوس بتتحصل ومفيش حاجة بتتصلح بجد. و<b>01203151804</b> رقم تواصل مطبوع في الشريط والفوتر، مش وسيلة دفع.</div>
+
+<h2>١ · الشاشات بالترتيب</h2>
+<h3>١.١ الشريط والسكة والهيدر</h3>
+<ul>
+<li><b>للتواصل 01203151804</b> و<b>خد نمرة</b>.</li>
+<li>سكة تذاكر مثقبة بتنزل على حرف الشاشة الشمال في كل صفحة، وبتتحول لليمين في العربي.</li>
+<li><b>NOMRA</b> ومعاها <b>نمرة</b>، وبعدهم أربع لينكات: <b>الخدمات</b> و<b>الطابور</b> و<b>الشباك</b> و<b>دليل</b>، وزرار اللغة.</li>
+</ul>
+<h3>١.٢ صفحة الخدمات</h3>
+<ul>
+<li>عنوان: <b>خد نمرة،</b> / <b>وتابعها لحد الشباك.</b>، وفقرة عن رحلة التذكرة، وملاحظة النموذج.</li>
+<li>ست قطع تذاكر مقطوعة، كل واحدة فيها اسم الخدمة وسطر عيب والسعر وختم مدة الشغل وزرار <b>خد التذكرة دي</b>.</li>
+<li>الستة: شاشة موبايل (850، نفس اليوم)، وبطارية (420، ساعة)، وبورد لابتوب (1,650، ٣ أيام)، وتنظيف كونسول (350، ساعتين)، ومنفذ شحن (480، نفس اليوم)، وزجاج ساعة (300، يومين).</li>
+</ul>
+<h3>١.٣ فورم التذكرة</h3>
+<ul>
+<li><b>رجوع</b>، وبعدها <b>التذكرة الجاية</b> وسطر ملخص فيه الخدمة والسعر ومدة الشغل.</li>
+<li>أربع خانات: <b>موديل الجهاز</b> و<b>العيب إيه</b> و<b>اسمك</b> و<b>التليفون</b>، وبعدهم <b>اقطع التذكرة</b>.</li>
+<li>الفورم مرسوم كتذكرة، بحرف مثقب على أوله.</li>
+</ul>
+<h3>١.٤ التذكرة الصادرة</h3>
+<p>التذكرة بتتقطع في مكانها وبتعرض <b>نمرتك</b>، والرقم كرقم كبير زي <b>N-001</b>، والخدمة والجهاز والسعر، و<b>تذاكر قبلك</b> بعدد، وملاحظة النموذج، وزرار <b>شوف الطابور</b>.</p>
+<h3>١.٥ الطابور</h3>
+<ul>
+<li><b>بيتصلح دلوقتي</b> كشباك غامق بيعرض رقم اللي على الشباك والخدمة والجهاز والعميل، أو شرطة و<b>مفيش حد على الشباك</b>.</li>
+<li>تحته كارت لكل تذكرة مستنية: علامة، والرقم، والخدمة، والجهاز. وأول كارت بيحمل <b>التالي</b> والباقي <b>+1</b> و<b>+2</b> وهكذا.</li>
+<li>ولو مفيش حاجة مستنية الصفحة بتقرا <b>مفيش حاجة في الطابور. خد تذكرة من صفحة الخدمات.</b></li>
+</ul>
+<h3>١.٦ الشباك</h3>
+<p>زرار <b>نادي اللي بعدها</b>، وبعده جدول بكل التذاكر: <b>التذكرة</b>، و<b>الخدمة</b> وتحتها الجهاز، و<b>العميل</b> وتحته التليفون، و<b>الحالة</b>، والإجراء الخاص بالصف — <b>خلصت</b> على الشباك، و<b>إلغاء</b> وهو مستني.</p>
+<h3>١.٧ الفوتر</h3>
+<p>اسم صاحب العمل، و<b>01203151804</b>، و<b>WhatsApp</b>، وملاحظة النموذج، و<b>طريقة استخدام نمرة (PDF)</b>، و<b>بدون إنترنت · عربي وإنجليزي</b>.</p>
+
+<h2>٢ · خد تذكرة، خطوة بخطوة</h2>
+<ol>
+<li><b>افتح صفحة الخدمات.</b> ست قطع بأسعارها ومدد شغلها.</li>
+<li><b>اختار صيانة.</b> اضغط <b>خد التذكرة دي</b> على شاشة موبايل. الفورم يفتح بـ<b>850 جنيه · نفس اليوم</b>.</li>
+<li><b>جربه فاضي.</b> اضغط <b>اقطع التذكرة</b> ومفيش حاجة مكتوبة: المتصفح بيمنع الإرسال ويشاور على خانة الجهاز.</li>
+<li><b>املا الفورم.</b> الجهاز <code>ريدمي نوت ١٢</code>، والعيب <code>الشاشة مكسورة من الجناب</code>، والاسم والتليفون.</li>
+<li><b>اقطعها.</b> اضغط <b>اقطع التذكرة</b>. التذكرة بتعرض <b>N-001</b>، والخدمة، والجهاز، والسعر، و<b>تذاكر قبلك: 0</b>.</li>
+<li><b>خد تانية.</b> ارجع وخد تذكرة بطارية. بتقرا <b>N-002</b> و<b>تذاكر قبلك: 1</b>.</li>
+<li><b>بص على الطابور.</b> اضغط <b>شوف الطابور</b>: الشباك فاضي وكارتين مستنيين، الأول متعلّم <b>التالي</b> والتاني <b>+1</b>.</li>
+<li><b>نادي الأولى.</b> في الشباك اضغط <b>نادي اللي بعدها</b>: N-001 تروح للشباك وحالتها تبقى <b>على الشباك</b>. والزرار بيتعطّل طول ما فيه صيانة على الشباك.</li>
+<li><b>خلّصها.</b> اضغط <b>خلصت</b> على N-001: تخرج من الجدول والشباك يفضى تاني.</li>
+<li><b>نادي التانية.</b> اضغط <b>نادي اللي بعدها</b> تاني: N-002 تروح للشباك.</li>
+</ol>
+
+<h2>٣ · الأرقام والطابور بيتحسبوا إزاي</h2>
+<ul>
+<li><b>أرقام التذاكر</b> بتتصدر بالترتيب من عدّاد محفوظ في المتصفح ده: N-001 وN-002 وN-003. والعدّاد بيزيد بس، فرقم تذكرة ملغية مش بيتوزع تاني.</li>
+<li><b>تذاكر قبلك</b> على التذكرة الصادرة هو عدد التذاكر المستنية ناقص تذكرتك، فأول تذكرة بتعرض ٠.</li>
+<li><b>الشباك بياخد تذكرة واحدة.</b> والنداء بينقل أقدم تذكرة مستنية للشباك. وطول ما فيه تذكرة على الشباك زرار النداء معطّل.</li>
+<li><b>خلصت</b> بتشيل التذكرة خالص؛ مفيش أرشيف ولا سجل للصيانات الخلصت.</li>
+<li><b>إلغاء</b> بيشيل تذكرة مستنية؛ والتذكرة اللي على الشباك ملهاش زرار إلغاء.</li>
+<li>ترتيب الطابور هو ترتيب قطع التذاكر. مفيش إعادة ترتيب بالخدمة ولا بالسعر.</li>
+<li>الأسعار ومدد الشغل مطبوعة على القطع ومنقولة على التذكرة. ومفيش حاجة بتجمعهم ولا بتتحصل.</li>
+</ul>
+
+<h2>٤ · مرجع الخانات</h2>
+<table>
+<tr><th>الخانة</th><th>الحد</th><th>تكتب إيه</th><th>لو فاضية أو غلط</th></tr>
+<tr><td>موديل الجهاز</td><td>٦٠ حرف، ومثاله <b>ريدمي نوت ١٢</b></td><td>موديل الموبايل أو اللابتوب أو الكونسول</td><td>مطلوب: فاضي بيمنع التذكرة والمتصفح بيشاور على الخانة. والأطول بيتقطع عند ٦٠.</td></tr>
+<tr><td>العيب إيه</td><td>١٢٠ حرف، ومثاله <b>الشاشة مكسورة من الجناب</b></td><td>وصف قصير للعيب</td><td>اختياري؛ وفاضي مسموح والتذكرة بتطلع برضه.</td></tr>
+<tr><td>اسمك</td><td>٥٠ حرف</td><td>الاسم اللي على التذكرة</td><td>مطلوب: فاضي بيمنع التذكرة.</td></tr>
+<tr><td>التليفون</td><td>٢٠ حرف، ولوحة أرقام على الموبايل</td><td>رقم تليفون</td><td>مطلوب. وأي نص مقبول، حتى الحروف.</td></tr>
+</table>
+
+<h2>٥ · كل عنصر بيعمل إيه</h2>
+<table>
+<tr><th>العنصر</th><th>النتيجة بالظبط</th></tr>
+<tr><td><b>خد التذكرة دي</b> على قطعة</td><td>بيفتح فورم التذكرة للخدمة دي بسعرها ومدة شغلها.</td></tr>
+<tr><td><b>اقطع التذكرة</b></td><td>بياخد الرقم اللي بعده، ويحفظ التذكرة مستنية، ويقطع التذكرة في مكانها برقمها وعدد اللي قبلها، ويخفي الفورم.</td></tr>
+<tr><td><b>شوف الطابور</b></td><td>بيفتح صفحة الطابور بالشباك وكروت المستنيين.</td></tr>
+<tr><td><b>نادي اللي بعدها</b></td><td>بينقل أقدم تذكرة مستنية للشباك ويعطّل الزرار لحد ما الصيانة دي تقفل. ولو مفيش حد مستني مش بيعمل حاجة.</td></tr>
+<tr><td><b>خلصت</b></td><td>بيشيل التذكرة اللي على الشباك، والزرار يرجع شغال. ومفيش سؤال تأكيد ومفيش رجوع.</td></tr>
+<tr><td><b>إلغاء</b></td><td>بيشيل تذكرة مستنية فورًا بدون سؤال.</td></tr>
+<tr><td><b>رجوع</b></td><td>بيرجّع من فورم التذكرة لصفحة الخدمات.</td></tr>
+<tr><td>زرار اللغة</td><td>بيقلب كل المسميات وأسماء الخدمات وملاحظاتها ومدد الشغل والفورم والتذكرة والطابور وجدول الشباك واتجاه الصفحة. واللغة بتتحفظ.</td></tr>
+</table>
+
+<h2>٦ · مثال كامل بأرقام حقيقية</h2>
+<table>
+<tr><th>الخطوة</th><th>تعمل إيه</th><th>تشوف إيه</th></tr>
+<tr><td>١</td><td>تقطع تذكرة شاشة موبايل: الجهاز <code>ريدمي نوت ١٢</code>، والعيب <code>الشاشة مكسورة من الجناب</code>، والاسم <code>احمد</code>، والتليفون <code>01203151804</code></td><td><b>N-001</b> · شاشة موبايل · 850 جنيه · تذاكر قبلك: <b>0</b></td></tr>
+<tr><td>٢</td><td>تقطع تذكرة بطارية: الجهاز <code>آيفون ١٢</code>، والاسم <code>منى</code>، والتليفون <code>01000000000</code></td><td><b>N-002</b> · بطارية · 420 جنيه · تذاكر قبلك: <b>1</b></td></tr>
+<tr><td>٣</td><td>تفتح الطابور</td><td>الشباك: <b>—</b> ومفيش حد على الشباك. كارتين: N-001 متعلّمة <b>التالي</b>، وN-002 متعلّمة <b>+1</b></td></tr>
+<tr><td>٤</td><td>تضغط <b>نادي اللي بعدها</b></td><td>الشباك بيعرض <b>N-001</b> · شاشة موبايل · ريدمي نوت ١٢ · احمد. والزرار معطّل. والطابور فيه كارت واحد N-002 متعلّم <b>التالي</b></td></tr>
+<tr><td>٥</td><td>تضغط <b>خلصت</b></td><td>N-001 تخرج من الجدول، والزرار يرجع شغال، والشباك يفضى</td></tr>
+<tr><td>٦</td><td>تضغط <b>نادي اللي بعدها</b></td><td>الشباك بيعرض <b>N-002</b> · بطارية · آيفون ١٢ · منى</td></tr>
+<tr><td>٧</td><td>تقطع تذكرة تالتة زجاج ساعة</td><td><b>N-003</b>، وتذاكر قبلك: <b>0</b>، لأن N-002 على الشباك ومش مستنية</td></tr>
+</table>
+
+<h2>٧ · الحالات الاستثنائية ونمرة بيعمل إيه</h2>
+<table>
+<tr><th>الحالة</th><th>بيحصل إيه</th></tr>
+<tr><td>النداء وفيه صيانة على الشباك</td><td>مش ممكن: الزرار معطّل لحد ما الصيانة دي تتعلّم خلصت.</td></tr>
+<tr><td>النداء والطابور فاضي</td><td>مفيش حاجة بتحصل؛ الزرار بيفضل شغال بس مفيش حد يتند.</td></tr>
+<tr><td>إلغاء التذكرة اللي بعدها</td><td>كل كارت بعدها بيطلع مكان واحد والعلامات بتتغير.</td></tr>
+<tr><td>تذكرة خلصت</td><td>بتتشال مش بتتأرشف، فجدول الشباك بيفضل فيه المستنيين واللي على الشباك بس.</td></tr>
+<tr><td>تذكرتين لنفس الجهاز</td><td>الاتنين بيفضلوا بأرقامهم.</td></tr>
+<tr><td>ريفريش الصفحة</td><td>التذاكر وعدّاد الأرقام بيفضلوا، لأن الاتنين محفوظين في المتصفح ده. والفورم النص مليان بيضيع.</td></tr>
+<tr><td>مسح بيانات المتصفح</td><td>كل التذاكر بتضيع والعدّاد يبدأ من N-001.</td></tr>
+<tr><td>متصفح أو جهاز تاني</td><td>عدّاد منفصل وطابور فاضي؛ مفيش مزامنة.</td></tr>
+<tr><td>الدفع</td><td>مفيش أي مبلغ بيتحصل. الأسعار مطبوعة على القطع وعلى التذكرة ومفيش حاجة بتجمعها.</td></tr>
+</table>
+
+<h2>٨ · العربي والإنجليزي</h2>
+<p>زرار الهيدر بيقلب الصفحة كلها: الشريط واللينكات والعنوان وفقره وأسماء الخدمات وملاحظاتها وأختام مدد الشغل وفورم التذكرة وأمثلته والتذكرة الصادرة والشباك وكروت الطابور وجدول الشباك والفوتر. والصفحة بتتحول لليمين لشمال وسكة التذاكر المثقبة تتحول للحرف اليمين؛ وأرقام التذاكر والأسعار والتواريخ بتفضل بأرقام لاتينية عشان التذكرة المطبوعة تفضل مقروءة.</p>
+
+<footer>
+<p><b>احمد عصام محمد توفيق حسن</b> · 01203151804 · WhatsApp</p>
+<p>نمرة قطعة بورتفوليو: موقع ساكن، والتذاكر في المتصفح ده، بدون قاعدة بيانات وبدون دفع وبدون تحليلات. النسخة الإنجليزية في النصف الأول بنفس مستوى التفصيل.</p>
+</footer>
+</div>
+</body></html>
