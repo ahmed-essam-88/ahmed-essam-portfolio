@@ -57,10 +57,25 @@ function bookings() {
 function save(list) { localStorage.setItem(KEY, JSON.stringify(list)); }
 function statusLabel(s) { return t(s); }
 
+const STATIC = {
+  fnote: ["Sample workshop: services, bookings and the queue are demo records kept in this browser. Nothing is charged and no transfer is expected.",
+          "ورشة نموذجية: الخدمات والحجوزات والطابور سجلات تجريبية محفوظة في المتصفح ده. مفيش أي مبلغ بيتحصل ومفيش تحويل مطلوب."],
+  guidelink: ["How to use this site (PDF)", "طريقة استخدام الموقع (PDF)"],
+  navguide: ["Guide", "دليل"],
+  stripcontact: ["Contact 01203151804", "للتواصل 01203151804"],
+  navservices: ["Services", "الخدمات"],
+  navqueue: ["Queue", "الطابور"],
+  navdesk: ["Desk", "المكتب"],
+  brandsub: ["repair workshop", "ورشة تصليح"]
+};
 function applyLang() {
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
   document.getElementById("lang").textContent = lang === "en" ? "العربية" : "English";
+  Object.keys(STATIC).forEach((id) => {
+    const el = document.getElementById(id);
+    if (el) el.textContent = STATIC[id][lang === "ar" ? 1 : 0];
+  });
 }
 
 function render() {
