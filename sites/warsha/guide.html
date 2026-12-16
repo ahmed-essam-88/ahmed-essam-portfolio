@@ -1,89 +1,285 @@
 <!doctype html>
-<html lang="en" dir="ltr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>WARSHA — how to use this site</title>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>WARSHA — complete usage guide</title>
 <style>
-@page{size:A4;margin:16mm}
-body{font:13px/1.55 "Helvetica Neue",Arial,sans-serif;color:#111110;background:#fff;max-width:820px;margin:0 auto;padding:24px}
-h1{font-size:30px;letter-spacing:-.02em;margin:0 0 4px}
-h2{font-size:16px;margin:26px 0 8px;border-bottom:2px solid #111110;padding-bottom:5px}
-.k{font:700 11px/1 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#c8452b}
-ol,ul{margin:8px 0 0;padding-inline-start:20px}
-li{margin-bottom:6px}
+@page{size:A4;margin:15mm}
+body{font:11.5px/1.55 "Helvetica Neue",Arial,sans-serif;color:#111110;max-width:820px;margin:0 auto;padding:20px}
+h1{font:700 23px/1.2 Arial,sans-serif;margin:0 0 2px;letter-spacing:-.01em}
+h2{font:700 15px/1.2 Arial,sans-serif;margin:18px 0 6px;border-bottom:3px solid #111110;padding-bottom:3px;page-break-after:avoid}
+h3{font:700 11.5px/1.3 Arial,sans-serif;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.08em;color:#a8412a;page-break-after:avoid}
+.k{font:700 10px/1 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#a8412a}
+ol,ul{margin:5px 0 0;padding-inline-start:18px}li{margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin-top:6px;font-size:10.5px}
+th,td{border:1px solid #cfcbc2;padding:4px 6px;text-align:start;vertical-align:top}
+th{background:#f2efe8}
+code{font:600 10.5px/1.4 ui-monospace,monospace;background:#f2efe8;padding:1px 4px;border-radius:3px}
 .ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
-.box{border:2px solid #111110;padding:12px 14px;margin:16px 0}
-table{width:100%;border-collapse:collapse;margin-top:8px;font-size:12px}
-th,td{border:1px solid #ddd;padding:7px;text-align:start}
-th{background:#f4f1ea}
-footer{margin-top:28px;border-top:2px solid #111110;padding-top:10px;font-size:12px;color:#555}
-</style>
-</head>
-<body>
-<p class="k">WARSHA · usage guide</p>
-<h1>How to use this site</h1>
-<p>A workshop front for repairs: services with prices and turnaround, a booking request, a queue board and a demo desk. Everything is sample data held in your browser.</p>
+.box{border:1px solid #cfcbc2;border-inline-start:6px solid #a8412a;background:#fbf7f2;padding:8px 10px;margin:10px 0}
+footer{margin-top:18px;border-top:3px solid #111110;padding-top:8px;font-size:10.5px;color:#4a463f}
+.pb{page-break-before:always}
+</style></head><body>
+<p class="k">WARSHA · complete usage guide · version 2026-12-17</p>
+<h1>WARSHA — every control in the workshop front</h1>
+<p>WARSHA is a repair workshop front: a service list with prices and bench times, a booking request that returns a reference and a place in the queue, a queue board, and a demo desk that moves each job along. This guide names every element on every screen, states what each field accepts and what the browser does when it is empty, and finishes with a worked example from an empty board to a finished job.</p>
+<div class="box"><b>What is real and what is a demo.</b> The services, prices and bench times are fixed content. Bookings are demo records kept in this browser only: no server, no accounts, no customer data sent anywhere. Nothing is charged, no transfer is expected, and <b>01203151804</b> is a contact number, not a payment target.</div>
 
-<div class="box"><b>What is real and what is a demo.</b> The service list, prices, turnaround and the working flow are real. The bookings are demo records saved in your own browser only: no server, no accounts, no customer data collected. Nothing is charged and no transfer is expected. <b>01203151804</b> is a contact number, not a payment target.</div>
+<h2>1 · The screens and their controls</h2>
+<h3>1.1 Every page: the strip and header</h3>
+<ul>
+<li><b>احمد عصام محمد توفيق حسن</b> and <b>Contact 01203151804</b> in the top strip (<b>للتواصل 01203151804</b> in Arabic).</li>
+<li><b>WARSHA</b> with the subtitle <b>repair workshop</b> (<b>ورشة تصليح</b>), which links back to the service list.</li>
+<li>Navigation: <b>Services</b> (<b>الخدمات</b>), <b>Queue</b> (<b>الطابور</b>), <b>Desk</b> (<b>المكتب</b>), <b>Guide</b> (<b>دليل</b>).</li>
+<li><b>العربية</b> / <b>English</b> at the end of the header: switches language and flips the page to right-to-left.</li>
+</ul>
+<h3>1.2 The home screen</h3>
+<ul>
+<li><b>Headline</b>: <b>Broken things, fixed in the open.</b> (<b>الحاجة البايظة، بتتصلح قدامك.</b>)</li>
+<li><b>Intro paragraph</b> describing the workshop front.</li>
+<li><b>Sample notice</b> in a red-bordered box: <b>Sample workshop: demo records only, no transfer expected, 01203151804 is a contact number.</b></li>
+<li><b>How it runs</b> card with four numbered steps.</li>
+<li><b>Search box</b>: placeholder <b>Search a service</b> (<b>دوّر على خدمة</b>).</li>
+<li><b>Category buttons</b>: <b>All</b>, <b>Bikes</b>, <b>Scooters</b>, <b>Phones</b>, <b>Laptops</b> (<b>الكل</b>, <b>دراجات</b>, <b>سكوتر</b>, <b>موبايلات</b>, <b>لابتوب</b>). The active one is filled black with acid-yellow text.</li>
+<li><b>Twelve service tiles</b>. Each shows its category label, the service name, a one-line description, and a footer row with <b>from EGP …</b> and <b>… min</b>.</li>
+</ul>
+<h3>1.3 A service page</h3>
+<ul>
+<li><b>Back to services</b> button at the top (<b>رجوع للخدمات</b>).</li>
+<li>Category label, service name, description.</li>
+<li><b>Three specification boxes</b>: <b>Price from</b> (<b>السعر من</b>), <b>On the bench</b> (<b>وقت الشغل</b>), <b>Category</b> (<b>القسم</b>).</li>
+<li><b>What is included</b> list: five numbered lines describing exactly what the workshop does for that price.</li>
+<li>Sample notice again, then the <b>Book this service</b> button (<b>احجز الخدمة دي</b>).</li>
+</ul>
+<h3>1.4 The booking form</h3>
+<ul>
+<li>Heading <b>Request a slot</b> (<b>اطلب ميعاد</b>), with the service name and starting price under it.</li>
+<li><b>Your name</b> — required, up to 60 characters.</li>
+<li><b>Phone</b> — required, up to 20 characters, brings up the phone keypad on a mobile.</li>
+<li><b>Device or bike</b> — optional, up to 60 characters.</li>
+<li><b>Drop-off</b> — a menu with <b>Today</b>, <b>Tomorrow</b>, <b>This week</b>.</li>
+<li><b>What is wrong</b> — optional free text, up to 300 characters.</li>
+<li>Sample notice, then <b>Send the request</b> (<b>ابعت الطلب</b>).</li>
+</ul>
+<h3>1.5 The confirmation</h3>
+<ul>
+<li>A dashed ticket panel: <b>Your request</b> (<b>طلبك</b>), the reference in large type (for example <code>WR-6UP7</code>), the service name and <b>Place in the queue: n</b> (<b>مكانك في الطابور</b>).</li>
+<li>A line saying the request is kept in this browser only and to show the code at the desk.</li>
+<li><b>Queue board</b> button and a <b>Book another</b> link (<b>احجز تاني</b>).</li>
+</ul>
+<h3>1.6 The queue board</h3>
+<ul>
+<li>Heading <b>Queue board</b> and the line <b>Every request in this browser, newest first. The desk moves each one along.</b></li>
+<li>A table with four columns: <b>Reference</b>, <b>Service</b>, <b>When</b>, <b>Status</b>. Status appears as a pill: <b>Received</b>, <b>On the bench</b> or <b>Ready</b>.</li>
+</ul>
+<h3>1.7 The desk (demo admin)</h3>
+<ul>
+<li>Heading <b>Workshop desk</b> and the line explaining it reads and writes only the sample records in this browser.</li>
+<li>A table: <b>Reference</b> (with the time), <b>Customer</b> (name, phone, device), <b>Service</b> (with the note), <b>Status</b>, and a <b>Move along</b> button (<b>حرّكه</b>) on every row that is not yet Ready.</li>
+<li><b>Reset the sample records</b> button (<b>رجّع سجلات النموذج</b>) under the table.</li>
+</ul>
+<h3>1.8 The footer</h3>
+<p>The owner's name, the sample-data line, <b>01203151804</b>, <b>WhatsApp</b> (opens a chat to +201203151804) and <b>How to use this site (PDF)</b> (<b>طريقة استخدام الموقع (PDF)</b>).</p>
 
-<h2>1 · Find a service</h2>
+<h2>2 · First run, step by step</h2>
 <ol>
-<li>Open the site. The list shows every service with its category, starting price and time on the bench.</li>
-<li>Type in the search box to narrow the list. It matches the service name and its description.</li>
-<li>Use the category buttons (Bikes, Scooters, Phones, Laptops) to filter. "All" clears the filter.</li>
+<li><b>Open the page.</b> Twelve services are listed and the search box is empty. The <b>All</b> button is active.</li>
+<li><b>Search.</b> Click the search box and type <code>battery</code>. The list narrows to two services as you type: <b>Battery health check</b> and <b>Phone battery</b>. Clear the box and all twelve return.</li>
+<li><b>Filter by category.</b> Press <b>Phones</b>. The list narrows to the three phone services and the button turns black. Press <b>All</b> to clear it.</li>
+<li><b>Open a service.</b> Press the <b>Full tune-up</b> tile. The page shows the price from EGP 180, 45 minutes on the bench, and five included items.</li>
+<li><b>Start a booking.</b> Press <b>Book this service</b>. The form opens with the service name at the top.</li>
+<li><b>Fill it in.</b> Name <code>Ahmed Test</code>, phone <code>01000000000</code>, device <code>Trek hybrid</code>, drop-off <b>Today</b>, and a note such as <code>Chain slips on the small ring.</code></li>
+<li><b>Send it.</b> Press <b>Send the request</b>. The form disappears and a ticket shows a reference such as <code>WR-6UP7</code> and <b>Place in the queue: 4</b>, because three sample requests were already there.</li>
+<li><b>Open the queue board.</b> Press <b>Queue board</b>. Your request is the first row, with its reference, the service, the drop-off day and the status <b>Received</b>.</li>
+<li><b>Move it along.</b> Open <b>Desk</b> and press <b>Move along</b> on your row. The status becomes <b>On the bench</b>. Press it again and it becomes <b>Ready</b>; the button disappears because there is nothing further.</li>
+<li><b>Check the customer view.</b> Go back to <b>Queue</b>: the same row now shows <b>Ready</b>.</li>
+<li><b>Reset.</b> On the desk press <b>Reset the sample records</b>. Everything you added is gone and the three sample requests are back.</li>
 </ol>
 
-<h2>2 · Read what is included</h2>
+<h2>3 · Field reference</h2>
+<table>
+<tr><th>Field</th><th>Arabic label</th><th>What to type</th><th>Rules</th><th>If empty or wrong</th></tr>
+<tr><td>Your name</td><td>اسمك</td><td>The name the desk will call</td><td>Required, up to 60 characters</td><td>The browser refuses to send and shows its own message, <b>Please fill out this field.</b> (in an Arabic browser, the Arabic equivalent). Nothing is saved.</td></tr>
+<tr><td>Phone</td><td>التليفون</td><td>A phone number, for example 01000000000</td><td>Required, up to 20 characters. Any characters are accepted; there is no format check.</td><td>Empty: the browser's own required-field message and no submission. Letters are accepted, so type the number carefully.</td></tr>
+<tr><td>Device or bike</td><td>الجهاز أو الدراجة</td><td>Make or model, or a short description</td><td>Optional, up to 60 characters</td><td>Empty is fine; the queue board simply shows nothing in that column.</td></tr>
+<tr><td>Drop-off</td><td>وقت التسليم</td><td>Today, Tomorrow or This week</td><td>A menu, one of the three values, <b>Today</b> by default</td><td>Cannot be empty; it always has a value.</td></tr>
+<tr><td>What is wrong</td><td>العطل إيه</td><td>A sentence about the fault</td><td>Optional, up to 300 characters</td><td>Empty is fine; the desk shows a dash in the note column.</td></tr>
+<tr><td>Search a service</td><td>دوّر على خدمة</td><td>Any part of a service name or description</td><td>Case is ignored; it matches name and description together</td><td>No match shows <b>No service matches that.</b> (<b>مفيش خدمة بالاسم ده.</b>)</td></tr>
+</table>
+
+<h2>4 · What each action does</h2>
+<table>
+<tr><th>Control</th><th>Exact result</th></tr>
+<tr><td>Category buttons</td><td>The list filters to that category and the button turns black with acid-yellow text. <b>All</b> clears the filter. The search text stays applied on top of the category.</td></tr>
+<tr><td>Search box</td><td>Filters on every keystroke. It combines with the category filter; both must match.</td></tr>
+<tr><td>A service tile</td><td>Opens that service's page with price, bench time, category and the five included items.</td></tr>
+<tr><td><b>Book this service</b></td><td>Opens the booking form for that service. The service name and starting price are fixed on the form.</td></tr>
+<tr><td><b>Send the request</b></td><td>Creates a record with a reference like <code>WR-6UP7</code>, the status <b>Received</b> and the current clock time, saves it in this browser, hides the form and shows the ticket with the queue position (the total number of requests after adding yours).</td></tr>
+<tr><td><b>Queue board</b></td><td>Lists every request in this browser, newest first, with reference, service, drop-off day and status.</td></tr>
+<tr><td><b>Move along</b> (desk)</td><td>Received becomes On the bench; On the bench becomes Ready. Ready has no button. The change is saved immediately and shows on the queue board.</td></tr>
+<tr><td><b>Reset the sample records</b></td><td>Deletes every booking in this browser and restores the three sample requests. This cannot be undone.</td></tr>
+<tr><td><b>العربية</b> / <b>English</b></td><td>Switches all labels, service names, descriptions, included items and the sample notice, and flips the page to right-to-left. The language is remembered in this browser.</td></tr>
+</table>
+
+<h2>5 · One complete worked example</h2>
 <ol>
-<li>Click any service. The page shows the starting price, the time on the bench and the full list of what the workshop does for that price.</li>
-<li>Nothing is hidden behind a call: if a part may need replacing, the list says so.</li>
+<li>Start on the home page with the three sample requests in place. Press <b>Phones</b>, then open <b>Screen replacement</b>: price from EGP 450, 50 minutes, five included items.</li>
+<li>Press <b>Book this service</b>. Type name <code>Mariam</code>, phone <code>01111111111</code>, device <code>6.1 inch phone</code>, drop-off <b>Tomorrow</b>, note <code>Cracked corner, touch still works.</code></li>
+<li>Press <b>Send the request</b>. The ticket shows a reference such as <code>WR-X2AB</code> and <b>Place in the queue: 4</b>.</li>
+<li>Open <b>Queue</b>: the new row is first, status <b>Received</b>, drop-off <b>Tomorrow</b>.</li>
+<li>Open <b>Desk</b>: the row shows the name, phone and note, with <b>Move along</b>. Press it: status <b>On the bench</b>. Press again: <b>Ready</b> and the button is gone.</li>
+<li>Return to <b>Queue</b> and confirm the same row reads <b>Ready</b>. That is the full life of a job in this demo.</li>
+<li>Press <b>Reset the sample records</b> on the desk. The board returns to the three samples: one <b>Received</b>, one <b>On the bench</b> and one <b>Ready</b>.</li>
 </ol>
 
-<h2>3 · Send a booking request</h2>
-<ol>
-<li>Press "Book this service".</li>
-<li>Fill your name and phone, the device or bike, the drop-off day, and what is wrong.</li>
-<li>Press "Send the request". You get a reference code (for example WR-4F2K) and your place in the queue.</li>
-<li>The request is stored in this browser. Show the code at the desk.</li>
-</ol>
+<h2>6 · Edge cases and what WARSHA does</h2>
+<table>
+<tr><th>Situation</th><th>What happens</th></tr>
+<tr><td>Name or phone left empty</td><td>The browser blocks the submission with its own required-field message. No record is created and the form keeps what you typed in the other fields.</td></tr>
+<tr><td>Letters typed in the phone field</td><td>Accepted; there is no format check. The desk shows exactly what was typed.</td></tr>
+<tr><td>Search finds nothing</td><td>The list is replaced by <b>No service matches that.</b> The category buttons stay usable.</td></tr>
+<tr><td>Booking with an empty note or device</td><td>Accepted. The ticket and the queue row show the service only.</td></tr>
+<tr><td>Reloading the page</td><td>Bookings are kept, because they live in this browser. They survive a reload and a restart of the browser.</td></tr>
+<tr><td>Clearing the browser's site data</td><td>Every booking disappears and the three sample requests return on the next load.</td></tr>
+<tr><td>Two bookings in a row</td><td>Each gets its own reference and its own row; the queue position is the total count, so the second shows a higher number.</td></tr>
+<tr><td>Pressing Move along on a Ready job</td><td>There is no button on a Ready row, so it cannot be advanced further.</td></tr>
+</table>
 
-<h2>4 · Follow the queue</h2>
-<ol>
-<li>Open "Queue". Every request in this browser is listed newest first, with its reference, service, drop-off day and status.</li>
-<li>Statuses are Received, On the bench and Ready.</li>
-</ol>
+<h2>7 · Arabic and English</h2>
+<p>The header button switches every piece of copy: navigation, headline, intro, sample notice, search placeholder, category names, all twelve service names and descriptions, the five included items per service, the form labels and options, the ticket, the queue board headings, the desk headings and the three status words. The page flips to right-to-left and prices and durations stay in the same format. The choice is stored in this browser.</p>
 
-<h2>5 · The desk (demo admin)</h2>
-<ol>
-<li>Open "Desk". It lists every request with the customer, the device, the note and the status.</li>
-<li>"Move along" advances a request: Received to On the bench, then to Ready.</li>
-<li>"Reset the sample records" puts the three sample requests back and clears anything you added.</li>
-</ol>
-
-<h2>6 · Arabic and English</h2>
-<p>The button in the header switches the whole site between English and Arabic, including right-to-left layout. Prices, reference codes and times stay in the same format.</p>
-
-<h2>7 · On a phone</h2>
-<p>The layout is built for a narrow screen: the header wraps, the tiles become one column, and the tables scroll sideways instead of squeezing.</p>
-
-<h2 class="ar">كيف تستخدم الموقع (عربي)</h2>
+<div class="pb"></div>
+<p class="k ar">ورشة · دليل الاستخدام الكامل · ٢٠٢٦-١٢-١٧</p>
+<h1 class="ar">ورشة — كل عنصر في واجهة الورشة</h1>
 <div class="ar">
-<p>واجهة ورشة تصليح: خدمات بأسعار ووقت شغل، وطلب حجز، ولوحة طابور، ومكتب تجريبي. كل الحاجات دي بيانات نموذج محفوظة في متصفحك.</p>
+<p>ورشة واجهة ورشة تصليح: قائمة خدمات بأسعار ووقت شغل، وطلب حجز بيرجع رقم ومكان في الطابور، ولوحة طابور، ومكتب تجريبي بيحرّك كل شغلانة. الدليل ده بيسمي كل عنصر في كل شاشة، ويقول كل خانة بتاخد إيه والمتصفح بيعمل إيه لو سبتها فاضية، وينتهي بمثال كامل من لوحة فاضية لشغلانة خلصت.</p>
+<div class="box"><b>إيه الحقيقي وإيه التجريبي.</b> الخدمات والأسعار ووقت الشغل محتوى ثابت. أما الحجوزات فسجلات تجريبية محفوظة في المتصفح ده بس: مفيش سيرفر ولا حسابات ولا بيانات عملاء بتتبعت لأي مكان. مفيش فلوس بتتحصل ومفيش تحويل مطلوب، و<b>01203151804</b> رقم للتواصل مش وسيلة دفع.</div>
+
+<h2>١ · الشاشات وعناصرها</h2>
+<h3>١.١ في كل صفحة: الشريط والهيدر</h3>
+<ul>
+<li><b>احمد عصام محمد توفيق حسن</b> و<b>للتواصل 01203151804</b> في الشريط اللي فوق.</li>
+<li><b>WARSHA</b> وتحتها <b>ورشة تصليح</b>، وبتنقلك لقائمة الخدمات.</li>
+<li>الروابط: <b>الخدمات</b> و<b>الطابور</b> و<b>المكتب</b> و<b>دليل</b>.</li>
+<li><b>العربية</b> / <b>English</b> في آخر الهيدر: بيقلب اللغة ويحوّل الصفحة لليمين لشمال.</li>
+</ul>
+<h3>١.٢ الشاشة الرئيسية</h3>
+<ul>
+<li><b>العنوان</b>: <b>الحاجة البايظة، بتتصلح قدامك.</b></li>
+<li><b>فقرة التعريف</b> بتشرح الواجهة.</li>
+<li><b>تنبيه النموذج</b> في إطار أحمر: <b>ورشة نموذجية: سجلات تجريبية بس، مفيش تحويل مطلوب، و01203151804 رقم للتواصل.</b></li>
+<li><b>كارت "بيشتغل إزاي"</b> فيه أربع خطوات مرقمة.</li>
+<li><b>خانة البحث</b>: <b>دوّر على خدمة</b>.</li>
+<li><b>أزرار الأقسام</b>: <b>الكل</b> و<b>دراجات</b> و<b>سكوتر</b> و<b>موبايلات</b> و<b>لابتوب</b>. المختار بيكون أسود بكتابة صفراء.</li>
+<li><b>اتناشر كارت خدمة</b>، كل واحد فيه القسم واسم الخدمة وسطر وصف، وتحتهم <b>من EGP …</b> و<b>… دقيقة</b>.</li>
+</ul>
+<h3>١.٣ صفحة الخدمة</h3>
+<ul>
+<li>زرار <b>رجوع للخدمات</b> فوق.</li>
+<li>القسم واسم الخدمة والوصف.</li>
+<li><b>تلات صناديق مواصفات</b>: <b>السعر من</b> و<b>وقت الشغل</b> و<b>القسم</b>.</li>
+<li><b>إيه اللي داخل في الشغل</b>: خمس نقط بتوصف الشغل بالظبط على السعر ده.</li>
+<li>تنبيه النموذج تاني، وبعده زرار <b>احجز الخدمة دي</b>.</li>
+</ul>
+<h3>١.٤ نموذج الحجز</h3>
+<ul>
+<li>العنوان <b>اطلب ميعاد</b>، وتحته اسم الخدمة والسعر المبدئي.</li>
+<li><b>اسمك</b> — مطلوب، لحد ٦٠ حرف.</li>
+<li><b>التليفون</b> — مطلوب، لحد ٢٠ حرف، وبيفتح كيبورد الأرقام على الموبايل.</li>
+<li><b>الجهاز أو الدراجة</b> — اختياري، لحد ٦٠ حرف.</li>
+<li><b>وقت التسليم</b> — قائمة فيها <b>النهاردة</b> و<b>بكرة</b> و<b>الأسبوع ده</b>.</li>
+<li><b>العطل إيه</b> — نص حر اختياري، لحد ٣٠٠ حرف.</li>
+<li>تنبيه النموذج، وبعده <b>ابعت الطلب</b>.</li>
+</ul>
+<h3>١.٥ التأكيد</h3>
+<ul>
+<li>لوحة بإطار متقطع: <b>طلبك</b>، والرقم بخط كبير (زي <code>WR-6UP7</code>)، واسم الخدمة و<b>مكانك في الطابور: n</b>.</li>
+<li>سطر بيقول إن الطلب محفوظ في المتصفح ده بس وإنك توري الكود على المكتب.</li>
+<li>زرار <b>لوحة الطابور</b> ولينك <b>احجز تاني</b>.</li>
+</ul>
+<h3>١.٦ لوحة الطابور</h3>
+<ul>
+<li>العنوان <b>لوحة الطابور</b> وسطر <b>كل الطلبات اللي في المتصفح ده، الأحدث الأول. المكتب بيحرّك كل طلب لقدام.</b></li>
+<li>جدول بأربع أعمدة: <b>رقم الطلب</b> و<b>الخدمة</b> و<b>إمتى</b> و<b>الحالة</b>. والحالة بتبان كبِل: <b>اتسلم</b> أو <b>على الترابيزة</b> أو <b>جاهز</b>.</li>
+</ul>
+<h3>١.٧ المكتب (إدارة تجريبية)</h3>
+<ul>
+<li>العنوان <b>مكتب الورشة</b> وسطر بيوضح إنه بيقرا ويكتب بس سجلات النموذج في المتصفح ده.</li>
+<li>جدول: <b>رقم الطلب</b> (ومعه الوقت) و<b>العميل</b> (الاسم والتليفون والجهاز) و<b>الخدمة</b> (ومعاها الملاحظة) و<b>الحالة</b>، وزرار <b>حرّكه</b> في كل صف لسه مش جاهز.</li>
+<li>زرار <b>رجّع سجلات النموذج</b> تحت الجدول.</li>
+</ul>
+<h3>١.٨ الفوتر</h3>
+<p>اسم صاحب العمل، وسطر بيانات النموذج، و<b>01203151804</b>، و<b>WhatsApp</b> (بيفتح محادثة على +201203151804)، و<b>طريقة استخدام الموقع (PDF)</b>.</p>
+
+<h2>٢ · أول تشغيل، خطوة بخطوة</h2>
 <ol>
-<li><b>اختار خدمة:</b> اكتب في خانة البحث أو اختار القسم من الأزرار. زرار "الكل" بيرجع كل الخدمات.</li>
-<li><b>اقرا التفاصيل:</b> اضغط على الخدمة وهتشوف السعر المبدئي ووقت الشغل وكل اللي داخل في الخدمة.</li>
-<li><b>احجز:</b> اضغط "احجز الخدمة دي"، اكتب اسمك وتليفونك والجهاز واليوم والعطل، واضغط "ابعت الطلب". هيطلعلك رقم مرجعي ومكانك في الطابور.</li>
-<li><b>تابع الطابور:</b> من صفحة "لوحة الطابور" هتشوف كل الطلبات وحالتها: اتسلم، على الترابيزة، جاهز.</li>
-<li><b>المكتب:</b> صفحة "مكتب الورشة" بتعرض الطلبات وبتحركها لقدام، وزرار "رجّع سجلات النموذج" بيرجع الحاجات لأصلها.</li>
-<li><b>العربي والإنجليزي:</b> الزرار اللي فوق بيقلب الموقع كله، والاتجاه بيتحول لليمين.</li>
+<li><b>افتح الصفحة.</b> اتناشر خدمة ظاهرة وخانة البحث فاضية، وزرار <b>الكل</b> هو المختار.</li>
+<li><b>ابحث.</b> اكتب <code>battery</code> في خانة البحث، والقائمة تنزل لخدمتين وإنت بتكتب: <b>فحص صحة البطارية</b> و<b>بطارية موبايل</b>. امسح الخانة وترجع الاتناشر.</li>
+<li><b>فلتر بالقسم.</b> اضغط <b>موبايلات</b>، القائمة تنزل لتلات خدمات والزرار يبقى أسود. اضغط <b>الكل</b> يترجع.</li>
+<li><b>افتح خدمة.</b> اضغط كارت <b>صيانة كاملة</b>: السعر من ١٨٠ جنيه، ٤٥ دقيقة على الترابيزة، وخمس نقط داخلة في الشغل.</li>
+<li><b>ابدأ حجز.</b> اضغط <b>احجز الخدمة دي</b>، والنموذج بيفتح واسم الخدمة فوقه.</li>
+<li><b>املا الخانات.</b> الاسم <code>Ahmed Test</code>، التليفون <code>01000000000</code>، الجهاز <code>Trek hybrid</code>، وقت التسليم <b>النهاردة</b>، والملاحظة <code>Chain slips on the small ring.</code></li>
+<li><b>ابعته.</b> اضغط <b>ابعت الطلب</b>، النموذج يختفي وتظهر لوحة فيها رقم زي <code>WR-6UP7</code> و<b>مكانك في الطابور: 4</b>، لأن فيه تلات طلبات نموذج قبلها.</li>
+<li><b>افتح لوحة الطابور.</b> طلبك أول صف، بالرقم والخدمة ووقت التسليم والحالة <b>اتسلم</b>.</li>
+<li><b>حرّكه.</b> افتح <b>المكتب</b> واضغط <b>حرّكه</b> على صفك: الحالة تبقى <b>على الترابيزة</b>. اضغط تاني: <b>جاهز</b>، والزرار يختفي لأن مفيش خطوة بعدها.</li>
+<li><b>اتأكد من جهة العميل.</b> ارجع لـ<b>الطابور</b>: نفس الصف بقى <b>جاهز</b>.</li>
+<li><b>رجّع.</b> في المكتب اضغط <b>رجّع سجلات النموذج</b>: كل اللي ضفته يروح وتلات الطلبات النموذج ترجع.</li>
 </ol>
-<p><b>مهم:</b> دي بيانات نموذج بس. مفيش تحويل مطلوب ومفيش دفع، ورقم 01203151804 للتواصل مش للدفع.</p>
 </div>
+
+<div class="ar">
+<h2>٣ · مرجع الخانات</h2>
+<table>
+<tr><th>الخانة</th><th>تكتب إيه</th><th>الشروط</th><th>لو فاضية أو غلط</th></tr>
+<tr><td>اسمك</td><td>الاسم اللي المكتب هينادي عليه</td><td>مطلوب، لحد ٦٠ حرف</td><td>المتصفح بيرفض الإرسال وبيعرض رسالته هو: <b>Please fill out this field.</b> ومفيش سجل بيتعمل.</td></tr>
+<tr><td>التليفون</td><td>رقم تليفون، زي 01000000000</td><td>مطلوب، لحد ٢٠ حرف، وأي حروف بتتقبل، مفيش فحص صيغة</td><td>فاضي: رسالة الحقل المطلوب من المتصفح ومفيش إرسال. والحروف بتتقبل، فاكتب الرقم بهدوء.</td></tr>
+<tr><td>الجهاز أو الدراجة</td><td>الماركة أو الموديل أو وصف قصير</td><td>اختياري، لحد ٦٠ حرف</td><td>فاضي عادي، ولوحة الطابور بتعرض الخانة فاضية.</td></tr>
+<tr><td>وقت التسليم</td><td>النهاردة أو بكرة أو الأسبوع ده</td><td>قائمة، والقيمة الافتراضية <b>النهاردة</b></td><td>مش ممكن تبقى فاضية، دايمًا فيها قيمة.</td></tr>
+<tr><td>العطل إيه</td><td>جملة عن العطل</td><td>اختياري، لحد ٣٠٠ حرف</td><td>فاضي عادي، والمكتب بيعرض شرطة في خانة الملاحظة.</td></tr>
+<tr><td>دوّر على خدمة</td><td>أي جزء من اسم الخدمة أو وصفها</td><td>مش حساس لحالة الحروف، وبيدور في الاسم والوصف مع بعض</td><td>لو مفيش نتيجة بيظهر <b>مفيش خدمة بالاسم ده.</b></td></tr>
+</table>
+
+<h2>٤ · كل عنصر بيعمل إيه</h2>
+<table>
+<tr><th>العنصر</th><th>النتيجة بالظبط</th></tr>
+<tr><td>أزرار الأقسام</td><td>القائمة بتتفلتر على القسم ده والزرار يبقى أسود بكتابة صفراء. و<b>الكل</b> بيشيل الفلتر. ونص البحث بيفضل شغال فوق القسم.</td></tr>
+<tr><td>خانة البحث</td><td>بتفلتر مع كل حرف، وبتشتغل مع فلتر القسم، والاتنين لازم يتحققوا.</td></tr>
+<tr><td>كارت الخدمة</td><td>بيفتح صفحة الخدمة بالسعر ووقت الشغل والقسم والخمس نقط الداخلة في الشغل.</td></tr>
+<tr><td><b>احجز الخدمة دي</b></td><td>بيفتح نموذج الحجز للخدمة دي، واسم الخدمة والسعر المبدئي ثابتين في النموذج.</td></tr>
+<tr><td><b>ابعت الطلب</b></td><td>بيعمل سجل برقم زي <code>WR-6UP7</code> وحالة <b>اتسلم</b> ووقت الساعة الحالي، ويحفظه في المتصفح ده، ويخفي النموذج ويعرض اللوحة بمكانك في الطابور (إجمالي عدد الطلبات بعد إضافة طلبك).</td></tr>
+<tr><td><b>لوحة الطابور</b></td><td>بتعرض كل الطلبات في المتصفح ده، الأحدث الأول، بالرقم والخدمة ووقت التسليم والحالة.</td></tr>
+<tr><td><b>حرّكه</b> في المكتب</td><td>اتسلم تبقى على الترابيزة، وعلى الترابيزة تبقى جاهز. وجاهز مفيهاش زرار. والتغيير بيتحفظ فورًا وبيبان في لوحة الطابور.</td></tr>
+<tr><td><b>رجّع سجلات النموذج</b></td><td>بيمسح كل الحجوزات في المتصفح ده ويرجّع تلات الطلبات النموذج. ومفيش رجوع بعد كده.</td></tr>
+<tr><td><b>العربية</b> / <b>English</b></td><td>بيقلب كل المسميات وأسماء الخدمات وأوصافها والنقط الداخلة وتنبيه النموذج، ويحوّل الصفحة لليمين لشمال. واللغة محفوظة في المتصفح.</td></tr>
+</table>
+
+<h2>٥ · مثال كامل بأرقام حقيقية</h2>
+<ol>
+<li>ابدأ من الرئيسية وتلات الطلبات النموذج موجودة. اضغط <b>موبايلات</b> وافتح <b>تغيير شاشة</b>: السعر من ٤٥٠ جنيه، ٥٠ دقيقة، وخمس نقط داخلة.</li>
+<li>اضغط <b>احجز الخدمة دي</b>. اكتب الاسم <code>Mariam</code> والتليفون <code>01111111111</code> والجهاز <code>6.1 inch phone</code>، ووقت التسليم <b>بكرة</b>، والملاحظة <code>Cracked corner, touch still works.</code></li>
+<li>اضغط <b>ابعت الطلب</b>. اللوحة تعرض رقم زي <code>WR-X2AB</code> و<b>مكانك في الطابور: 4</b>.</li>
+<li>افتح <b>الطابور</b>: الصف الجديد أول واحد، حالته <b>اتسلم</b>، ووقت التسليم <b>بكرة</b>.</li>
+<li>افتح <b>المكتب</b>: الصف فيه الاسم والتليفون والملاحظة وزرار <b>حرّكه</b>. اضغطه: <b>على الترابيزة</b>. اضغطه تاني: <b>جاهز</b> والزرار يختفي.</li>
+<li>ارجع لـ<b>الطابور</b> وتأكد إن نفس الصف بقى <b>جاهز</b>. دي دورة حياة الشغلانة كاملة في النموذج ده.</li>
+<li>اضغط <b>رجّع سجلات النموذج</b> في المكتب. اللوحة ترجع لتلات النماذج: واحد <b>اتسلم</b> وواحد <b>على الترابيزة</b> وواحد <b>جاهز</b>.</li>
+</ol>
+
+<h2>٦ · الحالات الاستثنائية وورشة بتعمل إيه</h2>
+<table>
+<tr><th>الحالة</th><th>بيحصل إيه</th></tr>
+<tr><td>الاسم أو التليفون فاضي</td><td>المتصفح بيمنع الإرسال برسالته هو. مفيش سجل بيتعمل، والنموذج بيحتفظ باللي كتبته في باقي الخانات.</td></tr>
+<tr><td>حروف في خانة التليفون</td><td>بتتقبل، مفيش فحص صيغة، والمكتب بيعرض اللي اتكتب بالظبط.</td></tr>
+<tr><td>البحث ملقاش حاجة</td><td>القائمة بتتبدل بـ<b>مفيش خدمة بالاسم ده.</b> وأزرار الأقسام بتفضل شغالة.</td></tr>
+<tr><td>حجز بملاحظة أو جهاز فاضي</td><td>مقبول. واللوحة وصف الطابور بيعرضوا الخدمة بس.</td></tr>
+<tr><td>تعمل ريفريش</td><td>الحجوزات بتفضل، لأنها في المتصفح ده، وبتكمل بعد الريفريش وبعد إعادة تشغيل المتصفح.</td></tr>
+<tr><td>تمسح بيانات الموقع من المتصفح</td><td>كل الحجوزات تروح وتلات الطلبات النموذج ترجع في التحميل اللي بعده.</td></tr>
+<tr><td>حجزين ورا بعض</td><td>كل واحد بياخد رقمه وصفه، ومكان الطابور هو العدد الكلي، فالتاني بيظهر برقم أكبر.</td></tr>
+<tr><td>تحاول تحرّك شغلانة جاهزة</td><td>مفيش زرار في صف جاهز، فمش ممكن تتقدم أكتر.</td></tr>
+</table>
+
+<h2>٧ · العربي والإنجليزي</h2>
+<p>الزرار اللي في الهيدر بيقلب كل النسخة: الروابط والعنوان والفقرة وتنبيه النموذج واسم خانة البحث وأسماء الأقسام وكل أسماء الخدمات وأوصافها والنقط الخمس لكل خدمة ومسميات النموذج وخياراته واللوحة وعناوين لوحة الطابور والمكتب وكلمات الحالة التلاتة. والصفحة بتتحول لليمين لشمال، والأسعار والمُدد بتفضل بنفس الشكل. والاختيار بيتحفظ في المتصفح.</p>
 
 <footer>
 <p><b>احمد عصام محمد توفيق حسن</b> · 01203151804 · WhatsApp</p>
-<p>WARSHA is a portfolio piece: static site, no database, no paid service, no accounts. Demo records live in the browser and can be cleared at any time.</p>
+<p>ورشة قطعة بورتفوليو: موقع ساكن، بدون قاعدة بيانات، بدون خدمة مدفوعة، بدون حسابات، وبدون تحليلات. النسخة الإنجليزية في النصف الأول بنفس مستوى التفصيل.</p>
 </footer>
-</body>
-</html>
+</div>
+</body></html>
