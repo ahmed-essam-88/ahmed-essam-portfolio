@@ -14,6 +14,13 @@ const L = {
   datanote: ["Saved in this browser only. Download a backup before clearing your browser data.", "محفوظ في المتصفح ده بس. نزّل نسخة احتياطية قبل ما تمسح بيانات المتصفح."],
   fnote: ["Everything you enter stays in this browser. No account, no server, nothing sent anywhere. 01203151804 is a contact number, not a payment target.", "كل اللي بتكتبه بيفضل في المتصفح ده. مفيش حساب ولا سيرفر ولا حاجة بتتبعت لأي مكان. و01203151804 رقم للتواصل مش للدفع."],
   footguide: ["How to use DAMAN (PDF)", "طريقة استخدام ضمان (PDF)"],
+  lblname: ["Item", "الحاجة"],
+  lblcat: ["Category", "القسم"],
+  lblshop: ["Shop", "المحل"],
+  lblbought: ["Bought on", "تاريخ الشراء"],
+  lblmonths: ["Warranty months", "شهور الضمان"],
+  lblprice: ["Price EGP", "السعر بالجنيه"],
+  lblnote: ["Note", "ملاحظة"],
   statitems: ["items tracked", "حاجات متسجلة"],
   statactive: ["In warranty", "في الضمان"],
   statsoon: ["Ending within 60 days", "هتخلص في ٦٠ يوم"],
@@ -89,10 +96,13 @@ function applyLang() {
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
   document.getElementById("lang").textContent = lang === "en" ? "العربية" : "English";
-  ["stripcontact", "brandsub", "navguide", "addh", "addbtn", "export", "clear", "datanote", "fnote", "footguide"].forEach((id) => {
+  ["stripcontact", "brandsub", "navguide", "addh", "addbtn", "export", "clear", "datanote", "fnote", "footguide", "lblname", "lblcat", "lblshop", "lblbought", "lblmonths", "lblprice", "lblnote"].forEach((id) => {
     const el = document.getElementById(id);
-    const key = { stripcontact: "stripcontact", brandsub: "brandsub", navguide: "navguide", addh: "addh", addbtn: "addbtn", export: "export", clear: "clear", datanote: "datanote", fnote: "fnote", footguide: "footguide" }[id];
-    if (el && L[key]) el.textContent = t(key);
+    if (el && L[id]) el.textContent = t(id);
+  });
+  document.querySelectorAll("[data-ph]").forEach((el) => {
+    const parts = el.getAttribute("data-ph").split("|");
+    el.placeholder = lang === "ar" ? (parts[1] || parts[0]) : parts[0];
   });
   const imp = document.querySelector(".file");
   if (imp) imp.childNodes[0].nodeValue = t("import");

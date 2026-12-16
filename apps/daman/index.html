@@ -34,13 +34,13 @@
   <section class="panel">
     <h2 id="addh">Add an item</h2>
     <form id="add" class="grid">
-      <label>Item<input name="name" required maxlength="60" placeholder="Washing machine"></label>
-      <label>Category<select name="cat"></select></label>
-      <label>Shop<input name="shop" maxlength="40" placeholder="Tanta home store"></label>
-      <label>Bought on<input name="bought" type="date" required></label>
-      <label>Warranty months<input name="months" type="number" min="0" max="120" value="12" required></label>
-      <label>Price EGP<input name="price" type="number" min="0" step="1" value="0"></label>
-      <label class="wide">Note<textarea name="note" rows="2" maxlength="200" placeholder="Serial number, what the shop promised, where the receipt is"></textarea></label>
+      <label><span id="lblname">Item</span><input name="name" required maxlength="60" data-ph="Washing machine|غسالة"></label>
+      <label><span id="lblcat">Category</span><select name="cat"></select></label>
+      <label><span id="lblshop">Shop</span><input name="shop" maxlength="40" data-ph="Tanta home store|محل أجهزة"></label>
+      <label><span id="lblbought">Bought on</span><input name="bought" type="date" required></label>
+      <label><span id="lblmonths">Warranty months</span><input name="months" type="number" min="0" max="120" value="12" required></label>
+      <label><span id="lblprice">Price EGP</span><input name="price" type="number" min="0" step="1" value="0"></label>
+      <label class="wide"><span id="lblnote">Note</span><textarea name="note" rows="2" maxlength="200" data-ph="Serial number, what the shop promised, where the receipt is|الرقم التسلسلي، واللي المحل وعد بيه، وفين الفاتورة"></textarea></label>
       <div class="wide actions"><button class="btn" type="submit" id="addbtn">Add to the list</button><button class="ghost" type="button" id="export">Download a backup</button><label class="ghost file">Restore a backup<input type="file" id="import" accept="application/json"></label><button class="ghost danger" type="button" id="clear">Clear all</button></div>
     </form>
     <p class="note" id="datanote"></p>
