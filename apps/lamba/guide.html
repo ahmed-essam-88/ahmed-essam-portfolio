@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>LAMBA — complete usage guide</title>
+<style>
+@page{size:A4;margin:15mm}
+body{font:11.5px/1.6 "IBM Plex Sans","Segoe UI",Arial,sans-serif;color:#101418;max-width:820px;margin:0 auto;padding:20px;font-variant-numeric:tabular-nums}
+h1{font:600 24px/1.2 "Space Grotesk","Segoe UI",sans-serif;margin:0 0 4px}
+h2{font:600 15px/1.2 "Space Grotesk","Segoe UI",sans-serif;margin:18px 0 6px;border-bottom:2px solid #101418;padding-bottom:3px;page-break-after:avoid}
+h3{font:700 11px/1.3 "IBM Plex Sans",sans-serif;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.1em;color:#8A6A12;page-break-after:avoid}
+.k{font:700 10px/1 "IBM Plex Sans",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#8A6A12}
+ol,ul{margin:5px 0 0;padding-inline-start:18px}li{margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin-top:6px;font-size:10.5px}
+th,td{border:1px solid #D3D9DF;padding:4px 6px;text-align:start;vertical-align:top}
+th{background:#EEF1F4}
+code{font:600 10.5px/1.4 ui-monospace,monospace;background:#EEF1F4;padding:1px 4px}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.box{border:1px solid #D3D9DF;border-inline-start:5px solid #8A6A12;background:#FBF8EF;padding:8px 10px;margin:10px 0}
+footer{margin-top:18px;border-top:2px solid #101418;padding-top:8px;font-size:10.5px;color:#5C6773}
+.pb{page-break-before:always}
+</style></head><body>
+<p class="k">LAMBA · complete usage guide · version 2026-12-17</p>
+<h1>LAMBA — one light per thing you are waiting for</h1>
+<p>LAMBA is a board of lamps. Each row is one thing you are waiting for, with a lamp that stays lit while you wait and goes out when it arrives, plus the date you started waiting and how many days it has been. There is one column, one add bar at the bottom, and no menus. This guide names every control, gives the exact rule behind the day count and the counters, states what each field accepts, and walks the board from its sample state through a new wait, an arrival and a removal.</p>
+<div class="box"><b>Everything here is a demo.</b> The waits are sample records kept on this device. Nothing is sent anywhere, nothing is ordered, and no payment is taken. <b>01203151804</b> is a contact number printed in the strip and footer.</div>
+
+<h2>1 · The screen, top to bottom</h2>
+<h3>1.1 The strip and the header</h3>
+<ul>
+<li><b>Contact 01203151804</b> and <b>one light per wait</b> (<b>للتواصل 01203151804</b>, <b>لمبة لكل حاجة مستنيها</b>).</li>
+<li><b>LAMBA</b> with <b>لمبة</b>, then <b>Guide</b> (<b>دليل</b>) and the language button.</li>
+</ul>
+<h3>1.2 The heading and the counters</h3>
+<ul>
+<li><b>What you are still waiting for</b> (<b>اللي لسه مستنيه</b>).</li>
+<li>A line under it: <b>Tap a lamp when the thing arrives. The light goes out and the row keeps the date.</b></li>
+<li>The counters, for example <b>2 waiting · 1 arrived</b> (<b>2 مستني · 1 وصل</b>).</li>
+</ul>
+<h3>1.3 A row</h3>
+<ul>
+<li>The lamp on the left (on the right in Arabic): amber and glowing while waiting, dark and flat once arrived.</li>
+<li>The title, then <b>Waiting since 2026-12-13 · 4 days</b>.</li>
+<li>An <b>arrived</b> stamp that appears only when the lamp is out.</li>
+<li>A small <b>×</b> at the end that removes the row.</li>
+</ul>
+<h3>1.4 The add bar</h3>
+<ul>
+<li>Pinned to the bottom: <b>What are you waiting for</b>, <b>Waiting since</b> with today's date, and <b>Add</b> (<b>ضيف</b>).</li>
+<li>A line under the bar for the one message it can show: <b>Type what you are waiting for.</b></li>
+</ul>
+<h3>1.5 The footer</h3>
+<p>The owner's name, <b>01203151804</b>, <b>WhatsApp</b>, the sample note, <b>How to use LAMBA (PDF)</b> and <b>Offline · Arabic and English</b>.</p>
+
+<h2>2 · First run, step by step</h2>
+<ol>
+<li><b>Open the app.</b> Three rows are on the board: a parcel waiting 4 days, a reply from the landlord waiting 9 days, and a visa appointment already arrived 21 days after it started. The counters read <b>2 waiting · 1 arrived</b>.</li>
+<li><b>Read a row.</b> The parcel's lamp is amber and glowing, and its line reads <b>Waiting since … · 4 days</b>.</li>
+<li><b>Mark an arrival.</b> Tap the lamp on the parcel row. The lamp goes dark, the row dims, the <b>arrived</b> stamp appears and the counters become <b>1 waiting · 2 arrived</b>. The row keeps its date and its day count.</li>
+<li><b>Undo it.</b> Tap the same lamp again and the row goes back to waiting with the same counters as before.</li>
+<li><b>Add a wait.</b> Type <code>Work permit renewal</code> in the bottom field, leave the date as today, and press <b>Add</b>. The new row appears first, waiting, with <b>Waiting since today · today</b>.</li>
+<li><b>Try an empty title.</b> Press <b>Add</b> with the field holding only spaces: the message <b>Type what you are waiting for.</b> appears and nothing is added.</li>
+<li><b>Remove a row.</b> Press the <b>×</b> on any row and it disappears at once, with the counters updated.</li>
+<li><b>Switch the language.</b> Press <b>العربية</b>: the sample titles, the counters, the row lines, the add bar and the footer all switch, and the page flips to right to left.</li>
+</ol>
+
+<h2>3 · How the day count and the counters work</h2>
+<ul>
+<li><b>Days</b> = today's date minus the <b>Waiting since</b> date, in whole days, counted from midnight.</li>
+<li>A wait that started today reads <b>today</b> instead of a number.</li>
+<li>One day reads <b>1 day</b>; two or more read <b>2 days</b>, <b>9 days</b>, <b>21 days</b>.</li>
+<li>A date in the future cannot produce a negative count: the figure is held at zero and reads <b>today</b>.</li>
+<li><b>Waiting</b> counts the rows whose lamp is lit; <b>arrived</b> counts the rest. The two always add up to the number of rows.</li>
+<li>An arrived row keeps its date and its day count; the count keeps growing because it measures from the start of the wait, not from the arrival.</li>
+<li>Rows are listed newest first: a new wait goes to the top, and the sample rows keep the order they started in.</li>
+</ul>
+
+<h2>4 · Field reference</h2>
+<table>
+<tr><th>Field</th><th>Default</th><th>What to type</th><th>When empty or wrong</th></tr>
+<tr><td>What are you waiting for</td><td>empty</td><td>Up to 60 characters, the name of the thing</td><td>Required. Spaces only shows <b>Type what you are waiting for.</b> and adds nothing. Longer text is cut at 60.</td></tr>
+<tr><td>Waiting since</td><td>today</td><td>A date</td><td>Optional; leaving it as it is means today. A past date is accepted and makes the day count larger.</td></tr>
+</table>
+
+<h2>5 · What each control does</h2>
+<table>
+<tr><th>Control</th><th>The exact result</th></tr>
+<tr><td>A lamp</td><td>Flips the row between waiting and arrived, saves it, updates both counters, and gives the row a short pulse as it settles.</td></tr>
+<tr><td><b>Add</b></td><td>Adds the wait at the top of the board as waiting, clears the title field, keeps the date as it was, and updates the counters.</td></tr>
+<tr><td>The <b>×</b> on a row</td><td>Removes that row at once, with no question and no undo, and updates the counters.</td></tr>
+<tr><td>The language button</td><td>Switches every label, the sample titles, the counters, the row lines, the stamp, the add bar and the page direction. The language is remembered.</td></tr>
+<tr><td><b>Guide</b> and the footer guide link</td><td>Open this document.</td></tr>
+</table>
+
+<h2>6 · A complete example with real numbers</h2>
+<table>
+<tr><th>Step</th><th>What you do</th><th>What you see</th></tr>
+<tr><td>1</td><td>Open the app</td><td>2 waiting · 1 arrived; parcel 4 days, landlord reply 9 days, visa appointment 21 days and arrived</td></tr>
+<tr><td>2</td><td>Tap the parcel lamp</td><td>1 waiting · 2 arrived, the parcel row dimmed with its <b>arrived</b> stamp</td></tr>
+<tr><td>3</td><td>Add <code>Work permit renewal</code> with today's date</td><td>2 waiting · 2 arrived; the new row first, reading <b>Waiting since today · today</b></td></tr>
+<tr><td>4</td><td>Add <code>Insurance refund</code> with a date 12 days back</td><td>3 waiting · 2 arrived; the new row reads <b>12 days</b></td></tr>
+<tr><td>5</td><td>Tap the lamp on the insurance row</td><td>2 waiting · 3 arrived, and the row still reads <b>12 days</b></td></tr>
+<tr><td>6</td><td>Press the <b>×</b> on the parcel row</td><td>2 waiting · 2 arrived and the parcel row is gone</td></tr>
+<tr><td>7</td><td>Press <b>العربية</b></td><td>The same three rows with Arabic sample titles, the counters reading <b>2 مستني · 2 وصل</b>, and the page right to left</td></tr>
+</table>
+
+<h2>7 · Edge cases and what LAMBA does</h2>
+<table>
+<tr><th>Situation</th><th>What happens</th></tr>
+<tr><td>A wait that started today</td><td>Reads <b>today</b>, not <b>0 days</b>.</td></tr>
+<tr><td>A wait that started yesterday</td><td>Reads <b>1 day</b>.</td></tr>
+<tr><td>A date in the future</td><td>Accepted, and the day count stays at <b>today</b> rather than going negative.</td></tr>
+<tr><td>Marking an arrival twice</td><td>Harmless: the second tap puts the row back to waiting. The lamp is a switch, not a one-way action.</td></tr>
+<tr><td>Removing a row by mistake</td><td>There is no undo; the row is gone and must be added again.</td></tr>
+<tr><td>Two waits with the same title</td><td>Both are kept as separate rows with their own dates.</td></tr>
+<tr><td>The sample rows after switching language</td><td>Their titles are bilingual and switch with the page; rows you typed yourself keep exactly the words you typed.</td></tr>
+<tr><td>Refreshing the page</td><td>Every row and its state stay, because they are saved on this device.</td></tr>
+<tr><td>Clearing browser data</td><td>The board returns to the three sample rows.</td></tr>
+<tr><td>A different device</td><td>A separate board; nothing syncs.</td></tr>
+</table>
+
+<h2>8 · Arabic and English</h2>
+<p>The language button switches the whole app: the strip, the heading and its explanation, the counters, the row lines and the arrived stamp, the add bar and its example, the one message, the footer and the page direction. Sample titles are bilingual and switch with the page; anything you typed stays as you typed it. Dates keep the year-month-day form and figures keep Latin digits.</p>
+
+<div class="pb"></div>
+<p class="k ar">لمبة · دليل الاستخدام الكامل · ٢٠٢٦-١٢-١٧</p>
+<h1 class="ar">لمبة — لمبة واحدة لكل حاجة مستنيها</h1>
+<div class="ar">
+<p>لمبة لوحة لمبات. كل صف حاجة واحدة مستنيها، ومعاها لمبة بتنوّر طول ما إنت مستني وبتطفي لما الحاجة توصل، وكمان تاريخ بداية الانتظار وعدد الأيام. فيه عمود واحد وشريط إضافة تحت، ومفيش قوايم. الدليل ده بيسمي كل عنصر، ويدي القاعدة اللي ورا عدّاد الأيام والعدادات، ويقول كل خانة بتاخد إيه، ويمشي اللوحة من حالتها النموذجية لانتظار جديد ووصول وشيل.</p>
+<div class="box"><b>كل حاجة هنا تجريبية.</b> الانتظارات سجلات نموذجية على الجهاز ده. مفيش حاجة بتتبعت في أي مكان، ومفيش حاجة بتتطلب، ومفيش فلوس بتتحصل. و<b>01203151804</b> رقم تواصل مطبوع في الشريط والفوتر.</div>
+
+<h2>١ · الشاشة من فوق لتحت</h2>
+<h3>١.١ الشريط والهيدر</h3>
+<ul>
+<li><b>للتواصل 01203151804</b> و<b>لمبة لكل حاجة مستنيها</b>.</li>
+<li><b>LAMBA</b> ومعاها <b>لمبة</b>، وبعدهم <b>دليل</b> وزرار اللغة.</li>
+</ul>
+<h3>١.٢ العنوان والعدادات</h3>
+<ul>
+<li><b>اللي لسه مستنيه</b>.</li>
+<li>سطر تحته: <b>اضغط على اللمبة لما الحاجة توصل. النور بيطفي والصف بيحفظ التاريخ.</b></li>
+<li>العدادات، مثلًا <b>2 مستني · 1 وصل</b>.</li>
+</ul>
+<h3>١.٣ الصف</h3>
+<ul>
+<li>اللمبة على الشمال (وعلى اليمين في العربي): برتقالية ونوّارة طول ما إنت مستني، وغامقة ومسطحة لما توصل.</li>
+<li>العنوان، وبعده <b>مستني من 2026-12-13 · 4 أيام</b>.</li>
+<li>ختم <b>وصل</b> بيظهر بس لما اللمبة تطفي.</li>
+<li>علامة <b>×</b> صغيرة في الآخر بتشيل الصف.</li>
+</ul>
+<h3>١.٤ شريط الإضافة</h3>
+<ul>
+<li>مثبت تحت: <b>مستني إيه</b>، و<b>مستني من</b> بتاريخ النهاردة، و<b>ضيف</b>.</li>
+<li>سطر تحت الشريط للرسالة الوحيدة اللي ممكن تظهر: <b>اكتب مستني إيه.</b></li>
+</ul>
+<h3>١.٥ الفوتر</h3>
+<p>اسم صاحب العمل، و<b>01203151804</b>، و<b>WhatsApp</b>، وملاحظة النموذج، و<b>طريقة استخدام لمبة (PDF)</b>، و<b>بدون إنترنت · عربي وإنجليزي</b>.</p>
+
+<h2>٢ · أول تشغيل، خطوة بخطوة</h2>
+<ol>
+<li><b>افتح التطبيق.</b> تلات صفوف على اللوحة: شحنة مستنية ٤ أيام، ورد من صاحب الشقة مستني ٩ أيام، وميعاد تأشيرة وصل بعد ٢١ يوم من بداية الانتظار. والعدادات بتقرا <b>2 مستني · 1 وصل</b>.</li>
+<li><b>اقرا صف.</b> لمبة الشحنة برتقالية ونوّارة، وسطرها بيقرا <b>مستني من … · 4 أيام</b>.</li>
+<li><b>علّم وصول.</b> اضغط لمبة صف الشحنة. اللمبة تطفي، والصف يبهت، وختم <b>وصل</b> يظهر، والعدادات تبقى <b>1 مستني · 2 وصل</b>. والصف بيحفظ تاريخه وعدد أيامه.</li>
+<li><b>ارجّعها.</b> اضغط نفس اللمبة تاني والصف يرجع مستني والعدادات ترجع زي الأول.</li>
+<li><b>ضيف انتظار.</b> اكتب <code>تجديد تصريح العمل</code> في خانة تحت، وسيب التاريخ النهاردة، واضغط <b>ضيف</b>. الصف الجديد يظهر في الأول، مستني، وبيقرا <b>مستني من النهاردة · النهاردة</b>.</li>
+<li><b>جرب عنوان فاضي.</b> اضغط <b>ضيف</b> والخانة فيها مسافات بس: رسالة <b>اكتب مستني إيه.</b> تظهر ومفيش حاجة بتتضاف.</li>
+<li><b>شيل صف.</b> اضغط <b>×</b> على أي صف ويختفي فورًا، والعدادات تتحدث.</li>
+<li><b>غيّر اللغة.</b> اضغط <b>English</b>: عناوين النموذج والعدادات وسطور الصفوف وشريط الإضافة والفوتر كلهم بيتقلبوا، والصفحة تتحول للشمال ليمين.</li>
+</ol>
+
+<h2>٣ · عدّاد الأيام والعدادات بيتحسبوا إزاي</h2>
+<ul>
+<li><b>الأيام</b> = تاريخ النهاردة ناقص تاريخ <b>مستني من</b>، بأيام كاملة، من نص الليل.</li>
+<li>الانتظار اللي بدأ النهاردة بيقرا <b>النهاردة</b> بدل رقم.</li>
+<li>يوم واحد بيقرا <b>1 يوم</b>؛ واتنين أو أكتر بيقروا <b>2 أيام</b> و<b>9 أيام</b> و<b>21 أيام</b>.</li>
+<li>تاريخ في المستقبل مش بيعمل عدّاد سالب: الرقم بيتثبت على صفر ويقرا <b>النهاردة</b>.</li>
+<li><b>مستني</b> بيعد الصفوف اللي لمبتها نوّارة؛ و<b>وصل</b> بيعد الباقي. والاتنين مجموعهم دايمًا عدد الصفوف.</li>
+<li>الصف الواصل بيحفظ تاريخه وعدد أيامه؛ والعدد بيفضل يزيد لأنه بيقيس من بداية الانتظار مش من الوصول.</li>
+<li>الصفوف معروضة الأحدث الأول: أي انتظار جديد بيروح فوق، وصفوف النموذج بتحافظ على ترتيب بدايتها.</li>
+</ul>
+
+<h2>٤ · مرجع الخانات</h2>
+<table>
+<tr><th>الخانة</th><th>الافتراضي</th><th>تكتب إيه</th><th>لو فاضية أو غلط</th></tr>
+<tr><td>مستني إيه</td><td>فاضية</td><td>لحد ٦٠ حرف، اسم الحاجة</td><td>مطلوبة. ومسافات بس بتظهر <b>اكتب مستني إيه.</b> ومفيش حاجة بتتضاف. والأطول بيتقطع عند ٦٠.</td></tr>
+<tr><td>مستني من</td><td>النهاردة</td><td>تاريخ</td><td>اختيارية؛ وسايبها زي ما هي معناها النهاردة. والتاريخ اللي فات مقبول وبيخلي عدد الأيام أكبر.</td></tr>
+</table>
+
+<h2>٥ · كل عنصر بيعمل إيه</h2>
+<table>
+<tr><th>العنصر</th><th>النتيجة بالظبط</th></tr>
+<tr><td>اللمبة</td><td>بتقلب الصف بين مستني ووصل، وبتيحفظ، وبتحدّث العدّادين، وبتدي الصف نبضة قصيرة وهو بيستقر.</td></tr>
+<tr><td><b>ضيف</b></td><td>بيضيف الانتظار فوق اللوحة مستني، ويفضي خانة العنوان، ويسيب التاريخ زي ما هو، ويحدّث العدّادين.</td></tr>
+<tr><td><b>×</b> على الصف</td><td>بيشيل الصف فورًا، بدون سؤال وبدون رجوع، ويحدّث العدّادين.</td></tr>
+<tr><td>زرار اللغة</td><td>بيقلب كل المسميات وعناوين النموذج والعدادات وسطور الصفوف والختم وشريط الإضافة واتجاه الصفحة. واللغة بتتحفظ.</td></tr>
+<tr><td><b>دليل</b> ولينك الدليل في الفوتر</td><td>بيفتحوا الملف ده.</td></tr>
+</table>
+
+<h2>٦ · مثال كامل بأرقام حقيقية</h2>
+<table>
+<tr><th>الخطوة</th><th>تعمل إيه</th><th>تشوف إيه</th></tr>
+<tr><td>١</td><td>تفتح التطبيق</td><td>2 مستني · 1 وصل؛ شحنة ٤ أيام، ورد صاحب الشقة ٩ أيام، وميعاد تأشيرة ٢١ يوم وواصل</td></tr>
+<tr><td>٢</td><td>تضغط لمبة الشحنة</td><td>1 مستني · 2 وصل، وصف الشحنة باهت وعليه ختم <b>وصل</b></td></tr>
+<tr><td>٣</td><td>تضيف <code>تجديد تصريح العمل</code> بتاريخ النهاردة</td><td>2 مستني · 2 وصل؛ والصف الجديد في الأول وبيقرا <b>مستني من النهاردة · النهاردة</b></td></tr>
+<tr><td>٤</td><td>تضيف <code>رد فلوس التأمين</code> بتاريخ قبل ١٢ يوم</td><td>3 مستني · 2 وصل؛ والصف الجديد بيقرا <b>12 أيام</b></td></tr>
+<tr><td>٥</td><td>تضغط لمبة صف التأمين</td><td>2 مستني · 3 وصل، والصف لسه بيقرا <b>12 أيام</b></td></tr>
+<tr><td>٦</td><td>تضغط <b>×</b> على صف الشحنة</td><td>2 مستني · 2 وصل وصف الشحنة اختفى</td></tr>
+<tr><td>٧</td><td>تضغط <b>English</b></td><td>نفس التلات صفوف بعناوين النموذج بالإنجليزي، والعدادات <b>2 waiting · 2 arrived</b>، والصفحة شمال ليمين</td></tr>
+</table>
+
+<h2>٧ · الحالات الاستثنائية ولمبة بيعمل إيه</h2>
+<table>
+<tr><th>الحالة</th><th>بيحصل إيه</th></tr>
+<tr><td>انتظار بدأ النهاردة</td><td>بيقرا <b>النهاردة</b>، مش <b>0 أيام</b>.</td></tr>
+<tr><td>انتظار بدأ إمبارح</td><td>بيقرا <b>1 يوم</b>.</td></tr>
+<tr><td>تاريخ في المستقبل</td><td>مقبول، وعدد الأيام بيفضل <b>النهاردة</b> ومش بيبقى سالب.</td></tr>
+<tr><td>تعليم الوصول مرتين</td><td>مش مشكلة: الضغطة التانية بترجع الصف مستني. اللمبة مفتاح، مش إجراء باتجاه واحد.</td></tr>
+<tr><td>شيل صف بالغلط</td><td>مفيش رجوع؛ الصف بيروح ولازم يتضاف تاني.</td></tr>
+<tr><td>انتظارين بنفس العنوان</td><td>الاتنين بيفضلوا صفوف منفصلة بتاريخهم.</td></tr>
+<tr><td>صفوف النموذج بعد تغيير اللغة</td><td>عناوينها بلغتين وبتتقلب مع الصفحة؛ والصفوف اللي كتبتها بنفسك بتفضل بنفس كلامك.</td></tr>
+<tr><td>ريفريش الصفحة</td><td>كل صف وحالته بيفضلوا، لأنهم محفوظين على الجهاز ده.</td></tr>
+<tr><td>مسح بيانات المتصفح</td><td>اللوحة ترجع للتلات صفوف النموذجية.</td></tr>
+<tr><td>جهاز تاني</td><td>لوحة منفصلة؛ مفيش مزامنة.</td></tr>
+</table>
+
+<h2>٨ · العربي والإنجليزي</h2>
+<p>زرار اللغة بيقلب التطبيق كله: الشريط والعنوان وشرحه والعدادات وسطور الصفوف وختم وصل وشريط الإضافة ومثاله والرسالة الوحيدة والفوتر واتجاه الصفحة. وعناوين النموذج بلغتين وبتتقلب مع الصفحة؛ وأي حاجة كتبتها بنفسك بتفضل زي ما كتبتها. والتواريخ بتفضل بصيغة سنة-شهر-يوم والأرقام بأرقام لاتينية.</p>
+
+<footer>
+<p><b>احمد عصام محمد توفيق حسن</b> · 01203151804 · WhatsApp</p>
+<p>لمبة قطعة بورتفوليو: تطبيق ساكن، وسجلاته على الجهاز ده، بدون قاعدة بيانات وبدون إرسال وبدون تحليلات. النسخة الإنجليزية في النصف الأول بنفس مستوى التفصيل.</p>
+</footer>
+</div>
+</body></html>
