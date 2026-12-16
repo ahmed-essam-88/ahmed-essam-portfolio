@@ -95,20 +95,25 @@ function render() {
 function renderShares() {
   const box = document.getElementById("sharebox");
   if (state.mode !== "weighted") { box.innerHTML = ""; return; }
-  if (!state.shares.length) state.shares = [{ n: lang === "en" ? "Person 1" : "شخص ١", w: 1 }, { n: lang === "en" ? "Person 2" : "شخص ٢", w: 1 }];
+  if (!state.shares.length) state.shares = [{ n: "", w: 1 }, { n: "", w: 1 }];
+  const defaultName = (i) => (lang === "ar" ? "شخص " + (i + 1) : "Person " + (i + 1));
   box.innerHTML = `
     <p class="k" style="margin-top:20px">${t("shares")}</p>
     ${state.shares.map((p, i) => `<div class="grid" style="grid-template-columns:2fr 1fr auto;gap:10px;margin-top:8px">
-      <label>${t("name")}<input data-n="${i}" value="${esc(p.n)}" maxlength="30"></label>
+      <label>${t("name")}<input data-n="${i}" value="${esc(p.n || defaultName(i))}" maxlength="30"></label>
       <label>${t("share")}<input data-w="${i}" type="number" min="0" step="0.5" value="${p.w}"></label>
       <label>&nbsp;<button class="ghost" data-rm="${i}" type="button">${t("remove")}</button></label>
     </div>`).join("")}
     <p style="margin-top:10px"><button class="ghost" id="addshare" type="button">${t("addshare")}</button></p>`;
-  box.querySelectorAll("[data-n]").forEach((el) => el.addEventListener("input", () => { state.shares[Number(el.dataset.n)].n = el.value; update(); }));
+  box.querySelectorAll("[data-n]").forEach((el) => el.addEventListener("input", () => {
+    const i = Number(el.dataset.n);
+    state.shares[i].n = el.value === defaultName(i) ? "" : el.value;
+    update();
+  }));
   box.querySelectorAll("[data-w]").forEach((el) => el.addEventListener("input", () => { state.shares[Number(el.dataset.w)].w = Number(el.value || 0); update(); }));
   box.querySelectorAll("[data-rm]").forEach((el) => el.addEventListener("click", () => { state.shares.splice(Number(el.dataset.rm), 1); render(); }));
   document.getElementById("addshare").addEventListener("click", () => {
-    state.shares.push({ n: (lang === "en" ? "Person " : "شخص ") + (state.shares.length + 1), w: 1 });
+    state.shares.push({ n: "", w: 1 });
     render();
   });
 }
@@ -140,7 +145,7 @@ function update() {
     ${state.mode === "weighted" ? state.shares.map((p) => {
       const tw = state.shares.reduce((a, x) => a + Number(x.w || 0), 0) || 1;
       const amt = r.total * (Number(p.w || 0) / tw);
-      return `<div class="row"><span>${esc(p.n)} · ${p.w}</span><b>${money(state.round ? Math.ceil(amt / 5) * 5 : amt)}</b></div>`;
+      return `<div class="row"><span>${esc(p.n || defaultName(state.shares.indexOf(p)))} · ${p.w}</span><b>${money(state.round ? Math.ceil(amt / 5) * 5 : amt)}</b></div>`;
     }).join("") : ""}`;
 }
 document.getElementById("lang").addEventListener("click", () => {
