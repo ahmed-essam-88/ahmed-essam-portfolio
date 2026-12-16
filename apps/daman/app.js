@@ -14,7 +14,10 @@ const L = {
   datanote: ["Saved in this browser only. Download a backup before clearing your browser data.", "محفوظ في المتصفح ده بس. نزّل نسخة احتياطية قبل ما تمسح بيانات المتصفح."],
   fnote: ["Everything you enter stays in this browser. No account, no server, nothing sent anywhere. 01203151804 is a contact number, not a payment target.", "كل اللي بتكتبه بيفضل في المتصفح ده. مفيش حساب ولا سيرفر ولا حاجة بتتبعت لأي مكان. و01203151804 رقم للتواصل مش للدفع."],
   footguide: ["How to use DAMAN (PDF)", "طريقة استخدام ضمان (PDF)"],
-  stats: ["items tracked", "In warranty", "Ending within 60 days", "Total paid"],
+  statitems: ["items tracked", "حاجات متسجلة"],
+  statactive: ["In warranty", "في الضمان"],
+  statsoon: ["Ending within 60 days", "هتخلص في ٦٠ يوم"],
+  statpaid: ["Total paid", "إجمالي المدفوع"],
   days: ["days left", "يوم باقي"],
   expiredd: ["expired", "منتهي"],
   nowarranty: ["no warranty", "بدون ضمان"],
@@ -106,10 +109,10 @@ function renderStats(list) {
   const soon = list.filter((i) => status(i) === "soon").length;
   const paid = list.reduce((s, i) => s + Number(i.price || 0), 0);
   document.getElementById("stats").innerHTML = [
-    [list.length, t("stats")[0]],
-    [active, t("stats")[1]],
-    [soon, t("stats")[2]],
-    [paid.toLocaleString("en-US") + " EGP", t("stats")[3]]
+    [list.length, t("statitems")],
+    [active, t("statactive")],
+    [soon, t("statsoon")],
+    [paid.toLocaleString("en-US") + " EGP", t("statpaid")]
   ].map(([v, k]) => `<div class="stat"><b>${v}</b><span>${k}</span></div>`).join("");
 }
 
