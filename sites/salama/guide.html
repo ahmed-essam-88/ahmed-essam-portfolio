@@ -1,51 +1,265 @@
 <!doctype html>
-<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>SALAMA — how to use this site</title>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>SALAMA — complete usage guide</title>
 <style>
-@page{size:A4;margin:16mm}
-body{font:13px/1.55 "Barlow Semi Condensed","Segoe UI",Arial,sans-serif;color:#23272B;max-width:800px;margin:0 auto;padding:24px}
-h1{font:400 28px/1.15 "Saira Stencil One","Barlow Semi Condensed",sans-serif;margin:0 0 4px}
-h2{font-size:15px;margin:24px 0 8px;border-bottom:2px solid #23272B;padding-bottom:5px}
-.k{font:700 11px/1 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#FF6A00}
-ol,ul{margin:8px 0 0;padding-inline-start:20px}li{margin-bottom:6px}
+@page{size:A4;margin:15mm}
+body{font:11.5px/1.6 "Source Sans 3","Segoe UI",Arial,sans-serif;color:#1d2420;max-width:820px;margin:0 auto;padding:20px;background:#f7f8f6}
+h1{font:600 24px/1.2 "Archivo",Georgia,serif;margin:0 0 4px}
+h2{font:700 15px/1.2 "Archivo",Georgia,serif;margin:18px 0 6px;border-bottom:2px solid #1d2420;padding-bottom:3px;page-break-after:avoid}
+h3{font:700 11px/1.3 "Source Sans 3",sans-serif;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.08em;color:#0f6b3d;page-break-after:avoid}
+.k{font:700 10px/1 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#0f6b3d}
+ol,ul{margin:5px 0 0;padding-inline-start:18px}li{margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin-top:6px;font-size:10.5px}
+th,td{border:1px solid #cfd6cf;padding:4px 6px;text-align:start;vertical-align:top}
+th{background:#eaf0ea}
+code{font:600 10.5px/1.4 ui-monospace,monospace;background:#eaf0ea;padding:1px 4px;border-radius:3px}
 .ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
-.box{border:2px solid #23272B;border-inline-start:8px solid #FF6A00;background:#f7f7f5;padding:12px 14px;margin:16px 0}
-table{width:100%;border-collapse:collapse;margin-top:8px;font-size:12px}
-th,td{border:1px solid #d8d8d2;padding:7px;text-align:start}th{background:#efefeb}
-footer{margin-top:26px;border-top:2px solid #23272B;padding-top:10px;font-size:12px;color:#5c646b}
+.box{border:1px solid #cfd6cf;border-inline-start:5px solid #0f6b3d;background:#fbfcfb;padding:8px 10px;margin:10px 0}
+footer{margin-top:18px;border-top:2px solid #1d2420;padding-top:8px;font-size:10.5px;color:#5c665f}
+.pb{page-break-before:always}
 </style></head><body>
-<p class="k">SALAMA · how to use</p>
-<h1>Every extinguisher on site, with a light that tells the truth</h1>
-<p>SALAMA is a fire-safety register: each unit with its code, zone, type and size, the date it was last inspected, the date the next inspection is due, and a status light. You can book an inspection for any unit, and the desk closes the booking and moves the next due date.</p>
-<div class="box"><b>Sample register.</b> Units, inspections and bookings are demo records kept in this browser. No payment is taken, no inspection is real, and <b>01203151804</b> is a contact number, not a payment target.</div>
-<h2>1 · Read the register</h2>
-<ol><li>The four signs at the top count units, overdue, due within 60 days, and in date.</li>
-<li>The table lists every unit. The light beside each one: <b>green</b> in date, <b>amber</b> due within 60 days, <b>red</b> overdue, and overdue rows are tinted.</li>
-<li>Next due is worked out from the last inspection plus one year, so it is never typed by hand.</li></ol>
-<h2>2 · Add a unit</h2>
-<ol><li>Fill the code, zone, type, size, installed date and last inspection date.</li>
-<li>Press "Add to the register". It appears at the top with its own light and next due date.</li></ol>
-<h2>3 · Book an inspection</h2>
-<ol><li>Press "Book inspection" on any row.</li>
-<li>Enter your name, phone, the preferred date and a note for the inspector.</li>
-<li>Press "Send the booking" and you get a reference like SL-4F2K.</li></ol>
-<h2>4 · Inspections and the desk</h2>
-<ul><li><b>Inspections</b> lists every booking made in this browser with its reference, unit, date and contact.</li>
-<li><b>Desk</b> lists the same bookings with a "Mark inspected" button. Pressing it sets that unit's last inspection to the booked date, which moves its next due date and switches the light, then removes the booking.</li></ul>
-<h2>5 · Arabic and English</h2>
-<p>The header button switches the whole site between English and Arabic with right-to-left layout, including zones, types and statuses. Codes and dates keep the same format.</p>
-<h2 class="ar">كيف تستخدم سلامة (عربي)</h2>
-<div class="ar">
-<p>سلامة سجل سلامة من الحريق: كل طفاية بكودها وقسمها ونوعها وحجمها، وتاريخ آخر معاينة، وتاريخ المعاينة الجاية، ونور حالة. وتقدر تحجز معاينة لأي وحدة، والمكتب يقفل الحجز ويحرك تاريخ المعاينة الجاية.</p>
-<div class="box"><b>سجل نموذجي.</b> الوحدات والمعاينات والحجوزات سجلات تجريبية في المتصفح ده. مفيش فلوس بتتحصل ومفيش معاينة حقيقية، و<b>01203151804</b> رقم للتواصل مش للدفع.</div>
+<p class="k">SALAMA · complete usage guide · version 2026-12-17</p>
+<h1>SALAMA — every control in the fire-safety register</h1>
+<p>SALAMA keeps the register of extinguishers on a site: the code, the zone, the type and size, the last inspection, the next due date and a status light. It books an inspection for a unit, and the desk marks the unit inspected, which moves its next due date forward a year. This guide names every control in order, gives the exact rule behind each status, states what each field accepts, and books and closes a real inspection from the sample register.</p>
+<div class="box"><b>Everything here is a demo.</b> Units, inspections and bookings are sample records kept in this browser. No payment is taken and no inspection is real. <b>01203151804</b> is a contact number printed in the strip and footer, not a payment target.</div>
+
+<h2>1 · The screens, in order</h2>
+<h3>1.1 The strip and the header</h3>
+<ul>
+<li><b>احمد عصام محمد توفيق حسن</b> and <b>Contact 01203151804</b> (<b>للتواصل 01203151804</b>).</li>
+<li><b>SALAMA</b> with <b>fire-safety register</b> (<b>سجل السلامة من الحريق</b>).</li>
+<li>Four links: <b>Register</b>, <b>Inspections</b>, <b>Desk</b>, <b>Guide</b> (<b>السجل</b>, <b>المعاينات</b>, <b>المكتب</b>, <b>دليل</b>), and the language button.</li>
+</ul>
+<h3>1.2 The register page</h3>
+<ul>
+<li>A hero block: <b>Every extinguisher on site,</b> / <b>with a light that tells the truth.</b>, a paragraph explaining what the register holds, and the sample note.</li>
+<li>Four sign cards: <b>units</b>, <b>overdue</b>, <b>due in 60 days</b>, <b>in date</b> (<b>وحدة</b>, <b>متأخرة</b>, <b>مستحقة في ٦٠ يوم</b>, <b>سارية</b>).</li>
+<li><b>All units</b> (<b>كل الوحدات</b>) with the register table: <b>Code</b>, <b>Zone</b>, <b>Type</b>, <b>Size</b>, <b>Last inspection</b>, <b>Next due</b>, <b>Status</b>, and a <b>Book inspection</b> button on each row.</li>
+<li>The status cell holds a coloured light and one of three words: <b>Overdue</b>, <b>Due soon</b>, <b>In date</b> (<b>متأخرة</b>, <b>قربت</b>, <b>سارية</b>). Overdue rows are tinted across the whole row.</li>
+<li><b>Add a unit</b> (<b>ضيف وحدة</b>) with six fields and the <b>Add to the register</b> button (<b>ضيف للسجل</b>).</li>
+</ul>
+<h3>1.3 The booking page</h3>
+<ul>
+<li><b>Back</b> returns to the register.</li>
+<li><b>Book an inspection</b> (<b>احجز معاينة</b>) with a summary line: the unit code, the zone, the type and size, and <b>Next due</b> with its date.</li>
+<li>Four fields: <b>Your name</b>, <b>Phone</b>, <b>Preferred date</b>, <b>Anything the inspector should know</b>, and the <b>Send the booking</b> button.</li>
+<li>After sending, the form is replaced by a ticket: <b>Booked</b> (<b>اتحجز</b>), the reference such as <b>SL-9K3T</b>, the unit code with the date, and the sample note.</li>
+</ul>
+<h3>1.4 Inspections</h3>
+<p>A table of every booking in this browser: <b>Reference</b>, <b>Unit</b>, <b>Date</b>, <b>Contact</b> with the phone under the name. With nothing booked it reads <b>Nothing booked yet.</b></p>
+<h3>1.5 The desk</h3>
+<p>The same bookings with an extra <b>Anything the inspector should know</b> column, a dash when empty, and a <b>Mark inspected</b> button on each row.</p>
+<h3>1.6 The footer</h3>
+<p>The owner's name, the note that these are demo records, then <b>01203151804</b>, <b>WhatsApp</b> and <b>How to use SALAMA (PDF)</b>.</p>
+
+<h2>2 · First run, step by step</h2>
 <ol>
-<li><b>اقرا السجل:</b> الأربع لوحات فوق بيعدّوا الوحدات والمتأخرة والمستحقة في ٦٠ يوم والسارية. والنور جانب كل وحدة: أخضر سارية، أصفر قربت، أحمر متأخرة.</li>
-<li><b>التاريخ الجاي</b> بيتحسب من آخر معاينة زائد سنة، مش مكتوب بإيدك.</li>
-<li><b>ضيف وحدة:</b> الكود والقسم والنوع والحجم وتاريخ التركيب وآخر معاينة، واضغط "ضيف للسجل".</li>
-<li><b>احجز معاينة:</b> من أي صف، اكتب اسمك وتليفونك والتاريخ والملاحظة، واضغط "ابعت الحجز" وتاخد رقم زي SL-4F2K.</li>
-<li><b>المكتب:</b> بيعرض الحجوزات، وزرار "اتعاينت" بيحدّث آخر معاينة ويحرك التاريخ الجاي ويشيل الحجز.</li>
-<li><b>العربي والإنجليزي:</b> الزرار اللي فوق بيقلب الموقع كله والاتجاه بيتحول لليمين.</li>
+<li><b>Open the register.</b> Five sample units are listed. The sign cards read <b>5 units</b>, <b>2 overdue</b>, <b>0 due in 60 days</b> and <b>3 in date</b>.</li>
+<li><b>Read the lights.</b> EX-014 (kitchen, foam, 6 kg) is <b>Overdue</b> because its last inspection was 13 months ago, so its next due date passed. EX-041 (first floor, water, 9 L) is <b>Overdue</b> at 14 months. EX-021, EX-033 and EX-052 are <b>In date</b>.</li>
+<li><b>Book an inspection.</b> On the EX-014 row press <b>Book inspection</b>. The form opens with the unit summary and its next due date.</li>
+<li><b>Fill it.</b> Name, phone, a preferred date and an optional note.</li>
+<li><b>Send it.</b> Press <b>Send the booking</b>. The form is replaced by a ticket with a reference such as <b>SL-9K3T</b>, the unit code and the date.</li>
+<li><b>Check the list.</b> Press <b>Inspections</b>: the booking is there with its reference, unit, date and contact.</li>
+<li><b>Close it at the desk.</b> Press <b>Desk</b> and press <b>Mark inspected</b> on that row. The booking disappears, and EX-014's <b>Last inspection</b> becomes the booking date while <b>Next due</b> moves a year past it.</li>
+<li><b>Watch the signs.</b> Back on the register, the cards change: one fewer overdue, one more in date, and EX-014's light turns green.</li>
+<li><b>Add a unit.</b> Fill the six fields and press <b>Add to the register</b>. The new row appears first with its own light.</li>
 </ol>
+
+<h2>3 · How the due date and the light are worked out</h2>
+<ul>
+<li><b>Next due</b> = the last inspection date plus one year, on the calendar.</li>
+<li><b>Days to due</b> = next due minus today, in whole days.</li>
+<li><b>Overdue</b> — the next due date has passed. The light is red and the whole row is tinted.</li>
+<li><b>Due soon</b> — 0 to 60 days left, both included. The light is amber.</li>
+<li><b>In date</b> — more than 60 days left. The light is green.</li>
+<li>The four sign cards count those three states plus the total number of units.</li>
+<li><b>Mark inspected</b> sets the unit's last inspection to the booking's preferred date, so the next due date becomes that date plus a year. It does not use today's date.</li>
+<li>An inspection booked for a future date therefore moves the next due date further into the future, exactly to that date plus a year.</li>
+</ul>
+
+<h2>4 · Field reference</h2>
+<table>
+<tr><th>Field</th><th>Default</th><th>What to type</th><th>When empty or wrong</th></tr>
+<tr><td>Code</td><td>empty, example <b>EX-061</b></td><td>The unit code, up to 20 characters</td><td>Required: empty blocks the save. Longer text is cut at 20. A duplicate code is allowed and nothing warns you.</td></tr>
+<tr><td>Zone</td><td>Entrance</td><td>Entrance, Kitchen, Store, First floor or Parking</td><td>Always filled by the menu.</td></tr>
+<tr><td>Type</td><td>Powder</td><td>Powder, CO2, Water or Foam</td><td>Always filled by the menu.</td></tr>
+<tr><td>Size</td><td>empty, example <b>6 kg</b></td><td>Up to 12 characters</td><td>Optional; empty shows an empty cell. Longer text is cut at 12.</td></tr>
+<tr><td>Installed</td><td>today</td><td>A date</td><td>Required, but it is not used in any calculation; it is a record only.</td></tr>
+<tr><td>Last inspection</td><td>today</td><td>A date</td><td>Required. It drives the next due date and the light.</td></tr>
+<tr><td>Your name</td><td>empty</td><td>Up to 50 characters</td><td>Required: empty blocks the booking.</td></tr>
+<tr><td>Phone</td><td>empty</td><td>Up to 20 characters, phone keypad on mobile</td><td>Required. Any text is accepted.</td></tr>
+<tr><td>Preferred date</td><td>today</td><td>A date</td><td>Required. A past date is accepted.</td></tr>
+<tr><td>Anything the inspector should know</td><td>empty</td><td>Up to 120 characters</td><td>Optional. Empty shows a dash in the desk.</td></tr>
+</table>
+
+<h2>5 · What each control does</h2>
+<table>
+<tr><th>Control</th><th>The exact result</th></tr>
+<tr><td><b>Add to the register</b></td><td>Saves the unit at the top of the table, recalculates the four sign cards, and gives the new row its light from its last inspection date.</td></tr>
+<tr><td><b>Book inspection</b> on a row</td><td>Opens the booking form for that unit with its code, zone, type, size and next due date.</td></tr>
+<tr><td><b>Send the booking</b></td><td>Saves the booking, hides the form and shows the ticket with a reference such as <b>SL-9K3T</b>. The reference is <b>SL-</b> plus four random letters or digits.</td></tr>
+<tr><td><b>Inspections</b></td><td>Lists every booking in this browser, newest first: reference, unit, date, contact.</td></tr>
+<tr><td><b>Mark inspected</b> at the desk</td><td>Sets that unit's last inspection to the booking date, removes the booking from the list, and recalculates the light. No confirmation is asked and there is no undo.</td></tr>
+<tr><td><b>Back</b></td><td>Returns from the booking form to the register.</td></tr>
+<tr><td>The language button</td><td>Switches every label, the zones and types, the three status words, the form, the messages and the page direction. The language is remembered.</td></tr>
+</table>
+
+<h2>6 · A complete example with real numbers</h2>
+<p>Start from the five sample units: 5 units, 2 overdue, 0 due in 60 days, 3 in date.</p>
+<table>
+<tr><th>Step</th><th>What you do</th><th>What you see</th></tr>
+<tr><td>1</td><td>Read the EX-014 row</td><td>Kitchen · Foam · 6 kg · last inspection 13 months ago · <b>Overdue</b></td></tr>
+<tr><td>2</td><td>Press <b>Book inspection</b> on EX-014</td><td>Form with <b>EX-014 · Kitchen · Foam 6 kg</b> and its next due date</td></tr>
+<tr><td>3</td><td>Name <code>Ahmed</code>, phone <code>01203151804</code>, preferred date <code>2026-12-20</code>, note <code>Store room, second door.</code></td><td>The four fields filled</td></tr>
+<tr><td>4</td><td>Press <b>Send the booking</b></td><td>Ticket: <b>Booked</b>, reference <b>SL-</b> plus four characters, <b>EX-014 · 2026-12-20</b></td></tr>
+<tr><td>5</td><td>Open <b>Inspections</b></td><td>One row: the reference, EX-014, 2026-12-20, Ahmed with 01203151804 under it</td></tr>
+<tr><td>6</td><td>Open <b>Desk</b> and press <b>Mark inspected</b></td><td>The row disappears from the desk and from Inspections</td></tr>
+<tr><td>7</td><td>Return to the register</td><td>EX-014: last inspection <b>2026-12-20</b>, next due <b>2027-12-20</b>, light green, <b>In date</b></td></tr>
+<tr><td>8</td><td>Read the sign cards</td><td><b>5 units</b>, <b>1 overdue</b>, <b>0 due in 60 days</b>, <b>4 in date</b></td></tr>
+<tr><td>9</td><td>Add unit: code <code>EX-061</code>, Store, CO2, <code>5 kg</code>, installed today, last inspection <code>2026-01-05</code></td><td>New first row, last inspection 2026-01-05, next due 2027-01-05, light green, and the cards become <b>6 units</b>, <b>1 overdue</b>, <b>0 due in 60 days</b>, <b>5 in date</b></td></tr>
+</table>
+
+<h2>7 · Edge cases and what SALAMA does</h2>
+<table>
+<tr><th>Situation</th><th>What happens</th></tr>
+<tr><td>Next due is today</td><td>0 days left, so the light is amber and the row reads <b>Due soon</b>, not overdue.</td></tr>
+<tr><td>Exactly 60 days left</td><td>Still <b>Due soon</b>, because the rule is 60 or fewer.</td></tr>
+<tr><td>Last inspection in the future</td><td>Allowed. The next due date lands a year past it and the light stays green.</td></tr>
+<tr><td>Two units with the same code</td><td>Both are kept and both appear in the table. Nothing checks for duplicates.</td></tr>
+<tr><td>A booking for a past date</td><td>Accepted. Marking it inspected sets the last inspection to that past date, so the unit can stay overdue.</td></tr>
+<tr><td>Marking the same booking twice</td><td>Not possible: the booking is removed on the first press, and there is no undo.</td></tr>
+<tr><td>Marking a booking for a unit that was deleted</td><td>Units cannot be deleted here, so the row always matches.</td></tr>
+<tr><td>Refreshing the page</td><td>The register and the bookings stay, because both are saved in this browser. A half-filled form is lost.</td></tr>
+<tr><td>A different browser or device</td><td>An empty list of bookings and the sample register, because nothing is shared between devices.</td></tr>
+<tr><td>Clearing browser data</td><td>Every added unit and every booking is lost.</td></tr>
+</table>
+
+<h2>8 · Arabic and English</h2>
+<p>The header button switches the whole page: the strip, the links, the hero, the four sign cards, the table headings, the zone and type names, the three status words, the add form and its placeholders, the booking form, the ticket, both tables and the footer. The page flips to right to left, and the codes, dates and sizes keep their Latin form so a register entry stays readable on paper.</p>
+
+<div class="pb"></div>
+<p class="k ar">سلامة · دليل الاستخدام الكامل · ٢٠٢٦-١٢-١٧</p>
+<h1 class="ar">سلامة — كل عنصر في سجل السلامة من الحريق</h1>
+<div class="ar">
+<p>سلامة بيمسك سجل الطفايات في الموقع: الكود والقسم والنوع والحجم وآخر معاينة والمعاينة الجاية ونور حالة. وبيحجز معاينة لوحدة، والمكتب بيعلّمها متفحصة فبيحرك تاريخ المعاينة الجاية سنة لقدام. الدليل ده بيسمي كل عنصر بالترتيب، ويدي القاعدة اللي ورا كل حالة، ويقول كل خانة بتاخد إيه، ويحجز معاينة ويقفلها من السجل النموذجي.</p>
+<div class="box"><b>كل حاجة هنا تجريبية.</b> الوحدات والمعاينات والحجوزات سجلات نموذجية محفوظة في المتصفح ده. مفيش فلوس بتتحصل ومفيش معاينة حقيقية. و<b>01203151804</b> رقم تواصل مطبوع في الشريط والفوتر، مش وسيلة دفع.</div>
+
+<h2>١ · الشاشات بالترتيب</h2>
+<h3>١.١ الشريط والهيدر</h3>
+<ul>
+<li><b>احمد عصام محمد توفيق حسن</b> و<b>للتواصل 01203151804</b>.</li>
+<li><b>SALAMA</b> ومعاها <b>سجل السلامة من الحريق</b>.</li>
+<li>أربع لينكات: <b>السجل</b> و<b>المعاينات</b> و<b>المكتب</b> و<b>دليل</b>، وزرار اللغة.</li>
+</ul>
+<h3>١.٢ صفحة السجل</h3>
+<ul>
+<li>بلوك البداية: <b>كل طفاية في الموقع،</b> / <b>بنور بيقول الحقيقة.</b>، وفقرة بتشرح السجل فيه إيه، وملاحظة النموذج.</li>
+<li>أربع لوحات: <b>وحدة</b> و<b>متأخرة</b> و<b>مستحقة في ٦٠ يوم</b> و<b>سارية</b>.</li>
+<li><b>كل الوحدات</b> وجدول السجل: <b>الكود</b> و<b>القسم</b> و<b>النوع</b> و<b>الحجم</b> و<b>آخر معاينة</b> و<b>المعاينة الجاية</b> و<b>الحالة</b>، وزرار <b>احجز معاينة</b> في كل صف.</li>
+<li>خانة الحالة فيها نور ملوّن وواحدة من تلات كلمات: <b>متأخرة</b> أو <b>قربت</b> أو <b>سارية</b>. وصفوف المتأخرة لونها متغير على الصف كله.</li>
+<li><b>ضيف وحدة</b> بست خانات وزرار <b>ضيف للسجل</b>.</li>
+</ul>
+<h3>١.٣ صفحة الحجز</h3>
+<ul>
+<li><b>رجوع</b> بيرجّع للسجل.</li>
+<li><b>احجز معاينة</b> وسطر ملخص: كود الوحدة والقسم والنوع والحجم و<b>المعاينة الجاية</b> بتاريخها.</li>
+<li>أربع خانات: <b>اسمك</b> و<b>التليفون</b> و<b>التاريخ المناسب</b> و<b>أي حاجة المهندس لازم يعرفها</b>، وزرار <b>ابعت الحجز</b>.</li>
+<li>بعد الإرسال الفورم بيتشال وتظهر تذكرة: <b>اتحجز</b>، والرقم زي <b>SL-9K3T</b>، وكود الوحدة والتاريخ، وملاحظة النموذج.</li>
+</ul>
+<h3>١.٤ المعاينات</h3>
+<p>جدول بكل حجز في المتصفح ده: <b>الرقم</b> و<b>الوحدة</b> و<b>التاريخ</b> و<b>التواصل</b> بالاسم وتحته التليفون. ولو مفيش حجز بيكتب <b>مفيش حجز لسه.</b></p>
+<h3>١.٥ المكتب</h3>
+<p>نفس الحجوزات بزيادة عمود <b>أي حاجة المهندس لازم يعرفها</b>، وشرطة لو فاضي، وزرار <b>اتعاينت</b> في كل صف.</p>
+<h3>١.٦ الفوتر</h3>
+<p>اسم صاحب العمل، والملاحظة إن دي سجلات تجريبية، وبعدهم <b>01203151804</b> و<b>WhatsApp</b> و<b>طريقة استخدام سلامة (PDF)</b>.</p>
+
+<h2>٢ · أول تشغيل، خطوة بخطوة</h2>
+<ol>
+<li><b>افتح السجل.</b> خمس وحدات نموذجية معروضة. واللوحات بتقرا <b>5 وحدة</b> و<b>2 متأخرة</b> و<b>0 مستحقة في ٦٠ يوم</b> و<b>3 سارية</b>.</li>
+<li><b>اقرا الأنوار.</b> EX-014 (المطبخ، فوم، 6 kg) <b>متأخرة</b> لأن آخر معاينة كانت من ١٣ شهر، فالمعاينة الجاية عدّت. وEX-041 (الدور الأول، مياه، 9 L) <b>متأخرة</b> عند ١٤ شهر. وEX-021 وEX-033 وEX-052 <b>سارية</b>.</li>
+<li><b>احجز معاينة.</b> على صف EX-014 اضغط <b>احجز معاينة</b>. الفورم يفتح بملخص الوحدة وتاريخ المعاينة الجاية.</li>
+<li><b>املا الفورم.</b> الاسم والتليفون والتاريخ المناسب وملاحظة اختيارية.</li>
+<li><b>ابعته.</b> اضغط <b>ابعت الحجز</b>. الفورم بيتشال وتظهر تذكرة برقم زي <b>SL-9K3T</b> وكود الوحدة والتاريخ.</li>
+<li><b>راجع القايمة.</b> اضغط <b>المعاينات</b>: الحجز موجود برقمه ووحدته وتاريخه وتواصله.</li>
+<li><b>اقفلها على المكتب.</b> اضغط <b>المكتب</b> واضغط <b>اتعاينت</b> في الصف ده. الحجز يختفي، و<b>آخر معاينة</b> لـEX-014 تبقى تاريخ الحجز و<b>المعاينة الجاية</b> تتحرك سنة بعده.</li>
+<li><b>اتفرج على اللوحات.</b> ارجع للسجل: اللوحات بتتغير، واحدة أقل متأخرة وواحدة أكتر سارية، ونور EX-014 يبقى أخضر.</li>
+<li><b>ضيف وحدة.</b> املا الست خانات واضغط <b>ضيف للسجل</b>. الصف الجديد يظهر في الأول بنوره.</li>
+</ol>
+
+<h2>٣ · تاريخ الاستحقاق والنور بيتحسبوا إزاي</h2>
+<ul>
+<li><b>المعاينة الجاية</b> = تاريخ آخر معاينة زائد سنة بالتقويم.</li>
+<li><b>الأيام للاستحقاق</b> = المعاينة الجاية ناقص النهاردة، بأيام كاملة.</li>
+<li><b>متأخرة</b>: تاريخ الاستحقاق عدّى. والنور أحمر والصف كله متغير.</li>
+<li><b>قربت</b>: من ٠ لـ٦٠ يوم باقي، الاتنين داخلين. والنور برتقالي.</li>
+<li><b>سارية</b>: أكتر من ٦٠ يوم باقي. والنور أخضر.</li>
+<li>اللوحات الأربعة بتعد التلات حالات دي زائد إجمالي الوحدات.</li>
+<li><b>اتعاينت</b> بيحط آخر معاينة للوحدة على تاريخ الحجز، فالمعاينة الجاية تبقى التاريخ ده زائد سنة. ومش بيستخدم تاريخ النهاردة.</li>
+<li>فحجز بتاريخ مستقبلي بيحرك المعاينة الجاية لقدام بالظبط للتاريخ ده زائد سنة.</li>
+</ul>
+
+<h2>٤ · مرجع الخانات</h2>
+<table>
+<tr><th>الخانة</th><th>الافتراضي</th><th>تكتب إيه</th><th>لو فاضية أو غلط</th></tr>
+<tr><td>الكود</td><td>فاضي، ومثاله <b>EX-061</b></td><td>كود الوحدة، لحد ٢٠ حرف</td><td>مطلوب: فاضي بيمنع الحفظ. والأطول بيتقطع عند ٢٠. والكود المكرر مسموح ومفيش تحذير.</td></tr>
+<tr><td>القسم</td><td>المدخل</td><td>المدخل أو المطبخ أو المخزن أو الدور الأول أو الجراج</td><td>دايمًا مليان من القائمة.</td></tr>
+<tr><td>النوع</td><td>بودرة</td><td>بودرة أو ثاني أكسيد الكربون أو مياه أو فوم</td><td>دايمًا مليان من القائمة.</td></tr>
+<tr><td>الحجم</td><td>فاضي، ومثاله <b>6 kg</b></td><td>لحد ١٢ حرف</td><td>اختياري؛ وفاضي بيظهر خانة فاضية. والأطول بيتقطع عند ١٢.</td></tr>
+<tr><td>تاريخ التركيب</td><td>النهاردة</td><td>تاريخ</td><td>مطلوب، لكنه مش داخل في أي حساب؛ سجل بس.</td></tr>
+<tr><td>آخر معاينة</td><td>النهاردة</td><td>تاريخ</td><td>مطلوب. وهو اللي بيحرك المعاينة الجاية والنور.</td></tr>
+<tr><td>اسمك</td><td>فاضية</td><td>لحد ٥٠ حرف</td><td>مطلوبة: فاضية بتمنع الحجز.</td></tr>
+<tr><td>التليفون</td><td>فاضية</td><td>لحد ٢٠ حرف، ولوحة أرقام على الموبايل</td><td>مطلوب. وأي نص مقبول.</td></tr>
+<tr><td>التاريخ المناسب</td><td>النهاردة</td><td>تاريخ</td><td>مطلوب. والتاريخ اللي فات مقبول.</td></tr>
+<tr><td>أي حاجة المهندس لازم يعرفها</td><td>فاضية</td><td>لحد ١٢٠ حرف</td><td>اختيارية. وفاضية بتظهر شرطة في المكتب.</td></tr>
+</table>
+
+<h2>٥ · كل عنصر بيعمل إيه</h2>
+<table>
+<tr><th>العنصر</th><th>النتيجة بالظبط</th></tr>
+<tr><td><b>ضيف للسجل</b></td><td>بيحفظ الوحدة في أول الجدول، ويعيد حساب اللوحات الأربعة، ويدي الصف الجديد نوره من تاريخ آخر معاينة.</td></tr>
+<tr><td><b>احجز معاينة</b> في صف</td><td>بيفتح فورم الحجز للوحدة دي بكودها وقسمها ونوعها وحجمها وتاريخ المعاينة الجاية.</td></tr>
+<tr><td><b>ابعت الحجز</b></td><td>بيحفظ الحجز ويخفي الفورم ويعرض التذكرة برقم زي <b>SL-9K3T</b>. والرقم <b>SL-</b> وأربع حروف أو أرقام عشوائية.</td></tr>
+<tr><td><b>المعاينات</b></td><td>بتعرض كل حجز في المتصفح ده، الأحدث الأول: الرقم والوحدة والتاريخ والتواصل.</td></tr>
+<tr><td><b>اتعاينت</b> في المكتب</td><td>بيحط آخر معاينة للوحدة على تاريخ الحجز، ويشيل الحجز من القايمة، ويعيد حساب النور. ومفيش سؤال تأكيد ومفيش رجوع.</td></tr>
+<tr><td><b>رجوع</b></td><td>بيرجّع من فورم الحجز للسجل.</td></tr>
+<tr><td>زرار اللغة</td><td>بيقلب كل المسميات والأقسام والأنواع وكلمات الحالة التلاتة والفورم والرسايل واتجاه الصفحة. واللغة بتتحفظ.</td></tr>
+</table>
+
+<h2>٦ · مثال كامل بأرقام حقيقية</h2>
+<p>البداية من الخمس وحدات النموذجية: ٥ وحدات، ٢ متأخرة، ٠ مستحقة في ٦٠ يوم، ٣ سارية.</p>
+<table>
+<tr><th>الخطوة</th><th>تعمل إيه</th><th>تشوف إيه</th></tr>
+<tr><td>١</td><td>تقرا صف EX-014</td><td>المطبخ · فوم · 6 kg · آخر معاينة من ١٣ شهر · <b>متأخرة</b></td></tr>
+<tr><td>٢</td><td>تضغط <b>احجز معاينة</b> على EX-014</td><td>فورم فيه <b>EX-014 · المطبخ · فوم 6 kg</b> وتاريخ المعاينة الجاية</td></tr>
+<tr><td>٣</td><td>الاسم <code>احمد</code> والتليفون <code>01203151804</code> والتاريخ <code>2026-12-20</code> وملاحظة <code>المخزن، الباب التاني.</code></td><td>الأربع خانات مليانة</td></tr>
+<tr><td>٤</td><td>تضغط <b>ابعت الحجز</b></td><td>تذكرة: <b>اتحجز</b>، ورقم <b>SL-</b> وأربع حروف، و<b>EX-014 · 2026-12-20</b></td></tr>
+<tr><td>٥</td><td>تفتح <b>المعاينات</b></td><td>صف واحد: الرقم، وEX-014، و2026-12-20، واحمد وتحته 01203151804</td></tr>
+<tr><td>٦</td><td>تفتح <b>المكتب</b> وتضغط <b>اتعاينت</b></td><td>الصف يختفي من المكتب ومن المعاينات</td></tr>
+<tr><td>٧</td><td>ترجع للسجل</td><td>EX-014: آخر معاينة <b>2026-12-20</b>، والمعاينة الجاية <b>2027-12-20</b>، والنور أخضر، <b>سارية</b></td></tr>
+<tr><td>٨</td><td>تقرا اللوحات</td><td><b>5 وحدة</b> و<b>1 متأخرة</b> و<b>0 مستحقة في ٦٠ يوم</b> و<b>4 سارية</b></td></tr>
+<tr><td>٩</td><td>تضيف وحدة: الكود <code>EX-061</code>، المخزن، ثاني أكسيد الكربون، <code>5 kg</code>، تركيب النهاردة، آخر معاينة <code>2026-01-05</code></td><td>صف جديد في الأول، آخر معاينة 2026-01-05، والمعاينة الجاية 2027-01-05، والنور أخضر، واللوحات تبقى <b>6 وحدة</b> و<b>1 متأخرة</b> و<b>0 مستحقة في ٦٠ يوم</b> و<b>5 سارية</b></td></tr>
+</table>
+
+<h2>٧ · الحالات الاستثنائية وسلامة بيعمل إيه</h2>
+<table>
+<tr><th>الحالة</th><th>بيحصل إيه</th></tr>
+<tr><td>الاستحقاق النهاردة</td><td>٠ يوم باقي، فالنور برتقالي والصف يقرا <b>قربت</b>، مش متأخرة.</td></tr>
+<tr><td>٦٠ يوم بالظبط</td><td>لسه <b>قربت</b>، لأن القاعدة ٦٠ أو أقل.</td></tr>
+<tr><td>آخر معاينة في المستقبل</td><td>مسموح. والمعاينة الجاية تيجي سنة بعده والنور يفضل أخضر.</td></tr>
+<tr><td>وحدتين بنفس الكود</td><td>الاتنين بيفضلوا والاتنين بيظهروا في الجدول. مفيش تحقق من التكرار.</td></tr>
+<tr><td>حجز بتاريخ فات</td><td>مقبول. وتعليمه متفحص بيحط آخر معاينة على التاريخ اللي فات، فالوحدة ممكن تفضل متأخرة.</td></tr>
+<tr><td>تعليم نفس الحجز مرتين</td><td>مش ممكن: الحجز بيتشال من أول ضغطة، ومفيش رجوع.</td></tr>
+<tr><td>حجز لوحدة اتشالت</td><td>الوحدات مش بتتشال من هنا، فالصف دايمًا بيلاقي وحدته.</td></tr>
+<tr><td>ريفريش الصفحة</td><td>السجل والحجوزات بيفضلوا، لأن الاتنين محفوظين في المتصفح ده. والفورم النص مليان بيضيع.</td></tr>
+<tr><td>متصفح أو جهاز تاني</td><td>قايمة حجوزات فاضية والسجل النموذجي، لأن مفيش حاجة بتتشارك بين الأجهزة.</td></tr>
+<tr><td>مسح بيانات المتصفح</td><td>كل وحدة اتضافت وكل حجز بيضيع.</td></tr>
+</table>
+
+<h2>٨ · العربي والإنجليزي</h2>
+<p>زرار الهيدر بيقلب الصفحة كلها: الشريط واللينكات والبداية واللوحات الأربعة وعناوين الجدول وأسماء الأقسام والأنواع وكلمات الحالة التلاتة وفورم الإضافة وأمثلته وفورم الحجز والتذكرة والجدولين والفوتر. والصفحة بتتحول لليمين لشمال، والأكواد والتواريخ والأحجام بتفضل بشكلها اللاتيني عشان السجل يفضل مقروء على الورق.</p>
+
+<footer>
+<p><b>احمد عصام محمد توفيق حسن</b> · 01203151804 · WhatsApp</p>
+<p>سلامة قطعة بورتفوليو: موقع ساكن، والسجل والحجوزات في المتصفح ده، بدون قاعدة بيانات وبدون دفع وبدون تحليلات. النسخة الإنجليزية في النصف الأول بنفس مستوى التفصيل.</p>
+</footer>
 </div>
-<footer><p><b>احمد عصام محمد توفيق حسن</b> · 01203151804 · WhatsApp</p>
-<p>SALAMA is a portfolio piece: static site, no database, no paid service, no accounts, no analytics.</p></footer>
 </body></html>

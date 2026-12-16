@@ -66,9 +66,10 @@ const units = () => { try { const v = JSON.parse(localStorage.getItem(KEYU)); re
 const saveUnits = (l) => localStorage.setItem(KEYU, JSON.stringify(l));
 const bookings = () => { try { return JSON.parse(localStorage.getItem(KEYB)) || []; } catch (e) { return []; } };
 const saveBookings = (l) => localStorage.setItem(KEYB, JSON.stringify(l));
-const today = () => new Date().toISOString().slice(0, 10);
+const ymd = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+const today = () => ymd(new Date());
 
-function nextDue(u) { const d = new Date(u.last + "T00:00:00"); d.setFullYear(d.getFullYear() + 1); return d.toISOString().slice(0, 10); }
+function nextDue(u) { const d = new Date(u.last + "T00:00:00"); d.setFullYear(d.getFullYear() + 1); return ymd(d); }
 function daysTo(u) { return Math.round((new Date(nextDue(u) + "T00:00:00") - new Date(today() + "T00:00:00")) / 86400000); }
 function st(u) { const d = daysTo(u); return d < 0 ? "late" : d <= 60 ? "soon" : "ok"; }
 
