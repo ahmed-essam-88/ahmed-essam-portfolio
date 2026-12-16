@@ -1,0 +1,70 @@
+:root{
+  --bg:#14181C; --surface:#20262D; --text:#F4F1E8; --amber:#FFB020; --teal:#4CC9C0; --line:#2E363F; --mute:#8B97A3;
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;height:100%}
+body{
+  background:var(--bg);color:var(--text);
+  font-family:"Inter","Segoe UI",Arial,sans-serif;
+  display:flex;flex-direction:column;min-height:100vh;
+  font-variant-numeric:tabular-nums;
+}
+a{color:var(--teal);text-decoration:none}
+.strip{
+  display:flex;gap:8px;justify-content:center;align-items:center;
+  font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);
+  padding:10px 12px 4px;
+}
+main{flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:8px 16px 0;gap:6px}
+.gauge{position:relative;width:min(88vw,420px);aspect-ratio:1/1;display:grid;place-items:center}
+.gauge svg{width:100%;height:100%;display:block}
+.gauge.mirror svg{transform:scaleX(-1)}
+.needle{
+  position:absolute;left:50%;top:50%;width:2px;height:38%;
+  transform-origin:50% 100%;
+  transform:translate(-50%,-100%) rotate(var(--a,-120deg));
+  transition:transform 900ms cubic-bezier(.34,1.56,.64,1);
+  background:linear-gradient(180deg,var(--amber),rgba(255,176,32,.25));
+  border-radius:2px;
+  box-shadow:0 0 14px rgba(255,176,32,.45);
+}
+.hub{position:absolute;left:50%;top:50%;width:16px;height:16px;border-radius:50%;background:var(--amber);transform:translate(-50%,-50%);box-shadow:0 0 0 5px rgba(255,176,32,.16)}
+.readout{
+  position:absolute;left:50%;top:70%;transform:translate(-50%,-50%);text-align:center;width:86%;
+}
+.readout .num{font-family:"Oswald","Segoe UI",Arial,sans-serif;font-size:clamp(40px,12vw,64px);line-height:1;font-weight:600;letter-spacing:.01em}
+.readout .unit{display:block;font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:var(--mute);margin-top:6px}
+.readout .pct{display:block;margin-top:10px;font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:var(--amber)}
+.cap{font-size:12px;color:var(--mute);letter-spacing:.06em;text-align:center}
+.cap b{color:var(--text);letter-spacing:.02em}
+.actions{display:flex;gap:10px;width:min(92vw,420px);margin:10px 0 16px}
+button{font-family:inherit}
+.chunky{
+  flex:1;border:0;border-radius:14px;padding:20px 16px;
+  font-size:15px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;
+  background:var(--amber);color:#1A1206;cursor:pointer;
+  box-shadow:0 6px 0 #B87A0A;
+}
+.chunky:active{transform:translateY(3px);box-shadow:0 3px 0 #B87A0A}
+.chunky.teal{background:var(--teal);color:#06211F;box-shadow:0 6px 0 #2A8C85}
+.panel{
+  position:fixed;inset:auto 0 0 0;background:var(--surface);border-top:1px solid var(--line);
+  padding:18px 18px 22px;transform:translateY(102%);transition:transform 320ms cubic-bezier(.2,.9,.2,1);
+  z-index:20;
+}
+.panel.open{transform:translateY(0)}
+.panel h2{margin:0 0 12px;font-family:"Oswald",sans-serif;font-size:18px;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+.panel .row{display:flex;gap:10px;align-items:end}
+label{display:block;flex:1;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+input{
+  width:100%;margin-top:6px;padding:14px 12px;font:600 20px/1 "Oswald",sans-serif;letter-spacing:.04em;
+  background:#161B21;color:var(--text);border:1px solid var(--line);border-radius:10px;
+}
+input:focus{outline:0;border-color:var(--amber)}
+.msg{color:var(--amber);font-size:12px;min-height:16px;margin-top:8px}
+.close{margin-top:12px;background:transparent;color:var(--mute);border:1px solid var(--line);border-radius:10px;padding:12px;width:100%;font-size:12px;letter-spacing:.14em;text-transform:uppercase;cursor:pointer}
+.hint{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);text-align:center;padding-bottom:6px}
+footer{border-top:1px solid var(--line);padding:14px 16px 20px;font-size:11px;color:var(--mute);line-height:1.6}
+footer p{margin:3px 0}
+.scrim{position:fixed;inset:0;background:rgba(0,0,0,.45);opacity:0;pointer-events:none;transition:opacity 240ms;z-index:10}
+.scrim.on{opacity:1;pointer-events:auto}

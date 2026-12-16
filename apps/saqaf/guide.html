@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>SAQAF — complete usage guide</title>
+<style>
+@page{size:A4;margin:15mm}
+body{font:11.5px/1.6 Inter,"Segoe UI",Arial,sans-serif;color:#14181C;max-width:820px;margin:0 auto;padding:20px;font-variant-numeric:tabular-nums}
+h1{font:600 24px/1.2 Oswald,"Segoe UI",sans-serif;margin:0 0 4px;letter-spacing:.02em}
+h2{font:600 15px/1.2 Oswald,"Segoe UI",sans-serif;margin:18px 0 6px;border-bottom:2px solid #14181C;padding-bottom:3px;page-break-after:avoid;letter-spacing:.04em}
+h3{font:700 11px/1.3 Inter,sans-serif;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.1em;color:#B87A0A;page-break-after:avoid}
+.k{font:700 10px/1 Inter,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#B87A0A}
+ol,ul{margin:5px 0 0;padding-inline-start:18px}li{margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin-top:6px;font-size:10.5px}
+th,td{border:1px solid #D8DEE4;padding:4px 6px;text-align:start;vertical-align:top}
+th{background:#F1F3F5}
+code{font:600 10.5px/1.4 ui-monospace,monospace;background:#F1F3F5;padding:1px 4px}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.box{border:1px solid #D8DEE4;border-inline-start:5px solid #B87A0A;background:#FCFAF4;padding:8px 10px;margin:10px 0}
+footer{margin-top:18px;border-top:2px solid #14181C;padding-top:8px;font-size:10.5px;color:#5A6672}
+.pb{page-break-before:always}
+</style></head><body>
+<p class="k">SAQAF · complete usage guide · version 2026-12-17</p>
+<h1>SAQAF — one dial, one button</h1>
+<p>SAQAF is a spending dial. You set a monthly cap, add what you spend, and the whole screen is a single gauge: the needle sweeps to where you are against the cap, the total sits in the middle, and one chunky button adds an expense. There is no menu and no second screen; settings live behind a long press on the dial. This guide names every element, gives the exact arithmetic and the exact refusal messages, and takes the dial from its sample state through an expense, a cap change and a month reset.</p>
+<div class="box"><b>Everything here is a demo.</b> The cap and the expenses are sample records kept on this device. No bank is connected, no payment is taken, and nothing is uploaded. <b>01203151804</b> is a contact number printed in the strip and footer, not a payment target.</div>
+
+<h2>1 · The screen, top to bottom</h2>
+<h3>1.1 The strip</h3>
+<p><b>Contact 01203151804</b> and <b>spending dial</b> (<b>للتواصل 01203151804</b>, <b>قرص المصاريف</b>).</p>
+<h3>1.2 The dial</h3>
+<ul>
+<li>A dark gauge sweeping from the lower left to the lower right, with five tick marks: 0, a quarter, half, three quarters and the cap.</li>
+<li>A coloured arc from the start to your current position: teal at the beginning, amber around two thirds, red at the cap.</li>
+<li>A needle that sweeps to your position and settles with a slight overshoot.</li>
+<li>In the middle, below the needle's hub: the total spent as a large figure, the word <b>spent · EGP</b> (<b>اتصرف · جنيه</b>), and a line reading either <b>5,850 left · 27%</b> (<b>5,850 فاضي · 27%</b>) or <b>250 over the cap · 103%</b> (<b>250 فوق السقف · 103%</b>).</li>
+<li>Under the dial: <b>Cap: 8,000 EGP · 3 items</b> (<b>السقف: 8,000 جنيه · 3 بند</b>), so the cap and how many expenses are in the month are always visible.</li>
+</ul>
+<h3>1.3 The buttons</h3>
+<ul>
+<li><b>Add an expense</b> (<b>ضيف مصروف</b>): the one chunky amber button.</li>
+<li>The hint line under it: <b>Long-press the dial for settings</b> (<b>اضغط مطوّل على القرص للإعدادات</b>).</li>
+</ul>
+<h3>1.4 The panels</h3>
+<ul>
+<li>The add panel rises from the bottom: <b>Add an expense</b>, <b>Amount in EGP</b> with the example <b>250</b>, <b>What was it</b> with the example <b>Bread and milk</b>, the <b>Put it on the dial</b> button and <b>Close</b>. A dark scrim covers the dial; tapping it or pressing Escape closes the panel.</li>
+<li>The settings panel: <b>Settings</b>, <b>Monthly cap in EGP</b>, <b>Language</b> with English and العربية, <b>Apply</b>, <b>Reset this month</b> and <b>Close</b>.</li>
+</ul>
+<h3>1.5 The footer</h3>
+<p>The owner's name, <b>01203151804</b>, <b>WhatsApp</b>, the sample note, <b>How to use SAQAF (PDF)</b> and <b>Offline · Arabic and English</b>.</p>
+
+<h2>2 · First run, step by step</h2>
+<ol>
+<li><b>Open the app.</b> The dial reads <b>2,150</b> spent against a cap of <b>8,000</b>, with <b>5,850 left · 27%</b>, and the cap line says <b>3 items</b>. Those three are the sample expenses: groceries 1,240, petrol 600 and a phone bill 310.</li>
+<li><b>Add an expense.</b> Press <b>Add an expense</b>. The panel rises with the amount field focused.</li>
+<li><b>Type an amount.</b> Type <code>250</code> in the amount field and <code>Bread and milk</code> in the second field.</li>
+<li><b>Put it on the dial.</b> Press <b>Put it on the dial</b>. The panel closes, the total becomes <b>2,400</b>, the line becomes <b>5,600 left · 30%</b>, the cap line says <b>4 items</b>, and the needle sweeps to the new position.</li>
+<li><b>Try an empty amount.</b> Press <b>Add an expense</b> and then <b>Put it on the dial</b> with the amount empty: the panel stays open and shows <b>Type an amount above zero.</b></li>
+<li><b>Open settings.</b> Press and hold the dial for about a second. The settings panel rises.</li>
+<li><b>Change the cap.</b> Replace the cap with <code>5000</code> and press <b>Apply</b>. The cap line reads <b>5,000 EGP · 4 items</b> and the line becomes <b>2,600 left · 48%</b>, because the same 2,400 is now half of a smaller cap.</li>
+<li><b>Reset the month.</b> Open settings again, press <b>Reset this month</b> and confirm <b>Clear every expense this month?</b>. The total returns to 0, the line reads <b>5,000 left · 0%</b> and the cap line says <b>0 items</b>.</li>
+</ol>
+
+<h2>3 · The arithmetic behind the dial</h2>
+<ul>
+<li><b>Spent</b> = the sum of every expense in the month.</li>
+<li><b>Left</b> = the cap minus spent. When it goes negative the line switches to <b>over the cap</b> and shows the amount by which you passed it.</li>
+<li><b>Percentage</b> = spent divided by the cap, rounded to the nearest whole number, shown with a percent sign.</li>
+<li><b>Needle angle</b>: the sweep runs from −120° at zero to +120° at 135% of the cap, so the cap itself sits at +67°. The dial stops travelling at 135% and stays there however much you add.</li>
+<li><b>Arc</b>: the coloured part follows the same scale and fills in proportion to spent against the cap, capping at the full arc.</li>
+<li>In Arabic the whole gauge is mirrored: the needle starts on the right and sweeps to the left, so the dial reads the way the page reads.</li>
+<li>Amounts are shown with a thousands separator and no decimals: 1,240, 8,000, 12,500.</li>
+</ul>
+
+<h2>4 · Field reference</h2>
+<table>
+<tr><th>Field</th><th>Default</th><th>What to type</th><th>When empty or wrong</th></tr>
+<tr><td>Amount in EGP</td><td>empty, example <b>250</b></td><td>A number above zero; anything that is not a digit or a dot is ignored</td><td>Empty or zero shows <b>Type an amount above zero.</b> and the panel stays open. Nothing is saved until a valid amount is entered.</td></tr>
+<tr><td>What was it</td><td>empty, example <b>Bread and milk</b></td><td>Up to 40 characters</td><td>Optional. Empty is allowed and the expense is stored with the label <b>Add an expense</b>.</td></tr>
+<tr><td>Monthly cap in EGP</td><td>8000</td><td>A number above zero</td><td>Empty or zero shows <b>Type a cap above zero.</b> and the old cap stays.</td></tr>
+<tr><td>Language</td><td>English</td><td>English or العربية</td><td>Applying it switches the whole app and is remembered next time.</td></tr>
+</table>
+
+<h2>5 · What each control does</h2>
+<table>
+<tr><th>Control</th><th>The exact result</th></tr>
+<tr><td><b>Add an expense</b></td><td>Opens the add panel with the amount field focused and the dial dimmed behind it.</td></tr>
+<tr><td><b>Put it on the dial</b></td><td>With a valid amount, saves the expense, closes the panel, recalculates the total, the percentage, the cap line and the needle, which sweeps with its overshoot. Pressing Enter in the amount field does the same.</td></tr>
+<tr><td><b>Close</b></td><td>Closes the panel without saving anything.</td></tr>
+<tr><td>Tapping the scrim, or Escape</td><td>Closes whichever panel is open, without saving.</td></tr>
+<tr><td>Long-press on the dial</td><td>After about 0.6 seconds, opens settings. A short tap does nothing.</td></tr>
+<tr><td><b>Apply</b></td><td>Saves the new cap and the chosen language and redraws the dial.</td></tr>
+<tr><td><b>Reset this month</b></td><td>Asks <b>Clear every expense this month?</b>. Confirming empties the expenses and the dial returns to zero; cancelling changes nothing. No message appears after a confirmed reset, the dial itself is the confirmation.</td></tr>
+<tr><td>The footer links</td><td><b>WhatsApp</b> opens a chat with 01203151804, and <b>How to use SAQAF (PDF)</b> opens this guide.</td></tr>
+</table>
+
+<h2>6 · A complete example with real numbers</h2>
+<table>
+<tr><th>Step</th><th>What you do</th><th>What you see</th></tr>
+<tr><td>1</td><td>Open the app</td><td>2,150 spent · cap 8,000 · <b>5,850 left · 27%</b> · 3 items</td></tr>
+<tr><td>2</td><td>Add <code>250</code> labelled <code>Bread and milk</code></td><td>2,400 spent · <b>5,600 left · 30%</b> · 4 items</td></tr>
+<tr><td>3</td><td>Add <code>3,000</code> labelled <code>Dentist</code></td><td>5,400 spent · <b>2,600 left · 68%</b> · 5 items</td></tr>
+<tr><td>4</td><td>Add <code>2,600</code> labelled <code>Rent top-up</code></td><td>8,000 spent · <b>0 left · 100%</b> · 6 items, the needle at the cap mark</td></tr>
+<tr><td>5</td><td>Add <code>500</code> labelled <code>Taxi</code></td><td>8,500 spent · <b>500 over the cap · 106%</b>, the needle past the cap mark</td></tr>
+<tr><td>6</td><td>Long-press, set the cap to <code>10000</code>, Apply</td><td><b>1,500 left · 85%</b> with the same 8,500 spent</td></tr>
+<tr><td>7</td><td>Long-press, <b>Reset this month</b>, confirm</td><td>0 spent · <b>10,000 left · 0%</b> · 0 items</td></tr>
+</table>
+
+<h2>7 · Edge cases and what SAQAF does</h2>
+<table>
+<tr><th>Situation</th><th>What happens</th></tr>
+<tr><td>Spending exactly the cap</td><td>0 left and 100%, with the needle exactly on the cap mark.</td></tr>
+<tr><td>Spending past 135% of the cap</td><td>The needle stops at the end of the scale and the line keeps counting the amount over.</td></tr>
+<tr><td>Typing letters in the amount</td><td>They are stripped; <code>2a5b0</code> is read as 250. With nothing numeric left the amount is refused.</td></tr>
+<tr><td>Typing a decimal amount</td><td>The decimal point is kept while typing and the total is displayed rounded to whole pounds.</td></tr>
+<tr><td>Lowering the cap below what you already spent</td><td>Allowed, and the line switches to <b>over the cap</b> at once.</td></tr>
+<tr><td>Seeing the individual expenses</td><td>The dial shows only the total and the count; the individual entries are stored but not listed on screen. This version is deliberately one screen.</td></tr>
+<tr><td>Closing the app and returning</td><td>The cap, the expenses and the language stay, because they are saved on this device.</td></tr>
+<tr><td>Clearing browser data</td><td>Everything resets to the sample cap and the three sample expenses.</td></tr>
+<tr><td>A different device</td><td>A separate dial with its own records; nothing syncs.</td></tr>
+</table>
+
+<h2>8 · Arabic and English</h2>
+<p>The language is chosen in the settings panel and applies at once: the strip, the readout words, the left or over line, the cap line, both buttons, both panels with their labels and examples, the footer and the direction of the page. The dial itself mirrors so the sweep starts on the right, and figures keep Latin digits with the percent sign held in place.</p>
+
+<div class="pb"></div>
+<p class="k ar">سقف · دليل الاستخدام الكامل · ٢٠٢٦-١٢-١٧</p>
+<h1 class="ar">سقف — قرص واحد وزرار واحد</h1>
+<div class="ar">
+<p>سقف قرص مصاريف. بتحدد سقف شهري، وتضيف اللي بتصرفه، والشاشة كلها قرص واحد: الإبرة بتتحرك لمكانك من السقف، والإجمالي في النص، وزرار واحد كبير بيضيف مصروف. مفيش قايمة ولا شاشة تانية؛ والإعدادات ورا ضغطة مطوّلة على القرص. الدليل ده بيسمي كل عنصر، ويدي الحساب بالظبط ورسايل الرفض بالظبط، وبياخد القرص من حالته النموذجية لمصروف وتغيير سقف وتصفير شهر.</p>
+<div class="box"><b>كل حاجة هنا تجريبية.</b> السقف والمصاريف سجلات نموذجية على الجهاز ده. مفيش بنك متوصل، ومفيش فلوس بتتحصل، ومفيش حاجة بتترفع. و<b>01203151804</b> رقم تواصل مطبوع في الشريط والفوتر، مش وسيلة دفع.</div>
+
+<h2>١ · الشاشة من فوق لتحت</h2>
+<h3>١.١ الشريط</h3>
+<p><b>للتواصل 01203151804</b> و<b>قرص المصاريف</b>.</p>
+<h3>١.٢ القرص</h3>
+<ul>
+<li>قرص غامق بيمشي من تحت الشمال لتحت اليمين، وفيه خمس علامات: ٠، والربع، والنص، وتلات أرباع، والسقف.</li>
+<li>قوس ملوّن من البداية لمكانك الحالي: تركوازي في الأول، وبرتقالي عند التلتين، وأحمر عند السقف.</li>
+<li>إبرة بتتحرك لمكانك وبتستقر بزيادة بسيطة (overshoot).</li>
+<li>في النص، تحت محور الإبرة: الإجمالي المصروف برقم كبير، وكلمة <b>اتصرف · جنيه</b>، وسطر بيقرا إما <b>5,850 فاضي · 27%</b> أو <b>250 فوق السقف · 103%</b>.</li>
+<li>تحت القرص: <b>السقف: 8,000 جنيه · 3 بند</b>، فالسقف وعدد مصاريف الشهر ظاهرين دايمًا.</li>
+</ul>
+<h3>١.٣ الأزرار</h3>
+<ul>
+<li><b>ضيف مصروف</b>: الزرار الكبير البرتقالي الوحيد.</li>
+<li>سطر التلميح تحته: <b>اضغط مطوّل على القرص للإعدادات</b>.</li>
+</ul>
+<h3>١.٤ اللوحات</h3>
+<ul>
+<li>لوحة الإضافة بتطلع من تحت: <b>ضيف مصروف</b>، و<b>المبلغ بالجنيه</b> ومثاله <b>250</b>، و<b>كان إيه</b> ومثاله <b>عيش ولبن</b>، وزرار <b>حطه على القرص</b> و<b>اقفل</b>. وستارة غامقة بتغطي القرص؛ والضغط عليها أو على Escape بيقفل اللوحة.</li>
+<li>لوحة الإعدادات: <b>الإعدادات</b>، و<b>سقف الشهر بالجنيه</b>، و<b>اللغة</b> فيها English و العربية، و<b>طبّق</b>، و<b>ابدأ الشهر من جديد</b>، و<b>اقفل</b>.</li>
+</ul>
+<h3>١.٥ الفوتر</h3>
+<p>اسم صاحب العمل، و<b>01203151804</b>، و<b>WhatsApp</b>، وملاحظة النموذج، و<b>طريقة استخدام سقف (PDF)</b>، و<b>بدون إنترنت · عربي وإنجليزي</b>.</p>
+
+<h2>٢ · أول تشغيل، خطوة بخطوة</h2>
+<ol>
+<li><b>افتح التطبيق.</b> القرص بيقرا <b>2,150</b> مصروف من سقف <b>8,000</b>، و<b>5,850 فاضي · 27%</b>، وسطر السقف بيقول <b>3 بند</b>. والتلاتة دول المصاريف النموذجية: بقالة 1,240، وبنزين 600، وفاتورة تليفون 310.</li>
+<li><b>ضيف مصروف.</b> اضغط <b>ضيف مصروف</b>. اللوحة تطلع وخانة المبلغ متحددة.</li>
+<li><b>اكتب المبلغ.</b> اكتب <code>250</code> في خانة المبلغ، و<code>عيش ولبن</code> في الخانة التانية.</li>
+<li><b>حطه على القرص.</b> اضغط <b>حطه على القرص</b>. اللوحة تقفل، والإجمالي يبقى <b>2,400</b>، والسطر يبقى <b>5,600 فاضي · 30%</b>، وسطر السقف يقول <b>4 بند</b>، والإبرة تتحرك للمكان الجديد.</li>
+<li><b>جرب مبلغ فاضي.</b> اضغط <b>ضيف مصروف</b> وبعدها <b>حطه على القرص</b> والمبلغ فاضي: اللوحة تفضل مفتوحة وتقول <b>اكتب مبلغ أكبر من صفر.</b></li>
+<li><b>افتح الإعدادات.</b> اضغط مطوّل على القرص حوالي ثانية. لوحة الإعدادات تطلع.</li>
+<li><b>غيّر السقف.</b> بدّل السقف بـ<code>5000</code> واضغط <b>طبّق</b>. سطر السقف يبقى <b>5,000 جنيه · 4 بند</b> والسطر يبقى <b>2,600 فاضي · 48%</b>، لأن نفس الـ2,400 بقوا نص سقف أصغر.</li>
+<li><b>صفّر الشهر.</b> افتح الإعدادات تاني، واضغط <b>ابدأ الشهر من جديد</b> وأكّد <b>تمسح كل مصاريف الشهر ده؟</b>. الإجمالي يرجع ٠، والسطر يقرا <b>5,000 فاضي · 0%</b>، وسطر السقف يقول <b>0 بند</b>.</li>
+</ol>
+
+<h2>٣ · الحساب اللي ورا القرص</h2>
+<ul>
+<li><b>المصروف</b> = مجموع كل مصاريف الشهر.</li>
+<li><b>الفاضي</b> = السقف ناقص المصروف. ولما يبقى سالب السطر بيتحول لـ<b>فوق السقف</b> وبيعرض المبلغ اللي عدّيته.</li>
+<li><b>النسبة</b> = المصروف ÷ السقف، مقرّبة لأقرب رقم صحيح، ومعاها علامة النسبة.</li>
+<li><b>زاوية الإبرة</b>: المشوار من −120° عند الصفر لـ+120° عند 135% من السقف، يعني السقف نفسه عند +67°. والقرص بيقف عند 135% ويفضل هناك مهما ضفت.</li>
+<li><b>القوس</b>: الجزء الملوّن بيمشي على نفس المقياس وبيتلي بنسبة المصروف للسقف، ويقف عند القوس الكامل.</li>
+<li>في العربي القرص كله بيتعكس: الإبرة بتبدأ من اليمين وتمشي للشمال، فالقرص يتقرا زي الصفحة.</li>
+<li>المبالغ بتظهر بفاصل آلاف وبدون كسور: 1,240 و8,000 و12,500.</li>
+</ul>
+
+<h2>٤ · مرجع الخانات</h2>
+<table>
+<tr><th>الخانة</th><th>الافتراضي</th><th>تكتب إيه</th><th>لو فاضية أو غلط</th></tr>
+<tr><td>المبلغ بالجنيه</td><td>فاضية، ومثالها <b>250</b></td><td>رقم أكبر من صفر؛ وأي حاجة مش رقم أو نقطة بتتشال</td><td>فاضية أو صفر بتظهر <b>اكتب مبلغ أكبر من صفر.</b> واللوحة تفضل مفتوحة. ومفيش حاجة بتتحفظ غير بمبلغ صحيح.</td></tr>
+<tr><td>كان إيه</td><td>فاضية، ومثالها <b>عيش ولبن</b></td><td>لحد ٤٠ حرف</td><td>اختيارية. وفاضية مسموحة والمصروف بيتحفظ باسم <b>ضيف مصروف</b>.</td></tr>
+<tr><td>سقف الشهر بالجنيه</td><td>8000</td><td>رقم أكبر من صفر</td><td>فاضي أو صفر بيظهر <b>اكتب سقف أكبر من صفر.</b> والسقف القديم بيفضل.</td></tr>
+<tr><td>اللغة</td><td>English</td><td>English أو العربية</td><td>تطبيقها بيقلب التطبيق كله وبتتحفظ للمرة الجاية.</td></tr>
+</table>
+
+<h2>٥ · كل عنصر بيعمل إيه</h2>
+<table>
+<tr><th>العنصر</th><th>النتيجة بالظبط</th></tr>
+<tr><td><b>ضيف مصروف</b></td><td>بيفتح لوحة الإضافة وخانة المبلغ متحددة والقرص متغطي وراها.</td></tr>
+<tr><td><b>حطه على القرص</b></td><td>بمبلغ صحيح، بيحفظ المصروف ويقفل اللوحة ويعيد حساب الإجمالي والنسبة وسطر السقف ويحرك الإبرة باستقرارها. وEnter في خانة المبلغ بيعمل نفس الحاجة.</td></tr>
+<tr><td><b>اقفل</b></td><td>بيقفل اللوحة من غير ما يحفظ حاجة.</td></tr>
+<tr><td>الضغط على الستارة أو Escape</td><td>بيقفل اللوحة المفتوحة، من غير حفظ.</td></tr>
+<tr><td>الضغط المطوّل على القرص</td><td>بعد حوالي ٠٫٦ ثانية بيفتح الإعدادات. والضغطة القصيرة مالهاش تأثير.</td></tr>
+<tr><td><b>طبّق</b></td><td>بيحفظ السقف الجديد واللغة المختارة ويعيد رسم القرص.</td></tr>
+<tr><td><b>ابدأ الشهر من جديد</b></td><td>بيسأل <b>تمسح كل مصاريف الشهر ده؟</b>. التأكيد بيفضي المصاريف والقرص يرجع صفر؛ والإلغاء مش بيغير حاجة. ومفيش رسالة بعد التصفير المؤكد، القرص نفسه هو التأكيد.</td></tr>
+<tr><td>لينكات الفوتر</td><td><b>WhatsApp</b> بيفتح محادثة على 01203151804، و<b>طريقة استخدام سقف (PDF)</b> بيفتح الدليل ده.</td></tr>
+</table>
+
+<h2>٦ · مثال كامل بأرقام حقيقية</h2>
+<table>
+<tr><th>الخطوة</th><th>تعمل إيه</th><th>تشوف إيه</th></tr>
+<tr><td>١</td><td>تفتح التطبيق</td><td>2,150 مصروف · السقف 8,000 · <b>5,850 فاضي · 27%</b> · 3 بند</td></tr>
+<tr><td>٢</td><td>تضيف <code>250</code> باسم <code>عيش ولبن</code></td><td>2,400 مصروف · <b>5,600 فاضي · 30%</b> · 4 بند</td></tr>
+<tr><td>٣</td><td>تضيف <code>3,000</code> باسم <code>دكتور أسنان</code></td><td>5,400 مصروف · <b>2,600 فاضي · 68%</b> · 5 بند</td></tr>
+<tr><td>٤</td><td>تضيف <code>2,600</code> باسم <code>تكملة إيجار</code></td><td>8,000 مصروف · <b>0 فاضي · 100%</b> · 6 بند، والإبرة على علامة السقف</td></tr>
+<tr><td>٥</td><td>تضيف <code>500</code> باسم <code>تاكسي</code></td><td>8,500 مصروف · <b>500 فوق السقف · 106%</b>، والإبرة بعد علامة السقف</td></tr>
+<tr><td>٦</td><td>ضغطة مطوّلة، السقف <code>10000</code>، طبّق</td><td><b>1,500 فاضي · 85%</b> بنفس الـ8,500 مصروف</td></tr>
+<tr><td>٧</td><td>ضغطة مطوّلة، <b>ابدأ الشهر من جديد</b>، وأكّد</td><td>0 مصروف · <b>10,000 فاضي · 0%</b> · 0 بند</td></tr>
+</table>
+
+<h2>٧ · الحالات الاستثنائية وسقف بيعمل إيه</h2>
+<table>
+<tr><th>الحالة</th><th>بيحصل إيه</th></tr>
+<tr><td>الصرف يساوي السقف بالظبط</td><td>٠ فاضي و100%، والإبرة على علامة السقف بالظبط.</td></tr>
+<tr><td>الصرف يعدّي 135% من السقف</td><td>الإبرة تقف عند آخر المقياس والسطر يفضل يعد المبلغ الزيادة.</td></tr>
+<tr><td>كتابة حروف في المبلغ</td><td>بتتشال؛ <code>2a5b0</code> بتتقري 250. ولو مفيش أرقام خالص المبلغ بيترفض.</td></tr>
+<tr><td>كتابة مبلغ بكسر</td><td>النقطة بتفضل وإنت بتكتب، والإجمالي بيتعرض مقرّب لجنيهات صحيحة.</td></tr>
+<tr><td>تنزيل السقف تحت اللي اتصرف</td><td>مسموح، والسطر يتحول لـ<b>فوق السقف</b> فورًا.</td></tr>
+<tr><td>رؤية المصاريف فرد فرد</td><td>القرص بيعرض الإجمالي والعدد بس؛ والمصاريف محفوظة بس مش معروضة على الشاشة. النسخة دي شاشة واحدة بالقصد.</td></tr>
+<tr><td>قفل التطبيق والرجوع له</td><td>السقف والمصاريف واللغة بيفضلوا، لأنهم محفوظين على الجهاز ده.</td></tr>
+<tr><td>مسح بيانات المتصفح</td><td>كل حاجة ترجع للسقف النموذجي والتلات مصاريف النموذجية.</td></tr>
+<tr><td>جهاز تاني</td><td>قرص منفصل بسجلاته؛ مفيش مزامنة.</td></tr>
+</table>
+
+<h2>٨ · العربي والإنجليزي</h2>
+<p>اللغة بتتختار من لوحة الإعدادات وبتتطبق فورًا: الشريط، وكلمات القرص، وسطر الفاضي أو فوق السقف، وسطر السقف، والزرارين، واللوحتين بمسمياتهم وأمثلتهم، والفوتر، واتجاه الصفحة. والقرص نفسه بيتعكس فالمشوار يبدأ من اليمين، والأرقام بتفضل لاتينية وعلامة النسبة ثابتة في مكانها.</p>
+
+<footer>
+<p><b>احمد عصام محمد توفيق حسن</b> · 01203151804 · WhatsApp</p>
+<p>سقف قطعة بورتفوليو: تطبيق ساكن شاشة واحدة، وسجلاته على الجهاز ده، بدون قاعدة بيانات وبدون بنك وبدون تحليلات. النسخة الإنجليزية في النصف الأول بنفس مستوى التفصيل.</p>
+</footer>
+</div>
+</body></html>
