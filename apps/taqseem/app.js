@@ -34,6 +34,7 @@ const UI = {
 };
 let lang = localStorage.getItem("taqseem.lang") || "en";
 const t = (k) => (UI[k] ? UI[k][lang === "ar" ? 1 : 0] : k);
+const defaultName = (i) => (lang === "ar" ? "شخص " + (i + 1) : "Person " + (i + 1));
 const money = (n) => Number(n).toLocaleString("en-US", { maximumFractionDigits: 2 });
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 let state = { bill: 0, people: 2, tip: 10, extra: 0, mode: "even", shares: [], round: false };
@@ -96,7 +97,6 @@ function renderShares() {
   const box = document.getElementById("sharebox");
   if (state.mode !== "weighted") { box.innerHTML = ""; return; }
   if (!state.shares.length) state.shares = [{ n: "", w: 1 }, { n: "", w: 1 }];
-  const defaultName = (i) => (lang === "ar" ? "شخص " + (i + 1) : "Person " + (i + 1));
   box.innerHTML = `
     <p class="k" style="margin-top:20px">${t("shares")}</p>
     ${state.shares.map((p, i) => `<div class="grid" style="grid-template-columns:2fr 1fr auto;gap:10px;margin-top:8px">
@@ -126,7 +126,15 @@ function calc() {
   const n = state.mode === "even" ? Math.max(1, Math.round(state.people)) : Math.max(1, state.shares.filter((s) => Number(s.w) > 0).length);
   let each = total / n;
   if (state.round) each = Math.ceil(each / 5) * 5;
-  return { base, tip, extra, total, n, each, collected: each * n };
+  let collected = each * n;
+  if (state.mode === "weighted") {
+    const tw = state.shares.reduce((a, x) => a + Number(x.w || 0), 0) || 1;
+    collected = state.shares.reduce((a, p) => {
+      const amt = total * (Number(p.w || 0) / tw);
+      return a + (state.round ? Math.ceil(amt / 5) * 5 : amt);
+    }, 0);
+  }
+  return { base, tip, extra, total, n, each, collected };
 }
 
 function update() {

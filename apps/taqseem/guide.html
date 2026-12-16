@@ -1,51 +1,269 @@
 <!doctype html>
-<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>TAQSEEM — how to use this app</title>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>TAQSEEM — complete usage guide</title>
 <style>
-@page{size:A4;margin:16mm}
-body{font:13px/1.55 Archivo,"Segoe UI",Arial,sans-serif;color:#0A0A0A;max-width:800px;margin:0 auto;padding:24px}
-h1{font:400 28px/1.15 "Archivo Black",Archivo,sans-serif;margin:0 0 4px}
-h2{font-size:15px;margin:24px 0 8px;border-bottom:2px solid #0A0A0A;padding-bottom:5px}
-.k{font:600 11px/1 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#E63312}
-ol,ul{margin:8px 0 0;padding-inline-start:20px}li{margin-bottom:6px}
+@page{size:A4;margin:15mm}
+body{font:11.5px/1.55 Archivo,"Segoe UI",Arial,sans-serif;color:#0A0A0A;max-width:820px;margin:0 auto;padding:20px}
+h1{font:400 22px/1.2 "Archivo Black",Archivo,sans-serif;margin:0 0 2px}
+h2{font:700 14.5px/1.2 Archivo,sans-serif;margin:18px 0 6px;border-bottom:2px solid #0A0A0A;padding-bottom:3px;page-break-after:avoid}
+h3{font:700 11.5px/1.3 Archivo,sans-serif;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.07em;color:#B02611;page-break-after:avoid}
+.k{font:700 10px/1 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#B02611}
+ol,ul{margin:5px 0 0;padding-inline-start:18px}li{margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin-top:6px;font-size:10.5px}
+th,td{border:1px solid #dcdcd6;padding:4px 6px;text-align:start;vertical-align:top}
+th{background:#f4f4f2}
+code{font:600 10.5px/1.4 ui-monospace,monospace;background:#f4f4f2;padding:1px 4px;border-radius:3px}
 .ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
-.box{border:2px solid #0A0A0A;padding:12px 14px;margin:16px 0}
-table{width:100%;border-collapse:collapse;margin-top:8px;font-size:12px}
-th,td{border:1px solid #dcdcd6;padding:7px;text-align:start}th{background:#F4F4F2}
-footer{margin-top:26px;border-top:2px solid #0A0A0A;padding-top:10px;font-size:12px;color:#6b6b66}
+.box{border:2px solid #0A0A0A;padding:8px 10px;margin:10px 0}
+footer{margin-top:18px;border-top:2px solid #0A0A0A;padding-top:8px;font-size:10.5px;color:#5c5c57}
+.pb{page-break-before:always}
 </style></head><body>
-<p class="k">TAQSEEM · how to use</p>
-<h1>Split the bill without the argument</h1>
-<p>TAQSEEM does the arithmetic of a shared bill: the total, the tip, any extras, how many people, and what each person pays. It also rounds up, shows what the rounding collects, and can copy a one-line summary you can paste into a group chat.</p>
-<div class="box"><b>No money moves here.</b> TAQSEEM only calculates; it has no account, no server and no payment. <b>01203151804</b> is a contact number, not a payment target.</div>
-<h2>1 · Enter the bill</h2>
-<ol><li><b>Bill</b>: the amount before tip.</li><li><b>People</b>: how many are sharing.</li>
-<li><b>Tip %</b>: 0 for none, 12 for a usual service charge.</li>
-<li><b>Extras</b>: delivery, service charge or anything already added.</li></ol>
-<p>The big number at the top is what each person pays, and it updates as you type.</p>
-<h2>2 · Two ways to split</h2>
+<p class="k">TAQSEEM · complete usage guide · version 2026-12-17</p>
+<h1>TAQSEEM — every control in the bill splitter</h1>
+<p>TAQSEEM splits a shared bill: the total, the tip, any extras, and what each person pays, either evenly or by named shares, with optional rounding. This guide names every element, gives the exact formulas, states what each field accepts and what happens when it is empty, and walks a complete example with real numbers.</p>
+<div class="box"><b>No money moves here.</b> TAQSEEM calculates only. It has no accounts, no server and no payment, and it stores nothing except your language choice. <b>01203151804</b> is a contact number printed in the strip and footer, not a payment target.</div>
+
+<h2>1 · The screen, top to bottom</h2>
+<h3>1.1 The strip and header</h3>
 <ul>
-<li><b>Split evenly</b> divides the total by the number of people.</li>
-<li><b>Split by shares</b> gives each person a name and a weight - someone who ordered more can carry 2 instead of 1. Each person's amount appears under the totals, and you can add or remove people.</li>
+<li><b>احمد عصام محمد توفيق حسن</b> and <b>Contact 01203151804</b> (<b>للتواصل 01203151804</b>).</li>
+<li><b>TAQSEEM</b> with the subtitle <b>bill splitter</b> (<b>تقسيم الحساب</b>).</li>
+<li><b>العربية</b> / <b>English</b> and <b>Guide</b> (<b>دليل</b>).</li>
 </ul>
-<h2>3 · Rounding</h2>
-<p>Turn on "Round up to the nearest 5" and every share is rounded up to the next 5. The app then shows the extra collected by rounding, so nothing goes missing and nobody underpays.</p>
-<h2>4 · Copy the summary</h2>
-<p>"Copy the summary" puts one line on your clipboard: bill, tip, extras, total, how many ways, and the amount each. Paste it in the group chat so everyone sees the same numbers.</p>
-<h2>5 · Arabic and English</h2>
-<p>The header button switches the whole app, including the labels and the copied summary, between English and Arabic with right-to-left layout.</p>
-<h2 class="ar">كيف تستخدم تقسييم (عربي)</h2>
-<div class="ar">
-<p>تقسييم بيحسب حساب مشترك: الإجمالي والبقشيش والإضافات وعدد الناس ونصيب كل واحد. وكمان بيقرّب ويوضح الزيادة، وبيcopy ملخص سطر واحد تلزقه في الجروب.</p>
-<div class="box"><b>مفيش فلوس بتتحرك هنا.</b> تقسييم بيحسب وبس: مفيش حساب ولا سيرفر ولا دفع. و<b>01203151804</b> رقم للتواصل مش للدفع.</div>
+<h3>1.2 The headline</h3>
+<p>A label that changes with the mode — <b>Each pays</b> (<b>كل واحد</b>) when splitting evenly, <b>Total</b> (<b>الإجمالي</b>) when splitting by shares — over a very large figure that updates as you type.</p>
+<h3>1.3 The four fields</h3>
+<ul>
+<li><b>Bill</b> (<b>الحساب</b>) — the amount before tip, default 0.</li>
+<li><b>People</b> (<b>الأشخاص</b>) — how many are sharing, default 2.</li>
+<li><b>Tip %</b> (<b>البقشيش</b>) — a percentage, default 10.</li>
+<li><b>Extras</b> (<b>إضافات</b>) — delivery or service charge already added, default 0.</li>
+</ul>
+<h3>1.4 The three chips</h3>
+<ul>
+<li><b>Split evenly</b> (<b>بالتساوي</b>) — the default, filled red when active.</li>
+<li><b>Split by shares</b> (<b>بالحصص</b>) — each person carries a weight.</li>
+<li><b>Round up to the nearest 5</b> (<b>قرّب لأقرب ٥</b>) — a toggle, independent of the mode.</li>
+</ul>
+<h3>1.5 The shares list (shares mode only)</h3>
+<p>When <b>Split by shares</b> is active, a list appears above the totals. Each person has a <b>Name</b> (<b>الاسم</b>) field, a <b>Share</b> (<b>الحصة</b>) weight field, and a <b>Remove</b> button (<b>شيل</b>). Under the list, <b>Add a person</b> (<b>ضيف شخص</b>) appends another row. Two people are created automatically the first time you switch to shares, named <b>Person 1</b> and <b>Person 2</b> (<b>شخص ١</b>, <b>شخص ٢</b>), and those default names follow the language until you type over them.</p>
+<h3>1.6 The readout rows</h3>
+<ul>
+<li><b>Bill</b>, <b>Tip n%</b>, <b>Extras</b>, <b>Total</b>.</li>
+<li>Then <b>People</b> or <b>Shares</b>, showing the count used.</li>
+<li>Then <b>Extra from rounding</b> (<b>الزيادة من التقريب</b>) — only when rounding is on.</li>
+<li>Then, in shares mode, one row per person: name, weight, and the amount that person pays.</li>
+</ul>
+<h3>1.7 The two buttons</h3>
+<ul>
+<li><b>Split it</b> (<b>قسّمه</b>) — recalculates. The figures already update as you type, so this is a confirmation, not a requirement.</li>
+<li><b>Copy the summary</b> (<b>انسخ الملخص</b>) — writes one line to the clipboard and shows <b>Copied.</b> (<b>اتنسخ.</b>) under the buttons.</li>
+</ul>
+<h3>1.8 The note and the footer</h3>
+<p>The note reads <b>Nothing is charged here. This only does the arithmetic.</b> (<b>مفيش أي مبلغ بيتحصل هنا. ده بيحسب الأرقام وبس.</b>). The footer carries the owner's name, <b>01203151804</b>, <b>WhatsApp</b> (opens a chat to +201203151804) and <b>How to use TAQSEEM (PDF)</b>.</p>
+
+<h2>2 · First run, step by step</h2>
 <ol>
-<li><b>الحساب:</b> اكتب المبلغ قبل البقشيش، وعدد الناس، ونسبة البقشيش، والإضافات (توصيل أو خدمة).</li>
-<li><b>الرقم الكبير</b> فوق هو نصيب الفرد، وبيتحدث وإنت بتكتب.</li>
-<li><b>طريقتين:</b> بالتساوي، أو بالحصص: كل شخص له اسم ووزن، واللي طلب أكتر ياخد ٢ بدل ١، ونصيب كل واحد بيظهر تحت.</li>
-<li><b>التقريب:</b> لو شغّلت "قرّب لأقرب ٥" كل نصيب بيتقرب لفوق، والتطبيق بيوضح الزيادة اللي اتجمعت.</li>
-<li><b>الملخص:</b> زرار النسخ بيحط سطر واحد فيه الحساب والبقشيش والإضافات والإجمالي وعدد الأنصبة ونصيب كل واحد.</li>
-<li><b>العربي والإنجليزي:</b> الزرار اللي فوق بيقلب التطبيق كله والاتجاه بيتحول لليمين.</li>
+<li><b>Open the page.</b> Bill 0, People 2, Tip 10, Extras 0, split evenly. The headline reads <b>Each pays 0</b>.</li>
+<li><b>Enter the bill.</b> Type <code>840</code> in Bill. With the default 10% tip the total becomes 924 and the headline reads <b>462</b>, because 84 of tip is added before the split.</li>
+<li><b>Set the tip.</b> Put <code>12</code> in Tip %. The rows show Bill 840, Tip 12% 100.8, Total 940.8, People 2.</li>
+<li><b>Add extras.</b> Put <code>30</code> in Extras. Total 970.8.</li>
+<li><b>Set the party size.</b> Put <code>4</code> in People. The headline becomes <b>242.7</b>.</li>
+<li><b>Round it.</b> Press <b>Round up to the nearest 5</b>. The headline becomes <b>245</b> and a new row appears: <b>Extra from rounding 9.2</b>, which is 245 × 4 − 970.8.</li>
+<li><b>Switch to shares.</b> Press <b>Split by shares</b>. The headline label changes to <b>Total</b> and shows 970.8, and two person rows appear with weight 1 each.</li>
+<li><b>Weight a person.</b> Set Person 1's Share to <code>3</code>. Person 1 now pays 728.1 and Person 2 pays 242.7, which is the total split three to one.</li>
+<li><b>Copy the summary.</b> Press <b>Copy the summary</b> and paste it into a group chat. It reads: <b>Bill 840 + tip 100.8 + extras 30 = 970.8, split 2 ways = 485.4 each.</b> — note that in shares mode the copied line reports the average per head, so edit it if the shares are uneven.</li>
+<li><b>Add or remove people.</b> Press <b>Add a person</b> to append a third row, or <b>Remove</b> on any row to drop it. The totals recalculate each time.</li>
+</ol>
+
+<h2>3 · The arithmetic, exactly</h2>
+<ul>
+<li><b>Tip</b> = bill × tip % ÷ 100.</li>
+<li><b>Total</b> = bill + tip + extras.</li>
+<li><b>Even split</b>: each = total ÷ people. With rounding on, each is rounded up to the next multiple of 5.</li>
+<li><b>Shares split</b>: each person's amount = total × their share ÷ the sum of all shares. With rounding on, each person's amount is rounded up to the next multiple of 5.</li>
+<li><b>Extra from rounding</b> = the sum of what everyone actually pays − the total. In even mode that is (rounded each × people) − total; in shares mode it is the sum of the rounded per-person amounts − total.</li>
+<li><b>Kept consistent:</b> the headline in even mode shows what one person pays; in shares mode it shows the total, because "each" has no single meaning once weights differ.</li>
+</ul>
+
+<h2>4 · Field reference</h2>
+<table>
+<tr><th>Field</th><th>Arabic label</th><th>Default</th><th>What to type</th><th>If empty or wrong</th></tr>
+<tr><td>Bill</td><td>الحساب</td><td>0</td><td>The amount before tip, decimals allowed, for example <code>840.50</code></td><td>Empty counts as 0 and the whole split reads 0. Negative values are accepted and produce a negative total.</td></tr>
+<tr><td>People</td><td>الأشخاص</td><td>2</td><td>A whole number of people</td><td>Empty counts as 0 but is clamped to 1, so the total is not divided by zero. Decimals are rounded to the nearest whole person.</td></tr>
+<tr><td>Tip %</td><td>البقشيش</td><td>10</td><td>A percentage, 0 for none, 12 for a typical service charge</td><td>Empty counts as 0. Negative values reduce the total.</td></tr>
+<tr><td>Extras</td><td>إضافات</td><td>0</td><td>Delivery or service charge already added</td><td>Empty counts as 0.</td></tr>
+<tr><td>Name (shares)</td><td>الاسم</td><td>Person 1, Person 2</td><td>Any short name, up to 30 characters</td><td>Clearing it leaves the field empty but the row still counts; the default name is only a placeholder you can overwrite.</td></tr>
+<tr><td>Share (shares)</td><td>الحصة</td><td>1</td><td>A weight such as 1, 2 or 3; decimals allowed</td><td>Empty counts as 0, and a person with weight 0 pays nothing and is left out of the count. If every weight is 0, the app treats the sum as 1 so nothing breaks.</td></tr>
+</table>
+
+<h2>5 · What each action does</h2>
+<table>
+<tr><th>Control</th><th>Exact result</th></tr>
+<tr><td>Typing in any field</td><td>Every figure recalculates immediately: headline, bill, tip, extras, total, count, rounding surplus and per-person rows.</td></tr>
+<tr><td><b>Split evenly</b></td><td>Divides by the People count, the headline label reads <b>Each pays</b>, and the shares list disappears.</td></tr>
+<tr><td><b>Split by shares</b></td><td>Shows the shares list, the headline label reads <b>Total</b> and shows the total, and one row per person appears with their amount.</td></tr>
+<tr><td><b>Round up to the nearest 5</b></td><td>Toggles rounding. When on, the row <b>Extra from rounding</b> appears with the surplus, and every displayed share is a multiple of 5.</td></tr>
+<tr><td><b>Add a person</b></td><td>Appends a row named Person n with weight 1, and recalculates.</td></tr>
+<tr><td><b>Remove</b></td><td>Deletes that person, recalculates, and renames nothing; the remaining weights stay as they are.</td></tr>
+<tr><td><b>Split it</b></td><td>Recalculates from the current values. Nothing else changes; the numbers are already live.</td></tr>
+<tr><td><b>Copy the summary</b></td><td>Writes one line to the clipboard and shows <b>Copied.</b> under the buttons. If the browser blocks clipboard access, nothing is copied and nothing is shown.</td></tr>
+<tr><td><b>العربية</b> / <b>English</b></td><td>Switches every label, the mode chips, the shares list, the readout rows and the copied summary line, and flips the page. Only the language is remembered.</td></tr>
+</table>
+
+<h2>6 · One complete worked example</h2>
+<table>
+<tr><th>Step</th><th>You do</th><th>You see</th></tr>
+<tr><td>1</td><td>Bill 840, People 4, Tip 12, Extras 30, even split</td><td>Bill 840 · Tip 12% 100.8 · Extras 30 · Total 970.8 · People 4 · headline <b>242.7</b></td></tr>
+<tr><td>2</td><td>Turn on rounding</td><td>Headline <b>245</b> · Extra from rounding <b>9.2</b> (245 × 4 − 970.8)</td></tr>
+<tr><td>3</td><td>Switch to shares</td><td>Headline <b>970.8</b> labelled Total · Shares 2 · Person 1 485.4 · Person 2 485.4</td></tr>
+<tr><td>4</td><td>Set Person 1 weight to 3</td><td>Person 1 <b>730</b> · Person 2 <b>245</b> · Extra from rounding <b>4.2</b> (975 − 970.8)</td></tr>
+<tr><td>5</td><td>Turn rounding off</td><td>Person 1 <b>728.1</b> · Person 2 <b>242.7</b> · the surplus row disappears</td></tr>
+<tr><td>6</td><td>Copy the summary</td><td>Clipboard: <b>Bill 840 + tip 100.8 + extras 30 = 970.8, split 2 ways = 485.4 each.</b></td></tr>
+</table>
+
+<h2>7 · Edge cases and what TAQSEEM does</h2>
+<table>
+<tr><th>Situation</th><th>What happens</th></tr>
+<tr><td>People left empty</td><td>Treated as 0, then clamped to 1, so the app never divides by zero.</td></tr>
+<tr><td>People typed as 2.5</td><td>Rounded to 3 for the division.</td></tr>
+<tr><td>Every share weight is 0</td><td>The sum is treated as 1, so the totals stay finite; each person's row shows 0.</td></tr>
+<tr><td>Rounding with an exact multiple</td><td>Nothing is added and the surplus row reads 0.</td></tr>
+<tr><td>Negative bill or negative tip</td><td>Accepted and the total goes negative. Use positive amounts.</td></tr>
+<tr><td>Clipboard blocked by the browser</td><td>Nothing is copied and no confirmation appears; the numbers are unaffected.</td></tr>
+<tr><td>Reloading the page</td><td>Your figures are not saved: the page returns to the defaults. Only the language is remembered.</td></tr>
+<tr><td>A summary pasted into a chat</td><td>In shares mode the copied line reports the average per head, not the individual amounts, so edit it when the shares are uneven.</td></tr>
+</table>
+
+<h2>8 · Arabic and English</h2>
+<p>The header button switches every piece of copy: the subtitle, the four field labels, the three chips, the shares list labels and buttons, the default person names, the readout row labels, the note, the footer and the copied summary line. The page flips to right-to-left and amounts keep Western digits. The language choice is the only thing stored.</p>
+
+<div class="pb"></div>
+<p class="k ar">تقسييم · دليل الاستخدام الكامل · ٢٠٢٦-١٢-١٧</p>
+<h1 class="ar">تقسييم — كل عنصر في تقسيم الحساب</h1>
+<div class="ar">
+<p>تقسييم بيقسّم حساب مشترك: الإجمالي والبقشيش والإضافات ونصيب كل واحد، بالتساوي أو بحصص بأسماء، مع تقريب اختياري. الدليل ده بيسمي كل عنصر، ويديك المعادلات بالظبط، ويقول كل خانة بتاخد إيه وبيحصل إيه لو فاضية، ويمشي مثال كامل بأرقام حقيقية.</p>
+<div class="box"><b>مفيش فلوس بتتحرك هنا.</b> تقسييم بيحسب وبس. مفيش حسابات ولا سيرفر ولا دفع، ومش بيحفظ حاجة غير اختيار اللغة. و<b>01203151804</b> رقم للتواصل مكتوب في الشريط والفوتر، مش وسيلة دفع.</div>
+
+<h2>١ · الشاشة من فوق لتحت</h2>
+<h3>١.١ الشريط والهيدر</h3>
+<ul>
+<li><b>احمد عصام محمد توفيق حسن</b> و<b>للتواصل 01203151804</b>.</li>
+<li><b>TAQSEEM</b> وتحتها <b>تقسيم الحساب</b>.</li>
+<li><b>العربية</b> / <b>English</b> و<b>دليل</b>.</li>
+</ul>
+<h3>١.٢ الرقم الكبير</h3>
+<p>سطر بيتغير مع الوضع — <b>كل واحد</b> في وضع التساوي، و<b>الإجمالي</b> في وضع الحصص — وتحته رقم كبير بيتحدث وإنت بتكتب.</p>
+<h3>١.٣ الأربع خانات</h3>
+<ul>
+<li><b>الحساب</b>: المبلغ قبل البقشيش، الافتراضي ٠.</li>
+<li><b>الأشخاص</b>: عدد المشاركين، الافتراضي ٢.</li>
+<li><b>البقشيش</b>: نسبة مئوية، الافتراضية ١٠.</li>
+<li><b>إضافات</b>: توصيل أو خدمة مضافة، الافتراضي ٠.</li>
+</ul>
+<h3>١.٤ التلات أزرار</h3>
+<ul>
+<li><b>بالتساوي</b>: الافتراضي، وبيبقى أحمر لما يكون مختار.</li>
+<li><b>بالحصص</b>: كل شخص له وزن.</li>
+<li><b>قرّب لأقرب ٥</b>: تبديل مستقل عن الوضع.</li>
+</ul>
+<h3>١.٥ قائمة الحصص (في وضع الحصص بس)</h3>
+<p>لما <b>بالحصص</b> يبقى مختار، بتظهر قائمة فوق الإجماليات. كل شخص له خانة <b>الاسم</b> وخانة <b>الحصة</b> (الوزن) وزرار <b>شيل</b>. وتحت القائمة زرار <b>ضيف شخص</b> بيضيف صف جديد. وأول ما تحوّل للحصص بيتعمل شخصين باسم <b>شخص ١</b> و<b>شخص ٢</b>، والأسماء الافتراضية دي بتتبع اللغة لحد ما تكتب فوقها.</p>
+<h3>١.٦ سطور النتيجة</h3>
+<ul>
+<li><b>الحساب</b> و<b>البقشيش n%</b> و<b>إضافات</b> و<b>الإجمالي</b>.</li>
+<li>وبعدهم <b>الأشخاص</b> أو <b>الحصص</b> بعدد المستخدم.</li>
+<li>وبعدهم <b>الزيادة من التقريب</b>، وبيظهر بس لما التقريب شغال.</li>
+<li>وفي وضع الحصص، صف لكل شخص: الاسم والوزن والمبلغ اللي بيدفعه.</li>
+</ul>
+<h3>١.٧ الزرارين</h3>
+<ul>
+<li><b>قسّمه</b>: بيعيد الحساب. الأرقام أصلًا بتتحدث وإنت بتكتب، فالزرار ده تأكيد مش شرط.</li>
+<li><b>انسخ الملخص</b>: بيحط سطر واحد في الكليبورد ويعرض <b>اتنسخ.</b> تحت الزرارين.</li>
+</ul>
+<h3>١.٨ الملاحظة والفوتر</h3>
+<p>الملاحظة: <b>مفيش أي مبلغ بيتحصل هنا. ده بيحسب الأرقام وبس.</b> والفوتر فيه اسم صاحب العمل و<b>01203151804</b> و<b>WhatsApp</b> (بيفتح محادثة على +201203151804) و<b>طريقة استخدام تقسييم (PDF)</b>.</p>
+
+<h2>٢ · أول تشغيل، خطوة بخطوة</h2>
+<ol>
+<li><b>افتح الصفحة.</b> الحساب ٠، الأشخاص ٢، البقشيش ١٠، الإضافات ٠، والتقسيم بالتساوي. والرقم الكبير <b>كل واحد 0</b>.</li>
+<li><b>اكتب الحساب.</b> اكتب <code>840</code> في خانة الحساب. بالبقشيش الافتراضي ١٠٪ الإجمالي يبقى 924 والرقم الكبير يبقى <b>462</b>، لأن 84 بقشيش بتتضاف قبل التقسيم.</li>
+<li><b>ظبط البقشيش.</b> اكتب <code>12</code> في نسبة البقشيش: الحساب 840، البقشيش ١٢٪ 100.8، الإجمالي 940.8، الأشخاص ٢.</li>
+<li><b>ضيف إضافات.</b> اكتب <code>30</code>: الإجمالي 970.8.</li>
+<li><b>ظبط عدد الناس.</b> اكتب <code>4</code> في الأشخاص: الرقم الكبير يبقى <b>242.7</b>.</li>
+<li><b>قرّب.</b> اضغط <b>قرّب لأقرب ٥</b>: الرقم الكبير يبقى <b>245</b> ويظهر سطر جديد <b>الزيادة من التقريب 9.2</b>، وهي 245 × 4 − 970.8.</li>
+<li><b>حوّل للحصص.</b> اضغط <b>بالحصص</b>: سطر الرقم الكبير يبقى <b>الإجمالي</b> ويعرض 970.8، ويظهر صفين بوزن ١ لكل واحد.</li>
+<li><b>غيّر وزن.</b> خلي حصة شخص ١ = <code>3</code>: شخص ١ يدفع 728.1 وشخص ٢ يدفع 242.7، وده تقسيم الإجمالي ٣ لواحد.</li>
+<li><b>انسخ الملخص.</b> اضغط <b>انسخ الملخص</b> والزقه في الجروب: <b>الحساب 840 + بقشيش 100.8 + إضافات 30 = 970.8، على 2 = 485.4 للفرد.</b> ولاحظ إنه في وضع الحصص السطر بيقول المتوسط للفرد، فعدّله لو الحصص مختلفة.</li>
+<li><b>ضيف أو شيل.</b> اضغط <b>ضيف شخص</b> لصف تالت، أو <b>شيل</b> في أي صف. والإجماليات بتتحسب كل مرة.</li>
 </ol>
 </div>
-<footer><p><b>احمد عصام محمد توفيق حسن</b> · 01203151804 · WhatsApp</p>
-<p>TAQSEEM is a portfolio piece: static web app, no database, no paid service, no accounts, no analytics.</p></footer>
+
+<div class="ar">
+<h2>٣ · الحساب بالظبط</h2>
+<ul>
+<li><b>البقشيش</b> = الحساب × نسبة البقشيش ÷ ١٠٠.</li>
+<li><b>الإجمالي</b> = الحساب + البقشيش + الإضافات.</li>
+<li><b>بالتساوي</b>: نصيب الفرد = الإجمالي ÷ عدد الأشخاص. ولو التقريب شغال، النصيب بيتقرب لفوق لأقرب مضاعف ٥.</li>
+<li><b>بالحصص</b>: نصيب الشخص = الإجمالي × حصته ÷ مجموع الحصص. ولو التقريب شغال، كل نصيب بيتقرب لفوق لأقرب مضاعف ٥.</li>
+<li><b>الزيادة من التقريب</b> = مجموع اللي كل واحد بيدفعه − الإجمالي. في وضع التساوي (النصيب بعد التقريب × عدد الناس) − الإجمالي، وفي وضع الحصص مجموع الأنصبة بعد التقريب − الإجمالي.</li>
+<li><b>الرقم الكبير</b> بيعرض نصيب الفرد في وضع التساوي، والإجمالي في وضع الحصص، لأن كلمة "كل واحد" ملهاش معنى واحد لما الأوزان تختلف.</li>
+</ul>
+
+<h2>٤ · مرجع الخانات</h2>
+<table>
+<tr><th>الخانة</th><th>الافتراضي</th><th>تكتب إيه</th><th>لو فاضية أو غلط</th></tr>
+<tr><td>الحساب</td><td>0</td><td>المبلغ قبل البقشيش، والكسور مقبولة زي <code>840.50</code></td><td>فاضية بتتحسب ٠ والتقسيم كله يبقى ٠. والقيم السالبة مقبولة وبتطلع إجمالي سالب.</td></tr>
+<tr><td>الأشخاص</td><td>2</td><td>عدد صحيح من الناس</td><td>فاضية بتتحسب ٠ وبعدين بتتظبط على ١، فمفيش قسمة على صفر. والكسور بتتقرب لأقرب عدد صحيح.</td></tr>
+<tr><td>البقشيش</td><td>10</td><td>نسبة مئوية، ٠ بدون، ١٢ للمعتاد</td><td>فاضية بتتحسب ٠. والقيم السالبة بتقلل الإجمالي.</td></tr>
+<tr><td>إضافات</td><td>0</td><td>توصيل أو خدمة مضافة</td><td>فاضية بتتحسب ٠.</td></tr>
+<tr><td>الاسم (حصص)</td><td>شخص ١، شخص ٢</td><td>أي اسم قصير، لحد ٣٠ حرف</td><td>لو مسحته بيفضل فاضي والصف بيتحسب برضه؛ الاسم الافتراضي مجرد نص إرشادي تكتب فوقه.</td></tr>
+<tr><td>الحصة (حصص)</td><td>1</td><td>وزن زي ١ أو ٢ أو ٣، والكسور مقبولة</td><td>فاضية بتتحسب ٠، والشخص بوزن ٠ بيدفع صفر وبيتشاف بره العدد. ولو كل الأوزان صفر، البرنامج بيتعامل مع المجموع كأنه ١ فمفيش كسر.</td></tr>
+</table>
+
+<h2>٥ · كل عنصر بيعمل إيه</h2>
+<table>
+<tr><th>العنصر</th><th>النتيجة بالظبط</th></tr>
+<tr><td>الكتابة في أي خانة</td><td>كل الأرقام بتتحسب فورًا: الرقم الكبير والحساب والبقشيش والإضافات والإجمالي والعدد والزيادة من التقريب وصفوف الأنصبة.</td></tr>
+<tr><td><b>بالتساوي</b></td><td>بيقسّم على عدد الأشخاص، وسطر الرقم الكبير يبقى <b>كل واحد</b>، وقائمة الحصص تختفي.</td></tr>
+<tr><td><b>بالحصص</b></td><td>بتظهر قائمة الحصص، وسطر الرقم الكبير يبقى <b>الإجمالي</b> ويعرض الإجمالي، وصف لكل شخص بمبلغه.</td></tr>
+<tr><td><b>قرّب لأقرب ٥</b></td><td>بيشغّل ويطفي التقريب. ولما يشتغل يظهر سطر <b>الزيادة من التقريب</b> بالفرق، وكل نصيب معروض يبقى مضاعف ٥.</td></tr>
+<tr><td><b>ضيف شخص</b></td><td>بيضيف صف باسم شخص n بوزن ١، ويعيد الحساب.</td></tr>
+<tr><td><b>شيل</b></td><td>بيشيل الشخص ويعيد الحساب، والأوزان الباقية بتفضل زي ما هي.</td></tr>
+<tr><td><b>قسّمه</b></td><td>بيعيد الحساب من القيم الحالية. مفيش تغيير تاني؛ الأرقام أصلًا حية.</td></tr>
+<tr><td><b>انسخ الملخص</b></td><td>بيحط سطر واحد في الكليبورد ويعرض <b>اتنسخ.</b> تحت الزرارين. ولو المتصفح مانع الوصول للكليبورد، مفيش حاجة بتتنسخ ومفيش رسالة بتظهر.</td></tr>
+<tr><td><b>العربية</b> / <b>English</b></td><td>بيقلب كل المسميات وأزرار الوضع وقائمة الحصص وسطور النتيجة وسطر الملخص المنسوخ، ويحوّل الصفحة. واللغة بس هي اللي بتتحفظ.</td></tr>
+</table>
+
+<h2>٦ · مثال كامل بأرقام حقيقية</h2>
+<table>
+<tr><th>الخطوة</th><th>تعمل إيه</th><th>تشوف إيه</th></tr>
+<tr><td>١</td><td>الحساب 840، الأشخاص 4، البقشيش 12، إضافات 30، بالتساوي</td><td>الحساب 840 · البقشيش ١٢٪ 100.8 · إضافات 30 · الإجمالي 970.8 · الأشخاص 4 · الرقم الكبير <b>242.7</b></td></tr>
+<tr><td>٢</td><td>تشغّل التقريب</td><td>الرقم الكبير <b>245</b> · الزيادة من التقريب <b>9.2</b> (245 × 4 − 970.8)</td></tr>
+<tr><td>٣</td><td>تحوّل للحصص</td><td>الرقم الكبير <b>970.8</b> بعنوان الإجمالي · الحصص 2 · شخص ١ 485.4 · شخص ٢ 485.4</td></tr>
+<tr><td>٤</td><td>حصة شخص ١ تبقى 3</td><td>شخص ١ <b>730</b> · شخص ٢ <b>245</b> · الزيادة من التقريب <b>4.2</b> (975 − 970.8)</td></tr>
+<tr><td>٥</td><td>تطفي التقريب</td><td>شخص ١ <b>728.1</b> · شخص ٢ <b>242.7</b> · سطر الزيادة يختفي</td></tr>
+<tr><td>٦</td><td>تنسخ الملخص</td><td>الكليبورد: <b>الحساب 840 + بقشيش 100.8 + إضافات 30 = 970.8، على 2 = 485.4 للفرد.</b></td></tr>
+</table>
+
+<h2>٧ · الحالات الاستثنائية وتقسييم بيعمل إيه</h2>
+<table>
+<tr><th>الحالة</th><th>بيحصل إيه</th></tr>
+<tr><td>الأشخاص فاضية</td><td>بتتحسب ٠ وبعدين بتتظبط على ١، فمفيش قسمة على صفر.</td></tr>
+<tr><td>الأشخاص ٢٫٥</td><td>بتتقرب لـ٣ في القسمة.</td></tr>
+<tr><td>كل الأوزان صفر</td><td>المجموع بيتعامل كأنه ١، فالأرقام بتفضل منطقية وكل شخص بيظهر ٠.</td></tr>
+<tr><td>التقريب ورقم مضاعف ٥ أصلًا</td><td>مفيش زيادة، وسطر الزيادة يقرا ٠.</td></tr>
+<tr><td>حساب أو بقشيش بالسالب</td><td>مقبول والإجمالي يبقى سالب. استخدم مبالغ موجبة.</td></tr>
+<tr><td>المتصفح مانع الكليبورد</td><td>مفيش نسخ ومفيش تأكيد، والأرقام مش بتتأثر.</td></tr>
+<tr><td>تعمل ريفريش</td><td>أرقامك مش بتتحفظ: الصفحة بترجع للافتراضي، واللغة بس هي اللي بتتحفظ.</td></tr>
+<tr><td>ملخص ملزوق في جروب</td><td>في وضع الحصص السطر بيقول المتوسط للفرد مش أنصبة الأفراد، فعدّله لو الحصص مختلفة.</td></tr>
+</table>
+
+<h2>٨ · العربي والإنجليزي</h2>
+<p>الزرار اللي في الهيدر بيقلب كل النسخة: السطر اللي تحت الاسم، وأسماء الخانات الأربعة، والتلات أزرار، ومسميات قائمة الحصص وزرارها، والأسماء الافتراضية للأشخاص، وسطور النتيجة، والملاحظة، والفوتر، وسطر الملخص المنسوخ. والصفحة بتتحول لليمين لشمال والمبالغ بتفضل بالأرقام اللاتينية. واللغة هي الحاجة الوحيدة اللي بتتحفظ.</p>
+
+<footer>
+<p><b>احمد عصام محمد توفيق حسن</b> · 01203151804 · WhatsApp</p>
+<p>تقسييم قطعة بورتفوليو: تطبيق ساكن، بدون قاعدة بيانات، بدون خدمة مدفوعة، بدون حسابات، وبدون تحليلات. النسخة الإنجليزية في النصف الأول بنفس مستوى التفصيل.</p>
+</footer>
+</div>
 </body></html>
