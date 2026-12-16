@@ -50,6 +50,8 @@ let lang = localStorage.getItem("karim.lang") || "en";
 const t = (k) => (UI[k] ? UI[k][lang === "ar" ? 1 : 0] : k);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const film = (id) => FILMS.find((f) => f.id === id);
+const seatSort = (a) => a.slice().sort((x, y) => x[0] === y[0] ? Number(x.slice(1)) - Number(y.slice(1)) : x[0].localeCompare(y[0]));
+const stamp = () => { const d = new Date(), p = (n) => String(n).padStart(2, "0"); return d.getFullYear() + "-" + p(d.getMonth() + 1) + "-" + p(d.getDate()) + " " + p(d.getHours()) + ":" + p(d.getMinutes()); };
 const bookings = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } };
 const save = (l) => localStorage.setItem(KEY, JSON.stringify(l));
 
@@ -175,14 +177,14 @@ function renderSeats(app, id, timeRaw) {
     if (picked.some((s) => nowTaken.has(s))) return fail(t("full"));
     const code = "KR-" + Math.random().toString(36).slice(2, 6).toUpperCase();
     const list = bookings();
-    list.unshift({ code, film: f.id, time, seats: picked.slice().sort(), name, phone, total: picked.length * PRICE, at: new Date().toISOString().slice(0, 16).replace("T", " ") });
+    list.unshift({ code, film: f.id, time, seats: seatSort(picked), name, phone, total: picked.length * PRICE, at: stamp() });
     save(list);
     app.querySelectorAll("[data-seat]").forEach((b) => { if (picked.includes(b.dataset.seat)) { b.disabled = true; b.classList.add("taken"); } });
     document.getElementById("out").innerHTML = `
       <div class="ticket">
         <p class="k" style="color:var(--mustard);font:700 10px/1 ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase">${t("ticket")}</p>
         <p class="code">${code}</p>
-        <p>${esc(f[lang].title)} · ${time} · ${t("seatsLabel")}: <b>${picked.slice().sort().join(", ")}</b></p>
+        <p>${esc(f[lang].title)} · ${time} · ${t("seatsLabel")}: <b>${seatSort(picked).join(", ")}</b></p>
         <p style="color:#a89d8b">${picked.length} × ${PRICE} = ${picked.length * PRICE} EGP · ${t("sample")}</p>
         <a class="btn ghost" href="#/bookings">${t("mytickets")}</a>
       </div>`;
