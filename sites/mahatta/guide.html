@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>MAHATTA — complete usage guide</title>
+<style>
+@page{size:A4;margin:15mm}
+body{font:11.5px/1.6 "Libre Franklin","Segoe UI",Arial,sans-serif;color:#14181D;max-width:820px;margin:0 auto;padding:20px;font-variant-numeric:tabular-nums}
+h1{font:700 24px/1.2 "Libre Franklin",Arial,sans-serif;margin:0 0 4px}
+h2{font:700 15px/1.2 "Libre Franklin",Arial,sans-serif;margin:18px 0 6px;border-bottom:2px solid #14181D;padding-bottom:3px;page-break-after:avoid}
+h3{font:700 11px/1.3 "Libre Franklin",Arial,sans-serif;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.1em;color:#C8102E;page-break-after:avoid}
+.k{font:700 10px/1 "Libre Franklin",Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C8102E}
+ol,ul{margin:5px 0 0;padding-inline-start:18px}li{margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin-top:6px;font-size:10.5px}
+th,td{border:1px solid #D8DEE4;padding:4px 6px;text-align:start;vertical-align:top}
+th{background:#F1F3F5}
+code{font:600 10.5px/1.4 ui-monospace,monospace;background:#F1F3F5;padding:1px 4px}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.box{border:1px solid #D8DEE4;border-inline-start:5px solid #0057A8;background:#F8FAFC;padding:8px 10px;margin:10px 0}
+footer{margin-top:18px;border-top:3px solid #14181D;padding-top:8px;font-size:10.5px;color:#5A6672}
+.pb{page-break-before:always}
+</style></head><body>
+<p class="k">MAHATTA · complete usage guide · version 2026-12-17</p>
+<h1>MAHATTA — every control in the repair timetable</h1>
+<p>MAHATTA runs a repair shop like a railway station. Each service is a timetable line: the fault is the line, the drop-off time is the departure, the ready time is the arrival, and the fare is the starting price. Booking issues a platform ticket, and the live queue is a split-flap departures board. This guide names every control in order, gives the exact refusal messages, and takes two tickets from booking to ready with real numbers.</p>
+<div class="box"><b>Everything here is a demo.</b> Services, times, fares and tickets are sample records kept in this browser. No payment is taken and nothing is repaired for real. <b>01203151804</b> is a contact number printed in the strip and footer, not a payment target.</div>
+
+<h2>1 · The screens, in order</h2>
+<h3>1.1 The strip and the header</h3>
+<ul>
+<li><b>Contact 01203151804</b> and <b>repair timetable</b> (<b>للتواصل 01203151804</b>, <b>جدول الصيانة</b>).</li>
+<li><b>MAHATTA</b> with <b>محطة الصيانة</b> underneath.</li>
+<li>Four links: <b>Timetable</b>, <b>Board</b>, <b>Desk</b>, <b>Guide</b> (<b>الجدول</b>, <b>اللوحة</b>, <b>المكتب</b>, <b>دليل</b>), and the language button.</li>
+</ul>
+<h3>1.2 The timetable</h3>
+<ul>
+<li>A headline: <b>Repairs leave on time,</b> / <b>and you can read the board.</b>, a paragraph explaining the metaphor, and the sample note.</li>
+<li>A column header: <b>Platform</b>, <b>Service</b>, <b>Departs</b>, <b>Arrives</b>, <b>Fare</b>.</li>
+<li>Six rows. Each has a red platform box, the service name with a one-line note, the departure time, the arrival time, the fare with <b>from</b> under it, and a <b>Book</b> button.</li>
+<li>The six services are Phone screen (platform 1, 09:15 to 13:40, from 850), Battery swap (platform 2, 10:00 to 11:30, from 420), Laptop board (platform 3, 08:40 to 17:20, from 1,650), Console cleaning (platform 2, 11:30 to 14:10, from 350), Tablet charging port (platform 1, 12:10 to 15:00, from 480) and Watch glass (platform 4, 13:00 to 15:45, from 300).</li>
+<li>On a narrow screen each row becomes a card, and the three time and fare cells carry their own labels: <b>Departs</b>, <b>Arrives</b>, <b>Fare</b>.</li>
+</ul>
+<h3>1.3 The booking page</h3>
+<ul>
+<li><b>Back</b> returns to the timetable.</li>
+<li><b>Book this service</b>, then a summary line: the service name, <b>Platform</b> with its number, the departure and arrival times, and the fare.</li>
+<li>Four fields: <b>Device model</b>, <b>What is wrong</b>, <b>Your name</b>, <b>Phone</b>, then <b>Issue the ticket</b>.</li>
+</ul>
+<h3>1.4 The ticket</h3>
+<p>After sending, the form is replaced by a ticket block: <b>Ticket issued</b>, the reference such as <b>MH-ME0V</b>, the service with <b>Platform</b> and the two times, <b>Position on the board</b> with a number, the device model, the sample note and a <b>Board</b> button.</p>
+<h3>1.5 The board</h3>
+<ul>
+<li><b>Departures board</b> with a line explaining that it lists every ticket in queue order.</li>
+<li>One flap row per ticket: the position number in a dark box, the device model with the service and reference under it, the platform, the departure and arrival times, the status, and a <b>Desk</b> button.</li>
+<li>The position box flips when the order changes. A ticket that is ready shows <b>✓</b> instead of a number.</li>
+</ul>
+<h3>1.6 The desk</h3>
+<p>A table of every ticket: <b>Ticket</b> with the reference, device and customer name, <b>Service</b>, <b>Platform</b>, <b>Status</b>, and two buttons per row: <b>Move along</b> and <b>Cancel</b>. The move button disappears once a ticket is ready.</p>
+<h3>1.7 The footer</h3>
+<p>The owner's name, <b>01203151804</b>, <b>WhatsApp</b>, the sample note, and <b>How to use MAHATTA (PDF)</b>.</p>
+
+<h2>2 · Booking a ticket, step by step</h2>
+<ol>
+<li><b>Open the timetable.</b> Six services with their platforms, times and starting fares.</li>
+<li><b>Pick a service.</b> Press <b>Book</b> on Phone screen. The form opens with <b>Platform 1 · 09:15 → 13:40 · from 850 EGP</b>.</li>
+<li><b>Try an empty form.</b> Press <b>Issue the ticket</b> with nothing filled: the browser blocks it and points at the device field.</li>
+<li><b>Fill it.</b> Device <code>Redmi Note 12</code>, what is wrong <code>Screen cracked at the corner</code>, name and phone.</li>
+<li><b>Issue it.</b> Press <b>Issue the ticket</b>. The ticket shows a reference such as <b>MH-ME0V</b>, Platform 1, the two times, and <b>Position on the board: 1</b>.</li>
+<li><b>Book a second one.</b> Go back to the timetable and book Battery swap for the same details. Its ticket reads <b>Position on the board: 2</b>.</li>
+<li><b>Read the board.</b> Press <b>Board</b>: two rows, Phone screen first with position 1, Battery swap second with position 2.</li>
+<li><b>Move the first along.</b> At the desk press <b>Move along</b> on the Phone screen ticket: its status becomes <b>On the bench</b> and it keeps position 1.</li>
+<li><b>Move it again.</b> Press <b>Move along</b> once more: the status becomes <b>Ready</b>, the button disappears, and on the board its position box shows <b>✓</b> while Battery swap becomes position 1.</li>
+<li><b>Cancel one.</b> Press <b>Cancel</b> on any row: it disappears at once and the positions close up.</li>
+</ol>
+
+<h2>3 · How the position and the status work</h2>
+<ul>
+<li>A ticket starts at <b>Waiting</b>. The desk moves it to <b>On the bench</b>, then to <b>Ready</b>. Two presses and it is finished.</li>
+<li><b>Position on the board</b> is the ticket's place among the tickets that are not ready, counting from the top of the list. The ticket just issued is last, so its position equals the number of tickets not yet ready.</li>
+<li>A ready ticket has no position; the board shows <b>✓</b> in its box. The tickets below it move up by one, which is what makes the position boxes flip.</li>
+<li>The order is the order the tickets were booked. Nothing re-sorts them by platform or by service.</li>
+<li>Moving a ticket along does not change its position while it is still waiting or on the bench. Only reaching ready removes it from the count.</li>
+<li>The fares are starting prices: 850, 420, 1,650, 350, 480 and 300. No total is calculated or charged anywhere.</li>
+</ul>
+
+<h2>4 · Field reference</h2>
+<table>
+<tr><th>Field</th><th>Limit</th><th>What to type</th><th>When empty or wrong</th></tr>
+<tr><td>Device model</td><td>60 characters, example <b>Redmi Note 12</b></td><td>The phone, laptop or console model</td><td>Required: empty blocks the ticket and the browser points at the field. Longer text is cut at 60.</td></tr>
+<tr><td>What is wrong</td><td>120 characters, example <b>Screen cracked at the corner</b></td><td>A short fault description</td><td>Optional. Empty is allowed and the ticket simply omits it.</td></tr>
+<tr><td>Your name</td><td>50 characters</td><td>The name on the ticket</td><td>Required: empty blocks the ticket.</td></tr>
+<tr><td>Phone</td><td>20 characters, phone keypad on mobile</td><td>A phone number</td><td>Required. Any text is accepted, including letters.</td></tr>
+</table>
+
+<h2>5 · What each control does</h2>
+<table>
+<tr><th>Control</th><th>The exact result</th></tr>
+<tr><td><b>Book</b> on a timetable row</td><td>Opens the booking form for that service with its platform, times and starting fare.</td></tr>
+<tr><td><b>Issue the ticket</b></td><td>Saves the ticket as Waiting with a reference of <b>MH-</b> plus four random letters or digits, hides the form, and shows the ticket with its platform and board position.</td></tr>
+<tr><td><b>Board</b></td><td>Lists every ticket in queue order with its position, device, service, platform, times and status.</td></tr>
+<tr><td><b>Move along</b></td><td>Advances one ticket a single step: Waiting to On the bench, On the bench to Ready. It does not ask for confirmation and cannot be undone.</td></tr>
+<tr><td><b>Cancel</b></td><td>Deletes the ticket at once, with no question, and closes the gap in the positions.</td></tr>
+<tr><td><b>Back</b></td><td>Returns from the booking form to the timetable.</td></tr>
+<tr><td>The language button</td><td>Switches every label, the service names and notes, the statuses, the form, the ticket, both tables and the page direction. The language is remembered.</td></tr>
+</table>
+
+<h2>6 · A complete example with real numbers</h2>
+<table>
+<tr><th>Step</th><th>What you do</th><th>What you see</th></tr>
+<tr><td>1</td><td>Book Phone screen: device <code>Redmi Note 12</code>, fault <code>Screen cracked at the corner</code>, name <code>Ahmed</code>, phone <code>01203151804</code></td><td><b>MH-</b> plus four characters · Platform 1 · 09:15 → 13:40 · Position <b>1</b></td></tr>
+<tr><td>2</td><td>Book Battery swap with the same details</td><td>Second reference · Platform 2 · 10:00 → 11:30 · Position <b>2</b></td></tr>
+<tr><td>3</td><td>Open the board</td><td>Row 1: Redmi Note 12, Phone screen, position 1, Waiting. Row 2: Battery swap, position 2, Waiting</td></tr>
+<tr><td>4</td><td>Press <b>Move along</b> on the first ticket</td><td>Status <b>On the bench</b>, position still 1</td></tr>
+<tr><td>5</td><td>Press <b>Move along</b> again</td><td>Status <b>Ready</b>, the button disappears, and on the board its box shows <b>✓</b></td></tr>
+<tr><td>6</td><td>Look at the board again</td><td>Battery swap is now position 1 and its position box has flipped</td></tr>
+<tr><td>7</td><td>Press <b>Cancel</b> on the Battery swap row</td><td>The row disappears and the board is empty with the message <b>Nothing on the board yet. Book a service from the timetable.</b></td></tr>
+</table>
+
+<h2>7 · Edge cases and what MAHATTA does</h2>
+<table>
+<tr><th>Situation</th><th>What happens</th></tr>
+<tr><td>Two tickets with the same device</td><td>Both are kept, each with its own reference and position.</td></tr>
+<tr><td>Two tickets sharing a reference</td><td>Possible in theory, because the reference is four random characters and nothing checks for a clash.</td></tr>
+<tr><td>Pressing move along on a ready ticket</td><td>Not possible: the button is not drawn once the ticket is ready.</td></tr>
+<tr><td>Cancelling the ticket at the top</td><td>Every ticket below it moves up one position.</td></tr>
+<tr><td>Refreshing the page</td><td>Tickets and statuses stay, because they are saved in this browser. A half-filled form is lost.</td></tr>
+<tr><td>A different browser or device</td><td>An empty board.</td></tr>
+<tr><td>Clearing browser data</td><td>Every ticket is lost.</td></tr>
+<tr><td>Paying</td><td>Nothing is charged. The fares are printed on the timetable and nothing totals them.</td></tr>
+</table>
+
+<h2>8 · Arabic and English</h2>
+<p>The header button switches the whole page: the strip, the links, the headline and its paragraph, the column header, the service names and their notes, the mobile cell labels, the booking form and its placeholders, the ticket, the board rows and statuses, the desk table and the footer. The page flips to right to left, and the platform numbers, times, fares and references keep their Latin digits so a printed ticket stays readable.</p>
+
+<div class="pb"></div>
+<p class="k ar">محطة · دليل الاستخدام الكامل · ٢٠٢٦-١٢-١٧</p>
+<h1 class="ar">محطة — كل عنصر في جدول الصيانة</h1>
+<div class="ar">
+<p>محطة بتشغّل ورشة صيانة زي محطة قطار. كل خدمة خط في الجدول: العيب هو الخط، ووقت التسليم هو القيام، ووقت الجاهز هو الوصول، والسعر هو سعر البداية. والحجز بيطلع تذكرة رصيف، والطابور الحالي لوحة قيام متقلبة. الدليل ده بيسمي كل عنصر بالترتيب، ويدي رسايل الرفض بالظبط، وبياخد تذكرتين من الحجز لحد جاهز بأرقام حقيقية.</p>
+<div class="box"><b>كل حاجة هنا تجريبية.</b> الخدمات والمواعيد والأسعار والتذاكر سجلات نموذجية محفوظة في المتصفح ده. مفيش فلوس بتتحصل ومفيش حاجة بتتصلح بجد. و<b>01203151804</b> رقم تواصل مطبوع في الشريط والفوتر، مش وسيلة دفع.</div>
+
+<h2>١ · الشاشات بالترتيب</h2>
+<h3>١.١ الشريط والهيدر</h3>
+<ul>
+<li><b>للتواصل 01203151804</b> و<b>جدول الصيانة</b>.</li>
+<li><b>MAHATTA</b> وتحتها <b>محطة الصيانة</b>.</li>
+<li>أربع لينكات: <b>الجدول</b> و<b>اللوحة</b> و<b>المكتب</b> و<b>دليل</b>، وزرار اللغة.</li>
+</ul>
+<h3>١.٢ الجدول</h3>
+<ul>
+<li>عنوان: <b>الصيانة بتمشي في ميعادها،</b> / <b>وتقدر تقرا اللوحة.</b>، وفقرة بتشرح الفكرة، وملاحظة النموذج.</li>
+<li>عناوين الأعمدة: <b>الرصيف</b> و<b>الخدمة</b> و<b>القيام</b> و<b>الوصول</b> و<b>السعر</b>.</li>
+<li>ست صفوف. كل صف فيه مربع رصيف أحمر، واسم الخدمة وسطر عيب، ووقت القيام، ووقت الوصول، والسعر وتحته <b>من</b>، وزرار <b>احجز</b>.</li>
+<li>الست خدمات: شاشة موبايل (رصيف ١، 09:15 لـ13:40، من 850)، وتغيير بطارية (رصيف ٢، 10:00 لـ11:30، من 420)، وبورد لابتوب (رصيف ٣، 08:40 لـ17:20، من 1,650)، وتنظيف كونسول (رصيف ٢، 11:30 لـ14:10، من 350)، ومنفذ شحن تابلت (رصيف ١، 12:10 لـ15:00، من 480)، وزجاج ساعة (رصيف ٤، 13:00 لـ15:45، من 300).</li>
+<li>على شاشة ضيقة كل صف بيبقى كارت، وخانات الوقت والسعر بتحمل مسمياتها: <b>القيام</b> و<b>الوصول</b> و<b>السعر</b>.</li>
+</ul>
+<h3>١.٣ صفحة الحجز</h3>
+<ul>
+<li><b>رجوع</b> بيرجّع للجدول.</li>
+<li><b>احجز الخدمة دي</b>، وبعدها سطر ملخص: اسم الخدمة، و<b>الرصيف</b> برقمه، ووقت القيام والوصول، والسعر.</li>
+<li>أربع خانات: <b>موديل الجهاز</b> و<b>العيب إيه</b> و<b>اسمك</b> و<b>التليفون</b>، وبعدهم <b>اطلع التذكرة</b>.</li>
+</ul>
+<h3>١.٤ التذكرة</h3>
+<p>بعد الإرسال الفورم بيتشال وتظهر تذكرة: <b>التذكرة طلعت</b>، والرقم زي <b>MH-ME0V</b>، والخدمة مع <b>الرصيف</b> والوقتين، و<b>ترتيبك على اللوحة</b> برقم، وموديل الجهاز، وملاحظة النموذج، وزرار <b>اللوحة</b>.</p>
+<h3>١.٥ اللوحة</h3>
+<ul>
+<li><b>لوحة القيام</b> وسطر بيشرح إنها بتعرض كل تذكرة بترتيب الطابور.</li>
+<li>صف قلاب لكل تذكرة: رقم الترتيب في مربع غامق، وموديل الجهاز وتحته الخدمة والرقم، والرصيف، ووقت القيام والوصول، والحالة، وزرار <b>المكتب</b>.</li>
+<li>مربع الترتيب بيتقلب لما الترتيب يتغير. والتذكرة الجاهزة بتعرض <b>✓</b> بدل الرقم.</li>
+</ul>
+<h3>١.٦ المكتب</h3>
+<p>جدول بكل تذكرة: <b>التذكرة</b> بالرقم والجهاز واسم العميل، و<b>الخدمة</b>، و<b>الرصيف</b>، و<b>الحالة</b>، وزرارين في كل صف: <b>حرّك</b> و<b>إلغاء</b>. وزرار التحريك بيختفي لما التذكرة تبقى جاهزة.</p>
+<h3>١.٧ الفوتر</h3>
+<p>اسم صاحب العمل، و<b>01203151804</b>، و<b>WhatsApp</b>، وملاحظة النموذج، و<b>طريقة استخدام محطة (PDF)</b>.</p>
+
+<h2>٢ · حجز تذكرة، خطوة بخطوة</h2>
+<ol>
+<li><b>افتح الجدول.</b> ست خدمات برصيفها ومواعيدها وسعر بدايتها.</li>
+<li><b>اختار خدمة.</b> اضغط <b>احجز</b> على شاشة موبايل. الفورم يفتح بـ<b>الرصيف 1 · 09:15 → 13:40 · من 850 جنيه</b>.</li>
+<li><b>جرب فورم فاضي.</b> اضغط <b>اطلع التذكرة</b> ومفيش حاجة مكتوبة: المتصفح بيمنع ويشاور على خانة الجهاز.</li>
+<li><b>املا الفورم.</b> الجهاز <code>ريدمي نوت ١٢</code>، والعيب <code>الشاشة مكسورة من الجناب</code>، والاسم والتليفون.</li>
+<li><b>اطلعها.</b> اضغط <b>اطلع التذكرة</b>. التذكرة بتعرض رقم زي <b>MH-ME0V</b>، والرصيف ١، والوقتين، و<b>ترتيبك على اللوحة: 1</b>.</li>
+<li><b>احجز تانية.</b> ارجع للجدول واحجز تغيير بطارية بنفس البيانات. تذكرتها بتقرا <b>ترتيبك على اللوحة: 2</b>.</li>
+<li><b>اقرا اللوحة.</b> اضغط <b>اللوحة</b>: صفين، شاشة موبايل الأول بترتيب ١، وتغيير بطارية التاني بترتيب ٢.</li>
+<li><b>حرّك الأولى.</b> في المكتب اضغط <b>حرّك</b> على تذكرة شاشة موبايل: حالتها تبقى <b>على الترابيزة</b> وترتيبها يفضل ١.</li>
+<li><b>حرّكها تاني.</b> اضغط <b>حرّك</b> مرة كمان: الحالة تبقى <b>جاهز</b>، والزرار يختفي، وعلى اللوحة مربع ترتيبها يبقى <b>✓</b> وتغيير بطارية يبقى ترتيب ١.</li>
+<li><b>الغي واحدة.</b> اضغط <b>إلغاء</b> على أي صف: يختفي فورًا والترتيب يتلم.</li>
+</ol>
+
+<h2>٣ · الترتيب والحالة بيتحسبوا إزاي</h2>
+<ul>
+<li>التذكرة بتبدأ <b>مستني</b>. والمكتب بيحركها لـ<b>على الترابيزة</b>، وبعدها لـ<b>جاهز</b>. ضغطتين وتخلص.</li>
+<li><b>ترتيبك على اللوحة</b> هو مكان التذكرة بين التذاكر اللي لسه مش جاهزة، من أول القايمة. والتذكرة اللي لسه طالعة بتكون في الآخر، فترتيبها بيساوي عدد التذاكر اللي لسه مش جاهزة.</li>
+<li>التذكرة الجاهزة ملهاش ترتيب؛ واللوحة بتعرض <b>✓</b> في مربعها. والتذاكر اللي تحتها بتطلع مكان واحد، وده اللي بيخلي مربعات الترتيب تتقلب.</li>
+<li>الترتيب هو ترتيب الحجز. مفيش إعادة ترتيب بالرصيف ولا بالخدمة.</li>
+<li>تحريك التذكرة مش بيغير ترتيبها وهي لسه مستنية أو على الترابيزة. الوصول لـجاهز بس هو اللي بيشيلها من العد.</li>
+<li>الأسعار هي أسعار بداية: 850 و420 و1,650 و350 و480 و300. ومفيش إجمالي بيتحسب ولا بيتحصل في أي مكان.</li>
+</ul>
+
+<h2>٤ · مرجع الخانات</h2>
+<table>
+<tr><th>الخانة</th><th>الحد</th><th>تكتب إيه</th><th>لو فاضية أو غلط</th></tr>
+<tr><td>موديل الجهاز</td><td>٦٠ حرف، ومثاله <b>ريدمي نوت ١٢</b></td><td>موديل الموبايل أو اللابتوب أو الكونسول</td><td>مطلوب: فاضي بيمنع التذكرة والمتصفح بيشاور على الخانة. والأطول بيتقطع عند ٦٠.</td></tr>
+<tr><td>العيب إيه</td><td>١٢٠ حرف، ومثاله <b>الشاشة مكسورة من الجناب</b></td><td>وصف قصير للعيب</td><td>اختياري. وفاضي مسموح والتذكرة بتسيبها.</td></tr>
+<tr><td>اسمك</td><td>٥٠ حرف</td><td>الاسم اللي على التذكرة</td><td>مطلوب: فاضي بيمنع التذكرة.</td></tr>
+<tr><td>التليفون</td><td>٢٠ حرف، ولوحة أرقام على الموبايل</td><td>رقم تليفون</td><td>مطلوب. وأي نص مقبول، حتى الحروف.</td></tr>
+</table>
+
+<h2>٥ · كل عنصر بيعمل إيه</h2>
+<table>
+<tr><th>العنصر</th><th>النتيجة بالظبط</th></tr>
+<tr><td><b>احجز</b> في صف الجدول</td><td>بيفتح فورم الحجز للخدمة دي برصيفها ومواعيدها وسعر بدايتها.</td></tr>
+<tr><td><b>اطلع التذكرة</b></td><td>بيحفظ التذكرة مستنية برقم <b>MH-</b> وأربع حروف أو أرقام عشوائية، ويخفي الفورم، ويعرض التذكرة برصيفها وترتيبها.</td></tr>
+<tr><td><b>اللوحة</b></td><td>بتعرض كل تذكرة بترتيب الطابور مع ترتيبها وجهازها وخدمتها ورصيفها ومواعيدها وحالتها.</td></tr>
+<tr><td><b>حرّك</b></td><td>بيقدّم تذكرة واحدة خطوة واحدة: مستني لـعلى الترابيزة، وعلى الترابيزة لـجاهز. ومش بيسأل تأكيد ومش ممكن ترجع.</td></tr>
+<tr><td><b>إلغاء</b></td><td>بيشيل التذكرة فورًا بدون سؤال، ويقفل الفراغ في الترتيب.</td></tr>
+<tr><td><b>رجوع</b></td><td>بيرجّع من فورم الحجز للجدول.</td></tr>
+<tr><td>زرار اللغة</td><td>بيقلب كل المسميات وأسماء الخدمات وملاحظاتها والحالات والفورم والتذكرة والجدولين واتجاه الصفحة. واللغة بتتحفظ.</td></tr>
+</table>
+
+<h2>٦ · مثال كامل بأرقام حقيقية</h2>
+<table>
+<tr><th>الخطوة</th><th>تعمل إيه</th><th>تشوف إيه</th></tr>
+<tr><td>١</td><td>تحجز شاشة موبايل: الجهاز <code>ريدمي نوت ١٢</code>، والعيب <code>الشاشة مكسورة من الجناب</code>، والاسم <code>احمد</code>، والتليفون <code>01203151804</code></td><td><b>MH-</b> وأربع حروف · الرصيف ١ · 09:15 → 13:40 · الترتيب <b>1</b></td></tr>
+<tr><td>٢</td><td>تحجز تغيير بطارية بنفس البيانات</td><td>رقم تاني · الرصيف ٢ · 10:00 → 11:30 · الترتيب <b>2</b></td></tr>
+<tr><td>٣</td><td>تفتح اللوحة</td><td>صف ١: ريدمي نوت ١٢، شاشة موبايل، ترتيب ١، مستني. صف ٢: تغيير بطارية، ترتيب ٢، مستني</td></tr>
+<tr><td>٤</td><td>تضغط <b>حرّك</b> على التذكرة الأولى</td><td>الحالة <b>على الترابيزة</b>، والترتيب لسه ١</td></tr>
+<tr><td>٥</td><td>تضغط <b>حرّك</b> تاني</td><td>الحالة <b>جاهز</b>، والزرار يختفي، وعلى اللوحة مربعها يبقى <b>✓</b></td></tr>
+<tr><td>٦</td><td>تبص على اللوحة تاني</td><td>تغيير بطارية بقى ترتيب ١ ومربع ترتيبه اتقلب</td></tr>
+<tr><td>٧</td><td>تضغط <b>إلغاء</b> على صف تغيير بطارية</td><td>الصف يختفي واللوحة تبقى فاضية برسالة <b>مفيش حاجة على اللوحة لسه. احجز خدمة من الجدول.</b></td></tr>
+</table>
+
+<h2>٧ · الحالات الاستثنائية ومحطة بيعمل إيه</h2>
+<table>
+<tr><th>الحالة</th><th>بيحصل إيه</th></tr>
+<tr><td>تذكرتين بنفس الجهاز</td><td>الاتنين بيفضلوا، وكل واحدة برقمها وترتيبها.</td></tr>
+<tr><td>تذكرتين بنفس الرقم</td><td>ممكن نظريًا، لأن الرقم أربع حروف عشوائية ومفيش تحقق من التكرار.</td></tr>
+<tr><td>الضغط على حرّك في تذكرة جاهزة</td><td>مش ممكن: الزرار مش بيتعرض بعد ما التذكرة تبقى جاهزة.</td></tr>
+<tr><td>إلغاء التذكرة اللي فوق</td><td>كل تذكرة تحتها بتطلع مكان واحد.</td></tr>
+<tr><td>ريفريش الصفحة</td><td>التذاكر والحالات بتفضل، لأنها محفوظة في المتصفح ده. والفورم النص مليان بيضيع.</td></tr>
+<tr><td>متصفح أو جهاز تاني</td><td>لوحة فاضية.</td></tr>
+<tr><td>مسح بيانات المتصفح</td><td>كل التذاكر بتضيع.</td></tr>
+<tr><td>الدفع</td><td>مفيش أي مبلغ بيتحصل. الأسعار مطبوعة على الجدول ومفيش حاجة بتجمعها.</td></tr>
+</table>
+
+<h2>٨ · العربي والإنجليزي</h2>
+<p>زرار الهيدر بيقلب الصفحة كلها: الشريط واللينكات والعنوان وفقره وعناوين الأعمدة وأسماء الخدمات وملاحظاتها ومسميات خانات الموبايل وفورم الحجز وأمثلته والتذكرة وصفوف اللوحة وحالاتها وجدول المكتب والفوتر. والصفحة بتتحول لليمين لشمال، وأرقام الرصيف والمواعيد والأسعار والأكواد بتفضل بأرقام لاتينية عشان التذكرة المطبوعة تفضل مقروءة.</p>
+
+<footer>
+<p><b>احمد عصام محمد توفيق حسن</b> · 01203151804 · WhatsApp</p>
+<p>محطة قطعة بورتفوليو: موقع ساكن، والتذاكر في المتصفح ده، بدون قاعدة بيانات وبدون دفع وبدون تحليلات. النسخة الإنجليزية في النصف الأول بنفس مستوى التفصيل.</p>
+</footer>
+</div>
+</body></html>
