@@ -1,0 +1,114 @@
+:root{
+  --bg:#FFFFFF; --surface:#F1F3F5; --text:#14181D; --red:#C8102E; --blue:#0057A8;
+  --line:#D8DEE4; --mute:#5A6672;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:var(--bg); color:var(--text);
+  font-family:"Libre Franklin","Segoe UI",Arial,sans-serif;
+  font-variant-numeric:tabular-nums;
+  line-height:1.5; -webkit-font-smoothing:antialiased;
+}
+a{color:var(--blue);text-decoration:none}
+a:hover{text-decoration:underline}
+.strip{
+  display:flex;gap:10px;align-items:center;justify-content:center;
+  background:var(--text); color:#fff; font-size:11px; letter-spacing:.14em;
+  text-transform:uppercase; padding:7px 14px;
+}
+.strip .dot{width:4px;height:4px;background:var(--red);border-radius:50%}
+.top{
+  display:flex;flex-wrap:wrap;gap:14px;align-items:baseline;justify-content:space-between;
+  padding:18px 22px; border-bottom:3px solid var(--text);
+}
+.brand{display:flex;flex-direction:column;line-height:1.1;color:var(--text)}
+.brand b{font-size:24px;letter-spacing:.1em}
+.brand span{font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.top nav{display:flex;flex-wrap:wrap;gap:16px;align-items:center;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.top nav a{color:var(--text);font-weight:600}
+#lang{
+  font:600 12px/1 inherit;letter-spacing:.1em;text-transform:uppercase;
+  background:var(--red);color:#fff;border:0;padding:9px 13px;cursor:pointer;
+}
+main{max-width:1000px;margin:0 auto;padding:26px 22px 40px}
+h1{font-size:30px;line-height:1.15;margin:0 0 8px;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--red)}
+.lead{color:var(--mute);margin:0 0 18px;max-width:62ch}
+.k{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--red);font-weight:700}
+.note{font-size:12px;color:var(--mute);border-inline-start:3px solid var(--line);padding-inline-start:10px;margin:14px 0}
+/* timetable */
+.board-head,.row{
+  display:grid;grid-template-columns:64px 1fr 92px 92px 96px 120px;
+  gap:10px;align-items:center;
+}
+.board-head{
+  font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute);
+  padding:8px 10px;border-bottom:2px solid var(--text);
+}
+.row{
+  padding:12px 10px;border-bottom:1px solid var(--line);background:var(--bg);
+}
+.row:hover{background:var(--surface)}
+.row .plat{
+  font-weight:700;font-size:20px;color:var(--red);border:2px solid var(--red);
+  width:44px;height:34px;display:grid;place-items:center;
+}
+.row .svc b{display:block;font-size:15px}
+.row .svc span{font-size:12px;color:var(--mute)}
+.row time{font-size:14px;font-weight:600}
+.row .m{display:none;font-style:normal;font-weight:600;font-size:10px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin-inline-end:7px}
+.row .fare{font-weight:700}
+.row .fare small{display:block;font-weight:400;font-size:10px;color:var(--mute);letter-spacing:.1em;text-transform:uppercase}
+.btn{
+  display:inline-block;font:700 11px/1 inherit;letter-spacing:.12em;text-transform:uppercase;
+  background:var(--text);color:#fff;border:0;padding:11px 14px;cursor:pointer;
+}
+.btn.ghost{background:transparent;color:var(--text);border:2px solid var(--text)}
+.btn.red{background:var(--red)}
+.btn:disabled{opacity:.4;cursor:not-allowed}
+/* form */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
+label{display:block;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--mute);font-weight:600}
+label input,label select{
+  display:block;width:100%;margin-top:6px;padding:11px 12px;font:400 14px/1.3 inherit;color:var(--text);
+  background:var(--surface);border:2px solid var(--line);
+}
+label input:focus,label select:focus{outline:0;border-color:var(--blue)}
+.ticket{
+  margin-top:18px;border:2px solid var(--text);background:var(--surface);padding:16px 18px;
+}
+.ticket .code{font-size:26px;font-weight:700;letter-spacing:.08em;margin:4px 0 6px}
+.ticket p{margin:4px 0;font-size:13px}
+.msg{font-size:13px;color:var(--red);font-weight:600;margin-top:10px}
+/* split-flap board */
+.flap{display:grid;grid-template-columns:52px 1fr 92px 92px 100px 150px;gap:10px;align-items:center;
+  padding:10px;border-bottom:1px solid var(--line)}
+.flap .pos{
+  background:var(--text);color:#fff;font-weight:700;font-size:16px;text-align:center;padding:8px 0;
+  font-variant-numeric:tabular-nums;
+}
+.flap .who b{font-size:14px}
+.flap .who span{display:block;font-size:11px;color:var(--mute)}
+.flap.flipping .pos{animation:flip .5s ease}
+@keyframes flip{
+  0%{transform:rotateX(0)}
+  45%{transform:rotateX(-88deg);background:var(--red)}
+  100%{transform:rotateX(0)}
+}
+.empty{color:var(--mute);font-size:13px;padding:18px 0}
+table{width:100%;border-collapse:collapse;font-size:13px}
+th,td{text-align:start;padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);border-bottom:2px solid var(--text)}
+.tw{overflow-x:auto}
+footer{border-top:3px solid var(--text);padding:18px 22px 30px;font-size:12px;color:var(--mute)}
+footer p{margin:5px 0}
+@media (max-width:760px){
+  .board-head{display:none}
+  .row,.flap{grid-template-columns:1fr;gap:6px;border:1px solid var(--line);margin-bottom:10px}
+  .row .plat{width:auto;height:auto;padding:4px 10px;justify-self:start}
+  .grid{grid-template-columns:1fr}
+  .row .m{display:inline}
+  main{padding:18px 14px 30px}
+  h1{font-size:24px}
+}
