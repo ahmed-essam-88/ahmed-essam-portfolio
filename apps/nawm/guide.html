@@ -1,48 +1,255 @@
 <!doctype html>
-<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>NAWM — how to use this app</title>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>NAWM — complete usage guide</title>
 <style>
-@page{size:A4;margin:16mm}
-body{font:13px/1.55 "Public Sans","Segoe UI",Arial,sans-serif;color:#0F1E2E;max-width:800px;margin:0 auto;padding:24px}
-h1{font:700 26px/1.2 Sora,sans-serif;margin:0 0 4px}
-h2{font-size:15px;margin:24px 0 8px;border-bottom:2px solid #0F1E2E;padding-bottom:5px}
-.k{font:700 11px/1 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#2EC4B6}
-ol,ul{margin:8px 0 0;padding-inline-start:20px}li{margin-bottom:6px}
+@page{size:A4;margin:15mm}
+body{font:11.5px/1.55 "Public Sans","Segoe UI",Arial,sans-serif;color:#12212f;max-width:820px;margin:0 auto;padding:20px}
+h1{font:700 23px/1.2 Sora,sans-serif;margin:0 0 2px}
+h2{font:700 15px/1.2 Sora,sans-serif;margin:18px 0 6px;border-bottom:2px solid #12212f;padding-bottom:3px;page-break-after:avoid}
+h3{font:700 11.5px/1.3 Sora,sans-serif;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.07em;color:#1a6f68;page-break-after:avoid}
+.k{font:700 10px/1 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#1a6f68}
+ol,ul{margin:5px 0 0;padding-inline-start:18px}li{margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin-top:6px;font-size:10.5px}
+th,td{border:1px solid #c8d6e2;padding:4px 6px;text-align:start;vertical-align:top}
+th{background:#eef4f8}
+code{font:600 10.5px/1.4 ui-monospace,monospace;background:#eef4f8;padding:1px 4px;border-radius:3px}
 .ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
-.box{border:1px solid #cfe0ef;border-inline-start:6px solid #2EC4B6;background:#f5fbfd;padding:12px 14px;margin:16px 0}
-table{width:100%;border-collapse:collapse;margin-top:8px;font-size:12px}
-th,td{border:1px solid #cfe0ef;padding:7px;text-align:start}th{background:#eef6fa}
-footer{margin-top:26px;border-top:2px solid #0F1E2E;padding-top:10px;font-size:12px;color:#5a6b7b}
+.box{border:1px solid #c8d6e2;border-inline-start:5px solid #2EC4B6;background:#f4fbfc;padding:8px 10px;margin:10px 0}
+footer{margin-top:18px;border-top:2px solid #12212f;padding-top:8px;font-size:10.5px;color:#5a6b7b}
+.pb{page-break-before:always}
 </style></head><body>
-<p class="k">NAWM · how to use</p>
-<h1>Sleep cycles from the time you actually go to bed</h1>
-<p>NAWM takes a bedtime and returns four wake times, or takes a wake time and returns four bedtimes, all on 90-minute cycles with the time you need to fall asleep already subtracted.</p>
-<div class="box"><b>Arithmetic, not medical advice.</b> NAWM stores nothing, sends nothing, and <b>01203151804</b> is a contact number, not a payment target.</div>
-<h2>1 · Choose the direction</h2>
-<ul><li><b>I go to bed at</b> - set your bedtime and read the wake times.</li>
-<li><b>I must wake at</b> - set the wake time and read the bedtimes that fit.</li></ul>
-<h2>2 · Set the time on the wheel</h2>
-<ol><li>The wheel sits in the bottom corner, in thumb reach. Drag or tap around the dial: the needle follows, and the time jumps in five-minute steps.</li>
-<li>The big figure at the top is the time you set.</li>
-<li>"Use now" takes the current time from the device clock.</li></ol>
-<h2>3 · Read the four options</h2>
-<p>Each row is one option: the clock time, how many cycles it is (four to seven), and the hours of sleep that gives. Four to six cycles is the usual useful range; the list shows four, five, six and seven so you can see the whole picture.</p>
-<h2>4 · The 15-minute allowance</h2>
-<p>NAWM adds 15 minutes for falling asleep before counting cycles, because the time you get into bed is not the time you fall asleep. That allowance is shown under the big figure.</p>
-<h2>5 · Arabic and English</h2>
-<p>The header button switches every label between English and Arabic with right-to-left layout. Times keep the 24-hour format in both.</p>
-<h2 class="ar">كيف تستخدم نوم (عربي)</h2>
-<div class="ar">
-<p>نوم بياخد وقت النوم ويرجعلك أربع أوقات صحيان، أو بياخد وقت الصحيان ويرجعلك أربع أوقات نوم، كله على دورات ٩٠ دقيقة بعد ما يشيل وقت الدخول في النوم.</p>
-<div class="box"><b>حساب مش نصيحة طبية.</b> نوم مش بيحفظ ولا بيبعت أي حاجة، و<b>01203151804</b> رقم للتواصل مش للدفع.</div>
+<p class="k">NAWM · complete usage guide · version 2026-12-17</p>
+<h1>NAWM — every control on the sleep-cycle dial</h1>
+<p>NAWM converts between a bedtime and wake times using 90-minute sleep cycles. This guide names every element on the screen, explains exactly what the dial does as you drag it, gives the arithmetic with worked numbers, and lists every edge case, including the midnight wrap and the one thing the app does remember.</p>
+<div class="box"><b>What NAWM is not.</b> It is arithmetic, not medical advice. It has no accounts, no server and no database. It does not store your sleep data anywhere; the only thing it remembers is which language you chose. <b>01203151804</b> is a contact number printed in the strip and footer, not a payment target.</div>
+
+<h2>1 · The screen, in the order you meet it</h2>
+<h3>1.1 The strip</h3>
+<ul>
+<li><b>احمد عصام محمد توفيق حسن</b> on the left (right in Arabic): the owner's name.</li>
+<li><b>Contact 01203151804</b> (<b>للتواصل 01203151804</b>): plain text, not a link.</li>
+</ul>
+<h3>1.2 The header</h3>
+<ul>
+<li><b>NAWM</b> and the subtitle <b>sleep cycles</b> (<b>دورات النوم</b>).</li>
+<li><b>العربية</b> / <b>English</b>: switches the whole interface and flips the page to right-to-left.</li>
+<li><b>Guide</b> (<b>دليل</b>): opens this document.</li>
+</ul>
+<h3>1.3 The title block</h3>
+<ul>
+<li><b>Sleep cycles</b> (<b>دورات النوم</b>) as the page heading.</li>
+<li>Sub-line: <b>Set a bedtime to see four wake times, or a wake time to see four bedtimes.</b> (<b>ظبط وقت النوم وتشوف أربع أوقات صحيان، أو وقت الصحيان وتشوف أربع أوقات نوم.</b>)</li>
+</ul>
+<h3>1.4 The two mode buttons</h3>
+<ul>
+<li><b>I go to bed at</b> (<b>هنام الساعة</b>) — the default. The selected button is filled teal; the other is outlined.</li>
+<li><b>I must wake at</b> (<b>لازم أصحى الساعة</b>) — reverses the calculation.</li>
+</ul>
+<h3>1.5 The readout panel</h3>
+<ul>
+<li>A small caption that repeats the active mode: <b>I go to bed at</b> or <b>I must wake at</b>.</li>
+<li>The big gold figure: the time you have set, in 24-hour form, for example <b>23:00</b>.</li>
+<li>A line under it: <b>Time to fall asleep: 15 min</b> (<b>وقت الدخول في النوم: 15 دقيقة</b>). This is fixed at 15 minutes and is not editable.</li>
+</ul>
+<h3>1.6 The four result rows</h3>
+<ul>
+<li>Heading: <b>Wake at one of these</b> in bedtime mode, <b>Go to bed at one of these</b> in wake mode.</li>
+<li>Four rows. Each row shows a time in teal on the start side, and on the other side the cycle count and hours of sleep: <b>7 cycles · 10.5 hours</b>.</li>
+<li>The rows always cover four, five, six and seven cycles.</li>
+</ul>
+<h3>1.7 The note</h3>
+<p><b>Sleep cycles run about 90 minutes. Waking at the end of one is easier than in the middle. This is arithmetic, not medical advice.</b> In Arabic: <b>دورة النوم حوالي ٩٠ دقيقة. الصحيان في آخر دورة أسهل من نصها. ده حساب، مش نصيحة طبية.</b></p>
+<h3>1.8 The dial</h3>
+<p>A half-dial anchored in the bottom corner, inside thumb reach. It carries 24 hour marks with labels at every third hour (<b>00, 03, 06 … 21</b>), a gold needle from the centre to the rim, and a gold knob at the needle's tip. The centre hub is a filled circle. There is no Confirm button: the dial acts as you drag.</p>
+<h3>1.9 The Use now button</h3>
+<p>Bottom of the screen on the start side: <b>Use now</b> (<b>استخدم دلوقتي</b>). Pressing it takes the current time from the device clock and drops the needle there.</p>
+<h3>1.10 The footer</h3>
+<p>The owner's name and the line stating that NAWM only does the arithmetic and is not medical advice, then <b>01203151804</b>, <b>WhatsApp</b> (opens a chat to +201203151804) and <b>How to use NAWM (PDF)</b> (<b>طريقة استخدام نوم (PDF)</b>).</p>
+
+<h2>2 · First run, step by step</h2>
 <ol>
-<li><b>اختار الاتجاه:</b> "هنام الساعة" تشوف أوقات الصحيان، أو "لازم أصحى الساعة" تشوف أوقات النوم.</li>
-<li><b>العجلة:</b> في الركن تحت في متناول الإيد. اسحب أو اضغط على القرص، المؤشر بيمشي والوقت بيتحرك بخطوات ٥ دقايق.</li>
-<li><b>الرقم الكبير</b> فوق هو الوقت اللي ظبطته، وزرار "استخدم دلوقتي" بياخد وقت الجهاز.</li>
-<li><b>الأربع اختيارات:</b> الوقت وعدد الدورات (من ٤ لـ٧) وعدد ساعات النوم.</li>
-<li><b>١٥ دقيقة:</b> بتتضاف للدخول في النوم قبل ما تبدأ الدورات، وبتظهر تحت الرقم الكبير.</li>
-<li><b>العربي والإنجليزي:</b> الزرار اللي فوق بيقلب كل المسميات والاتجاه لليمين، والوقت بنفس صيغة ٢٤ ساعة.</li>
+<li><b>Open the page.</b> The mode is <b>I go to bed at</b>, the time is <b>23:00</b>, and four wake times are already listed: 05:15, 06:45, 08:15 and 09:45.</li>
+<li><b>Read the readout.</b> The big figure is your bedtime. The line under it tells you 15 minutes are allowed for falling asleep.</li>
+<li><b>Read the rows.</b> Each row is one option: the time to set your alarm, how many cycles that is, and how many hours of sleep it gives. 05:15 is four cycles and six hours; 09:45 is seven cycles and ten and a half hours.</li>
+<li><b>Turn the dial.</b> Press and drag anywhere on the dial, or tap a point on the rim. The needle follows your finger and the time moves in five-minute steps. The readout and all four rows change together, live.</li>
+<li><b>Set a precise bedtime.</b> Drag until the readout shows the time you want, for example <b>22:40</b>. The rows become 04:55, 06:25, 07:55 and 09:25.</li>
+<li><b>Switch the direction.</b> Press <b>I must wake at</b>. The caption changes, the big figure stays the same, and the four rows now show bedtimes that land you at that wake time.</li>
+<li><b>Use the current time.</b> Press <b>Use now</b>; the needle jumps to the device clock and the rows recalculate.</li>
+<li><b>Nothing to save.</b> Close the tab and reopen: you are back at 23:00 in bedtime mode, because no sleep data is stored. Only your language choice survives.</li>
+</ol>
+
+<h2>3 · The arithmetic, exactly</h2>
+<p>One cycle is 90 minutes. The app shows the four cycle counts 4, 5, 6 and 7.</p>
+<h3>3.1 Bedtime mode</h3>
+<p>Wake time = bedtime + 15 minutes + (cycles × 90 minutes).</p>
+<table><tr><th>Bedtime</th><th>4 cycles (6.0 h)</th><th>5 cycles (7.5 h)</th><th>6 cycles (9.0 h)</th><th>7 cycles (10.5 h)</th></tr>
+<tr><td>23:00</td><td>05:15</td><td>06:45</td><td>08:15</td><td>09:45</td></tr>
+<tr><td>22:40</td><td>04:55</td><td>06:25</td><td>07:55</td><td>09:25</td></tr>
+<tr><td>00:30</td><td>06:45</td><td>08:15</td><td>09:45</td><td>11:15</td></tr></table>
+<h3>3.2 Wake mode</h3>
+<p>Bedtime = wake time − 15 minutes − (cycles × 90 minutes).</p>
+<table><tr><th>Wake time</th><th>4 cycles</th><th>5 cycles</th><th>6 cycles</th><th>7 cycles</th></tr>
+<tr><td>06:00</td><td>23:45 (previous day)</td><td>22:15</td><td>20:45</td><td>19:15</td></tr>
+<tr><td>07:30</td><td>01:15</td><td>23:45</td><td>22:15</td><td>20:45</td></tr>
+<tr><td>23:00</td><td>16:45</td><td>15:15</td><td>13:45</td><td>12:15</td></tr></table>
+<p>Every time is shown on a 24-hour clock and wraps at midnight: a calculation that passes 24:00 starts again at 00:00. The app does not label a result as "tomorrow" or "yesterday"; read the row against your own bedtime.</p>
+
+<h2>4 · What each action does</h2>
+<table>
+<tr><th>Control</th><th>Exact result</th></tr>
+<tr><td>Drag or tap on the dial</td><td>The needle rotates to that angle, the readout time changes in five-minute steps, and all four rows recalculate instantly. Dragging past the top of the dial wraps from 23:55 to 00:00.</td></tr>
+<tr><td><b>Use now</b></td><td>Reads the device clock once, rounds to the current minute (not to five), sets the needle and recalculates the rows.</td></tr>
+<tr><td><b>I go to bed at</b> / <b>I must wake at</b></td><td>Swaps the direction of the calculation. The time you set stays; the row heading, the caption and the four results change.</td></tr>
+<tr><td><b>العربية</b> / <b>English</b></td><td>Switches every label, both mode buttons, the caption, the row heading, the note and the footer, and flips the page to right-to-left. Times keep 24-hour Western digits. The choice is remembered in this browser.</td></tr>
+<tr><td><b>Guide</b> / <b>دليل</b></td><td>Opens this document.</td></tr>
+<tr><td><b>WhatsApp</b></td><td>Opens a chat to +201203151804 in a new tab. Nothing is sent automatically.</td></tr>
+<tr><td><b>How to use NAWM (PDF)</b></td><td>Opens this document.</td></tr>
+</table>
+
+<h2>5 · One complete worked example</h2>
+<p>You have to be at work at 08:00 and you want to know when to go to bed. Start from a fresh page.</p>
+<ol>
+<li>The page opens in <b>I go to bed at</b> at 23:00. Press <b>I must wake at</b>. The caption becomes <b>I must wake at</b> and the row heading becomes <b>Go to bed at one of these</b>.</li>
+<li>Drag the dial until the readout shows <b>08:00</b>. The rows read: <b>01:45</b> (4 cycles, 6.0 hours), <b>00:15</b> (5 cycles, 7.5 hours), <b>22:45</b> (6 cycles, 9.0 hours) and <b>21:15</b> (7 cycles, 10.5 hours).</li>
+<li>You decide six cycles is the right amount, so you go to bed at <b>22:45</b> and set the alarm for 08:00. The 15-minute allowance is already inside that number, so falling asleep at 23:00 lands the seventh hour of sleep correctly.</li>
+<li>Press <b>I go to bed at</b> and drag to <b>22:45</b> to confirm from the other direction: the four wake times are <b>05:00</b>, <b>06:30</b>, <b>08:00</b> and <b>09:30</b>. The 08:00 appears as the six-cycle option, which matches.</li>
+<li>Press <b>Use now</b> at 23:40 to see what tonight looks like from the actual clock: the rows become 05:55, 07:25, 08:55 and 10:25.</li>
+</ol>
+
+<h2>6 · Edge cases and what NAWM does</h2>
+<table>
+<tr><th>Situation</th><th>What happens</th></tr>
+<tr><td>You drag across the top of the dial</td><td>The time wraps: 23:55 becomes 00:00. There is no separate AM/PM control; everything is 24-hour.</td></tr>
+<tr><td>A result passes midnight</td><td>It is shown as a wrapped 24-hour time, for example 00:15, with no "next day" label. Read it against your bedtime.</td></tr>
+<tr><td>You want a time that is not a multiple of five</td><td>The dial only sets five-minute steps. Use <b>Use now</b> for the exact current minute.</td></tr>
+<tr><td>The device clock is wrong</td><td><b>Use now</b> copies whatever the device reports; there is no network time.</td></tr>
+<tr><td>You change the 15-minute allowance</td><td>You cannot. It is fixed, and it is printed in the readout so the number is never hidden.</td></tr>
+<tr><td>You close the tab</td><td>Your time and mode are gone; the page reopens at 23:00 in bedtime mode. Only the language is remembered.</td></tr>
+<tr><td>You need medical guidance</td><td>NAWM gives arithmetic only. The note on the page says so, and this guide repeats it.</td></tr>
+</table>
+
+<h2>7 · Arabic and English</h2>
+<p>The header button switches everything: the subtitle, the page heading, the sub-line, both mode buttons, the readout caption, the fall-asleep line, the row heading, the cycle and hour words, the note and the footer. The page flips to right-to-left, and the times stay in the same 24-hour Western format so they can be read straight off a clock. The language choice is stored in this browser, which is the only thing the app ever stores.</p>
+
+<div class="pb"></div>
+<p class="k ar">نوم · دليل الاستخدام الكامل · ٢٠٢٦-١٢-١٧</p>
+<h1 class="ar">نوم — كل عنصر على العجلة</h1>
+<div class="ar">
+<p>نوم بيحوّل بين وقت النوم وأوقات الصحيان على دورات نوم ٩٠ دقيقة. الدليل ده بيسمي كل عنصر على الشاشة، ويشرح العجلة بتعمل إيه بالظبط وإنت بتسحبها، ويديك الحساب بأرقام محلولة، ويسرد كل الحالات الاستثنائية، بما فيها تعدية نص الليل والحاجة الوحيدة اللي التطبيق بيفتكرها.</p>
+<div class="box"><b>نوم مش إيه.</b> ده حساب مش نصيحة طبية. مفيش حسابات ولا سيرفر ولا قاعدة بيانات. ومش بيحفظ بيانات نومك في أي مكان؛ الحاجة الوحيدة اللي بيفتكرها هي اللغة اللي اخترتها. و<b>01203151804</b> رقم للتواصل مكتوب في الشريط والفوتر، مش وسيلة دفع.</div>
+
+<h2>١ · الشاشة بالترتيب اللي هتشوفه</h2>
+<h3>١.١ الشريط</h3>
+<ul>
+<li><b>احمد عصام محمد توفيق حسن</b> على اليمين في الوضع العربي: اسم صاحب العمل.</li>
+<li><b>للتواصل 01203151804</b>: نص عادي مش لينك.</li>
+</ul>
+<h3>١.٢ الهيدر</h3>
+<ul>
+<li><b>NAWM</b> وتحته <b>دورات النوم</b>.</li>
+<li><b>العربية</b> / <b>English</b>: بيقلب الواجهة كلها ويحوّل الصفحة لليمين لشمال.</li>
+<li><b>دليل</b>: بيفتح الملف ده.</li>
+</ul>
+<h3>١.٣ عنوان الصفحة</h3>
+<ul>
+<li><b>دورات النوم</b> كعنوان.</li>
+<li>سطر الشرح: <b>ظبط وقت النوم وتشوف أربع أوقات صحيان، أو وقت الصحيان وتشوف أربع أوقات نوم.</b></li>
+</ul>
+<h3>١.٤ زرارين الاتجاه</h3>
+<ul>
+<li><b>هنام الساعة</b>: الافتراضي. المختار بيكون متملي بلون فيروزي، والتاني بإطار.</li>
+<li><b>لازم أصحى الساعة</b>: بيعكس الحساب.</li>
+</ul>
+<h3>١.٥ لوحة النتيجة</h3>
+<ul>
+<li>سطر صغير بيكرر الاتجاه الحالي: <b>هنام الساعة</b> أو <b>لازم أصحى الساعة</b>.</li>
+<li>الرقم الكبير الدهبي: الوقت اللي ظبطته بنظام ٢٤ ساعة، زي <b>23:00</b>.</li>
+<li>سطر تحته: <b>وقت الدخول في النوم: 15 دقيقة</b>. الرقم ثابت ١٥ دقيقة ومش قابل للتعديل.</li>
+</ul>
+<h3>١.٦ الأربع سطور</h3>
+<ul>
+<li>العنوان: <b>اصحى في واحد من دول</b> في وضع النوم، و<b>نام في واحد من دول</b> في وضع الصحيان.</li>
+<li>أربع سطور. كل سطر فيه الوقت بلون فيروزي على جهة البداية، وعلى الجهة التانية عدد الدورات وساعات النوم: <b>7 دورات · 10.5 ساعات</b>.</li>
+<li>السطور دايمًا بتغطي أربع وخمس وست وسبع دورات.</li>
+</ul>
+<h3>١.٧ الملاحظة</h3>
+<p><b>دورة النوم حوالي ٩٠ دقيقة. الصحيان في آخر دورة أسهل من نصها. ده حساب، مش نصيحة طبية.</b></p>
+<h3>١.٨ العجلة</h3>
+<p>نص دايرة في الركن تحت، في متناول الإيد. عليها ٢٤ علامة ساعة، بأرقام عند كل تالت ساعة (<b>00، 03، 06 … 21</b>)، وإبرة دهبية من المركز للحرف، ونقطة دهبية على طرف الإبرة، والمركز دايرة مليانة. مفيش زرار تأكيد: العجلة بتشتغل وإنت بتسحب.</p>
+<h3>١.٩ زرار استخدم دلوقتي</h3>
+<p>تحت الشاشة على جهة البداية: <b>استخدم دلوقتي</b>. بياخد الوقت الحالي من ساعة الجهاز ويحط الإبرة عليه.</p>
+<h3>١.١٠ الفوتر</h3>
+<p>اسم صاحب العمل وسطر بيوضح إن نوم بيحسب وبس وإنه مش نصيحة طبية، وبعده <b>01203151804</b> و<b>WhatsApp</b> (بيفتح محادثة على +201203151804) و<b>طريقة استخدام نوم (PDF)</b>.</p>
+
+<h2>٢ · أول تشغيل، خطوة بخطوة</h2>
+<ol>
+<li><b>افتح الصفحة.</b> الاتجاه <b>هنام الساعة</b>، والوقت <b>23:00</b>، وفيه أربع أوقات صحيان ظاهرة: 05:15 و06:45 و08:15 و09:45.</li>
+<li><b>اقرا لوحة النتيجة.</b> الرقم الكبير وقت نومك، والسطر تحته بيقول إن فيه ١٥ دقيقة محسوبة للدخول في النوم.</li>
+<li><b>اقرا السطور.</b> كل سطر اختيار: وقت المنبه، وعدد الدورات، وساعات النوم. 05:15 أربع دورات وست ساعات، و09:45 سبع دورات وعشر ساعات ونص.</li>
+<li><b>لُف العجلة.</b> اضغط واسحب على العجلة، أو اضغط على نقطة على الحرف. الإبرة بتمشي مع صباعك والوقت بيتحرك بخطوات ٥ دقايق، والنتيجة والسطور الأربعة بيتغيروا مع بعض.</li>
+<li><b>ظبط وقت دقيق.</b> اسحب لحد ما الرقم يبقى <b>22:40</b> مثلًا، والسطور تبقى 04:55 و06:25 و07:55 و09:25.</li>
+<li><b>اعكس الاتجاه.</b> اضغط <b>لازم أصحى الساعة</b>. السطر الصغير بيتغير، والرقم الكبير بيفضل زي ما هو، والسطور الأربعة تبقى أوقات نوم توصلك لوقت الصحيان ده.</li>
+<li><b>استخدم الوقت الحالي.</b> اضغط <b>استخدم دلوقتي</b>، الإبرة تنط على ساعة الجهاز والسطور تتحدث.</li>
+<li><b>مفيش حاجة تتحفظ.</b> اقفل التاب وافتحه تاني: هترجع لـ 23:00 في وضع النوم، لأن مفيش بيانات نوم بتتخزن. اللي بيفضل بس هو اختيار اللغة.</li>
 </ol>
 </div>
-<footer><p><b>احمد عصام محمد توفيق حسن</b> · 01203151804 · WhatsApp</p>
-<p>NAWM is a portfolio piece: static web app, no database, no paid service, no accounts, no analytics, no storage.</p></footer>
+
+<div class="ar">
+<h2>٣ · الحساب بالظبط</h2>
+<p>الدورة ٩٠ دقيقة، والتطبيق بيعرض أربع وخمس وست وسبع دورات.</p>
+<h3>٣.١ وضع النوم</h3>
+<p>وقت الصحيان = وقت النوم + ١٥ دقيقة + (عدد الدورات × ٩٠ دقيقة).</p>
+<table><tr><th>وقت النوم</th><th>٤ دورات (٦ ساعات)</th><th>٥ دورات (٧٫٥ ساعة)</th><th>٦ دورات (٩ ساعات)</th><th>٧ دورات (١٠٫٥ ساعة)</th></tr>
+<tr><td>23:00</td><td>05:15</td><td>06:45</td><td>08:15</td><td>09:45</td></tr>
+<tr><td>22:40</td><td>04:55</td><td>06:25</td><td>07:55</td><td>09:25</td></tr>
+<tr><td>00:30</td><td>06:45</td><td>08:15</td><td>09:45</td><td>11:15</td></tr></table>
+<h3>٣.٢ وضع الصحيان</h3>
+<p>وقت النوم = وقت الصحيان − ١٥ دقيقة − (عدد الدورات × ٩٠ دقيقة).</p>
+<table><tr><th>وقت الصحيان</th><th>٤ دورات</th><th>٥ دورات</th><th>٦ دورات</th><th>٧ دورات</th></tr>
+<tr><td>06:00</td><td>23:45 (اليوم اللي فات)</td><td>22:15</td><td>20:45</td><td>19:15</td></tr>
+<tr><td>07:30</td><td>01:15</td><td>23:45</td><td>22:15</td><td>20:45</td></tr>
+<tr><td>23:00</td><td>16:45</td><td>15:15</td><td>13:45</td><td>12:15</td></tr></table>
+<p>كل الأوقات بنظام ٢٤ ساعة وبتلف عند نص الليل: أي حساب يعدي ٢٤:٠٠ يبدأ من 00:00. والتطبيق مش بيكتب "بكرة" ولا "إمبارح"؛ اقرا السطر جنب وقت نومك.</p>
+
+<h2>٤ · كل عنصر بيعمل إيه</h2>
+<table>
+<tr><th>العنصر</th><th>النتيجة بالظبط</th></tr>
+<tr><td>السحب أو الضغط على العجلة</td><td>الإبرة بتلف للزاوية دي، والوقت في لوحة النتيجة بيتغير بخطوات ٥ دقايق، والسطور الأربعة بتتحسب فورًا. ولو سحبت لآخر العجلة، 23:55 بتتحول لـ 00:00.</td></tr>
+<tr><td><b>استخدم دلوقتي</b></td><td>بيقرا ساعة الجهاز مرة واحدة، بالدقيقة الحالية (مش مضاعفات ٥)، ويحط الإبرة ويحسب السطور.</td></tr>
+<tr><td><b>هنام الساعة</b> / <b>لازم أصحى الساعة</b></td><td>بيقلب اتجاه الحساب. الوقت اللي ظبطته بيفضل، وعنوان السطور والسطر الصغير والنتايج الأربعة بيتغيروا.</td></tr>
+<tr><td><b>العربية</b> / <b>English</b></td><td>بيقلب كل المسميات وزرارين الاتجاه والسطر الصغير وعنوان السطور والملاحظة والفوتر، ويحوّل الصفحة لليمين لشمال. والأوقات بتفضل ٢٤ ساعة بأرقام لاتينية. والاختيار محفوظ في المتصفح.</td></tr>
+<tr><td><b>دليل</b></td><td>بيفتح الملف ده.</td></tr>
+<tr><td><b>WhatsApp</b></td><td>بيفتح محادثة على +201203151804 في تاب جديد، ومفيش رسالة بتتبعت لوحدها.</td></tr>
+<tr><td><b>طريقة استخدام نوم (PDF)</b></td><td>بيفتح الملف ده.</td></tr>
+</table>
+
+<h2>٥ · مثال كامل بأرقام حقيقية</h2>
+<p>لازم تكون في الشغل الساعة 08:00 وعايز تعرف تنام إمتى. ابدأ من صفحة جديدة.</p>
+<ol>
+<li>الصفحة بتفتح على <b>هنام الساعة</b> بـ 23:00. اضغط <b>لازم أصحى الساعة</b>. السطر الصغير يبقى <b>لازم أصحى الساعة</b> وعنوان السطور يبقى <b>نام في واحد من دول</b>.</li>
+<li>اسحب العجلة لحد ما الرقم يبقى <b>08:00</b>. السطور تبقى: <b>01:45</b> (٤ دورات، ٦ ساعات)، <b>00:15</b> (٥ دورات، ٧٫٥ ساعة)، <b>22:45</b> (٦ دورات، ٩ ساعات)، <b>21:15</b> (٧ دورات، ١٠٫٥ ساعة).</li>
+<li>تقرر إن ست دورات هي المناسبة، فتنام <b>22:45</b> وتحط المنبه <b>08:00</b>. الـ١٥ دقيقة محسوبة جوّه الرقم، فالدخول في النوم 23:00 بيطلّع الحساب صح.</li>
+<li>اضغط <b>هنام الساعة</b> واسحب لـ <b>22:45</b> عشان تتأكد من الاتجاه التاني: أوقات الصحيان تبقى <b>05:00</b> و<b>06:30</b> و<b>08:00</b> و<b>09:30</b>. و08:00 ظاهرة كاختيار ست دورات، وده مطابق.</li>
+<li>اضغط <b>استخدم دلوقتي</b> الساعة 23:40 عشان تشوف الليلة من ساعة الجهاز: السطور تبقى 05:55 و07:25 و08:55 و10:25.</li>
+</ol>
+
+<h2>٦ · الحالات الاستثنائية والتطبيق بيعمل إيه</h2>
+<table>
+<tr><th>الحالة</th><th>بيحصل إيه</th></tr>
+<tr><td>تسحب على قمة العجلة</td><td>الوقت بيلف: 23:55 تبقى 00:00. مفيش تحكم صباح/مساء منفصل؛ كله ٢٤ ساعة.</td></tr>
+<tr><td>النتيجة تعدي نص الليل</td><td>بتظهر كوقت ملفوف بنظام ٢٤ ساعة، زي 00:15، بدون كلمة "بكرة". اقراها جنب وقت نومك.</td></tr>
+<tr><td>عايز وقت مش مضاعف ٥</td><td>العجلة بتظبط بمضاعفات ٥ دقايق بس. استخدم <b>استخدم دلوقتي</b> للدقيقة الحالية بالظبط.</td></tr>
+<tr><td>ساعة الجهاز غلط</td><td><b>استخدم دلوقتي</b> بينقل اللي الجهاز بيقوله؛ مفيش وقت من الإنترنت.</td></tr>
+<tr><td>عايز تغيّر الـ١٥ دقيقة</td><td>مش ممكن. الرقم ثابت ومكتوب في لوحة النتيجة عشان يبقى واضح.</td></tr>
+<tr><td>تقفل التاب</td><td>الوقت والاتجاه بيروحوا، والصفحة بترجع 23:00 في وضع النوم. اللغة بس هي اللي بتتحفظ.</td></tr>
+<tr><td>محتاج إرشاد طبي</td><td>نوم بيحسب بس. الملاحظة على الصفحة بتقول كده، والدليل ده بيكررها.</td></tr>
+</table>
+
+<h2>٧ · العربي والإنجليزي</h2>
+<p>الزرار اللي في الهيدر بيقلب كل حاجة: السطر اللي تحت الاسم، وعنوان الصفحة، وسطر الشرح، وزرارين الاتجاه، والسطر الصغير في لوحة النتيجة، وسطر الدخول في النوم، وعنوان السطور، وكلمتي الدورات والساعات، والملاحظة، والفوتر. والصفحة بتتحول لليمين لشمال، والأوقات بتفضل بنفس نظام ٢٤ ساعة بالأرقام اللاتينية عشان تتقري على الساعة. واختيار اللغة بيتحفظ في المتصفح، وده الحاجة الوحيدة اللي التطبيق بيحفظها.</p>
+
+<footer>
+<p><b>احمد عصام محمد توفيق حسن</b> · 01203151804 · WhatsApp</p>
+<p>نوم قطعة بورتفوليو: تطبيق ساكن، بدون قاعدة بيانات، بدون خدمة مدفوعة، بدون حسابات، وبدون تحليلات. النسخة الإنجليزية في النصف الأول بنفس مستوى التفصيل.</p>
+</footer>
+</div>
 </body></html>
