@@ -76,7 +76,8 @@ function endDate(it) {
   if (!it.months) return null;
   const d = new Date(it.bought + "T00:00:00");
   d.setMonth(d.getMonth() + Number(it.months));
-  return d.toISOString().slice(0, 10);
+  const p2 = (n) => String(n).padStart(2, "0");
+  return d.getFullYear() + "-" + p2(d.getMonth() + 1) + "-" + p2(d.getDate());
 }
 function daysLeft(it) {
   const e = endDate(it);

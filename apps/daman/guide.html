@@ -1,92 +1,288 @@
 <!doctype html>
-<html lang="en" dir="ltr">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DAMAN — how to use this app</title>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>DAMAN — complete usage guide</title>
 <style>
-@page{size:A4;margin:16mm}
-body{font:13px/1.55 "Segoe UI",Arial,sans-serif;color:#16202e;background:#fff;max-width:800px;margin:0 auto;padding:24px}
-h1{font-size:28px;letter-spacing:-.02em;margin:0 0 4px}
-h2{font-size:15px;margin:24px 0 8px;border-bottom:2px solid #16202e;padding-bottom:5px}
-.k{font:700 11px/1 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#2f6fed}
-ol,ul{margin:8px 0 0;padding-inline-start:20px}
-li{margin-bottom:6px}
+@page{size:A4;margin:15mm}
+body{font:11.5px/1.6 "Source Sans 3","Segoe UI",Arial,sans-serif;color:#16324A;max-width:820px;margin:0 auto;padding:20px}
+h1{font:600 23px/1.2 Fraunces,Georgia,serif;margin:0 0 2px}
+h2{font:600 15px/1.2 Fraunces,Georgia,serif;margin:18px 0 6px;border-bottom:2px solid #16324A;padding-bottom:3px;page-break-after:avoid}
+h3{font:700 11.5px/1.3 "Source Sans 3",sans-serif;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.07em;color:#1479B8;page-break-after:avoid}
+.k{font:700 10px/1 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:#1479B8}
+ol,ul{margin:5px 0 0;padding-inline-start:18px}li{margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin-top:6px;font-size:10.5px}
+th,td{border:1px solid #cfdde9;padding:4px 6px;text-align:start;vertical-align:top}
+th{background:#eef4f9}
+code{font:600 10.5px/1.4 ui-monospace,monospace;background:#eef4f9;padding:1px 4px;border-radius:3px}
 .ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
-.box{border:1px solid #dbe3ee;border-inline-start:5px solid #2f6fed;background:#f7faff;padding:12px 14px;margin:16px 0}
-table{width:100%;border-collapse:collapse;margin-top:8px;font-size:12px}
-th,td{border:1px solid #dbe3ee;padding:7px;text-align:start}
-th{background:#eef2f7}
-footer{margin-top:26px;border-top:2px solid #16202e;padding-top:10px;font-size:12px;color:#64748b}
-</style>
-</head>
-<body>
-<p class="k">DAMAN · how to use</p>
-<h1>Warranty and service tracker</h1>
-<p>DAMAN keeps every appliance, gadget and piece of furniture you buy in one list, with its warranty end date worked out for you, a countdown of the days left, and a service history for each item. It runs entirely in your browser: no account, no server, nothing uploaded.</p>
+.box{border:1px solid #cfdde9;border-inline-start:5px solid #1479B8;background:#f6fafd;padding:8px 10px;margin:10px 0}
+footer{margin-top:18px;border-top:2px solid #16324A;padding-top:8px;font-size:10.5px;color:#5b7285}
+.pb{page-break-before:always}
+</style></head><body>
+<p class="k">DAMAN · complete usage guide · version 2026-12-17</p>
+<h1>DAMAN — every control in the warranty tracker</h1>
+<p>DAMAN keeps what you buy, works out when each warranty ends, counts the days left, and records every service visit. This guide names every element on the screen, states what each field accepts and what happens when it is wrong, explains the four status states, and walks a complete example from an empty list to a saved backup.</p>
+<div class="box"><b>Where your data lives.</b> Everything you type is stored in this browser on this device. There is no account, no server and no database, so nothing is uploaded. Clearing your browser data deletes the list, which is why the backup buttons exist. <b>01203151804</b> is a contact number printed in the strip and footer, not a payment target.</div>
 
-<div class="box"><b>Your data stays with you.</b> Everything is saved in this browser's storage on this device. Clearing your browser data removes it, so download a backup before you do. <b>01203151804</b> is a contact number, not a payment target, and DAMAN never asks for money.</div>
-
-<h2>1 · The numbers at the top</h2>
+<h2>1 · The screen, top to bottom</h2>
+<h3>1.1 The strip and header</h3>
 <ul>
-<li><b>Items tracked</b> - how many things are in the list.</li>
-<li><b>In warranty</b> - items whose warranty is still running, including the ones ending soon.</li>
-<li><b>Ending within 60 days</b> - what to act on before the cover runs out.</li>
-<li><b>Total paid</b> - the sum of the prices you entered.</li>
+<li><b>احمد عصام محمد توفيق حسن</b> and <b>Contact 01203151804</b> (<b>للتواصل 01203151804</b>).</li>
+<li><b>DAMAN</b> with the subtitle <b>warranty tracker</b> (<b>متتبع الضمان</b>).</li>
+<li><b>العربية</b> / <b>English</b> and <b>Guide</b> (<b>دليل</b>).</li>
 </ul>
+<h3>1.2 The four stat cards</h3>
+<ul>
+<li><b>Items tracked</b> (<b>حاجات متسجلة</b>) — how many items are in the list.</li>
+<li><b>In warranty</b> (<b>في الضمان</b>) — items whose warranty is running, including those ending soon.</li>
+<li><b>Ending within 60 days</b> (<b>هتخلص في ٦٠ يوم</b>) — the ones to act on.</li>
+<li><b>Total paid</b> (<b>إجمالي المدفوع</b>) — the sum of every price entered, in EGP.</li>
+</ul>
+<h3>1.3 The filter row</h3>
+<ul>
+<li><b>Search by item, shop or note</b> (<b>دوّر بالاسم أو المحل أو الملاحظة</b>) — one text box that searches all three fields.</li>
+<li><b>All categories</b> (<b>كل الأقسام</b>) — a menu with Appliance, Electronics, Furniture, Vehicle and Other (<b>أجهزة منزلية</b>, <b>إلكترونيات</b>, <b>أثاث</b>, <b>عربية</b>, <b>حاجات تانية</b>).</li>
+<li><b>All statuses</b> (<b>كل الحالات</b>) — a menu with All statuses, In warranty, Ending in 60 days and Expired (<b>كل الحالات</b>, <b>في الضمان</b>, <b>هتخلص في ٦٠ يوم</b>, <b>منتهي</b>).</li>
+</ul>
+<h3>1.4 An item card</h3>
+<ul>
+<li>The item name as a heading, with a status pill next to it: <b>In warranty</b>, <b>Ending soon</b>, <b>Expired</b> or <b>No warranty</b> (<b>في الضمان</b>, <b>قرب يخلص</b>, <b>منتهي</b>, <b>بدون ضمان</b>).</li>
+<li>A meta line: category, <b>Shop</b>, <b>Bought</b> date, <b>Warranty ends</b> date and the price.</li>
+<li>The note, if you wrote one.</li>
+<li><b>Service log</b> (<b>سجل الصيانة</b>) with every visit as <b>date — what was done</b>, or a dash when empty.</li>
+<li>A row to add a visit: a date field (today by default), a text field with the placeholder <b>What was done</b> (<b>اتعمل إيه</b>), and an <b>Add a service visit</b> button (<b>ضيف زيارة صيانة</b>).</li>
+<li>On the end side: the countdown (for example <b>30 days left</b>, or <b>304 expired</b> for a passed warranty, or <b>—</b> with <b>No warranty</b>), and a <b>Delete</b> button (<b>امسح</b>).</li>
+</ul>
+<h3>1.5 The add form</h3>
+<ul>
+<li>Heading <b>Add an item</b> (<b>ضيف حاجة</b>).</li>
+<li><b>Item</b> — required, up to 60 characters, placeholder <b>Washing machine</b>.</li>
+<li><b>Category</b> — a menu of the five categories.</li>
+<li><b>Shop</b> — optional, up to 40 characters.</li>
+<li><b>Bought on</b> — a date, required, default today.</li>
+<li><b>Warranty months</b> — a number from 0 to 120, required, default 12.</li>
+<li><b>Price EGP</b> — a number, default 0.</li>
+<li><b>Note</b> — optional, up to 200 characters.</li>
+<li>Four buttons: <b>Add to the list</b>, <b>Download a backup</b>, <b>Restore a backup</b> (a file picker) and <b>Clear all</b>.</li>
+<li>A line under the buttons: <b>Saved in this browser only. Download a backup before clearing your browser data.</b></li>
+</ul>
+<h3>1.6 The footer</h3>
+<p>The owner's name, the note that everything stays in this browser and that the number is a contact number, then <b>01203151804</b>, <b>WhatsApp</b> and <b>How to use DAMAN (PDF)</b>.</p>
 
-<h2>2 · Add an item</h2>
+<h2>2 · First run, step by step</h2>
 <ol>
-<li>Fill the form at the bottom: item name, category, shop, the date you bought it, and the warranty length in months.</li>
-<li>Price and note are optional; the note is the place for a serial number, where the receipt is, or what the shop promised.</li>
-<li>Press "Add to the list". It appears at the top with its warranty end date and days remaining.</li>
+<li><b>Open the page.</b> Four sample items are already there: a washing machine, a laptop, a fridge and a sofa. The stat cards read 4 items, 2 in warranty, 1 ending within 60 days and a total of 76,500 EGP.</li>
+<li><b>Read the statuses.</b> The washing machine shows <b>Ending soon</b> because its warranty ends inside 60 days, the laptop shows <b>Expired</b> with the number of days since, the fridge shows <b>In warranty</b>, and the sofa shows <b>No warranty</b> because its warranty length is 0.</li>
+<li><b>Search.</b> Type <code>fridge</code> in the search box: only the fridge remains. Clear it and all four return.</li>
+<li><b>Filter.</b> Choose <b>Ending in 60 days</b> in the status menu: only the washing machine remains. Choose <b>All statuses</b> to clear it.</li>
+<li><b>Add an item.</b> In the add form type Item <code>Microwave</code>, Category <b>Appliance</b>, Shop <code>Alex appliances</code>, Bought on any date, Warranty months <code>12</code>, Price <code>4200</code>, and a note such as <code>Receipt in the folder.</code></li>
+<li><b>Save it.</b> Press <b>Add to the list</b>. The new item appears first, the stats become 5 items and the total rises to 80,700 EGP.</li>
+<li><b>Log a visit.</b> On the new card, set the date and type <code>Fan cleaned, tested 10 minutes.</code>, then press <b>Add a service visit</b>. The line appears in the service log immediately.</li>
+<li><b>Delete one.</b> Press <b>Delete</b> on any card. The browser asks <b>Delete this item and its service log?</b>; confirm and the card disappears with its log.</li>
+<li><b>Back up.</b> Press <b>Download a backup</b>. A file named <code>daman-backup-YYYY-MM-DD.json</code> downloads with the whole list inside.</li>
+<li><b>Restore.</b> Press <b>Restore a backup</b>, choose that file, and the list is replaced by its contents with the message <b>Backup restored.</b></li>
 </ol>
 
-<h2>3 · Read the status</h2>
+<h2>3 · How the dates and the status are worked out</h2>
 <ul>
-<li><b>In warranty</b> - more than 60 days left.</li>
-<li><b>Ending soon</b> - 60 days or fewer, shown in amber.</li>
-<li><b>Expired</b> - the end date has passed; the card counts how many days ago.</li>
-<li><b>No warranty</b> - you set the warranty to 0 months.</li>
+<li><b>Warranty ends</b> = the bought date plus the warranty months, using the calendar. Buying on 2026-12-01 with 12 months ends on 2027-12-01.</li>
+<li><b>Days left</b> = the end date minus today, in whole days, counted from midnight.</li>
+<li><b>In warranty</b> (pill) — more than 60 days left.</li>
+<li><b>Ending soon</b> — between 0 and 60 days left, both included.</li>
+<li><b>Expired</b> — the end date has passed; the card shows how many days ago.</li>
+<li><b>No warranty</b> — the warranty months are 0, so there is no end date and the countdown shows a dash.</li>
+<li><b>Warranty months 0</b> means no warranty at all, not a warranty that ends today.</li>
+<li>The <b>In warranty</b> stat card counts both In warranty and Ending soon, because both are still covered.</li>
 </ul>
 
-<h2>4 · Keep a service log</h2>
-<ol>
-<li>On any item, use the service log row: pick the visit date, write what was done, press "Add a service visit".</li>
-<li>Every visit is kept in order under the item, so you have the history when you sell it or claim again.</li>
-</ol>
+<h2>4 · Field reference</h2>
+<table>
+<tr><th>Field</th><th>Default</th><th>What to type</th><th>When empty or wrong</th></tr>
+<tr><td>Item</td><td>empty</td><td>The name, up to 60 characters</td><td>Required: with it empty the browser blocks the save and points at the field. Longer text is cut at 60.</td></tr>
+<tr><td>Category</td><td>Appliance</td><td>One of the five categories</td><td>Always filled by the menu; it cannot be empty.</td></tr>
+<tr><td>Shop</td><td>empty</td><td>The shop name, up to 40 characters</td><td>Optional. Empty shows a dash in the meta line. Longer text is cut at 40.</td></tr>
+<tr><td>Bought on</td><td>today</td><td>A date</td><td>Required: an empty date blocks the save.</td></tr>
+<tr><td>Warranty months</td><td>12</td><td>A whole number from 0 to 120</td><td>Required. Empty or outside 0–120 blocks the save. 0 means no warranty.</td></tr>
+<tr><td>Price EGP</td><td>0</td><td>A whole number from 0 up</td><td>Optional; empty counts as 0. A negative value is blocked by the field.</td></tr>
+<tr><td>Note</td><td>empty</td><td>Up to 200 characters</td><td>Optional. Empty means the note line does not appear at all.</td></tr>
+<tr><td>Service date</td><td>today</td><td>A date</td><td>Required for the visit: an empty date blocks adding it.</td></tr>
+<tr><td>What was done</td><td>empty</td><td>Up to 120 characters</td><td>Required: empty blocks adding the visit. Longer text is cut at 120.</td></tr>
+<tr><td>Search box</td><td>empty</td><td>Any text</td><td>Empty shows everything. Matching ignores case and looks in the item name, the shop and the note, not the service log.</td></tr>
+</table>
 
-<h2>5 · Find things</h2>
-<p>The search box matches the item name, the shop and the note. The two menus filter by category and by status, and they combine with the search.</p>
+<h2>5 · What each control does</h2>
+<table>
+<tr><th>Control</th><th>The exact result</th></tr>
+<tr><td><b>Add to the list</b></td><td>Saves the item at the top of the list, clears the form back to its defaults, and recalculates the stats. It stays saved after a refresh.</td></tr>
+<tr><td><b>Add a service visit</b></td><td>Appends <b>date — what was done</b> to that card's service log and clears the two inputs. The log is saved with the item.</td></tr>
+<tr><td><b>Delete</b></td><td>Asks <b>Delete this item and its service log?</b>. Confirming removes the card and its whole log and updates the stats. Cancelling changes nothing.</td></tr>
+<tr><td><b>Download a backup</b></td><td>Downloads <code>daman-backup-YYYY-MM-DD.json</code> with every item and every service visit inside.</td></tr>
+<tr><td><b>Restore a backup</b></td><td>Opens a file picker. A valid DAMAN backup replaces the whole list and shows <b>Backup restored.</b> Any other file shows <b>That file is not a DAMAN backup.</b> and leaves the list untouched.</td></tr>
+<tr><td><b>Clear all</b></td><td>Asks <b>Clear every item from this browser?</b>. Confirming empties the list, the stats go to zero and the empty message appears. Cancelling changes nothing.</td></tr>
+<tr><td><b>Search by item, shop or note</b></td><td>Filters as you type. With no match the list reads <b>Nothing matches. Add an item above.</b></td></tr>
+<tr><td><b>All categories</b></td><td>Shows only the chosen category; All categories shows everything. It combines with the search box and the status menu.</td></tr>
+<tr><td><b>All statuses</b></td><td>Shows only In warranty, Ending in 60 days or Expired. Choosing Expired shows only expired items; Ending in 60 days shows the Ending soon ones.</td></tr>
+<tr><td><b>العربية</b> / <b>English</b></td><td>Switches every label, the menus, the placeholders, the pills, the countdown words and the messages, and flips the page direction. The language is remembered.</td></tr>
+</table>
 
-<h2>6 · Backups</h2>
-<ul>
-<li><b>Download a backup</b> saves the whole list as a JSON file you can keep anywhere.</li>
-<li><b>Restore a backup</b> reads that file back on this or another device.</li>
-<li><b>Clear all</b> empties the list, after asking you to confirm.</li>
-</ul>
+<h2>6 · A complete example with real numbers</h2>
+<p>Starting from the four sample items: 4 items, 2 in warranty, 1 ending within 60 days, total 76,500 EGP.</p>
+<table>
+<tr><th>Step</th><th>What you do</th><th>What you see</th></tr>
+<tr><td>1</td><td>Item <code>Microwave</code>, Appliance, shop <code>Alex appliances</code>, bought <code>2026-12-01</code>, 12 months, 4200</td><td>Card at the top, pill <b>In warranty</b>, <b>Warranty ends 2027-12-01</b>, <b>349 days left</b>. Stats: 5 items · 3 in warranty · 1 ending within 60 days · 80,700 EGP</td></tr>
+<tr><td>2</td><td>Item <code>Laptop charger</code>, Electronics, bought <code>2025-01-10</code>, 12 months, 32000</td><td>Pill <b>Expired</b>, <b>Warranty ends 2026-01-10</b>, <b>341 expired</b>. Stats: 6 items · 3 in warranty · 1 ending within 60 days · 112,700 EGP</td></tr>
+<tr><td>3</td><td>Item <code>Kettle</code>, Appliance, bought <code>2026-01-20</code>, 12 months, 1500</td><td>Pill <b>Ending soon</b>, <b>Warranty ends 2027-01-20</b>, <b>34 days left</b>. Stats: 7 items · 4 in warranty · 2 ending within 60 days · 114,200 EGP</td></tr>
+<tr><td>4</td><td>On the Microwave, visit date <code>2026-12-15</code>, text <code>Turntable motor replaced under warranty.</code>, press <b>Add a service visit</b></td><td>The log reads <b>2026-12-15 — Turntable motor replaced under warranty.</b></td></tr>
+<tr><td>5</td><td>Type <code>alex</code> in the search box</td><td>Two cards: Microwave (shop Alex appliances) and Fridge (Alex appliances).</td></tr>
+<tr><td>6</td><td>Choose status <b>Ending in 60 days</b></td><td>Washing machine and Kettle only.</td></tr>
+<tr><td>7</td><td>Press <b>Download a backup</b></td><td><code>daman-backup-2026-12-17.json</code> downloads with all seven items.</td></tr>
+<tr><td>8</td><td>Press <b>Clear all</b> and confirm</td><td>List empty, stats 0, 0, 0 and 0 EGP, message <b>Nothing matches. Add an item above.</b></td></tr>
+<tr><td>9</td><td>Press <b>Restore a backup</b> and pick the file from step 7</td><td><b>Backup restored.</b> Seven items back with their service logs, stats back to 7 items · 4 in warranty · 2 ending within 60 days · 114,200 EGP.</td></tr>
+</table>
 
-<h2>7 · Arabic and English</h2>
-<p>The button in the header switches the whole app between English and Arabic, including right-to-left layout. Dates stay in the same format and the numbers are unchanged.</p>
-
-<h2 class="ar">كيف تستخدم ضمان (عربي)</h2>
+<div class="pb"></div>
+<p class="k ar">ضمان · دليل الاستخدام الكامل · ٢٠٢٦-١٢-١٧</p>
+<h1 class="ar">ضمان — كل عنصر في متتبع الضمان</h1>
 <div class="ar">
-<p>ضمان بيجمع كل جهاز وأداة وقطعة أثاث بتشتريها في قائمة واحدة، ويحسبلك تاريخ نهاية الضمان، وعدّاد الأيام الباقية، وسجل صيانة لكل حاجة. التطبيق كله شغال في متصفحك: مفيش حساب ولا سيرفر ولا حاجة بتترفع.</p>
-<div class="box"><b>بياناتك معاك.</b> كل حاجة محفوظة في متصفحك على الجهاز ده. لو مسحت بيانات المتصفح هتتمسح، فنزّل نسخة احتياطية الأول. و01203151804 رقم للتواصل مش للدفع، وضمان مش بيطلب فلوس أبدًا.</div>
+<p>ضمان بيسجل اللي بتشتريه، ويحسب إمتى الضمان بيخلص، ويعد الأيام الباقية، ويسجل كل زيارة صيانة. الدليل ده بيسمي كل عنصر على الشاشة، ويقول كل خانة بتاخد إيه وبيحصل إيه لو غلط، ويشرح الحالات الأربعة، ويمشي مثال كامل من قايمة فاضية لحد نسخة احتياطية محفوظة.</p>
+<div class="box"><b>بياناتك فين.</b> كل اللي بتكتبه بيتحفظ في المتصفح ده على الجهاز ده. مفيش حساب ولا سيرفر ولا قاعدة بيانات، فمفيش حاجة بتترفع. ومسح بيانات المتصفح بيمسح القايمة، وعشان كده فيه أزرار النسخ الاحتياطي. و<b>01203151804</b> رقم تواصل مطبوع في الشريط والفوتر، مش وسيلة دفع.</div>
+
+<h2>١ · الشاشة من فوق لتحت</h2>
+<h3>١.١ الشريط والهيدر</h3>
+<ul>
+<li><b>احمد عصام محمد توفيق حسن</b> و<b>للتواصل 01203151804</b>.</li>
+<li><b>DAMAN</b> وتحتها <b>متتبع الضمان</b>.</li>
+<li><b>العربية</b> / <b>English</b> و<b>دليل</b>.</li>
+</ul>
+<h3>١.٢ الأربع كروت</h3>
+<ul>
+<li><b>حاجات متسجلة</b>: عدد الحاجات في القايمة.</li>
+<li><b>في الضمان</b>: الحاجات اللي ضمانها شغال، بما فيها اللي قرب يخلص.</li>
+<li><b>هتخلص في ٦٠ يوم</b>: اللي محتاجة تصرف.</li>
+<li><b>إجمالي المدفوع</b>: مجموع كل الأسعار بالجنيه.</li>
+</ul>
+<h3>١.٣ صف الفلترة</h3>
+<ul>
+<li><b>دوّر بالاسم أو المحل أو الملاحظة</b>: خانة واحدة بتدور في التلاتة.</li>
+<li><b>كل الأقسام</b>: قائمة فيها أجهزة منزلية وإلكترونيات وأثاث وعربية وحاجات تانية.</li>
+<li><b>كل الحالات</b>: قائمة فيها كل الحالات وفي الضمان وهتخلص في ٦٠ يوم ومنتهي.</li>
+</ul>
+<h3>١.٤ كارت الحاجة</h3>
+<ul>
+<li>اسم الحاجة كعنوان، وجنبه شارة الحالة: <b>في الضمان</b> أو <b>قرب يخلص</b> أو <b>منتهي</b> أو <b>بدون ضمان</b>.</li>
+<li>سطر بيانات: القسم، و<b>المحل</b>، و<b>تاريخ الشراء</b>، و<b>الضمان بيخلص</b>، والسعر.</li>
+<li>الملاحظة لو كتبتها.</li>
+<li><b>سجل الصيانة</b> وكل زيارة <b>التاريخ — اللي اتعمل</b>، أو شرطة لو فاضي.</li>
+<li>صف لإضافة زيارة: خانة تاريخ (النهاردة افتراضيًا)، وخانة نص فيها <b>اتعمل إيه</b>، وزرار <b>ضيف زيارة صيانة</b>.</li>
+<li>في الآخر: العدّاد (مثلًا <b>30 يوم باقي</b>، أو <b>304 منتهي</b> لضمان خلص، أو <b>—</b> مع <b>بدون ضمان</b>)، وزرار <b>امسح</b>.</li>
+</ul>
+<h3>١.٥ فورم الإضافة</h3>
+<ul>
+<li>عنوان <b>ضيف حاجة</b>.</li>
+<li><b>الحاجة</b>: مطلوبة، لحد ٦٠ حرف، ومثالها <b>غسالة</b>.</li>
+<li><b>القسم</b>: قائمة الخمس أقسام.</li>
+<li><b>المحل</b>: اختياري، لحد ٤٠ حرف.</li>
+<li><b>تاريخ الشراء</b>: تاريخ مطلوب، والنهاردة افتراضيًا.</li>
+<li><b>شهور الضمان</b>: رقم من ٠ لـ١٢٠، مطلوب، و١٢ افتراضيًا.</li>
+<li><b>السعر بالجنيه</b>: رقم، و٠ افتراضيًا.</li>
+<li><b>الملاحظة</b>: اختيارية، لحد ٢٠٠ حرف.</li>
+<li>أربع أزرار: <b>ضيف للقايمة</b>، <b>نزّل نسخة احتياطية</b>، <b>استرجع نسخة</b> (بيفتح اختيار ملف)، و<b>امسح الكل</b>.</li>
+<li>سطر تحت الأزرار: <b>محفوظ في المتصفح ده بس. نزّل نسخة احتياطية قبل ما تمسح بيانات المتصفح.</b></li>
+</ul>
+<h3>١.٦ الفوتر</h3>
+<p>اسم صاحب العمل، والملاحظة إن كل حاجة بتفضل في المتصفح ده وإن الرقم للتواصل، وبعدهم <b>01203151804</b> و<b>WhatsApp</b> و<b>طريقة استخدام ضمان (PDF)</b>.</p>
+
+<h2>٢ · أول تشغيل، خطوة بخطوة</h2>
 <ol>
-<li><b>الأرقام اللي فوق:</b> عدد الحاجات، واللي لسه في الضمان، واللي هيخلص في خلال ٦٠ يوم، وإجمالي اللي دفعته.</li>
-<li><b>ضيف حاجة:</b> اكتب الاسم والقسم والمحل وتاريخ الشراء وعدد شهور الضمان، والسعر والملاحظة اختياريين، واضغط "ضيف للقائمة".</li>
-<li><b>الحالة:</b> في الضمان، قرب يخلص (٦٠ يوم أو أقل)، منتهي، أو بدون ضمان لو خليت الشهور صفر.</li>
-<li><b>سجل الصيانة:</b> على أي حاجة اختار تاريخ الزيارة واكتب اتعمل إيه واضغط "ضيف زيارة صيانة".</li>
-<li><b>تدوّر:</b> خانة البحث بتدور في الاسم والمحل والملاحظة، والقائمتين بيفلتروا بالقسم والحالة.</li>
-<li><b>نسخة احتياطية:</b> نزّل نسخة JSON، أو استرجعها على جهاز تاني، أو امسح الكل بعد تأكيد.</li>
-<li><b>العربي والإنجليزي:</b> الزرار اللي فوق بيقلب التطبيق كله والاتجاه بيتحول لليمين.</li>
+<li><b>افتح الصفحة.</b> فيه أربع حاجات نموذجية: غسالة ولابتوب وتلاجة وكنبة. والكروت بتقرا ٤ حاجات، و٢ في الضمان، و١ هتخلص في ٦٠ يوم، وإجمالي 76,500 جنيه.</li>
+<li><b>اقرا الحالات.</b> الغسالة <b>قرب يخلص</b> لأن ضمانها بيخلص في أقل من ٦٠ يوم، واللابتوب <b>منتهي</b> وبيقول عدد الأيام اللي عدت، والتلاجة <b>في الضمان</b>، والكنبة <b>بدون ضمان</b> لأن شهور ضمانها ٠.</li>
+<li><b>دوّر.</b> اكتب <code>تلاجة</code> في خانة البحث: التلاجة بس هي اللي تفضل. امسحها وترجع الأربعة.</li>
+<li><b>فلتر.</b> اختار <b>هتخلص في ٦٠ يوم</b> من قائمة الحالات: الغسالة بس. اختار <b>كل الحالات</b> تشيل الفلتر.</li>
+<li><b>ضيف حاجة.</b> في الفورم اكتب الحاجة <code>ميكروويف</code>، والقسم <b>أجهزة منزلية</b>، والمحل <code>محل أجهزة</code>، وتاريخ شراء، وشهور ضمان <code>12</code>، وسعر <code>4200</code>، وملاحظة زي <code>الفاتورة في الملف.</code></li>
+<li><b>احفظها.</b> اضغط <b>ضيف للقايمة</b>. الحاجة الجديدة تظهر في الأول، والكروت تبقى ٥ حاجات والإجمالي يبقى 80,700 جنيه.</li>
+<li><b>سجل زيارة.</b> على الكارت الجديد ظبط التاريخ واكتب <code>المروحة اتظبطت واتجربت ١٠ دقايق.</code>، واضغط <b>ضيف زيارة صيانة</b>. السطر يظهر في السجل فورًا.</li>
+<li><b>امسح واحدة.</b> اضغط <b>امسح</b> على أي كارت. المتصفح يسأل <b>تمسح الحاجة دي وسجل صيانتها؟</b>؛ أكّد والكارت يختفي بسجله.</li>
+<li><b>خد نسخة.</b> اضغط <b>نزّل نسخة احتياطية</b>. ينزل ملف اسمه <code>daman-backup-YYYY-MM-DD.json</code> فيه القايمة كلها.</li>
+<li><b>استرجع.</b> اضغط <b>استرجع نسخة</b> واختار الملف ده، والقايمة تتبدل بمحتواه مع رسالة <b>النسخة رجعت.</b></li>
 </ol>
-</div>
+
+<h2>٣ · التواريخ والحالة بتتحسب إزاي</h2>
+<ul>
+<li><b>الضمان بيخلص</b> = تاريخ الشراء زائد شهور الضمان بالتقويم. شراء 2026-12-01 بـ١٢ شهر يخلص 2027-12-01.</li>
+<li><b>الأيام الباقية</b> = تاريخ الخلوص ناقص النهاردة، بأيام كاملة، من نص الليل.</li>
+<li><b>في الضمان</b> (الشارة): أكتر من ٦٠ يوم باقي.</li>
+<li><b>قرب يخلص</b>: من ٠ لـ٦٠ يوم باقي، الاتنين داخلين.</li>
+<li><b>منتهي</b>: التاريخ عدّى، والكارت بيقول فات كام يوم.</li>
+<li><b>بدون ضمان</b>: شهور الضمان ٠، فمفيش تاريخ خلوص والعداد بيبقى شرطة.</li>
+<li><b>شهور الضمان ٠</b> معناها مفيش ضمان خالص، مش ضمان بيخلص النهاردة.</li>
+<li>كارت <b>في الضمان</b> بيعد الاتنين، في الضمان وقرب يخلص، لأن الاتنين لسه مغطيين.</li>
+</ul>
+
+<h2>٤ · مرجع الخانات</h2>
+<table>
+<tr><th>الخانة</th><th>الافتراضي</th><th>تكتب إيه</th><th>لو فاضية أو غلط</th></tr>
+<tr><td>الحاجة</td><td>فاضية</td><td>الاسم، لحد ٦٠ حرف</td><td>مطلوبة: وهي فاضية المتصفح بيمنع الحفظ ويشاور على الخانة. والأطول بيتقطع عند ٦٠.</td></tr>
+<tr><td>القسم</td><td>أجهزة منزلية</td><td>واحد من الخمس أقسام</td><td>دايمًا مليان من القائمة؛ مش ممكن يبقى فاضي.</td></tr>
+<tr><td>المحل</td><td>فاضية</td><td>اسم المحل، لحد ٤٠ حرف</td><td>اختياري. وفاضي بيظهر شرطة في سطر البيانات. والأطول بيتقطع عند ٤٠.</td></tr>
+<tr><td>تاريخ الشراء</td><td>النهاردة</td><td>تاريخ</td><td>مطلوب: تاريخ فاضي بيمنع الحفظ.</td></tr>
+<tr><td>شهور الضمان</td><td>12</td><td>رقم صحيح من ٠ لـ١٢٠</td><td>مطلوب. فاضي أو بره ٠–١٢٠ بيمنع الحفظ. و٠ معناها بدون ضمان.</td></tr>
+<tr><td>السعر بالجنيه</td><td>0</td><td>رقم صحيح من ٠ وطالع</td><td>اختياري؛ وفاضي بيتحسب ٠. والقيمة السالبة الخانة بتمنعها.</td></tr>
+<tr><td>الملاحظة</td><td>فاضية</td><td>لحد ٢٠٠ حرف</td><td>اختيارية. وفاضية معناها سطر الملاحظة مش بيظهر خالص.</td></tr>
+<tr><td>تاريخ الزيارة</td><td>النهاردة</td><td>تاريخ</td><td>مطلوب للزيارة: تاريخ فاضي بيمنع الإضافة.</td></tr>
+<tr><td>اتعمل إيه</td><td>فاضية</td><td>لحد ١٢٠ حرف</td><td>مطلوبة: فاضية بتمنع إضافة الزيارة. والأطول بيتقطع عند ١٢٠.</td></tr>
+<tr><td>خانة البحث</td><td>فاضية</td><td>أي نص</td><td>فاضية بتعرض كل حاجة. والمطابقة مش حساسة لحالة الحروف وبتدور في الاسم والمحل والملاحظة، مش في سجل الصيانة.</td></tr>
+</table>
+
+<h2>٥ · كل عنصر بيعمل إيه</h2>
+<table>
+<tr><th>العنصر</th><th>النتيجة بالظبط</th></tr>
+<tr><td><b>ضيف للقايمة</b></td><td>بيحفظ الحاجة في أول القايمة، ويرجّع الفورم للافتراضي، ويعيد حساب الكروت. وبتفضل محفوظة بعد الريفريش.</td></tr>
+<tr><td><b>ضيف زيارة صيانة</b></td><td>بيزود <b>التاريخ — اللي اتعمل</b> في سجل الكارت ده ويفضي الخانتين. والسجل بيتحفظ مع الحاجة.</td></tr>
+<tr><td><b>امسح</b></td><td>بيسأل <b>تمسح الحاجة دي وسجل صيانتها؟</b>. التأكيد بيشيل الكارت وسجله كله ويحدّث الكروت. والإلغاء مش بيغير حاجة.</td></tr>
+<tr><td><b>نزّل نسخة احتياطية</b></td><td>بينزّل <code>daman-backup-YYYY-MM-DD.json</code> فيه كل حاجة وكل زيارة صيانة.</td></tr>
+<tr><td><b>استرجع نسخة</b></td><td>بيفتح اختيار ملف. النسخة السليمة بتبدل القايمة كلها وتظهر <b>النسخة رجعت.</b> وأي ملف تاني بيظهر <b>الملف ده مش نسخة من ضمان.</b> والقايمة بتفضل زي ما هي.</td></tr>
+<tr><td><b>امسح الكل</b></td><td>بيسأل <b>تمسح كل الحاجات من المتصفح ده؟</b>. التأكيد بيفضي القايمة والكروت تبقى صفر وتظهر رسالة الفاضي. والإلغاء مش بيغير حاجة.</td></tr>
+<tr><td><b>دوّر بالاسم أو المحل أو الملاحظة</b></td><td>بيفلتر وإنت بتكتب. ولو مفيش مطابقة القايمة بتقرا <b>مفيش حاجة مطابقة. ضيف حاجة من فوق.</b></td></tr>
+<tr><td><b>كل الأقسام</b></td><td>بيعرض القسم المختار بس؛ وكل الأقسام بتعرض كل حاجة. وبيتجمع مع خانة البحث وقائمة الحالات.</td></tr>
+<tr><td><b>كل الحالات</b></td><td>بيعرض في الضمان أو هتخلص في ٦٠ يوم أو منتهي بس. واختيار منتهي بيعرض المنتهي بس، وهتخلص في ٦٠ يوم بيعرض اللي قرب يخلص.</td></tr>
+<tr><td><b>العربية</b> / <b>English</b></td><td>بيقلب كل المسميات والقوايم والأمثلة والشارات وكلمات العدّاد والرسايل، ويحوّل اتجاه الصفحة. واللغة بتتحفظ.</td></tr>
+</table>
+
+<h2>٦ · مثال كامل بأرقام حقيقية</h2>
+<p>البداية من الأربع حاجات النموذجية: ٤ حاجات، ٢ في الضمان، ١ هتخلص في ٦٠ يوم، وإجمالي 76,500 جنيه.</p>
+<table>
+<tr><th>الخطوة</th><th>تعمل إيه</th><th>تشوف إيه</th></tr>
+<tr><td>١</td><td>الحاجة <code>ميكروويف</code>، أجهزة منزلية، المحل <code>محل أجهزة</code>، شراء <code>2026-12-01</code>، ١٢ شهر، 4200</td><td>الكارت في الأول، الشارة <b>في الضمان</b>، <b>الضمان بيخلص 2027-12-01</b>، <b>349 يوم باقي</b>. الكروت: ٥ حاجات · ٣ في الضمان · ١ هتخلص في ٦٠ يوم · 80,700 جنيه</td></tr>
+<tr><td>٢</td><td>الحاجة <code>شاحن لابتوب</code>، إلكترونيات، شراء <code>2025-01-10</code>، ١٢ شهر، 32000</td><td>الشارة <b>منتهي</b>، <b>الضمان بيخلص 2026-01-10</b>، <b>341 منتهي</b>. الكروت: ٦ حاجات · ٣ في الضمان · ١ هتخلص في ٦٠ يوم · 112,700 جنيه</td></tr>
+<tr><td>٣</td><td>الحاجة <code>كاتل</code>، أجهزة منزلية، شراء <code>2026-01-20</code>، ١٢ شهر، 1500</td><td>الشارة <b>قرب يخلص</b>، <b>الضمان بيخلص 2027-01-20</b>، <b>34 يوم باقي</b>. الكروت: ٧ حاجات · ٤ في الضمان · ٢ هتخلص في ٦٠ يوم · 114,200 جنيه</td></tr>
+<tr><td>٤</td><td>على الميكروويف: تاريخ <code>2026-12-15</code>، ونص <code>موتور الطبق اتغير في الضمان.</code>، واضغط <b>ضيف زيارة صيانة</b></td><td>السجل بيقرا <b>2026-12-15 — موتور الطبق اتغير في الضمان.</b></td></tr>
+<tr><td>٥</td><td>تكتب <code>alex</code> في خانة البحث</td><td>كارتين: الميكروويف والتلاجة، لأن المحل مكتوب <code>Alex appliances</code> في الاتنين.</td></tr>
+<tr><td>٦</td><td>تختار الحالة <b>هتخلص في ٦٠ يوم</b></td><td>الغسالة والكاتل بس.</td></tr>
+<tr><td>٧</td><td>تضغط <b>نزّل نسخة احتياطية</b></td><td>ينزل <code>daman-backup-2026-12-17.json</code> فيه السبعة حاجات.</td></tr>
+<tr><td>٨</td><td>تضغط <b>امسح الكل</b> وتأكد</td><td>القايمة فاضية، والكروت ٠ و٠ و٠ و٠ جنيه، والرسالة <b>مفيش حاجة مطابقة. ضيف حاجة من فوق.</b></td></tr>
+<tr><td>٩</td><td>تضغط <b>استرجع نسخة</b> وتختار ملف الخطوة ٧</td><td><b>النسخة رجعت.</b> السبعة حاجات رجعوا بسجلاتهم، والكروت رجعت ٧ حاجات · ٤ في الضمان · ٢ هتخلص في ٦٠ يوم · 114,200 جنيه.</td></tr>
+</table>
+
+<h2>٧ · الحالات الاستثنائية وضمان بيعمل إيه</h2>
+<table>
+<tr><th>الحالة</th><th>بيحصل إيه</th></tr>
+<tr><td>شهور الضمان ٠</td><td>الحالة <b>بدون ضمان</b>، والعداد شرطة، والحاجة مش بتتحسب في كارت في الضمان.</td></tr>
+<tr><td>الضمان بيخلص النهاردة</td><td>٠ يوم باقي، والحالة <b>قرب يخلص</b> مش منتهي.</td></tr>
+<tr><td>الضمان بيخلص بكرة</td><td>يوم باقي، و<b>قرب يخلص</b>.</td></tr>
+<tr><td>٦٠ يوم بالظبط</td><td>لسه <b>قرب يخلص</b>، لأن الشرط ٦٠ أو أقل.</td></tr>
+<tr><td>شراء يوم ٣١ وضمان شهر</td><td>التقويم بينط لليوم اللي بعده: ٣١ يناير ٢٠٢٦ + شهر = 2026-03-03، لأن فبراير مفيهوش ٣١. اختار يوم أقل من ٢٩ لو تقدر.</td></tr>
+<tr><td>الحاجة مكررة بنفس الاسم</td><td>مسموحة، وبتتسجل كحاجتين منفصلتين بكروت منفصلة وسجلات منفصلة.</td></tr>
+<tr><td>ملف نسخة من تطبيق تاني</td><td><b>الملف ده مش نسخة من ضمان.</b> والقايمة مش بتتغير.</td></tr>
+<tr><td>ريفريش أو قفل المتصفح</td><td>القايمة بتفضل محفوظة، لأنها في المتصفح ده.</td></tr>
+<tr><td>مسح بيانات المتصفح أو وضع التخفي</td><td>القايمة بتضيع، وده سبب وجود النسخة الاحتياطية.</td></tr>
+<tr><td>فتح الصفحة على متصفح أو جهاز تاني</td><td>قايمة فاضية (أو النموذجية)، لأن مفيش مزامنة بين الأجهزة.</td></tr>
+<tr><td>حاجة محذوفة</td><td>بترجع بس من نسخة احتياطية اتعملت قبل الحذف.</td></tr>
+</table>
+
+<h2>٨ · العربي والإنجليزي</h2>
+<p>الزرار اللي في الهيدر بيقلب كل النسخة: عنوان الصفحة، والكروت الأربعة، وخانة البحث، والقائمتين واختياراتهم، وشارات الحالة، وسطور البيانات، وعناوين السجل وزراره، ومسميات الفورم وأمثلتها، والأزرار الأربعة، والرسايل، والفوتر. والصفحة بتتحول لليمين لشمال والتواريخ بتفضل بصيغة سنة-شهر-يوم. واللغة هي الحاجة الوحيدة اللي بتتحفظ.</p>
 
 <footer>
 <p><b>احمد عصام محمد توفيق حسن</b> · 01203151804 · WhatsApp</p>
-<p>DAMAN is a portfolio piece: a static web app, no database, no paid service, no accounts, no analytics.</p>
+<p>ضمان قطعة بورتفوليو: تطبيق ساكن، وكل بياناته في المتصفح ده، بدون قاعدة بيانات وبدون خدمة مدفوعة وبدون تحليلات. النسخة الإنجليزية في النصف الأول بنفس مستوى التفصيل.</p>
 </footer>
-</body>
-</html>
+</div>
+</body></html>
