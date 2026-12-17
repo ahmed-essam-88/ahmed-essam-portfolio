@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>MABRAZ · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Trebuchet MS",Arial,sans-serif;color:#3A2A1E;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #E0CFB0;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt}
+th,td{border:1px solid #E0CFB0;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#F1E5CC}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#F1E5CC;padding:0 .6mm}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #A6402A;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#8A7761;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>MABRAZ · مخبز</h1><p class="k">Bakery · مخبز · 01203151804</p></div>
+
+<h1>How to use MABRAZ</h1>
+<p>MABRAZ turns a weight of dough into loaves, trays and a clock time. You give the loaf, the dough and the hour you start, and the page gives the loaves, the minutes in the oven and the price. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample oven. The loaves, the trays and the tickets are demo records kept in this browser. Nothing is baked and nothing is charged. 01203151804 is a contact number only, not a number to transfer to.</p>
+
+<h2>1. The two tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Oven</td><td>The trays, the loaf chips, the dough, the start hour and the three figures. This is where a batch is planned.</td></tr>
+<tr><td>Tickets</td><td>Every ticket saved in this browser, newest first, with the reference, the loaf, the dough, the loaves, the trays, the clock and the price. Each one can be deleted.</td></tr>
+</table>
+<p>Guide opens this document. The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The trays</h2>
+<p>The pane draws the oven tray as four by three slots, twelve to a tray, and fills one slot for every loaf the dough makes. A second tray is drawn when the loaves pass twelve, and past two trays a plus sign and the count of the trays that did not fit on the pane. The line under the pane names the loaf, the dough, the loaves and the trays.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Loaf</td><td>Small 150 g at 4 EGP, Medium 250 g at 5 EGP, Large 400 g at 6 EGP.</td><td>None. One is always chosen.</td></tr>
+<tr><td>Dough (kg)</td><td>A whole number of kilos from 1 to 20.</td><td>Enter a dough weight in whole kilos, from 1 to 20.</td></tr>
+<tr><td>Start hour</td><td>A whole hour from 5 to 18.</td><td>Enter a start hour from 5 to 18.</td></tr>
+</table>
+<p>Both numbers follow as you type, and an invalid one leaves the last valid figures standing. A batch past eight trays is refused with the message under the dough field, because that is the field that pushes the count over.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Loaves</td><td>The dough in grams divided by the loaf weight, and only whole loaves count, so the last part of a loaf is dropped.</td></tr>
+<tr><td>Oven time (min)</td><td>The loaves over twelve, rounded up to whole trays, times twenty two minutes a tray.</td></tr>
+<tr><td>Price (EGP)</td><td>The loaves times the loaf's price: 4, 5 or 6 EGP.</td></tr>
+</table>
+<p>The clock the last tray comes out is the start hour plus the oven time, and it is written under the trays on the ticket, not as a fourth figure, so no number appears twice on the page.</p>
+
+<h2>5. Bake it and save a ticket</h2>
+<p>The button checks the dough, the hour and the tray count. If they pass it saves a ticket and shows <b>Ticket saved.</b>; if not, nothing is saved and the reason appears under the field.</p>
+<p>A ticket keeps its reference, the loaf, the dough, the loaves, the trays, the clock the last tray comes out, the price and the day. The reference is <code>MBZ-26-0001</code>, then <code>MBZ-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Dough</th><th>Loaf</th><th>Start</th><th>Loaves</th><th>Trays</th><th>Oven time</th><th>Out at</th><th>Price</th></tr>
+<tr><td>3 kg</td><td>Medium</td><td>6:00</td><td>12</td><td>1</td><td>22 min</td><td>06:22</td><td>60 EGP</td></tr>
+<tr><td>5 kg</td><td>Small</td><td>7:00</td><td>33</td><td>3</td><td>66 min</td><td>08:06</td><td>132 EGP</td></tr>
+<tr><td>10 kg</td><td>Large</td><td>5:00</td><td>25</td><td>3</td><td>66 min</td><td>06:06</td><td>150 EGP</td></tr>
+<tr><td>6 kg</td><td>Small</td><td>7:00</td><td>40</td><td>4</td><td>88 min</td><td>08:28</td><td>160 EGP</td></tr>
+<tr><td>1 kg</td><td>Large</td><td>18:00</td><td>2</td><td>1</td><td>22 min</td><td>18:22</td><td>12 EGP</td></tr>
+</table>
+<p>Check the first row by hand: three kilos is three thousand grams, over a two hundred and fifty gram loaf, which is twelve loaves exactly. Twelve fits one tray, so twenty two minutes, and starting at six the last tray is out at 06:22. Twelve loaves at 5 EGP is 60. The second row shows the small loaf: five kilos is thirty three loaves and a remainder that is dropped, three trays, sixty six minutes, so a seven o'clock start comes out at 08:06.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>0 or 21 in the dough, 4 or 19 in the hour:</b> the error appears under that field and nothing is saved.</li>
+<li><b>3.5 in the dough:</b> rejected, because the dough is whole kilos.</li>
+<li><b>Dropped loaves:</b> one kilo of large loaves is two loaves, because two and a half loaves cannot be baked, and the price is for two.</li>
+<li><b>Past eight trays:</b> twenty kilos of small loaves is a hundred and thirty three loaves, which is twelve trays, so the page refuses with <b>That batch is over eight trays, and the oven only takes eight a morning.</b>, dashes the price and saves nothing.</li>
+<li><b>The latest start:</b> an eighteen o'clock start with one tray is out at 18:22, still the same day; the longest allowed batch is eight trays, a hundred and seventy six minutes, so a five o'clock start is out at 07:56 and an eighteen o'clock start at 20:56, never past midnight.</li>
+<li><b>Big numbers:</b> the page writes 133 and 532 with no thousands separator, so no figure ever sits beside a decimal.</li>
+<li><b>Tickets with none saved:</b> shows <b>No tickets yet. Bake a batch at the oven and it lands here.</b></li>
+<li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Tickets tab. There is no undo.</li>
+<li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, and every figure is written in Arabic-Indic digits (١٢ not 12). References such as <code>MBZ-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. A clock time is kept as an isolated left-to-right run so the hour and the minutes never swap. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, وقت الفرن (دقيقة) والسعر (جنيه), so each figure stays a clean number.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام مخبز</h1>
+<p>مخبز بيحوّل وزن عجين لأرغفة وصواني ووقت ساعة. بتدي الرغيف والعجين والساعة اللي بتبدأ فيها، والصفحة بتطلع الأرغفة والدقايق في الفرن والسعر. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده فرن تجريبي. الأرغفة والصواني والتذاكر سجلات تجريبية محفوظة في المتصفح ده. مفيش خبز بيتعمل ولا فلوس بتتحصل. 01203151804 رقم للتواصل بس، مش رقم للتحويل.</p>
+
+<h2>١. التبويبين</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الفرن</td><td>الصواني وشيبس الرغيف والعجين وساعة البداية والتلات أرقام. هنا الدفعة بتتخطط.</td></tr>
+<tr><td>التذاكر</td><td>كل تذكرة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والرغيف والعجين والأرغفة والصواني والساعة والسعر. كل واحدة ينفع تتحذف.</td></tr>
+</table>
+<p>الدليل بيفتح المستند ده. وآخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الصواني</h2>
+<p>البانة بترسم صينية الفرن أربعة في تلاتة، اتناشر في الصينية، وبتتملي خانة لكل رغيف العجين بيعمله. وصينية تانية بتترسم لما الأرغفة تعدي اتناشر، وبعد صينيتين بيظهر علامة زائد وعدد الصواني اللي مش دخلت في البانة. والسطر تحت البانة بيسموا الرغيف والعجين والأرغفة والصواني.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>الرغيف</td><td>صغير ١٥٠ جم على ٤ جنيه، ووسط ٢٥٠ جم على ٥ جنيه، وكبير ٤٠٠ جم على ٦ جنيه.</td><td>مفيش. فيه واحد مختار دايمًا.</td></tr>
+<tr><td>العجين (كجم)</td><td>رقم صحيح بالكيلو من ١ لـ ٢٠.</td><td>اكتب وزن عجين بالكيلو الصحيح، من ١ لـ ٢٠.</td></tr>
+<tr><td>ساعة البداية</td><td>ساعة صحيحة من ٥ لـ ١٨.</td><td>اكتب ساعة بداية من ٥ لـ ١٨.</td></tr>
+</table>
+<p>الرقمين بيتحركوا وانت بتكتب، والرقم الغلط بيسيب آخر أرقام صحيحة زي ما هي. والدفعة اللي تعدي تمان صواني بترفض، والرسالة بتظهر تحت خانة العجين، لأنها الخانة اللي بتزوّد العدد.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>عدد الأرغفة</td><td>العجين بالجرام مقسوم على وزن الرغيف، والأرغفة الصحيحة بس هي اللي بتتحسب، فآخر رغيف ناقص بيتشال.</td></tr>
+<tr><td>وقت الفرن (دقيقة)</td><td>الأرغفة على اتناشر، مرفوعة لصواني كاملة، في اتنين وعشرين دقيقة للصينية.</td></tr>
+<tr><td>السعر (جنيه)</td><td>الأرغفة في سعر الرغيف: ٤ أو ٥ أو ٦ جنيه.</td></tr>
+</table>
+<p>وساعة خروج آخر صينية هي ساعة البداية زائد وقت الفرن، وبتتكتب على التذكرة تحت الصواني، مش كرقم رابع، عشان مفيش رقم يتكرر في الصفحة.</p>
+
+<h2>٥. اخبز واحفظ التذكرة</h2>
+<p>الزرار بيتأكد من العجين والساعة وعدد الصواني. لو عدّوا بيحفظ تذكرة وبيكتب <b>التذكرة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والسبب بيظهر تحت الخانة.</p>
+<p>التذكرة بتحفظ رقمها والرغيف والعجين والأرغفة والصواني وساعة خروج آخر صينية والسعر واليوم. والرقم بيبقى <code>MBZ-26-0001</code> وبعده <code>MBZ-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>العجين</th><th>الرغيف</th><th>البداية</th><th>الأرغفة</th><th>الصواني</th><th>وقت الفرن</th><th>الخروج</th><th>السعر</th></tr>
+<tr><td>٣ كجم</td><td>وسط</td><td>٦:٠٠</td><td>١٢</td><td>١</td><td>٢٢ دقيقة</td><td>٠٦:٢٢</td><td>٦٠ جنيه</td></tr>
+<tr><td>٥ كجم</td><td>صغير</td><td>٧:٠٠</td><td>٣٣</td><td>٣</td><td>٦٦ دقيقة</td><td>٠٨:٠٦</td><td>١٣٢ جنيه</td></tr>
+<tr><td>١٠ كجم</td><td>كبير</td><td>٥:٠٠</td><td>٢٥</td><td>٣</td><td>٦٦ دقيقة</td><td>٠٦:٠٦</td><td>١٥٠ جنيه</td></tr>
+<tr><td>٦ كجم</td><td>صغير</td><td>٧:٠٠</td><td>٤٠</td><td>٤</td><td>٨٨ دقيقة</td><td>٠٨:٢٨</td><td>١٦٠ جنيه</td></tr>
+<tr><td>١ كجم</td><td>كبير</td><td>١٨:٠٠</td><td>٢</td><td>١</td><td>٢٢ دقيقة</td><td>١٨:٢٢</td><td>١٢ جنيه</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: تلات كيلو = تلات تلاف جرام، على رغيف ميتين وخمسين جرام، يعني اتناشر رغيف بالظبط. والاتناشر على صينية واحدة، يعني اتنين وعشرين دقيقة، وبداية ستة معناها آخر صينية بتخرج ٠٦:٢٢. واتناشر رغيف على ٥ جنيه = ٦٠. والصف التاني بيبيّن الرغيف الصغير: خمس كيلو = تلاتة وتلاتين رغيف والباقي بيتشال، وتلات صواني، وستة وستين دقيقة، فبداية سبعة بتخرج ٠٨:٠٦.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>٠ أو ٢١ في العجين، و٤ أو ١٩ في الساعة:</b> الخطأ بيظهر تحت الخانة ومفيش حاجة بتتحفظ.</li>
+<li><b>٣٫٥ في العجين:</b> مرفوض، لأن العجين كيلو صحيح.</li>
+<li><b>أرغفة بتتشال:</b> كيلو واحد من الرغيف الكبير = رغيفين، لأن نص رغيف مينفعش يتخبز، والسعر على رغيفين.</li>
+<li><b>أكتر من تمان صواني:</b> عشرين كيلو من الرغيف الصغير = تلاتة وتلاتين ومية رغيف، يعني اتناشر صينية، فالصفحة بترفض بـ <b>العجين ده أكتر من تمان صواني، والفرن بياخد تمان في الصبح بس.</b>، وبتظهر شرطة مكان السعر، ومفيش حاجة بتتحفظ.</li>
+<li><b>آخر بداية:</b> بداية ستة العصر بصينية واحدة بتخرج ١٨:٢٢، وفي نفس اليوم؛ وأطول دفعة مسموحة تمان صواني = مية وستة وسبعين دقيقة، فبداية خمسة بتخرج ٠٧:٥٦ وبداية ستة العصر بتخرج ٢٠:٥٦، وعمرها ما تعدي نص الليل.</li>
+<li><b>أرقام كبيرة:</b> الصفحة بتكتب ١٣٣ و٥٣٢ من غير فاصل آلاف، فمفيش رقم بيقف جنب رقم عشري.</li>
+<li><b>التذاكر من غير حاجة:</b> بيكتب <b>مفيش تذاكر لسه. اخبز عجينة من الفرن وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> التذكرة بتروح على طول و<b>التذكرة اتحذفت.</b> بيظهر فوق تبويب التذاكر. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التذاكر بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، وكل رقم بيتكتب أرقام لاتينية (12 مش ١٢). والأرقام المرجعية زي <code>MBZ-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ووقت الساعة بيتكتب كوحدة معزولة من الشمال لليمين عشان الساعة والدقايق ميتقلبوش. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، وقت الفرن (دقيقة) والسعر (جنيه)، فالرقم نفسه بيفضل نضيف. والعملة في الإنجليزي EGP دايمًا.</p>
+</div>
+</body>
+</html>

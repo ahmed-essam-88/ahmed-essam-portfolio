@@ -5,7 +5,7 @@ var LOAVES = [
   { id: 'large', g: 400, price: 6 }
 ];
 var TRAY = 12, TRAY_MIN = 22;
-var LIM = { kgMin: 1, kgMax: 20, hourMin: 5, hourMax: 18, traysMax: 12 };
+var LIM = { kgMin: 1, kgMax: 20, hourMin: 5, hourMax: 18, traysMax: 8 };
 function loafById(id) {
   for (var i = 0; i < LOAVES.length; i++) if (LOAVES[i].id === id) return LOAVES[i];
   return LOAVES[0];
