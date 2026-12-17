@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>DALLA · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Segoe UI",Helvetica,Arial,sans-serif;color:#2A201A;font-size:10.3pt;line-height:1.55;margin:0}
+h1{font-family:"Palatino Linotype",Palatino,Georgia,serif;font-size:19pt;margin:0 0 2mm}
+h2{font-family:"Palatino Linotype",Palatino,Georgia,serif;font-size:12pt;margin:6mm 0 2mm;border-bottom:1px solid #4A3A2C;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.2pt}
+th,td{border:1px solid #4A3A2C;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#F0E6D8}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#F0E6D8;padding:0 .6mm;white-space:nowrap}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.ar h1,.ar h2{font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-weight:800}
+.hd{border-bottom:2px solid #C98B4B;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#7A6653;font-size:8.8pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>DALLA · دلّة</h1><p class="k">Pour-over · قهوة مقطّرة · 01203151804</p></div>
+
+<h1>How to use DALLA</h1>
+<p>DALLA works out a pour-over. You give the dose of ground coffee, the ratio of water to coffee and the size of one cup, and it works out the water in millilitres, how many full cups that pours, how much is left over and how many grams of coffee each cup carries. The server is drawn filled to the water level. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample brew. The saved brews are demo records kept in this browser only. Nothing is sent. 01203151804 is a contact number only, not a number to order beans on.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Brew</td><td>The drawing, the three fields and the three figures. This is where a brew is worked out.</td></tr>
+<tr><td>Brews</td><td>Every brew saved in this browser, newest first, with the reference, the dose, the ratio, the cup, the water, the full cups, the coffee a cup and what is left over. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The drawing</h2>
+<p>The drawing is a cone dripper sitting over a glass server. The dark cone at the top is the dripper, the thin line under it is the coffee coming through, and the server holds the brew: the liquid rises with the water, a bright line marks its surface, and the ticks down the side are a scale. A 288 mL brew sits about halfway up a 600 mL server, which is the level the drawing is scaled to.</p>
+<p>In Arabic the drawing mirrors, so the scale sits on the other side of the server.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Dose of coffee (g)</td><td>A whole number of grams from 8 to 60.</td><td>Enter a dose from 8 to 60 g.</td></tr>
+<tr><td>Ratio (one part coffee to)</td><td>A whole number from 10 to 20. Sixteen means sixteen grams of water for every gram of coffee.</td><td>Enter a ratio from 10 to 20.</td></tr>
+<tr><td>Cup size (mL)</td><td>A whole number of millilitres from 100 to 250.</td><td>Enter a cup size from 100 to 250 mL.</td></tr>
+</table>
+<p>The drawing and the figures follow as you type, and a field that is out of range leaves the last valid brew standing. The errors appear under their own fields when you press the button, one at a time, in the order dose, ratio, cup size.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Water (mL)</td><td>The dose times the ratio. Sixteen grams at a ratio of sixteen is 256 mL; eighteen grams is 288 mL. A millilitre of water is a gram, so the water figure is also the water weight.</td></tr>
+<tr><td>Full cups</td><td>The water divided by the cup size, rounded down. Only whole cups count, because a cup that is three quarters full is not a cup you can hand over.</td></tr>
+<tr><td>Left over (mL)</td><td>The water that did not fill a cup. It is the water minus the full cups times the cup size, so the full cups and the left over always add back up to the water.</td></tr>
+</table>
+<p>The line under the drawing gives the dose, the ratio and the cups with their size, and the line under that gives the water, the grams of coffee in each cup and what is left over. The grams a cup is the dose divided by the number of full cups, to one decimal.</p>
+
+<h2>5. Work out the brew and save it</h2>
+<p>The button checks the three fields. If they pass it saves the brew and shows <b>Brew saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
+<p>A saved brew keeps its reference, the dose, the ratio, the cup, the water, the full cups, the grams a cup and the left over. The reference is <code>DLA-26-0001</code>, then <code>DLA-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Dose</th><th>Ratio</th><th>Cup</th><th>Water</th><th>Full cups</th><th>Per cup</th><th>Left over</th></tr>
+<tr><td>18</td><td>16</td><td>150</td><td>288</td><td>1</td><td>18</td><td>138</td></tr>
+<tr><td>30</td><td>15</td><td>200</td><td>450</td><td>2</td><td>15</td><td>50</td></tr>
+<tr><td>12</td><td>17</td><td>100</td><td>204</td><td>2</td><td>6</td><td>4</td></tr>
+<tr><td>60</td><td>10</td><td>250</td><td>600</td><td>2</td><td>30</td><td>100</td></tr>
+<tr><td>8</td><td>20</td><td>250</td><td>160</td><td>0</td><td>8</td><td>160</td></tr>
+<tr><td>20</td><td>14</td><td>180</td><td>280</td><td>1</td><td>20</td><td>100</td></tr>
+</table>
+<p>Check the second row by hand: 30 g at a ratio of 15 is 450 mL of water, which is two 200 mL cups with 50 mL over, and 30 g split over two cups is 15 g a cup. The third row pours 204 mL, two 100 mL cups with 4 mL over, and 12 g over two cups is 6 g a cup. The fifth row is the one that reads oddly and correctly: 160 mL does not fill a 250 mL cup, so it reads no full cup, the grams a cup stays at the dose and everything is left over.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>Under one cup:</b> the full cups read 0, the left over carries the whole brew and the grams a cup stays the dose, because there is no cup to split it over.</li>
+<li><b>Exactly a cup:</b> the full cups read the exact number and the left over reads 0.</li>
+<li><b>The smallest brew:</b> 8 g at a ratio of 10 is 80 mL, which is under every cup size the page takes, so it always reads no full cup.</li>
+<li><b>The largest brew:</b> 60 g at a ratio of 20 is 1200 mL, four cups at 250 mL with 200 mL over; the drawing holds at the top of its scale and the figures stay exact.</li>
+<li><b>A ratio of 10:</b> allowed, and it is the strongest the page will mix. A ratio of 20 is the lightest.</li>
+<li><b>Brews with none saved:</b> shows <b>No brews yet. Work one out and it lands here.</b></li>
+<li><b>Delete:</b> the brew goes at once and <b>Brew deleted.</b> appears at the top of the Brews tab. There is no undo.</li>
+<li><b>Reloading:</b> the saved brews stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, the drawing mirrors so the scale sits on the other side, and every figure is written in Arabic-Indic digits (٩ not 9). The ratio keeps its colon and reads ١:١٦. A decimal point becomes the raised Arabic separator, so 17.5 reads ١٧٫٥. The three fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. The cups follow the Arabic number rules: one is كوب واحد, two is كوبين, three to ten takes the plural and eleven and up the singular. References such as <code>DLA-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, المية (مل) and الفاضل (مل), so each figure stays clean.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام دلّة</h1>
+<p>دلّة بتحسب تحضيرة قهوة مقطّرة. بتدي وزن البن المطحون، ونسبة المية للبن، وحجم الكوب، وهي بتحسب المية بالمللي، وكام كوب كامل هتطلع، والفاضل قد إيه، وكام جرام بن في كل كوب. والإبريق بيترسم على مستوى المية. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>دي تحضيرة تجريبية. التحضيرات المحفوظة سجلات تجريبية محفوظة في المتصفح ده بس. مفيش حاجة بتتبعت. 01203151804 رقم للتواصل بس، مش رقم تطلب بيه بن.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>التحضير</td><td>الرسم والتلات خانات والتلات أرقام. هنا التحضيرة بتتحسب.</td></tr>
+<tr><td>المحفوظ</td><td>كل تحضيرة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والبن والنسبة والكوب والمية والكوبايات الكاملة والبن في الكوب والفاضل. كل واحدة ينفع تتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الرسم</h2>
+<p>الرسم قمع تقطير قاعد على إبريق زجاج. القمع الغامق فوق، والخط الرفيع تحته هو القهوة وهي بتنزل، والإبريق شايل المشروب: السايل بيعلى مع المية، وخط فاتح بيعلّم على سطحه، والشرطات على الجنب مقياس. وتحضيرة ٢٨٨ مل بتقعد في نص إبريق ٦٠٠ مل تقريبًا، وده المقياس اللي الرسم مبني عليه.</p>
+<p>وفي الإنجليزي الرسم بيتقلب، فالمقياس يقعد على الناحية التانية من الإبريق.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>وزن البن (جم)</td><td>رقم صحيح بالجرام من ٨ لـ ٦٠.</td><td>اكتب وزن بن من ٨ لـ ٦٠ جم.</td></tr>
+<tr><td>النسبة (جزء بن لـ)</td><td>رقم صحيح من ١٠ لـ ٢٠. الستاشر يعني ستاشر جرام مية لكل جرام بن.</td><td>اكتب نسبة من ١٠ لـ ٢٠.</td></tr>
+<tr><td>حجم الكوب (مل)</td><td>رقم صحيح بالمللي من ١٠٠ لـ ٢٥٠.</td><td>اكتب حجم كوب من ١٠٠ لـ ٢٥٠ مل.</td></tr>
+</table>
+<p>الرسم والأرقام بيتحركوا وانت بتكتب، والخانة اللي برة المدى بتسيب آخر تحضيرة صحيحة زي ما هي. والخطأ بيظهر تحت خانته لما تدوس على الزرار، واحد كل مرة، بترتيب البن، النسبة، حجم الكوب.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>المية (مل)</td><td>البن في النسبة. ستاشر جرام بنسبة ١٦ يعني ٢٥٦ مل؛ وتمنتاشر جرام يعني ٢٨٨ مل. والمللي مية = جرام، فرقم المية هو نفسه وزن المية.</td></tr>
+<tr><td>كوبايات كاملة</td><td>المية على حجم الكوب، مقرّبة لتحت. الكوبايات الكاملة بس هي اللي بتتحسب، لأن كوب تلات تربعه مش كوب تقدر تسلّمه.</td></tr>
+<tr><td>الفاضل (مل)</td><td>المية اللي مملّتش كوب. هي المية ناقص الكوبايات الكاملة في حجم الكوب، فالكوبايات الكاملة والفاضل بيجمعوا المية دايمًا.</td></tr>
+</table>
+<p>والسطر اللي تحت الرسم بيدي البن والنسبة والكوبايات بحجمها، والسطر اللي تحته بيدي المية وجرامات البن في الكوب والفاضل. والجرامات للكوب هي البن على عدد الكوبايات الكاملة، بعلامة عشرية واحدة.</p>
+
+<h2>٥. احسب التحضيرة واحفظها</h2>
+<p>الزرار بيتأكد من التلات خانات. لو عدّوا بيحفظ التحضيرة وبيكتب <b>التحضيرة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة اللي وقعت.</p>
+<p>والتحضيرة المحفوظة بتحفظ رقمها والبن والنسبة والكوب والمية والكوبايات الكاملة والجرامات للكوب والفاضل. والرقم بيبقى <code>DLA-26-0001</code> وبعده <code>DLA-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>البن</th><th>النسبة</th><th>الكوب</th><th>المية</th><th>كوبايات</th><th>للكوب</th><th>الفاضل</th></tr>
+<tr><td>١٨</td><td>١٦</td><td>١٥٠</td><td>٢٨٨</td><td>١</td><td>١٨</td><td>١٣٨</td></tr>
+<tr><td>٣٠</td><td>١٥</td><td>٢٠٠</td><td>٤٥٠</td><td>٢</td><td>١٥</td><td>٥٠</td></tr>
+<tr><td>١٢</td><td>١٧</td><td>١٠٠</td><td>٢٠٤</td><td>٢</td><td>٦</td><td>٤</td></tr>
+<tr><td>٦٠</td><td>١٠</td><td>٢٥٠</td><td>٦٠٠</td><td>٢</td><td>٣٠</td><td>١٠٠</td></tr>
+<tr><td>٨</td><td>٢٠</td><td>٢٥٠</td><td>١٦٠</td><td>٠</td><td>٨</td><td>١٦٠</td></tr>
+<tr><td>٢٠</td><td>١٤</td><td>١٨٠</td><td>٢٨٠</td><td>١</td><td>٢٠</td><td>١٠٠</td></tr>
+</table>
+<p>اتأكد من الصف التاني بإيدك: ٣٠ جم بنسبة ١٥ يعني ٤٥٠ مل مية، وده كوبين ٢٠٠ مل و٥٠ مل فاضلين، و٣٠ جم على كوبين يعني ١٥ جم للكوب. والصف التالت بيصب ٢٠٤ مل، كوبين ١٠٠ مل و٤ مل فاضلين، و١٢ جم على كوبين يعني ٦ جم للكوب. والصف الخامس هو اللي بيتقري غريب وصح: ١٦٠ مل مملّتش كوب ٢٥٠ مل، فبيقرا مفيش كوب كامل، والجرامات للكوب بتفضل البن، وكل حاجة فاضلة.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>أقل من كوب:</b> الكوبايات الكاملة ٠، والفاضل شايل التحضيرة كلها، والجرامات للكوب بتفضل البن، لأن مفيش كوب تقسمه عليه.</li>
+<li><b>كوب بالظبط:</b> الكوبايات الكاملة بتقرا الرقم المظبوط والفاضل بيقرا ٠.</li>
+<li><b>أصغر تحضيرة:</b> ٨ جم بنسبة ١٠ يعني ٨٠ مل، وده أقل من كل حجم كوب الصفحة بتاخده، فبيقرا دايمًا مفيش كوب كامل.</li>
+<li><b>أكبر تحضيرة:</b> ٦٠ جم بنسبة ٢٠ يعني ١٢٠٠ مل، أربع كوبايات ٢٥٠ مل و٢٠٠ مل فاضلين؛ والرسم بيمسك في آخر مقياسه والأرقام بتفضل مظبوطة.</li>
+<li><b>نسبة ١٠:</b> مقبولة، وهي أتقل حاجة الصفحة بتعملها. ونسبة ٢٠ هي الأخف.</li>
+<li><b>التحضيرات من غير حاجة:</b> بيكتب <b>مفيش تحضيرات لسه. احسب تحضيرة وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> التحضيرة بتروح على طول و<b>التحضيرة اتحذفت.</b> بيظهر فوق تبويب المحفوظ. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التحضيرات بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، والرسم بيتقلب فالمقياس يقعد على الناحية التانية، وكل رقم بيتكتب أرقام لاتينية (9 مش ٩). والنسبة بتحتفظ بالنقطتين وبتتكتب 1:16. والعلامة العشرية بتبقى نقطة على السطر، فـ ١٧٫٥ بتتكتب 17.5. والتلات خانات بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. والكوبايات بتتكتب 1 cup و2 cups. والأرقام المرجعية زي <code>DLA-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Water (mL) و Left over (mL)، فكل رقم بيفضل رقم نضيف.</p>
+</div>
+</body>
+</html>
