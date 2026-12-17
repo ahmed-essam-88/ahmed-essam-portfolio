@@ -90,11 +90,13 @@
     var c = compute();
     var x0 = 16, w = 288, y = 44, h = 34;
     var share = Math.max(0, Math.min(1, c.share));
-    var cut = x0 + w * (1 - share);
+    var rustW = w * share, brassW = w - rustW;
+    var rustX = lang === 'ar' ? x0 : x0 + brassW;
+    var brassX = lang === 'ar' ? x0 + rustW : x0;
     var s = '';
-    s += '<rect x="' + x0 + '" y="' + y + '" width="' + (w * (1 - share)).toFixed(1) + '" height="' + h + '" fill="#C9A227"/>';
+    s += '<rect x="' + brassX.toFixed(1) + '" y="' + y + '" width="' + brassW.toFixed(1) + '" height="' + h + '" fill="#C9A227"/>';
     if (share > 0.002) {
-      s += '<rect x="' + cut.toFixed(1) + '" y="' + y + '" width="' + (w * share).toFixed(1) + '" height="' + h + '" fill="#B4552D"/>';
+      s += '<rect x="' + rustX.toFixed(1) + '" y="' + y + '" width="' + rustW.toFixed(1) + '" height="' + h + '" fill="#B4552D"/>';
     }
     s += '<rect x="' + x0 + '" y="' + y + '" width="' + w + '" height="' + h + '" fill="none" stroke="#F3EFE4" stroke-width="1"/>';
     for (var i = 0; i <= months; i++) {
