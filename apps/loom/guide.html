@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>LOOM — complete usage guide</title>
+<style>
+@page{size:A4;margin:15mm}
+body{font:11.5px/1.6 "Trebuchet MS",system-ui,Arial,sans-serif;color:#2F3A34;max-width:820px;margin:0 auto;padding:20px;background:#F4EFE6;font-variant-numeric:tabular-nums}
+h1{font:700 24px/1.2 "Trebuchet MS",sans-serif;margin:0 0 4px}
+h2{font:700 11px/1.2 ui-monospace,Consolas,monospace;margin:20px 0 8px;border-bottom:1px solid #2F3A34;padding-bottom:5px;text-transform:uppercase;letter-spacing:.16em;page-break-after:avoid}
+h3{font:700 10px/1.3 ui-monospace,Consolas,monospace;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.14em;color:#C4643C;page-break-after:avoid}
+.k{font:600 9.5px/1 ui-monospace,Consolas,monospace;letter-spacing:.2em;text-transform:uppercase;color:#C4643C}
+ol,ul{margin:5px 0 0;padding-inline-start:18px}li{margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin-top:6px;font-size:10.5px}
+th,td{border:1px solid #C9BCA6;padding:4px 6px;text-align:start;vertical-align:top}
+th{background:#E4DACB;font-weight:700;font-family:ui-monospace,monospace;font-size:9.5px;letter-spacing:.08em;text-transform:uppercase}
+code{font:600 10.5px/1.4 ui-monospace,monospace;background:#E4DACB;padding:1px 4px}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,sans-serif}
+.box{border:1px solid #D9CDBA;border-inline-start:4px solid #C4643C;background:#FBF8F2;padding:8px 10px;margin:10px 0}
+footer{margin-top:18px;border-top:2px solid #2F3A34;padding-top:8px;font:10.5px/1.7 ui-monospace,monospace;color:#6C6A5E}
+.pb{page-break-before:always}
+a{text-decoration:underline;text-underline-offset:3px}
+.sw{display:inline-block;width:10px;height:10px;border:1px solid #C9BCA6;vertical-align:-1px;margin-inline-end:4px}
+.sw.k{background:#7E9B76}.sw.p{background:#F4EFE6}.sw.y{background:#C4643C}.sw.d{background:#4C5A52}
+</style></head><body>
+<p class="k">LOOM · complete usage guide · version 2026-12-17</p>
+<h1>LOOM — the row counter and the stitch chart</h1>
+<p>LOOM is a knitting companion that runs in one page. You pick a pattern, and the page draws it as a chart, one square per stitch, with the row you are on outlined. A counter keeps your row and works out which repeat you are in; a second page turns rows into metres and skeins before you cast on. Both the row and the chosen pattern are kept in this browser. This guide names every control in the order you meet it, prints every message the page can show in both languages, explains how the chart is generated for each of the three patterns, and works two examples with real numbers.</p>
+<div class="box"><b>Everything here is a demo.</b> The patterns, the counts and the yarn figures are sample records kept in this browser. Nothing is ordered, no gauge is checked, and <b>01203151804</b> is a contact number printed in the strip and the footer, not a shop line.</div>
+
+<h2>1 · The screens, in order</h2>
+<h3>1.1 The strip and the header</h3>
+<ul>
+<li>The strip carries <b>Studio line 01203151804</b> on one side and <b>row counter</b> on the other, with a small terracotta knot between them.</li>
+<li>The wordmark <b>LOOM</b> sits beside <b>عدّاد الغرز</b>, and tapping it returns to the chart.</li>
+<li>Three links: <b>Chart</b>, <b>Yarn</b>, <b>Guide</b> (<b>المخطط</b>, <b>الصوف</b>, <b>دليل</b>). The open one is underlined in terracotta.</li>
+<li>The language button reads <b>العربية</b> in English and <b>English</b> in Arabic. It switches the whole page and remembers the choice.</li>
+</ul>
+<h3>1.2 The head block</h3>
+<ul>
+<li>Kicker <b>pattern · row counter · stitch chart</b>, headline <b>Count the row, see the stitch.</b>, then a lead paragraph.</li>
+<li>The sample note sits in a box with a terracotta edge: <b>Sample patterns: the patterns, the counts and the yarn figures are demo records kept in this browser. Nothing is ordered and 01203151804 is a contact number only.</b></li>
+</ul>
+<h3>1.3 The pattern buttons</h3>
+<ul>
+<li>Headline <b>The pattern</b>, then three buttons: <b>Ribbed scarf</b> 24 × 40, <b>Moss stitch cowl</b> 18 × 24, <b>Chevron blanket</b> 30 × 20 (<b>سكارف مضلّع</b>, <b>كوفية غرزة الطحلب</b>, <b>بطانية شيفرون</b>).</li>
+<li>Each button prints the pattern name and, under it, stitches × rows in small type.</li>
+<li>The chosen button turns dark green. Choosing another pattern redraws the chart, moves the counter to that pattern's own saved row, and keeps every other pattern's row untouched.</li>
+</ul>
+<h3>1.4 The row counter card</h3>
+<ul>
+<li>Headline <b>Row counter</b>, the row number in large terracotta digits, then <b>of 40 rows</b>.</li>
+<li>Three buttons: <b>Next row</b>, <b>Back a row</b>, <b>Start again</b>.</li>
+<li><b>Next row</b> adds one and stops at the last row of the pattern, so pressing it at row 40 leaves 40 on screen. <b>Back a row</b> subtracts one and stops at 1. <b>Start again</b> puts the counter back to 1 from wherever it is.</li>
+<li>The number is saved the moment it changes, so closing the page and opening it again brings back the same row for that pattern.</li>
+</ul>
+<h3>1.5 The repeat card</h3>
+<ul>
+<li>Headline <b>Repeat</b>, the repeat number in large terracotta digits, then <b>of 10</b> (or 10 and 2 for the other patterns), then the row rule in words.</li>
+<li>The repeat is worked out from the row, not counted by hand: repeat = the whole number of (row − 1) divided by the pattern's repeat length, plus one. The scarf repeats every 4 rows, the cowl every 2, the blanket every 10.</li>
+<li>The repeat never runs past the last one in the pattern: at row 40 of the scarf it reads 10 of 10, not 11.</li>
+</ul>
+<h3>1.6 The chart</h3>
+<ul>
+<li>Headline <b>Stitch chart</b>, note <b>One square is one stitch. The outlined row is the row you are on.</b></li>
+<li>One square per stitch, one line per row, drawn top row first. The current row carries a dark outline across its whole width.</li>
+<li>Four fills, explained in the legend under the chart: <span class="sw k"></span><b>Knit</b>, <span class="sw p"></span><b>Purl</b>, <span class="sw y"></span><b>Yarn over</b>, <span class="sw d"></span><b>Decrease</b>.</li>
+<li>The chart is sized to the page: it never scrolls sideways, and the squares shrink as the stitch count grows, so 24 stitches give larger squares than 30.</li>
+<li>Under the chart: <b>Kept in this browser.</b></li>
+</ul>
+<h3>1.7 The yarn page</h3>
+<ul>
+<li>Opened from <b>Yarn</b>. Headline <b>Yarn</b>, note <b>Rows you will knit, and how much one skein holds. The figures come out in metres and skeins.</b></li>
+<li>Two fields, pre-filled from the chosen pattern: <b>Rows</b> and <b>Metres per skein</b>, then the button <b>Work it out</b>.</li>
+<li>The plan panel under the form prints <b>Rows</b>, <b>Metres a row</b>, <b>Metres</b>, then the skein count in large digits, the pattern name, and the note <b>Round up to whole skeins, and add one for the cast on and the sew up.</b></li>
+<li>Each field prints its own red line under it when it fails, and the plan is not redrawn until both pass.</li>
+</ul>
+<h3>1.8 The footer</h3>
+<ul>
+<li><b>احمد عصام محمد توفيق حسن</b>, <b>01203151804</b>, and a <b>WhatsApp</b> link to <code>wa.me/201203151804</code>, all underlined.</li>
+<li>The sample note again, and the link <b>How to use LOOM (PDF)</b> to this file.</li>
+</ul>
+
+<h2>2 · How each chart is built</h2>
+<table>
+<tr><th>Pattern</th><th>Size</th><th>Rule that draws the squares</th></tr>
+<tr><td>Ribbed scarf</td><td>24 stitches, 40 rows, repeats every 4</td><td>Stitches are taken two at a time: knit, knit, purl, purl, and the same on every row. Column 1 and 2 are knit, 3 and 4 purl, and so on to column 24.</td></tr>
+<tr><td>Moss stitch cowl</td><td>18 stitches, 24 rows, repeats every 2</td><td>A checkerboard that shifts: a square is knit when the stitch number and the row number add up to an even number, and purl when they do not. The next row therefore flips every square.</td></tr>
+<tr><td>Chevron blanket</td><td>30 stitches, 20 rows, repeats every 10</td><td>Each run of ten stitches makes one chevron: the first stitch is a decrease, the second to sixth are knit, the seventh to ninth are purl, and the tenth is a yarn over. The pattern starts again at stitch 11 and 21.</td></tr>
+</table>
+<p>Because the chart is generated from the rule rather than stored as a picture, every row is consistent with the rule printed on the repeat card, and changing the pattern rebuilds all squares at once.</p>
+
+<h2>3 · Every message the page can print</h2>
+<table>
+<tr><th>Where</th><th>English</th><th>Arabic</th></tr>
+<tr><td>Rows field fails</td><td>Write how many rows, at least 1.</td><td class="ar">اكتب عدد سطور، ١ على الأقل.</td></tr>
+<tr><td>Skein field fails</td><td>Write the metres in a skein, at least 10.</td><td class="ar">اكتب أمتار الشلة، ١٠ على الأقل.</td></tr>
+<tr><td>Under the chart</td><td>Kept in this browser.</td><td class="ar">متخزن في المتصفح ده.</td></tr>
+<tr><td>Plan heading</td><td>The plan</td><td class="ar">الخطة</td></tr>
+</table>
+<p>The form carries <code>novalidate</code>, so the browser never prints a validation bubble of its own; every refusal above is the page's own line in the page's own language.</p>
+
+<h2>4 · Worked example A: the scarf, three rows and one repeat</h2>
+<ol>
+<li>Open the chart. The scarf is chosen, the counter reads <b>1</b> of 40 rows, the repeat reads <b>1</b> of 10, and the outline sits on the first row of the chart.</li>
+<li>Press <b>Next row</b> twice. The counter reads <b>3</b>, and the outline has moved down two rows. The repeat still reads <b>1</b>, because the second repeat only starts at row 5: (3 − 1) divided by 4 is 0, plus one.</li>
+<li>Press <b>Back a row</b>. The counter reads <b>2</b> and the outline moves up one row.</li>
+<li>Press <b>Next row</b> three times to reach row 5. The repeat now reads <b>2</b> of 10, since (5 − 1) divided by 4 is 1, plus one.</li>
+<li>Close the page and open it again. The counter still reads 5 for the scarf, and the outline is still on row 5.</li>
+<li>Choose <b>Chevron blanket</b>. The counter switches to that pattern's own row, which is 1 of 20, and the chart redraws with 30 squares a row. Choose the scarf again and 5 comes back.</li>
+</ol>
+
+<h2>5 · Worked example B: yarn for 900 rows</h2>
+<ol>
+<li>Choose <b>Chevron blanket</b>, whose rule uses 0.8 metres a row and a 400 metre skein.</li>
+<li>Open <b>Yarn</b>. The fields arrive pre-filled with 20 rows and 400 metres.</li>
+<li>Clear both fields and press <b>Work it out</b>. Two lines appear: <b>Write how many rows, at least 1.</b> and <b>Write the metres in a skein, at least 10.</b> The plan panel keeps its previous figures.</li>
+<li>Type <b>900</b> rows and <b>250</b> metres a skein. Press <b>Work it out</b>.</li>
+<li>The plan reads Rows 900, Metres a row 0.8, Metres 720, and the skein count is <b>3</b>: 900 × 0.8 is 720 metres, and 720 divided by 250 is 2.88, rounded up to 3.</li>
+<li>Type the same two numbers in Arabic-Indic digits, <b>٩٠٠</b> and <b>٢٥٠</b>, and press again. The result is identical, because the fields are read digit by digit.</li>
+</ol>
+
+<h2>6 · Edge cases and the phone</h2>
+<ul>
+<li>The counter cannot go below 1 or above the pattern's last row, so a mis-tap never takes you to row 0 or row 41.</li>
+<li>Each pattern keeps its own row. Switching patterns never overwrites another pattern's progress.</li>
+<li>Clearing site data resets every counter to 1 and forgets the chosen pattern and the language. There is no account and no copy anywhere else.</li>
+<li>Switching language keeps the pattern, the row and the yarn figures, because all of them live in the browser rather than in the page.</li>
+<li>At 390 pixels the two cards stack into one column, the chart keeps its full width with no sideways scroll, and the squares shrink to fit: 24 stitches give squares of about 12 pixels, 30 stitches about 9.</li>
+<li>In the Arabic view every printed figure is in Arabic-Indic digits and every unit is an Arabic word, while the phone number, the brand and the PDF label stay in Latin letters. Numbers typed into the two yarn fields stay exactly as typed.</li>
+</ul>
+<div class="pb"></div>
+<div class="ar">
+<p class="k">عدّاد الغرز · دليل الاستخدام الكامل · نسخة ٢٠٢٦-١٢-١٧</p>
+<h1>عدّاد الغرز — عدّاد السطور ومخطط الغرز</h1>
+<p>عدّاد الغرز رفيق حياكة شغال في صفحة واحدة. بتختار باترون، والصفحة بترسمه مخطط، مربع لكل غرزة، والسطر اللي إنت فيه محدد بخط. والعدّاد بيحفظ سطرك وبيحسب إنت في أنهي دورة، وصفحة تانية بتحوّل السطور لمترات وشلل قبل ما تبدأ الشغل. والسطر والباترون المختار بيتحفظوا في المتصفح ده. الدليل ده بيسمّي كل زرار بالترتيب اللي هتقابله بيه، وبيطبع كل رسالة الصفحة ممكن توريها في اللغتين، وبيشرح المخطط بيتعمل إزاي في التلات باترونات، وبيعمل مثالين بأرقام حقيقية.</p>
+<div class="box"><b>كل اللي هنا نموذج.</b> الباترونات والعدّادات وأرقام الصوف سجلات تجريبية في المتصفح ده. مفيش حاجة بتتطلب، ومفيش مقاس بيتقاس، و<b>01203151804</b> رقم تواصل مطبوع في الشريط والفوتر، مش خط محل.</div>
+
+<h2>١ · الشاشات بالترتيب</h2>
+<h3>١.١ الشريط والهيدر</h3>
+<ul>
+<li>الشريط فيه <b>خط الاستوديو 01203151804</b> على جنب و<b>عدّاد الغرز</b> على الجنب التاني، وبينهم عقدة صغيرة بلون الطيني.</li>
+<li>اسم <b>LOOM</b> وجنبه <b>عدّاد الغرز</b>، والدوس عليه بيرجّعك للمخطط.</li>
+<li>تلات لينكات: <b>المخطط</b>، <b>الصوف</b>، <b>دليل</b>. والمفتوح منهم تحته خط طيني.</li>
+<li>زرار اللغة مكتوب فيه <b>العربية</b> في الإنجليزي و<b>English</b> في العربي. بيقلب الصفحة كلها وبيفتكر الاختيار.</li>
+</ul>
+<h3>١.٢ بلوك المقدمة</h3>
+<ul>
+<li>سطر صغير <b>باترون · عدّاد سطور · مخطط غرز</b>، وبعده العنوان <b>عدّ السطر، وشوف الغرزة.</b>، وبعده مقدمة.</li>
+<li>نوتة النموذج في بوكس بحرف طيني: <b>باترونات نموذجية: الباترونات والعدّادات وأرقام الصوف سجلات تجريبية في المتصفح ده. مفيش حاجة بتتطلب و01203151804 رقم للتواصل بس.</b></li>
+</ul>
+<h3>١.٣ أزرار الباترون</h3>
+<ul>
+<li>عنوان <b>الباترون</b>، وبعده تلات أزرار: <b>سكارف مضلّع</b> ٢٤ × ٤٠، <b>كوفية غرزة الطحلب</b> ١٨ × ٢٤، <b>بطانية شيفرون</b> ٣٠ × ٢٠.</li>
+<li>كل زرار بيطبع اسم الباترون، وتحته المقاس بالغرز × السطور بخط صغير.</li>
+<li>الزرار المختار بيبقى غامق أخضر. واختيار باترون تاني بيعيد رسم المخطط، وبينقل العدّاد لسطر الباترون ده هو، وبيسيب سطور باقي الباترونات زي ما هي.</li>
+</ul>
+<h3>١.٤ كارت عدّاد السطور</h3>
+<ul>
+<li>عنوان <b>عدّاد السطور</b>، ورقم السطر بخط كبير طيني، وتحته <b>من ٤٠ سطر</b>.</li>
+<li>تلات أزرار: <b>السطر اللي بعده</b>، <b>رجّع سطر</b>، <b>ابدأ من الأول</b>.</li>
+<li><b>السطر اللي بعده</b> بيزوّد واحد وبيقف عند آخر سطر في الباترون، فالدوس عليه على سطر ٤٠ بيسيب ٤٠ على الشاشة. و<b>رجّع سطر</b> بينقص واحد وبيقف عند ١. و<b>ابدأ من الأول</b> بيرجّع العدّاد لـ١ من أي مكان.</li>
+<li>الرقم بيتحفظ أول ما يتغير، فلو قفلت الصفحة وفتحتها تاني بيرجع نفس السطر للباترون ده.</li>
+</ul>
+<h3>١.٥ كارت الدورة</h3>
+<ul>
+<li>عنوان <b>الدورة</b>، ورقم الدورة بخط كبير طيني، وتحته <b>من ١٠</b> (أو ١٠ و٢ في الباترونين التانيين)، وبعده قاعدة السطر بالكلام.</li>
+<li>الدورة بتتحسب من السطر، مش بتتعد بالإيد: الدورة = عدد صحيح من (السطر − ١) مقسوم على طول دورة الباترون، وزايد واحد. والسكارف دورته كل ٤ سطور، والكوفية كل سطرين، والبطانية كل ١٠.</li>
+<li>والدورة عمرها ما بتعدّي آخر دورة في الباترون: على سطر ٤٠ في السكارف بتقرا ١٠ من ١٠، مش ١١.</li>
+</ul>
+<h3>١.٦ المخطط</h3>
+<ul>
+<li>عنوان <b>مخطط الغرز</b>، ونوتة <b>مربع واحد = غرزة. والسطر المحدد هو اللي إنت فيه.</b></li>
+<li>مربع لكل غرزة، وسطر لكل صف، والرسم من السطر الأول فوق. والسطر الحالي عليه خط غامق بعرض المخطط.</li>
+<li>أربع تعبئات، مشروحة في المفتاح تحت المخطط: <b>عدل</b>، <b>مقلوب</b>، <b>لفّة</b>، <b>تنقيص</b>.</li>
+<li>المخطط بيقيس على الصفحة: عمره ما بيتزحلق جانب، والمربعات بتصغر لما عدد الغرز يزيد، فـ٢٤ غرزة بتدي مربعات أكبر من ٣٠ غرزة.</li>
+<li>وتحت المخطط: <b>متخزن في المتصفح ده.</b></li>
+</ul>
+<h3>١.٧ صفحة الصوف</h3>
+<ul>
+<li>بتتفتح من <b>الصوف</b>. عنوان <b>الصوف</b>، ونوتة <b>عدد السطور اللي هتحيكها، والسكل بيمسك قد إيه. والنتيجة بالمتر والشلل.</b></li>
+<li>خانتين، معمولين من الباترون المختار: <b>السطور</b> و<b>متر في الشلة</b>، وبعدهم زرار <b>احسب</b>.</li>
+<li>لوحة الخطة تحت الفورم بتطبع <b>السطور</b>، <b>متر السطر</b>، <b>المترات</b>، وبعدهم عدد الشلل بخط كبير، واسم الباترون، ونوتة <b>قرّب لشلل كاملة، وزوّد شلة للتثبيت والخياطة.</b></li>
+<li>كل خانة بتطبع سطر أحمر تحتها لو فشلت، والخطة مش بتتعاد قبل ما الاتنين يعدّوا.</li>
+</ul>
+<h3>١.٨ الفوتر</h3>
+<ul>
+<li><b>احمد عصام محمد توفيق حسن</b>، و<b>01203151804</b>، ولينك <b>WhatsApp</b> على <code>wa.me/201203151804</code>، وكلهم تحتهم خط.</li>
+<li>نوتة النموذج تاني، ولينك <b>طريقة استخدام عدّاد الغرز (PDF)</b> على الملف ده.</li>
+</ul>
+
+<h2>٢ · المخطط بيتعمل إزاي في كل باترون</h2>
+<p><b>سكارف مضلّع</b>: ٢٤ غرزة و٤٠ سطر ودورته كل ٤ سطور، والغرز بتتاخد اتنين اتنين: عدل عدل مقلوب مقلوب، ونفس الحكاية في كل سطر. فالعمود ١ و٢ عدل، و٣ و٤ مقلوب، وكده لحد العمود ٢٤.</p>
+<p><b>كوفية غرزة الطحلب</b>: ١٨ غرزة و٢٤ سطر ودورته كل سطرين، وشطرنج بيتبدّل: المربع عدل لما رقم الغرزة ورقم السطر مجموعهم يطلع زوجي، ومقلوب لما يطلع فردي. فالسطر اللي بعده بيقلب كل مربع.</p>
+<p><b>بطانية شيفرون</b>: ٣٠ غرزة و٢٠ سطر ودورته كل ١٠ سطور، وكل عشر غرز بتعمل شيفرون واحد: أول غرزة تنقيص، ومن التانية للسادسة عدل، ومن السابعة للتاسعة مقلوب، والعاشرة لفّة. والباترون بيبدأ من جديد عند الغرزة ١١ و٢١.</p>
+<p>ولأن المخطط بيتولد من القاعدة مش متخزن كصورة، فكل سطر مطابق للقاعدة المطبوعة على كارت الدورة، وتغيير الباترون بيعيد بناء كل المربعات مرة واحدة.</p>
+
+<h2>٣ · كل رسالة الصفحة ممكن توريها</h2>
+<p>لو خانة السطور فشلت: <b>اكتب عدد سطور، ١ على الأقل.</b> ولو خانة الشلة فشلت: <b>اكتب أمتار الشلة، ١٠ على الأقل.</b> وتحت المخطط: <b>متخزن في المتصفح ده.</b> وعنوان لوحة الخطة: <b>الخطة</b>.</p>
+<p>الفورم شايل <code>novalidate</code>، فالمتصفح عمره ما بيطلع فقاعة تحقق خاصة بيه؛ وكل رفض من اللي فوق سطر الصفحة نفسها بلغة الصفحة نفسها.</p>
+
+<h2>٤ · مثال شغّال أ: السكارف، تلات سطور ودورة</h2>
+<ol>
+<li>افتح المخطط. السكارف مختار، والعدّاد بيقول <b>١</b> من ٤٠ سطر، والدورة <b>١</b> من ١٠، والخط محدد على أول سطر في المخطط.</li>
+<li>دوس <b>السطر اللي بعده</b> مرتين. العدّاد بيقول <b>٣</b>، والخط اتحرك سطرين لتحت. والدورة لسه <b>١</b>، لأن الدورة التانية بتبدأ عند سطر ٥: (٣ − ١) ÷ ٤ = ٠، وزايد واحد.</li>
+<li>دوس <b>رجّع سطر</b>. العدّاد بيقول <b>٢</b> والخط بيطلع سطر.</li>
+<li>دوس <b>السطر اللي بعده</b> تلات مرات لحد سطر ٥. الدورة بقت <b>٢</b> من ١٠، لأن (٥ − ١) ÷ ٤ = ١، وزايد واحد.</li>
+<li>اقفل الصفحة وافتحها تاني. العدّاد لسه ٥ للسكارف، والخط لسه على سطر ٥.</li>
+<li>اختار <b>بطانية شيفرون</b>. العدّاد بينقل لسطر الباترون ده هو، اللي هو ١ من ٢٠، والمخطط بيتعاد رسمه بـ٣٠ مربع في السطر. واختار السكارف تاني، فيرجع ٥.</li>
+</ol>
+
+<h2>٥ · مثال شغّال ب: صوف لـ٩٠٠ سطر</h2>
+<ol>
+<li>اختار <b>بطانية شيفرون</b>، قاعدته ٠.٨ متر في السطر وشلته ٤٠٠ متر.</li>
+<li>افتح <b>الصوف</b>. الخانتين جايين معمولين بـ٢٠ سطر و٤٠٠ متر.</li>
+<li>فضّي الخانتين ودوس <b>احسب</b>. سطرين بيظهروا: <b>اكتب عدد سطور، ١ على الأقل.</b> و<b>اكتب أمتار الشلة، ١٠ على الأقل.</b> ولوحة الخطة بتفضل على أرقامها القديمة.</li>
+<li>اكتب <b>900</b> سطر و<b>250</b> متر في الشلة. دوس <b>احسب</b>.</li>
+<li>الخطة بتقول السطور ٩٠٠، ومتر السطر ٠.٨، والمترات ٧٢٠، وعدد الشلل <b>٣</b>: ٩٠٠ × ٠.٨ = ٧٢٠ متر، و٧٢٠ ÷ ٢٥٠ = ٢.٨٨، وبيتقرب لفوق لـ٣.</li>
+<li>اكتب نفس الرقمين بالأرقام العربي، <b>٩٠٠</b> و<b>٢٥٠</b>، ودوس تاني. النتيجة زي ما هي، لأن الخانات بتتقرا رقم رقم.</li>
+</ol>
+
+<h2>٦ · الحالات الطرفية والموبايل</h2>
+<ul>
+<li>العدّاد مش بينزل تحت ١ ولا بيعدّي آخر سطر في الباترون، فضغطة غلط عمرها ما توديك لسطر ٠ ولا ٤١.</li>
+<li>كل باترون بيحتفظ بسطره هو. وتغيير الباترون عمره ما بيمسح تقدم باترون تاني.</li>
+<li>مسح بيانات الموقع بيرجّع كل العدّادات لـ١ وبينسى الباترون المختار واللغة. مفيش حساب ومفيش نسخة في أي حتة تانية.</li>
+<li>تغيير اللغة بيحتفظ بالباترون والسطر وأرقام الصوف، لأن التلاتة عايشين في المتصفح مش في الصفحة.</li>
+<li>على ٣٩٠ بكسل الكارتين بيتحولوا لعمود واحد، والمخطط بيفضل بعرضه كله من غير زحلقة جانب، والمربعات بتصغر عشان تدخل: ٢٤ غرزة بتدي مربعات حوالي ١٢ بكسل، و٣٠ غرزة حوالي ٩.</li>
+<li>في العرض العربي كل رقم مطبوع بالأرقام العربي وكل وحدة بكلمة عربي، ورقم التليفون والبراند ولافتة الـPDF بيفضلوا حروف لاتيني. والأرقام اللي بتتكتب في خانتين الصوف بتفضل زي ما كتبتها.</li>
+</ul>
+</div>
+<footer>LOOM · عدّاد الغرز · احمد عصام محمد توفيق حسن · 01203151804 · built 2026-12-17 · static HTML, CSS and JavaScript, no build step, no network calls.</footer>
+</body></html>
