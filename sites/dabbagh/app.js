@@ -59,7 +59,7 @@
      Arabic-Indic digits reverse in a right-to-left line, and a month name cannot be misread. */
   function dayWord(iso) {
     var y = iso.slice(0, 4), m = Number(iso.slice(5, 7)) - 1, d = Number(iso.slice(8, 10));
-    return N(d) + " " + MON[lang][m] + " " + N(Number(y));
+    return N(d) + " " + MON[lang][m] + " " + FMT.digits(y, lang);
   }
   function dateOut(days) {
     var d = new Date(); d.setDate(d.getDate() + days);
