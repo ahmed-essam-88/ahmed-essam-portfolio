@@ -1,8 +1,8 @@
 /* TILL front-end. Counts and slips stay in this browser. */
 const TILL = { notes:[200,100,50,20,10,5,1], openFloat:500, currency:{en:"EGP",ar:"جنيه"} };
 const UI = {
-  brandname:["تقفيل الكاشير","تقفيل الكاشير"],
-  navcount:["Cash up","التقفيل"], navslips:["Slips","القيود"], navguide:["Guide","دليل"],
+  brandname:["تفقيل الكاشير","تفقيل الكاشير"],
+  navcount:["Cash up","التفقيل"], navslips:["Slips","القيود"], navguide:["Guide","دليل"],
   kicker:["count · total · difference","عدّ · إجمالي · فرق"],
   h1:["Count the drawer, print the slip.","عدّ الدرج، واطبع القيد."],
   lead:["Count each note and coin, and the slip adds the drawer up, compares it with the float you started with, and prints the difference before you close.",
@@ -27,7 +27,7 @@ const UI = {
   slipsP:["Every day you closed in this browser, newest first.","كل يوم قفلته في المتصفح ده، الأحدث الأول."],
   none:["No slips yet.","مفيش قيود لسه."],
   counted:["Counted","المعدود"], float:["Float","العهدة"], diff:["Difference","الفرق"],
-  footguide:["How to use TILL (PDF)","طريقة استخدام تقفيل الكاشير (PDF)"],
+  footguide:["How to use TILL (PDF)","طريقة استخدام تفقيل الكاشير (PDF)"],
   fnote:["Sample till: the counts and the slips are demo records kept in this browser. No money moves and 01203151804 is a contact number only.",
          "كاشير نموذجي: العدّات والقيود سجلات تجريبية في المتصفح ده. مفيش فلوس بتتحرك و01203151804 رقم للتواصل بس."]
 };
