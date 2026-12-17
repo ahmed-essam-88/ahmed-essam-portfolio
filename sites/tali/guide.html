@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to use TALI · طريقة استخدام طلي</title>
+<style>
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
+:root{--copper:#B87333;--bone:#F4EFE6;--graphite:#23201D;--patina:#4E7C74;--card:#FBF7F0;--line:#D9CFBE;--mute:#6B6257}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bone);color:var(--graphite);font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6;font-size:15px}
+.page{max-width:820px;margin:0 auto;padding:0 26px 46px}
+.strip{display:flex;justify-content:space-between;gap:10px;padding:10px 26px;border-bottom:1px solid var(--line);font-family:"ar-digits",ui-monospace,monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+h1{font-size:30px;margin:26px 0 6px;line-height:1.2;font-family:"ar-digits",Georgia,serif}
+.rtl h1{font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif;font-weight:700}
+h2{font-size:19px;margin:30px 0 8px;padding-top:12px;border-top:2px solid var(--graphite)}
+h3{font-size:15px;margin:20px 0 6px;font-family:"ar-digits",ui-monospace,monospace;letter-spacing:.11em;text-transform:uppercase;color:var(--mute)}
+p,li{margin:0 0 9px}
+ul,ol{margin:0 0 10px;padding-inline-start:22px}
+.sub{color:var(--mute);font-size:14px;margin:0 0 18px}
+.sample{background:var(--card);border-inline-start:3px solid var(--copper);padding:11px 14px;font-size:13.5px;color:var(--mute);margin:0 0 20px}
+code,.lit{font-family:"ar-digits",ui-monospace,monospace;background:var(--card);border:1px solid var(--line);border-radius:2px;padding:1px 5px;font-size:13px}
+table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}
+th{font-family:"ar-digits",ui-monospace,monospace;font-size:11px;letter-spacing:.11em;text-transform:uppercase;color:var(--mute)}
+.err{color:#A33}
+.rtl{direction:rtl;text-align:start}
+.rtl h3,.rtl th{letter-spacing:0;text-transform:none;font-size:13px;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.split{border-top:2px solid var(--copper);margin:40px 0 0;padding-top:18px}
+footer{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mute)}
+bdi{font-style:normal}
+@media print{body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="strip"><span>TALI · plating bath</span><span>01203151804</span></div>
+<div class="page">
+
+<h1>How to use TALI</h1>
+<p class="sub">A plating bath for metal parts: a surface area and a thickness in, four rungs of dwell time and a plating ticket out, with the price before the part goes in.</p>
+<div class="sample">Sample bath: the metals, the rates and the tickets are demo records kept in this browser. Nothing is plated or charged and 01203151804 is a contact number only.</div>
+
+<h2>1. What is on the screen</h2>
+<p>The bath page is four things, top to bottom:</p>
+<ul>
+<li><b>The ladder.</b> Four numbered rungs, <span class="lit">Degrease</span>, <span class="lit">Plate</span>, <span class="lit">Rinse</span> and <span class="lit">Buff</span>, each with the minutes the part waits there on the right. The plating rung is the one that changes with your figures, and it is tinted while it is live.</li>
+<li><b>The tank.</b> A tank drawn under the ladder whose level rises with the thickness you ask for, so you can see a thin coat and a heavy one as different amounts of bath.</li>
+<li><b>The bench.</b> <span class="lit">Area (dm²)</span>, <span class="lit">Thickness (µm)</span> and the <span class="lit">Metal</span> choices, each choice showing its rate on the right of its name.</li>
+<li><b>The ticket.</b> <span class="lit">Plating time</span> in minutes and <span class="lit">Price</span>, then the <span class="lit">Start the bath</span> button, then the last ticket you started.</li>
+</ul>
+<p>The top bar carries <span class="lit">Bath</span>, <span class="lit">Tickets</span> and <span class="lit">Guide</span>, and the <span class="lit">العربية</span> button that turns the whole page into Arabic, right to left. Your language, your two figures and your metal are remembered the next time you open the page.</p>
+
+<h2>2. The surface area</h2>
+<p>Type the part's surface area in square decimetres. That is the whole wetted surface, all faces, not the footprint. A plate 30 by 20 cm plated on both sides is 12 dm², because 30 × 20 cm is 6 dm² a side and there are two sides.</p>
+<h3>What the box accepts</h3>
+<ul>
+<li>A whole number. <span class="lit">12</span> is fine; <span class="lit">12.5</span> is not.</li>
+<li>Arabic-Indic digits read as the same number, so <span class="lit">١٢</span> and <span class="lit">12</span> both mean 12.</li>
+<li>An empty box counts as nothing, not zero, so a half-filled bench shows a dash rather than a figure.</li>
+</ul>
+<h3>What it refuses, and the exact words</h3>
+<p>Press <span class="lit">Start the bath</span> with an area that is not a whole number from 1 to 400 and the line under the ticket reads, in red:</p>
+<p class="err">Area must be a whole number of square decimetres from 1 to 400.</p>
+
+<h2>3. The thickness</h2>
+<p>Type the coat thickness in microns, from 5 to 60. The thickness is what the bath time and half the price are built from, so it is the figure worth getting right.</p>
+<p>Press the button with a thickness that is not a whole number from 5 to 60 and the line reads:</p>
+<p class="err">Thickness must be a whole number of microns from 5 to 60.</p>
+<p>The area is checked first, so with both wrong you see the area message, fix it, press again, and then see the thickness message. Nothing is saved while a message shows, and the message clears when a ticket is started successfully.</p>
+<p>A figure under the minimum still lets you type, but the plating time and the price stay a dash until both figures are valid. That is deliberate: the bath does not quote a coat it would not run.</p>
+
+<h2>4. The metals, and what each one costs</h2>
+<table>
+<thead><tr><th>Choice on screen</th><th>Rate per dm² at 10 µm</th><th>Microns laid on per minute</th></tr></thead>
+<tbody>
+<tr><td>Copper</td><td>140</td><td>0.4</td></tr>
+<tr><td>Nickel</td><td>190</td><td>0.3</td></tr>
+<tr><td>Brass</td><td>160</td><td>0.35</td></tr>
+</tbody></table>
+<p>One metal is always on, and <span class="lit">Copper</span> is on when you first open the page. Nickel lays on slower than copper, so the same thickness takes longer in the tank; brass sits between the two.</p>
+
+<h2>5. The ladder, rung by rung</h2>
+<p>The minutes on the right of each rung are what the part waits there:</p>
+<ul>
+<li><b>Degrease.</b> 12 minutes, always, whatever the figures.</li>
+<li><b>Plate.</b> Your thickness divided by the metal's microns per minute, rounded up to the next whole minute. 20 microns in copper is 50 minutes, because 20 ÷ 0.4 is exactly 50; the same 20 microns in nickel is 67 minutes, because 20 ÷ 0.3 is 66.67 and the bath rounds up.</li>
+<li><b>Rinse.</b> 4 minutes, always.</li>
+<li><b>Buff.</b> 8 minutes, always.</li>
+</ul>
+<p>The plating rung shows a dash, not a zero, until both figures are valid. The tank's level rises with the thickness and settles at the top for 60 microns.</p>
+
+<h2>6. The price</h2>
+<p>The price is the area times the metal's rate, times the thickness divided by ten, rounded to the nearest whole pound: a coat twice as thick costs twice as much, and the figure on screen has no decimals because the shop quotes whole pounds.</p>
+
+<h2>7. Starting the bath</h2>
+<p>Press <span class="lit">Start the bath</span> and, with both figures valid, the bath writes a ticket and shows it under the button: the reference, then the part, the price and the day it is ready, on one line.</p>
+<ul>
+<li>The reference is the shop's prefix, the year and a four-digit counter: the first ticket of the year is <span class="lit">PLT-26-0001</span>, the second <span class="lit">PLT-26-0002</span>.</li>
+<li>The reference stays in Latin letters and digits in both languages. It is an identifier, not a sentence.</li>
+<li>The part reads as its area and its thickness, area first, in the page's own digits.</li>
+<li>The ready day is three days out, written as a day name: started on a Tuesday it reads <span class="lit">Ready on Friday</span>; in Arabic, <span class="lit">جاهز يوم الجمعة</span>.</li>
+</ul>
+
+<h2>8. Worked examples</h2>
+<h3>Example one: a plate, copper</h3>
+<ol>
+<li>Type <span class="lit">12</span> in the area and <span class="lit">20</span> in the thickness. The plating rung reads 50 min, and the price reads 3,360, because 12 × 140 × 2 is 3,360.</li>
+<li>Press <span class="lit">Start the bath</span>. The ticket reads <span class="lit">PLT-26-0001</span>, then 12 dm² · 20 µm, 3,360, and the day three days from today.</li>
+</ol>
+<h3>Example two: the same part in nickel</h3>
+<ol>
+<li>With 12 and 20 still in the boxes, choose <span class="lit">Nickel</span>. The plating rung reads 67 min, because 20 ÷ 0.3 rounds up, and the price reads 4,560.</li>
+<li>The ladder shows the cost of the slower metal in minutes as well as in money: 17 minutes longer in the tank.</li>
+</ol>
+<h3>Example three: what a decimal does</h3>
+<ol>
+<li>Type <span class="lit">12.5</span> in the area and <span class="lit">20</span> in the thickness. The readouts fill, because the bench can read a decimal.</li>
+<li>Press <span class="lit">Start the bath</span>. The red line reads <span class="lit">Area must be a whole number of square decimetres from 1 to 400.</span> and no ticket is written. Whole square decimetres only, so the tank is loaded to a figure on the ticket.</li>
+</ol>
+
+<h2>9. The tickets page</h2>
+<p>Press <span class="lit">Tickets</span> to see every ticket started in this browser, newest first, with four columns: <span class="lit">Ticket</span>, <span class="lit">Part</span>, <span class="lit">Metal</span> and <span class="lit">Price</span>. On a phone each row becomes its own card with the column names beside the values. With no tickets the page reads <span class="lit">No ticket started yet.</span></p>
+<p>A ticket keeps the metal it was started on, so a copper ticket still says copper after you switch the bench to nickel. Switch to Arabic and the metal column follows the language while the reference does not.</p>
+
+<h2>10. Edge cases worth knowing</h2>
+<ul>
+<li><b>A reload.</b> Your area, thickness and metal survive it, and so do your tickets. They live in this browser only, so another browser or a private window starts empty.</li>
+<li><b>Exactly 1 and exactly 400.</b> Both accepted; 0 and 401 refused with the area message. Exactly 5 and exactly 60 microns are accepted; 4 and 61 refused with the thickness message.</li>
+<li><b>An empty box.</b> The readouts and the plating rung show a dash, and pressing the button shows the area message first.</li>
+<li><b>Two tickets the same part.</b> Both written, with consecutive references; the bath does not merge them.</li>
+<li><b>Arabic.</b> The page turns right to left, the numbers become Arabic-Indic, the reference stays <span class="lit">PLT-26-0001</span> and the phone number stays <span class="lit">01203151804</span>.</li>
+</ul>
+
+<h2>11. This guide, and the shop</h2>
+<p>This page is what the footer button opens: <span class="lit">How to use TALI (PDF)</span>. The footer also carries the name and the number:</p>
+<ul>
+<li>احمد عصام محمد توفيق حسن</li>
+<li>01203151804, a contact number only</li>
+</ul>
+<p>Sample bath: the metals, the rates and the tickets are demo records kept in this browser. Nothing is plated or charged and 01203151804 is a contact number only.</p>
+
+<div class="split rtl" dir="rtl">
+<h1>طريقة استخدام طلي</h1>
+<p class="sub">حوض طلي لقطع المعدن: مساحة وسمك تدخلهم، وأربع درجات وقفة، وتذكرة طلي تخرج، والسعر قبل ما القطعة تدخل.</p>
+<div class="sample">حوض نموذجي: المعادن والأسعار والتذاكر سجلات تجريبية في المتصفح ده. مفيش حاجة بتتطلي أو بتتحاسب فعلاً و01203151804 رقم للتواصل بس.</div>
+
+<h2>١. اللي على الشاشة</h2>
+<p>صفحة الحوض أربع حاجات، من فوق لتحت:</p>
+<ul>
+<li><b>الدرجات.</b> أربع درجات مرقّمة: <span class="lit">إزالة الشحم</span> و<span class="lit">الطلي</span> و<span class="lit">الشطف</span> و<span class="lit">التلميع</span>، وكل واحدة جنبها الدقايق اللي القطعة بتستناها فيها. درجة الطلي هي اللي بتتغير بأرقامك، وبتتلوّن وهي شغالة.</li>
+<li><b>الحوض.</b> حوض مرسوم تحت الدرجات، منسوبه بيطلع مع السمك اللي بتطلبه، فتشوف الطبقة الرقيقة والتقيلة كمية حوض مختلفة.</li>
+<li><b>الترابيزة.</b> <span class="lit">المساحة (دسم²)</span> و<span class="lit">السمك (ميكرون)</span> واختيارات <span class="lit">المعدن</span>، وكل اختيار جنبه سعره على يمين اسمه.</li>
+<li><b>التذكرة.</b> <span class="lit">زمن الطلي</span> بالدقايق و<span class="lit">السعر</span>، وبعدهم زرار <span class="lit">ابدأ الحوض</span>، وبعده آخر تذكرة بدأتها.</li>
+</ul>
+<p>الشريط اللي فوق فيه <span class="lit">الحوض</span> و<span class="lit">التذاكر</span> و<span class="lit">دليل</span>، وزرار <span class="lit">العربية</span> اللي بيقلب الصفحة كلها عربي ومن اليمين للشمال. لغتك ورقميك ومعدنك بيتحفظوا لما تفتح الصفحة تاني.</p>
+
+<h2>٢. المساحة</h2>
+<p>اكتب مساحة القطعة بالدسيمتر المربع. دي المساحة كلها اللي بتلمس الحوض، كل الوشوش، مش مساحة القاعدة. لوح ٣٠ في ٢٠ سم بيتطلي على الوشين مساحته ١٢ دسم²، لأن ٣٠ × ٢٠ سم = ٦ دسم² للوش، والوشين اتنين.</p>
+<h3>الخانة بتقبل إيه</h3>
+<ul>
+<li>رقم صحيح. <span class="lit">١٢</span> مقبول، و<span class="lit">١٢٫٥</span> مش مقبول.</li>
+<li>الأرقام العربية الهندية بتتقرا نفس الرقم، فـ<span class="lit">١٢</span> و<span class="lit">12</span> الاتنين يعني ١٢.</li>
+<li>الخانة الفاضية بتتحسب لا شيء مش صفر، فترابيزة نصها فاضي بتوري شرطة بدل رقم.</li>
+</ul>
+<h3>بترفض إيه، وبأي كلام بالظبط</h3>
+<p>دوس <span class="lit">ابدأ الحوض</span> ومساحتك مش رقم صحيح من ١ لـ ٤٠٠، والسطر اللي تحت التذكرة بيقول، بالأحمر:</p>
+<p class="err">المساحة لازم تكون رقم صحيح بالدسيمتر المربع من ١ لـ ٤٠٠.</p>
+
+<h2>٣. السمك</h2>
+<p>اكتب سمك الطبقة بالميكرون، من ٥ لـ ٦٠. السمك هو اللي زمن الطلي ونص السعر مبنيين عليه، فهو الرقم اللي يستاهل تظبطه.</p>
+<p>دوس الزرار وسمكك مش رقم صحيح من ٥ لـ ٦٠، والسطر بيقول:</p>
+<p class="err">السمك لازم يكون رقم صحيح بالميكرون من ٥ لـ ٦٠.</p>
+<p>المساحة بتتفحص الأول، فلو الاتنين غلط بتشوف رسالة المساحة، تصلحها، تدوس تاني، فتشوف رسالة السمك. مفيش حاجة بتتحفظ وانت شايف رسالة، والرسالة بتتمسح أول ما تذكرة تبدأ بنجاح.</p>
+<p>رقم تحت الحد بتقدر تكتبه، بس زمن الطلي والسعر بيفضلوا شرطة لحد ما الرقمين يبقوا صحيحين. ده مقصود: الحوض مش بيسعّر طبقة مش هيشغلها.</p>
+
+<h2>٤. المعادن، وسعر كل واحد</h2>
+<table>
+<thead><tr><th>الاختيار على الشاشة</th><th>السعر للدسم² عند ١٠ ميكرون</th><th>ميكرون في الدقيقة</th></tr></thead>
+<tbody>
+<tr><td>نحاس</td><td>١٤٠</td><td>٠٫٤</td></tr>
+<tr><td>نيكل</td><td>١٩٠</td><td>٠٫٣</td></tr>
+<tr><td>نحاس أصفر</td><td>١٦٠</td><td>٠٫٣٥</td></tr>
+</tbody></table>
+<p>دائماً فيه معدن شغال، و<span class="lit">نحاس</span> شغال أول مرة تفتح الصفحة. النيكل بيترسب أبطأ من النحاس، فنفس السمك بياخد وقت أطول في الحوض؛ والنحاس الأصفر بين الاتنين.</p>
+
+<h2>٥. الدرجات، واحدة واحدة</h2>
+<p>الدقايق اللي جنب كل درجة هي وقفة القطعة فيها:</p>
+<ul>
+<li><b>إزالة الشحم.</b> ١٢ دقيقة، دايماً، مهما كانت الأرقام.</li>
+<li><b>الطلي.</b> سمكك مقسوم على ميكرونات المعدن في الدقيقة، مقرّب لفوق لأقرب دقيقة كاملة. ٢٠ ميكرون نحاس = ٥٠ دقيقة، لأن ٢٠ ÷ ٠٫٤ = ٥٠ بالظبط؛ ونفس الـ٢٠ ميكرون نيكل = ٦٧ دقيقة، لأن ٢٠ ÷ ٠٫٣ = ٦٦٫٦٧ والحوض بيقرّب لفوق.</li>
+<li><b>الشطف.</b> ٤ دقايق، دايماً.</li>
+<li><b>التلميع.</b> ٨ دقايق، دايماً.</li>
+</ul>
+<p>درجة الطلي بتوري شرطة، مش صفر، لحد ما الرقمين يبقوا صحيحين. ومنسوب الحوض بيطلع مع السمك وبيوصل لآخره عند ٦٠ ميكرون.</p>
+
+<h2>٦. السعر</h2>
+<p>السعر هو المساحة في سعر المعدن، في السمك على عشرة، مقرّب لأقرب جنيه صحيح: طبقة ضعف السمك بتكلف ضعف السعر، والرقم على الشاشة من غير كسور لأن الورشة بتسعّر بالجنيه الصحيح.</p>
+
+<h2>٧. بدء الحوض</h2>
+<p>دوس <span class="lit">ابدأ الحوض</span> والرقمين صحيحين، الحوض بيكتب تذكرة ويوريها تحت الزرار: الكود، وبعده القطعة والسعر واليوم اللي تبقى جاهزة فيه، في سطر واحد.</p>
+<ul>
+<li>الكود هو بادئة الورشة والسنة وعداد بأربع أرقام: أول تذكرة في السنة <span class="lit">PLT-26-0001</span>، والتانية <span class="lit">PLT-26-0002</span>.</li>
+<li>الكود بيفضل بحروف وأرقام لاتينية في اللغتين. ده معرّف، مش جملة.</li>
+<li>القطعة بتتقرا بمساحتها وسمكها، المساحة الأول، بأرقام الصفحة.</li>
+<li>يوم الجهوزية بعد تلات أيام، مكتوب باسم اليوم: لو بدأت يوم التلات بتقرا <span class="lit">جاهز يوم الجمعة</span>؛ وبالإنجليزي <span class="lit">Ready on Friday</span>.</li>
+</ul>
+
+<h2>٨. أمثلة محلولة</h2>
+<h3>المثال الأول: لوح نحاس</h3>
+<ol>
+<li>اكتب <span class="lit">١٢</span> في المساحة و<span class="lit">٢٠</span> في السمك. درجة الطلي تقرا ٥٠ دقيقة، والسعر يقرا ٣٬٣٦٠، لأن ١٢ × ١٤٠ × ٢ = ٣٬٣٦٠.</li>
+<li>دوس <span class="lit">ابدأ الحوض</span>. التذكرة تقرا <span class="lit">PLT-26-0001</span>، وبعدها ١٢ دسم² · ٢٠ ميكرون، و٣٬٣٦٠، واليوم بعد تلات أيام من النهاردة.</li>
+</ol>
+<h3>المثال التاني: نفس القطعة نيكل</h3>
+<ol>
+<li>و١٢ و٢٠ لسه في الخانات، اختار <span class="lit">نيكل</span>. درجة الطلي تقرا ٦٧ دقيقة، لأن ٢٠ ÷ ٠٫٣ بيقرّب لفوق، والسعر يقرا ٤٬٥٦٠.</li>
+<li>الدرجات بتوري تكلفة المعدن الأبطأ بالدقايق كمان مش بالفلوس بس: ١٧ دقيقة زيادة في الحوض.</li>
+</ol>
+<h3>المثال التالت: الكسر بيعمل إيه</h3>
+<ol>
+<li>اكتب <span class="lit">١٢٫٥</span> في المساحة و<span class="lit">٢٠</span> في السمك. القراءات بتتملي، لأن الترابيزة بتقرا الكسر.</li>
+<li>دوس <span class="lit">ابدأ الحوض</span>. السطر الأحمر بيقول <span class="lit">المساحة لازم تكون رقم صحيح بالدسيمتر المربع من ١ لـ ٤٠٠.</span> ومفيش تذكرة بتتكتب. دسيمترات مربعة صحيحة بس، عشان الحوض يتحمّل على رقم في التذكرة.</li>
+</ol>
+
+<h2>٩. صفحة التذاكر</h2>
+<p>دوس <span class="lit">التذاكر</span> عشان تشوف كل تذكرة بدأتها في المتصفح ده، الأحدث الأول، بأربع أعمدة: <span class="lit">التذكرة</span> و<span class="lit">القطعة</span> و<span class="lit">المعدن</span> و<span class="lit">السعر</span>. وعلى الموبايل كل صف بيبقى كارت لوحده وأسماء الأعمدة جنب القيم. ولو مفيش تذاكر، الصفحة بتقرا <span class="lit">مفيش تذكرة اتبدأت لسه.</span></p>
+<p>التذكرة بتحفظ المعدن اللي اتبدأت بيه، فتذكرة نحاس بتفضل نحاس بعد ما تغيّر الترابيزة لنيكل. ولو قلبت عربي، عمود المعدن بيتابع اللغة والكود لأ.</p>
+
+<h2>١٠. حالات تستاهل تعرفها</h2>
+<ul>
+<li><b>لو عملت ريفريش.</b> مساحتك وسمكك ومعدنك بيفضلوا، وتذاكرك كمان. بس هما عايشين في المتصفح ده لوحده، فمتصفح تاني أو نافذة خاصة بيبدأوا فاضيين.</li>
+<li><b>١ بالظبط و٤٠٠ بالظبط.</b> الاتنين مقبولين؛ ٠ و٤٠١ مرفوضين برسالة المساحة. و٥ بالظبط و٦٠ بالظبط ميكرون مقبولين؛ ٤ و٦١ مرفوضين برسالة السمك.</li>
+<li><b>خانة فاضية.</b> القراءات ودرجة الطلي بيوروا شرطة، ولو دوست الزرار بتشوف رسالة المساحة الأول.</li>
+<li><b>تذكرتين لنفس القطعة.</b> الاتنين بيتكتبوا، بأكواد ورا بعض؛ الحوض مش بيدمجهم.</li>
+<li><b>العربي.</b> الصفحة تلف من اليمين للشمال، والأرقام تبقى عربية هندية، والكود يفضل <span class="lit">PLT-26-0001</span> ورقم التليفون يفضل <span class="lit">01203151804</span>.</li>
+</ul>
+
+<h2>١١. الدليل والورشة</h2>
+<p>الصفحة دي هي اللي زرار الفوتر بيفتحه: <span class="lit">طريقة استخدام طلي (PDF)</span>. والفوتر فيه كمان الاسم والرقم:</p>
+<ul>
+<li>احمد عصام محمد توفيق حسن</li>
+<li>01203151804، رقم للتواصل بس</li>
+</ul>
+<p>حوض نموذجي: المعادن والأسعار والتذاكر سجلات تجريبية في المتصفح ده. مفيش حاجة بتتطلي أو بتتحاسب فعلاً و01203151804 رقم للتواصل فقط.</p>
+</div>
+
+<footer>
+<p>TALI · احمد عصام محمد توفيق حسن · 01203151804</p>
+<p>Sample bath: the metals, the rates and the tickets are demo records kept in this browser. Nothing is plated or charged and 01203151804 is a contact number only.</p>
+</footer>
+</div>
+</body>
+</html>
