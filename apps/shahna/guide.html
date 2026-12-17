@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>SHAHNA · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:Georgia,"Times New Roman",serif;color:#1E2A44;font-size:10.2pt;line-height:1.55;margin:0}
+h1{font-family:Verdana,Geneva,sans-serif;font-size:17pt;margin:0 0 2mm}
+h2{font-family:Verdana,Geneva,sans-serif;font-size:11pt;margin:6mm 0 2mm;border-bottom:1px solid #1E2A44;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.2pt}
+th,td{border:1px solid #1E2A44;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#F4EDE4}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#F4EDE4;padding:0 .6mm;white-space:nowrap}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.ar h1,.ar h2{font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-weight:800}
+.hd{border-bottom:3px solid #1E2A44;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#5A5548;font-size:8.8pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>SHAHNA · شحنة</h1><p class="k">Battery runtime · مدة البطارية · 01203151804</p></div>
+
+<h1>How to use SHAHNA</h1>
+<p>SHAHNA works out how long a battery lasts. You give the battery in watt hours, the load it feeds and how far you are willing to run it down, and it works out the energy you can actually use, the runtime in hours and the runtime in minutes. The battery is filled to the depth you allow. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample run. The saved runs are demo records kept in this browser only. Nothing is sent. 01203151804 is a contact number only, not a number to call about a battery.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Runtime</td><td>The battery, the three fields and the three figures. This is where a runtime is worked out.</td></tr>
+<tr><td>Runs</td><td>Every run saved in this browser, newest first, with the reference, the battery, the load, the depth, the usable energy, the hours and the minutes. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The drawing</h2>
+<p>The drawing is a battery seen from the side: the case with its terminal nub at one end, four cell divisions across it, and the orange fill running from the other end up to the depth you allow. At 90 per cent the fill nearly reaches the terminal and a thin strip of empty case is left; at 50 per cent it stops halfway. The nub sits at the other end in Arabic.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Battery (Wh)</td><td>A whole number of watt hours from 20 to 2000.</td><td>Enter a battery from 20 to 2000 Wh.</td></tr>
+<tr><td>Load (W)</td><td>A whole number of watts from 5 to 2000.</td><td>Enter a load from 5 to 2000 W.</td></tr>
+<tr><td>You will use it down to (%)</td><td>A whole number from 50 to 100. This is the depth of discharge: 90 means you stop at 10 per cent left.</td><td>Enter a depth from 50 to 100 per cent.</td></tr>
+</table>
+<p>The drawing and the figures follow as you type, and a field that is out of range leaves the last valid run standing. The errors appear under their own fields when you press the button, one at a time, in the order battery, load, depth.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Usable energy (Wh)</td><td>The battery times the depth, divided by a hundred, to one decimal. A 500 Wh battery at 90 per cent gives you 450 Wh.</td></tr>
+<tr><td>Runtime (hours)</td><td>The usable energy divided by the load, to one decimal. A 450 Wh reserve on a 100 W load runs 4.5 hours.</td></tr>
+<tr><td>Runtime (minutes)</td><td>The same division in minutes, to the nearest whole minute. 4.5 hours is 270 minutes.</td></tr>
+</table>
+<p>The line under the drawing gives the runtime in hours and the load, and the line under that gives the battery, the load and the usable energy with its depth. A runtime under one hour is written with two decimals, so a very short run reads 0.01 hours rather than 0.</p>
+
+<h2>5. Work out the runtime and save it</h2>
+<p>The button checks the three fields. If they pass it saves the run and shows <b>Run saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
+<p>A saved run keeps its reference, the battery, the load, the depth, the usable energy, the hours and the minutes. The reference is <code>SHN-26-0001</code>, then <code>SHN-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Battery</th><th>Load</th><th>Used to</th><th>Usable</th><th>Hours</th><th>Minutes</th></tr>
+<tr><td>500</td><td>100</td><td>90</td><td>450</td><td>4.5</td><td>270</td></tr>
+<tr><td>1000</td><td>250</td><td>80</td><td>800</td><td>3.2</td><td>192</td></tr>
+<tr><td>20</td><td>2000</td><td>100</td><td>20</td><td>0.01</td><td>1</td></tr>
+<tr><td>2000</td><td>5</td><td>50</td><td>1000</td><td>200</td><td>12000</td></tr>
+<tr><td>100</td><td>40</td><td>75</td><td>75</td><td>1.9</td><td>113</td></tr>
+<tr><td>240</td><td>60</td><td>100</td><td>240</td><td>4</td><td>240</td></tr>
+</table>
+<p>Check the second row by hand: 1000 Wh used down to 80 per cent is 800 Wh, and 800 over 250 W is 3.2 hours, which is 192 minutes. The third row is the short edge: 20 Wh into a 2000 W load is a hundredth of an hour, written 0.01, and one minute once it is rounded. The fourth row is the long edge: 1000 Wh into a 5 W load runs 200 hours, which is 12000 minutes.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>A runtime under an hour:</b> written with two decimals, 0.01 rather than 0.</li>
+<li><b>A whole number of hours:</b> written without a decimal, 4 not 4.0.</li>
+<li><b>A hundred per cent depth:</b> allowed, and the drawing fills the case to the terminal.</li>
+<li><b>Fifty per cent depth:</b> the flattest the page allows, so the fill always covers at least half the case.</li>
+<li><b>The heaviest load:</b> 2000 W from a 20 Wh battery, one minute of run.</li>
+<li><b>The lightest load:</b> 5 W from a 2000 Wh battery, 200 hours, and the minutes figure runs into five digits.</li>
+<li><b>Runs with none saved:</b> shows <b>No runs yet. Work one out and it lands here.</b></li>
+<li><b>Delete:</b> the run goes at once and <b>Run deleted.</b> appears at the top of the Runs tab. There is no undo.</li>
+<li><b>Reloading:</b> the saved runs stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, the battery mirrors so its terminal sits at the other end, and every figure is written in Arabic-Indic digits (٩ not 9). A decimal point becomes the raised Arabic separator, so 4.5 reads ٤٫٥ and 0.01 reads ٠٫٠١. The three fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. The hours follow the Arabic number rules: one is ساعة واحدة, two is ساعتين, three to ten takes the plural and eleven and up the singular. References such as <code>SHN-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal never sits beside a thousands figure and 12000 minutes reads ١٢٠٠٠ without one. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, الطاقة المتاحة (وات ساعة) and المدة (ساعة), so each figure stays clean.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام شحنة</h1>
+<p>شحنة بيحسب البطارية هتقعد قد إيه. بتدي سعة البطارية بالوات ساعة، والحمل اللي بتشغّله، وقد إيه مستعد تنزّلها، وهو بيحسب الطاقة اللي تقدر تستخدمها فعلًا، والمدة بالساعات والمدة بالدقايق. والبطارية بتتملي للمستوى اللي انت مسموح بيه. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>دي تشغيلة تجريبية. التشغيلات المحفوظة سجلات تجريبية محفوظة في المتصفح ده بس. مفيش حاجة بتتبعت. 01203151804 رقم للتواصل بس، مش رقم تتصل بيه بخصوص بطارية.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>المدة</td><td>البطارية والتلات خانات والتلات أرقام. هنا المدة بتتحسب.</td></tr>
+<tr><td>المحفوظ</td><td>كل تشغيلة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والبطارية والحمل والمستوى والطاقة المتاحة والساعات والدقايق. كل واحدة ينفع تتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الرسم</h2>
+<p>الرسم بطارية من الجنب: الجسم وطرفه في ناحية، وأربع خانات جوّاه، والتعبية البرتقالي ماشية من الناحية التانية لحد المستوى اللي انت مسموح بيه. على ٩٠ في المية التعبية بتقرب توصل للطرف وبيفضل شريط فاضي رفيع؛ وعلى ٥٠ في المية بتقف في النص. والطرف بيقعد في الناحية التانية في الإنجليزي.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>البطارية (وات ساعة)</td><td>رقم صحيح بالوات ساعة من ٢٠ لـ ٢٠٠٠.</td><td>اكتب بطارية من ٢٠ لـ ٢٠٠٠ وات ساعة.</td></tr>
+<tr><td>الحمل (وات)</td><td>رقم صحيح بالوات من ٥ لـ ٢٠٠٠.</td><td>اكتب حمل من ٥ لـ ٢٠٠٠ وات.</td></tr>
+<tr><td>هتنزّلها لحد (٪)</td><td>رقم صحيح من ٥٠ لـ ١٠٠. ده مستوى التفريغ: ٩٠ يعني بتقف على ١٠ في المية فاضلين.</td><td>اكتب نسبة استخدام من ٥٠ لـ ١٠٠ في المية.</td></tr>
+</table>
+<p>الرسم والأرقام بيتحركوا وانت بتكتب، والخانة اللي برة المدى بتسيب آخر تشغيلة صحيحة زي ما هي. والخطأ بيظهر تحت خانته لما تدوس على الزرار، واحد كل مرة، بترتيب البطارية، الحمل، المستوى.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>الطاقة المتاحة (وات ساعة)</td><td>البطارية في المستوى، على مية، بعلامة عشرية واحدة. بطارية ٥٠٠ وات ساعة على ٩٠ في المية بتديك ٤٥٠ وات ساعة.</td></tr>
+<tr><td>المدة (ساعة)</td><td>الطاقة المتاحة على الحمل، بعلامة عشرية واحدة. ٤٥٠ وات ساعة على حمل ١٠٠ وات بتقعد ٤٫٥ ساعة.</td></tr>
+<tr><td>المدة (دقيقة)</td><td>نفس القسمة بالدقايق، لأقرب دقيقة صحيحة. ٤٫٥ ساعة يعني ٢٧٠ دقيقة.</td></tr>
+</table>
+<p>والسطر اللي تحت الرسم بيدي المدة بالساعات والحمل، والسطر اللي تحته بيدي البطارية والحمل والطاقة المتاحة بمستواها. والمدة اللي أقل من ساعة بتتكتب بعلامتين عشريتين، فالتشغيلة القصيرة جدًا بتقرا ٠٫٠١ ساعة مش ٠.</p>
+
+<h2>٥. احسب المدة واحفظها</h2>
+<p>الزرار بيتأكد من التلات خانات. لو عدّوا بيحفظ التشغيلة وبيكتب <b>التشغيلة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة اللي وقعت.</p>
+<p>والتشغيلة المحفوظة بتحفظ رقمها والبطارية والحمل والمستوى والطاقة المتاحة والساعات والدقايق. والرقم بيبقى <code>SHN-26-0001</code> وبعده <code>SHN-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>البطارية</th><th>الحمل</th><th>لحد</th><th>المتاح</th><th>ساعات</th><th>دقايق</th></tr>
+<tr><td>٥٠٠</td><td>١٠٠</td><td>٩٠</td><td>٤٥٠</td><td>٤٫٥</td><td>٢٧٠</td></tr>
+<tr><td>١٠٠٠</td><td>٢٥٠</td><td>٨٠</td><td>٨٠٠</td><td>٣٫٢</td><td>١٩٢</td></tr>
+<tr><td>٢٠</td><td>٢٠٠٠</td><td>١٠٠</td><td>٢٠</td><td>٠٫٠١</td><td>١</td></tr>
+<tr><td>٢٠٠٠</td><td>٥</td><td>٥٠</td><td>١٠٠٠</td><td>٢٠٠</td><td>١٢٠٠٠</td></tr>
+<tr><td>١٠٠</td><td>٤٠</td><td>٧٥</td><td>٧٥</td><td>١٫٩</td><td>١١٣</td></tr>
+<tr><td>٢٤٠</td><td>٦٠</td><td>١٠٠</td><td>٢٤٠</td><td>٤</td><td>٢٤٠</td></tr>
+</table>
+<p>اتأكد من الصف التاني بإيدك: ١٠٠٠ وات ساعة على ٨٠ في المية يعني ٨٠٠ وات ساعة، و٨٠٠ على ٢٥٠ وات يعني ٣٫٢ ساعة، وده ١٩٢ دقيقة. والصف التالت هو الحد القصير: ٢٠ وات ساعة على حمل ٢٠٠٠ وات يعني جزء من مية من الساعة، بيتكتب ٠٫٠١، ودقيقة واحدة بعد التقريب. والصف الرابع هو الحد الطويل: ١٠٠٠ وات ساعة على حمل ٥ وات بتقعد ٢٠٠ ساعة، وده ١٢٠٠٠ دقيقة.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>مدة أقل من ساعة:</b> بتتكتب بعلامتين عشريتين، ٠٫٠١ مش ٠.</li>
+<li><b>عدد ساعات صحيح:</b> بيتكتب من غير علامة عشرية، ٤ مش ٤٫٠.</li>
+<li><b>مستوى ١٠٠ في المية:</b> مقبول، والرسم بيملأ الجسم لحد الطرف.</li>
+<li><b>مستوى ٥٠ في المية:</b> أقل حاجة الصفحة بتسمح بيها، فالتعبية بتغطي نص الجسم على الأقل.</li>
+<li><b>أتقل حمل:</b> ٢٠٠٠ وات من بطارية ٢٠ وات ساعة، دقيقة واحدة.</li>
+<li><b>أخف حمل:</b> ٥ وات من بطارية ٢٠٠٠ وات ساعة، ٢٠٠ ساعة، ورقم الدقايق بيوصل خمس خانات.</li>
+<li><b>التشغيلات من غير حاجة:</b> بيكتب <b>مفيش تشغيلات لسه. احسب واحدة وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> التشغيلة بتروح على طول و<b>التشغيلة اتحذفت.</b> بيظهر فوق تبويب المحفوظ. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التشغيلات بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، والبطارية بتتقلب فطرفها يقعد في الناحية التانية، وكل رقم بيتكتب أرقام لاتينية (9 مش ٩). والعلامة العشرية بتبقى نقطة على السطر، فـ ٤٫٥ بتتكتب 4.5 و٠٫٠١ بتتكتب 0.01. والتلات خانات بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. والساعات بتتكتب 1 hour و4.5 hours. والأرقام المرجعية زي <code>SHN-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فـ ١٢٠٠٠ دقيقة بتتكتب 12000 من غير فاصل، ومستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Usable energy (Wh) و Runtime (hours)، فكل رقم بيفضل رقم نضيف.</p>
+</div>
+</body>
+</html>
