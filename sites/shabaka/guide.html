@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>SHABAKA · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:Georgia,"Times New Roman",serif;color:#2C3A2E;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #D2C9B4;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt;font-family:"Trebuchet MS",Arial,sans-serif}
+th,td{border:1px solid #D2C9B4;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#E7E0CF}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#E7E0CF;padding:0 .6mm}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #2C3A2E;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#7A7A62;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>SHABAKA · شباكة</h1><p class="k">Net loft · مشغل شبك · 01203151804</p></div>
+
+<h1>How to use SHABAKA</h1>
+<p>SHABAKA is a net loft. You give the twine, the width and height of the panel, and the mesh, and the page gives the area, the knots and the price. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample loft. The twines, the meshes and the tickets are demo records kept in this browser. No net is knotted and nothing is charged. 01203151804 is a contact number only, not a number to transfer to.</p>
+
+<h2>1. The two tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Loft</td><td>The net drawing, the twine chips, the two sizes, the mesh and the three figures. This is where a panel is ordered.</td></tr>
+<tr><td>Tickets</td><td>Every ticket saved in this browser, newest first, with the reference, the twine, the panel, the mesh, the area, the knots, the price and the day. Each one can be deleted.</td></tr>
+</table>
+<p>Guide opens this document. The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The net</h2>
+<p>The pane draws the panel as a diamond lattice inside a rope edge. The panel grows with the width and the height you type, and the cells grow with the mesh, so a four centimetre mesh is a fine lattice and a ten centimetre mesh is a coarse one. The line under the pane names the twine, the width, the height and the mesh.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Twine</td><td>Fine 0.5 mm at 120 EGP a square metre, Medium 1 mm at 180, Heavy 1.5 mm at 260.</td><td>None. One is always chosen.</td></tr>
+<tr><td>Width (m)</td><td>A whole number of metres from 1 to 20.</td><td>Enter a width in whole metres, from 1 to 20.</td></tr>
+<tr><td>Height (m)</td><td>A whole number of metres from 1 to 10.</td><td>Enter a height in whole metres, from 1 to 10.</td></tr>
+<tr><td>Mesh (cm)</td><td>4, 6, 8 or 10 centimetres.</td><td>None. One is always chosen.</td></tr>
+</table>
+<p>Both sizes follow as you type, and an invalid one leaves the last valid figures standing. When the panel is past sixty thousand knots the refusal appears under the height field, because that is the field that pushes the count over.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Area (m²)</td><td>The width times the height, to one decimal.</td></tr>
+<tr><td>Knots</td><td>The cells across times the cells down: the width in centimetres over the mesh, rounded, times the height in centimetres over the mesh, rounded. Every cell is one knot.</td></tr>
+<tr><td>Price (EGP)</td><td>The area times the twine rate a square metre, plus forty pounds for every thousand knots, rounded to the pound.</td></tr>
+</table>
+<p>The mesh enters twice, once across and once down, which is why a fine mesh costs far more than the same panel in a coarse one even though the area is identical.</p>
+
+<h2>5. Knot it and save a ticket</h2>
+<p>The button checks the two sizes and the knot count. If they pass it saves a ticket and shows <b>Ticket saved.</b>; if not, nothing is saved and the reason appears under the field.</p>
+<p>A ticket keeps its reference, the twine, the width and height, the mesh, the area, the knots, the price and the day. The reference is <code>SHB-26-0001</code>, then <code>SHB-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Panel</th><th>Twine</th><th>Mesh</th><th>Area</th><th>Knots</th><th>Price</th></tr>
+<tr><td>10 × 5 m</td><td>Medium</td><td>10 cm</td><td>50 m²</td><td>5000</td><td>9200 EGP</td></tr>
+<tr><td>4 × 3 m</td><td>Fine</td><td>4 cm</td><td>12 m²</td><td>7500</td><td>1740 EGP</td></tr>
+<tr><td>6 × 4 m</td><td>Medium</td><td>8 cm</td><td>24 m²</td><td>3750</td><td>4470 EGP</td></tr>
+<tr><td>6 × 4 m</td><td>Fine</td><td>10 cm</td><td>24 m²</td><td>2400</td><td>2976 EGP</td></tr>
+<tr><td>1 × 1 m</td><td>Fine</td><td>10 cm</td><td>1 m²</td><td>100</td><td>124 EGP</td></tr>
+</table>
+<p>Check the first row by hand: ten metres by five is fifty square metres. Ten metres is a thousand centimetres, so a hundred cells across, and five metres is five hundred, so fifty cells down: five thousand knots. Fifty square metres of medium twine at 180 is nine thousand, and five thousand knots at forty a thousand is two hundred, so 9200. The second row shows the mesh at work: twelve square metres only, but a four centimetre mesh gives seven thousand five hundred knots, so the knots alone are three hundred pounds.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>0 or 21 in the width, 0 or 11 in the height:</b> the error appears under that field and nothing is saved.</li>
+<li><b>7.5 in either size:</b> rejected, because both sizes are whole metres.</li>
+<li><b>A panel past sixty thousand knots:</b> twenty metres by ten at a four centimetre mesh is a hundred and twenty five thousand knots, so the page refuses with <b>That panel is over sixty thousand knots, and the loft cannot knot it in a day.</b>, dashes the price and saves nothing.</li>
+<li><b>The smallest panel:</b> one metre by one at a ten centimetre mesh is one square metre, a hundred knots and 124 pounds on fine twine.</li>
+<li><b>Same area, different mesh:</b> six by four is twenty four square metres either way, but a ten centimetre mesh is 2400 knots and 2976 pounds on fine twine, while an eight centimetre mesh on medium is 3750 knots and 4470.</li>
+<li><b>Big numbers:</b> the page writes 125000 and 9200 with no thousands separator, so no figure ever sits beside a decimal.</li>
+<li><b>Tickets with none saved:</b> shows <b>No tickets yet. Knot a panel at the loft and it lands here.</b></li>
+<li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Tickets tab. There is no undo.</li>
+<li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, and every figure is written in Arabic-Indic digits (٥٠٠٠ not 5000). References such as <code>SHB-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. A width and a height on one line would swap places around the multiplication sign, so the line under the net names them in words instead: العرض (م) ١٠ · الطول (م) ٥, and the ticket table keeps its two sizes inside an isolated left-to-right run. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, المساحة (م²) والسعر (جنيه), so each figure stays a clean number.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام شباكة</h1>
+<p>شباكة مشغل شبك. بتدي الخيط وعرض الشبكة وطولها ومقاس العين، والصفحة بتطلع المساحة والعقد والسعر. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده مشغل تجريبي. الخيوط والمقاسات والتذاكر سجلات تجريبية محفوظة في المتصفح ده. مفيش شبكة بتتعقد ولا فلوس بتتحصل. 01203151804 رقم للتواصل بس، مش رقم للتحويل.</p>
+
+<h2>١. التبويبين</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>المشغل</td><td>رسم الشبكة وشيبس الخيط والمقاسين والعين والتلات أرقام. هنا الشبكة بتتطلب.</td></tr>
+<tr><td>التذاكر</td><td>كل تذكرة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والخيط والشبكة والعين والمساحة والعقد والسعر واليوم. كل واحدة ينفع تتحذف.</td></tr>
+</table>
+<p>الدليل بيفتح المستند ده. وآخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الشبكة</h2>
+<p>البانة بترسم الشبكة معينات جوه حرف حبل. والشبكة بتكبر مع العرض والطول اللي بتكتبهم، والعين بتكبر مع المقاس، فمقاس أربعة سنتيمتر عين ناعمة وعشرة سنتيمتر عين واسعة. والسطر تحت البانة بيسموا الخيط والعرض والطول والعين.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>الخيط</td><td>رفيع ٠٫٥ مم على ١٢٠ جنيه للمتر المربع، ووسط ١ مم على ١٨٠، وتخين ١٫٥ مم على ٢٦٠.</td><td>مفيش. فيه واحد مختار دايمًا.</td></tr>
+<tr><td>العرض (م)</td><td>رقم صحيح بالمتر من ١ لـ ٢٠.</td><td>اكتب عرض بالمتر الصحيح، من ١ لـ ٢٠.</td></tr>
+<tr><td>الطول (م)</td><td>رقم صحيح بالمتر من ١ لـ ١٠.</td><td>اكتب طول بالمتر الصحيح، من ١ لـ ١٠.</td></tr>
+<tr><td>مقاس العين (سم)</td><td>٤ أو ٦ أو ٨ أو ١٠ سنتيمتر.</td><td>مفيش. فيه واحد مختار دايمًا.</td></tr>
+</table>
+<p>المقاسين بيتحركوا وانت بتكتب، والرقم الغلط بيسيب آخر أرقام صحيحة زي ما هي. ولما الشبكة تعدي ستين ألف عقدة، الرفض بيظهر تحت خانة الطول، لأنها الخانة اللي بتزوّد العدد.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>المساحة (م²)</td><td>العرض في الطول، برقم واحد بعد الفاصلة.</td></tr>
+<tr><td>العقد</td><td>العين في العرض في العين في الطول: العرض بالسنتيمتر على المقاس، مقرّب، في الطول بالسنتيمتر على المقاس، مقرّب. وكل عين عقدة.</td></tr>
+<tr><td>السعر (جنيه)</td><td>المساحة في سعر الخيط للمتر المربع، زائد أربعين جنيه لكل ألف عقدة، مقرّب للجنيه.</td></tr>
+</table>
+<p>المقاس بيدخل مرتين، مرة في العرض ومرة في الطول، عشان كده العين الناعمة بتتكلف أكتر بكتير من نفس الشبكة بعين واسعة، مع إن المساحة واحدة.</p>
+
+<h2>٥. اعقد واحفظ التذكرة</h2>
+<p>الزرار بيتأكد من المقاسين وعدد العقد. لو عدّوا بيحفظ تذكرة وبيكتب <b>التذكرة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والسبب بيظهر تحت الخانة.</p>
+<p>التذكرة بتحفظ رقمها والخيط والعرض والطول والعين والمساحة والعقد والسعر واليوم. والرقم بيبقى <code>SHB-26-0001</code> وبعده <code>SHB-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>الشبكة</th><th>الخيط</th><th>العين</th><th>المساحة</th><th>العقد</th><th>السعر</th></tr>
+<tr><td>١٠ × ٥ م</td><td>وسط</td><td>١٠ سم</td><td>٥٠ م²</td><td>٥٠٠٠</td><td>٩٢٠٠ جنيه</td></tr>
+<tr><td>٤ × ٣ م</td><td>رفيع</td><td>٤ سم</td><td>١٢ م²</td><td>٧٥٠٠</td><td>١٧٤٠ جنيه</td></tr>
+<tr><td>٦ × ٤ م</td><td>وسط</td><td>٨ سم</td><td>٢٤ م²</td><td>٣٧٥٠</td><td>٤٤٧٠ جنيه</td></tr>
+<tr><td>٦ × ٤ م</td><td>رفيع</td><td>١٠ سم</td><td>٢٤ م²</td><td>٢٤٠٠</td><td>٢٩٧٦ جنيه</td></tr>
+<tr><td>١ × ١ م</td><td>رفيع</td><td>١٠ سم</td><td>١ م²</td><td>١٠٠</td><td>١٢٤ جنيه</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: عشرة في خمسة = خمسين متر مربع. وعشرة متر ألف سنتيمتر، يعني مية عين في العرض، وخمسة متر خمسمية سنتيمتر، يعني خمسين عين في الطول: خمس تلاف عقدة. وخمسين متر مربع من الخيط الوسط على ١٨٠ = تسعة تلاف، وخمس تلاف عقدة على أربعين للألف = ميتين، يبقى ٩٢٠٠. والصف التاني بيبيّن شغل المقاس: اتناشر متر مربع بس، بس عين أربعة سنتيمتر بتطلع سبع تلاف وخمسمية عقدة، فالعقد لوحدها تلاتمية جنيه.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>٠ أو ٢١ في العرض، و٠ أو ١١ في الطول:</b> الخطأ بيظهر تحت الخانة ومفيش حاجة بتتحفظ.</li>
+<li><b>٧٫٥ في أي مقاس:</b> مرفوض، لأن المقاسين متر صحيح.</li>
+<li><b>شبكة تعدي ستين ألف عقدة:</b> عشرين متر في عشرة بعين أربعة سنتيمتر = ١٢٥٠٠٠ عقدة، فالصفحة بترفض بـ <b>الشبكة دي أكتر من ستين ألف عقدة، والمشغل مش بيعقدها في يوم.</b>، وبتظهر شرطة مكان السعر، ومفيش حاجة بتتحفظ.</li>
+<li><b>أصغر شبكة:</b> متر في متر بعين عشرة سنتيمتر = متر مربع واحد، ومية عقدة، و١٢٤ جنيه على الخيط الرفيع.</li>
+<li><b>نفس المساحة بمقاس مختلف:</b> ستة في أربعة = ٢٤ متر مربع في الحالتين، بس عين عشرة سنتيمتر = ٢٤٠٠ عقدة و٢٩٧٦ جنيه على الرفيع، وعين تمانية سنتيمتر على الوسط = ٣٧٥٠ عقدة و٤٤٧٠.</li>
+<li><b>أرقام كبيرة:</b> الصفحة بتكتب ١٢٥٠٠٠ و٩٢٠٠ من غير فاصل آلاف، فمفيش رقم بيقف جنب رقم عشري.</li>
+<li><b>التذاكر من غير حاجة:</b> بيكتب <b>مفيش تذاكر لسه. اعقد شبكة من المشغل وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> التذكرة بتروح على طول و<b>التذكرة اتحذفت.</b> بيظهر فوق تبويب التذاكر. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التذاكر بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، وكل رقم بيتكتب أرقام لاتينية (5000 مش ٥٠٠٠). والأرقام المرجعية زي <code>SHB-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. والعرض والطول على سطر واحد بيتقلبوا حوالين علامة الضرب، فالسطر تحت الشبكة بيسموهم بالكلام: Width (m) 10 · Height (m) 5، وجدول التذاكر بيحط المقاسين جوه وحدة معزولة من الشمال لليمين. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، المساحة (م²) والسعر (جنيه)، فالرقم نفسه بيفضل نضيف.</p>
+</div>
+</body>
+</html>
