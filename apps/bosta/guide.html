@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>BOSTA · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:Georgia,"Times New Roman",serif;color:#23201C;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm;font-weight:normal}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #D9CFC0;padding-bottom:1mm;font-weight:normal}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt}
+th,td{border:1px solid #D9CFC0;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#F3EDE2}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#F3EDE2;padding:0 .6mm;white-space:nowrap}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #1F5673;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#6E6459;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>BOSTA · بوسطة</h1><p class="k">Parcel postage · حساب شحن · 01203151804</p></div>
+
+<h1>How to use BOSTA</h1>
+<p>BOSTA works out what a parcel costs to send and how long it takes to arrive. You pick the service and the zone, put the weight in, and the page gives the price, the days and the price a kilo. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample counter. The services, the zones and the slips are demo records kept in this browser. No parcel is sent and nothing is charged. 01203151804 is a contact number only, not a number to transfer to.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Parcel</td><td>The box, the three services, the three zones, the weight and the three figures. This is where a parcel is worked out.</td></tr>
+<tr><td>Slips</td><td>Every slip saved in this browser, newest first, with the reference, the service, the zone, the weight, the price, the days, the price a kilo and the day. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The box</h2>
+<p>The pane draws the parcel from above and to one side, so you see the top, the left face and the right face. The box grows with the weight: a one kilo parcel is small and a thirty kilo parcel fills the pane. The dashed line down the left face is the tape, and the round mark at its foot is the seal. The line under the box names the service, the zone and the weight.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Service</td><td>Standard at 35 EGP plus 6 EGP a kilo, arriving in three days. Express at 55 plus 9, arriving in one day. Same day at 85 plus 12, arriving today. A chip that is on is postal blue.</td><td>None. One service is always chosen.</td></tr>
+<tr><td>Zone</td><td>Cairo takes the price as it is. Alexandria takes it times one point one five. Upper Egypt takes it times one point three and adds a day.</td><td>None. One zone is always chosen.</td></tr>
+<tr><td>Weight (kg)</td><td>A whole number of kilos from 1 to 30.</td><td>Enter a weight in whole kilos, from 1 to 30.</td></tr>
+</table>
+<p>The figures follow as you type and as you tap the chips, and an invalid weight leaves the last valid figures standing. The error appears under the field when you press the button.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Price (EGP)</td><td>The service base plus the weight times its rate, then the zone's share of that, rounded up to the next whole EGP.</td></tr>
+<tr><td>Arrives in</td><td>The service's own days, plus one day if the zone is Upper Egypt. Same day reads today.</td></tr>
+<tr><td>Price a kg (EGP)</td><td>The price divided by the weight, to two decimals.</td></tr>
+</table>
+<p>The zone is applied last and the rounding happens once, at the end, so the price you see is the price the zone makes. A heavy parcel to Upper Egypt on the same day service is the most expensive thing the page can price, and it is still one clean figure.</p>
+
+<h2>5. Weigh it and save a slip</h2>
+<p>The button checks the weight. If it passes it saves a slip and shows <b>Slip saved.</b>; if not, nothing is saved and the error appears under the field.</p>
+<p>A slip keeps its reference, the service, the zone, the weight, the price, the days, the price a kilo and the day. The reference is <code>BST-26-0001</code>, then <code>BST-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Service</th><th>Zone</th><th>Weight</th><th>Price</th><th>Arrives in</th><th>Price a kg</th></tr>
+<tr><td>Standard</td><td>Cairo</td><td>1 kg</td><td>41 EGP</td><td>3 days</td><td>41.00 EGP</td></tr>
+<tr><td>Standard</td><td>Cairo</td><td>5 kg</td><td>65 EGP</td><td>3 days</td><td>13.00 EGP</td></tr>
+<tr><td>Express</td><td>Alexandria</td><td>10 kg</td><td>167 EGP</td><td>1 day</td><td>16.70 EGP</td></tr>
+<tr><td>Express</td><td>Upper Egypt</td><td>3 kg</td><td>107 EGP</td><td>2 days</td><td>35.67 EGP</td></tr>
+<tr><td>Same day</td><td>Cairo</td><td>1 kg</td><td>97 EGP</td><td>today</td><td>97.00 EGP</td></tr>
+<tr><td>Same day</td><td>Upper Egypt</td><td>30 kg</td><td>579 EGP</td><td>1 day</td><td>19.30 EGP</td></tr>
+</table>
+<p>Check the third row by hand: express is 55 plus nine times ten kilos, which is 145, and Alexandria takes one point one five of that, which is 166.75, rounded up to 167. One day, and 167 over ten kilos is 16.70 a kilo. The last row is the heaviest parcel to the furthest zone on the fastest service: 85 plus twelve times thirty is 445, Upper Egypt takes one point three of that, which is 578.5, so 579; same day plus the zone's day is one day, and 579 over thirty kilos is 19.30.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>0 or 31 kilos:</b> rejected with the weight error, and nothing is saved.</li>
+<li><b>5.5 kilos:</b> rejected, because the page takes whole kilos. Round up at the counter and weigh again.</li>
+<li><b>A one kilo parcel:</b> the smallest the page prices, 41 EGP to Cairo on standard.</li>
+<li><b>A thirty kilo parcel:</b> the largest, and the box in the pane is at its biggest.</li>
+<li><b>Same day to Upper Egypt:</b> reads one day, not today, because the zone adds its own day to the service.</li>
+<li><b>The same parcel on two services:</b> five kilos to Cairo is 65 on standard in three days and 145 on same day today, so the service is what the extra money buys.</li>
+<li><b>Slips with none saved:</b> shows <b>No slips yet. Weigh a parcel and it lands here.</b></li>
+<li><b>Delete:</b> the slip goes at once and <b>Slip deleted.</b> appears at the top of the Slips tab. There is no undo.</li>
+<li><b>Reloading:</b> the slips stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, and every figure is written in Arabic-Indic digits (٦٥ not 65). The weight field writes its own number in Arabic-Indic digits until you type in it, and after that it keeps exactly what you typed. References such as <code>BST-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, السعر (جنيه) and سعر الكيلو (جنيه), so each figure stays a clean number, and the currency is EGP in English and جنيه in Arabic.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام بوسطة</h1>
+<p>بوسطة بتحسب الشحنة بتتكلف كام وبتوصل في كام يوم. بتختار الخدمة والمنطقة وتكتب الوزن، والصفحة بتطلع السعر والأيام وسعر الكيلو. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده شباك تجريبي. الخدمات والمناطق والبوالص سجلات تجريبية محفوظة في المتصفح ده. مفيش شحنة بتتبعت ولا فلوس بتتحصل. 01203151804 رقم للتواصل بس، مش رقم للتحويل.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الشنطة</td><td>الكرتونة وتلات خدمات وتلات مناطق والوزن وتلات أرقام. هنا الشحنة بتتحسب.</td></tr>
+<tr><td>البوالص</td><td>كل بوليصة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والخدمة والمنطقة والوزن والسعر والأيام وسعر الكيلو واليوم. كل واحدة ينفع تتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الكرتونة</h2>
+<p>البانة بترسم الشحنة من فوق ومن جنب، فبتشوف الوش والجنب الشمال والجنب اليمين. والكرتونة بتكبر مع الوزن: شحنة كيلو واحدة صغيرة وشحنة تلاتين كيلو بتملا البانة. والخط المتقطع على الجنب الشمال هو الشريط، والنقطة اللي عند رجله هي الختم. والسطر تحت الكرتونة بيسموا الخدمة والمنطقة والوزن.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>الخدمة</td><td>عادي بـ ٣٥ جنيه زائد ٦ جنيه للكيلو، وبيوصل في تلات أيام. سريع بـ ٥٥ زائد ٩، وبيوصل في يوم. نفس اليوم بـ ٨٥ زائد ١٢، وبيوصل النهاردة. والشيبس اللي شغال لونه أزرق بوسطة.</td><td>مفيش. فيه خدمة مختارة دايمًا.</td></tr>
+<tr><td>المنطقة</td><td>القاهرة بتاخد السعر زي ما هو. الإسكندرية بتاخده في واحد فاصلة خمستاشر. الصعيد بياخده في واحد فاصلة تلاتة وبيزوّد يوم.</td><td>مفيش. فيه منطقة مختارة دايمًا.</td></tr>
+<tr><td>الوزن (كجم)</td><td>رقم صحيح بالكيلو من ١ لـ ٣٠.</td><td>اكتب وزن بالكيلو الصحيح، من ١ لـ ٣٠.</td></tr>
+</table>
+<p>الأرقام بتتحرك وانت بتكتب وانت بتدوس على الشيبس، والوزن الغلط بيسيب آخر أرقام صحيحة زي ما هي. والخطأ بيظهر تحت الخانة لما تدوس على الزرار.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>السعر (جنيه)</td><td>أساسي الخدمة زائد الوزن في سعر الكيلو، وبعدها نصيب المنطقة من ده، مرفوع للجنيه الصحيح اللي بعده.</td></tr>
+<tr><td>الوصول</td><td>أيام الخدمة، زائد يوم لو المنطقة هي الصعيد. ونفس اليوم بيتكتب النهاردة.</td></tr>
+<tr><td>سعر الكيلو (جنيه)</td><td>السعر على الوزن، برقمين عشريين.</td></tr>
+</table>
+<p>المنطقة بتتحسب في الآخر والتقريب بيحصل مرة واحدة في الآخر، فالسعر اللي بتشوفه هو السعر اللي المنطقة بتعمله. وأغلى حاجة الصفحة بتحسبها شحنة تقيلة للصعيد على خدمة نفس اليوم، وبرضه رقم واحد نضيف.</p>
+
+<h2>٥. وزنها واحفظ بوليصة</h2>
+<p>الزرار بيتأكد من الوزن. لو عدّى بيحفظ بوليصة وبيكتب <b>البوليصة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة.</p>
+<p>البوليصة بتحفظ رقمها والخدمة والمنطقة والوزن والسعر والأيام وسعر الكيلو واليوم. والرقم بيبقى <code>BST-26-0001</code> وبعده <code>BST-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>الخدمة</th><th>المنطقة</th><th>الوزن</th><th>السعر</th><th>الوصول</th><th>سعر الكيلو</th></tr>
+<tr><td>عادي</td><td>القاهرة</td><td>١ كجم</td><td>٤١ جنيه</td><td>٣ أيام</td><td>٤١٫٠٠ جنيه</td></tr>
+<tr><td>عادي</td><td>القاهرة</td><td>٥ كجم</td><td>٦٥ جنيه</td><td>٣ أيام</td><td>١٣٫٠٠ جنيه</td></tr>
+<tr><td>سريع</td><td>الإسكندرية</td><td>١٠ كجم</td><td>١٦٧ جنيه</td><td>يوم</td><td>١٦٫٧٠ جنيه</td></tr>
+<tr><td>سريع</td><td>الصعيد</td><td>٣ كجم</td><td>١٠٧ جنيه</td><td>يومين</td><td>٣٥٫٦٧ جنيه</td></tr>
+<tr><td>نفس اليوم</td><td>القاهرة</td><td>١ كجم</td><td>٩٧ جنيه</td><td>النهاردة</td><td>٩٧٫٠٠ جنيه</td></tr>
+<tr><td>نفس اليوم</td><td>الصعيد</td><td>٣٠ كجم</td><td>٥٧٩ جنيه</td><td>يوم</td><td>١٩٫٣٠ جنيه</td></tr>
+</table>
+<p>اتأكد من الصف التالت بإيدك: السريع ٥٥ زائد تسعة في عشرة كيلو = ١٤٥، والإسكندرية بتاخد واحد فاصلة خمستاشر من ده = ١٦٦٫٧٥، بيتقرّب لـ ١٦٧. ويوم واحد، و١٦٧ على عشرة كيلو = ١٦٫٧٠ للكيلو. وآخر صف أتقل شحنة لأبعد منطقة على أسرع خدمة: ٨٥ زائد اتناشر في تلاتين = ٤٤٥، والصعيد بياخد واحد فاصلة تلاتة = ٥٧٨٫٥، يعني ٥٧٩؛ ونفس اليوم زائد يوم المنطقة = يوم، و٥٧٩ على تلاتين كيلو = ١٩٫٣٠.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>٠ أو ٣١ كيلو:</b> مرفوض بخطأ الوزن، ومفيش حاجة بتتحفظ.</li>
+<li><b>٥٫٥ كيلو:</b> مرفوض، لأن الصفحة بتاخد كيلو صحيح. قرّب لفوق عند الشباك ووزن تاني.</li>
+<li><b>شحنة كيلو واحدة:</b> أصغر حاجة الصفحة بتحسبها، ٤١ جنيه للقاهرة على العادي.</li>
+<li><b>شحنة تلاتين كيلو:</b> أكبر وزن، والكرتونة في البانة بتبقى بأكبر حجم.</li>
+<li><b>نفس اليوم للصعيد:</b> بيتكتب يوم، مش النهاردة، لأن المنطقة بتزوّد يومها على الخدمة.</li>
+<li><b>نفس الشحنة على خدمتين:</b> خمسة كيلو للقاهرة = ٦٥ على العادي في تلات أيام و١٤٥ على نفس اليوم النهاردة، فالخدمة هي اللي الفلوس الزيادة بتشتريها.</li>
+<li><b>البوالص من غير حاجة:</b> بيكتب <b>مفيش بوالص لسه. وزن شحنة وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> البوليصة بتروح على طول و<b>البوليصة اتحذفت.</b> بيظهر فوق تبويب البوالص. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> البوالص بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، وكل رقم بيتكتب أرقام لاتينية (65 مش ٦٥). وخانة الوزن بتكتب رقمها بالعربي لحد ما تكتب فيها، وبعدها بتفضل زي ما كتبت بالحرف. والأرقام المرجعية زي <code>BST-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Price (EGP) و Price a kg (EGP)، فكل رقم بيفضل رقم نضيف، والعملة في الإنجليزي EGP دايمًا.</p>
+</div>
+</body>
+</html>
