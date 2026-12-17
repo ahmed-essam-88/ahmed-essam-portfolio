@@ -68,6 +68,7 @@ const t = (k) => (UI[k] ? UI[k][lang === "ar" ? 1 : 0] : k);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const L = (o) => (typeof o === "string" ? o : (lang === "ar" ? (o.ar || o.en) : (o.en || o.ar)));
 const num = (n) => Number(n).toLocaleString(lang === "ar" ? "ar-EG" : "en-GB");
+const yr = (n) => (lang === "ar" ? String(n).replace(/[0-9]/g, (d) => "٠١٢٣٤٥٦٧٨٩"[+d]) : String(n));
 const dg = (v) => (lang === "ar" ? String(v).replace(/[0-9]/g, (d) => "٠١٢٣٤٥٦٧٨٩"[+d]) : String(v));
 const ar2en = (v) => String(v).replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660));
 const parseDate = (v) => { const m = ar2en(v).trim().match(/^([0-9]{1,2})\/([0-9]{1,2})\/([0-9]{4})$/); if (!m) return "";
@@ -93,7 +94,7 @@ function label(w, open) {
     <span class="acc">${esc(w.acc)}</span>
     <span class="ttl">${esc(L(w.title))}</span>
     <span class="meta">
-      <span>${t("lblYear")} ${num(w.year)}</span>
+      <span>${t("lblYear")} ${yr(w.year)}</span>
       <span>${esc(L(w.medium))}</span>
       <span>${t("lblSize")} <bdi>${esc(w.dims)}</bdi></span>
       <span>${t("lblEdition")} <bdi>${esc(dg(w.ed))}</bdi></span>
