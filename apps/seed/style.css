@@ -33,9 +33,9 @@ h2{font:700 10px/1 "ar-digits", ui-monospace,Consolas,monospace;letter-spacing:.
 .btn{background:none;border:1px solid var(--ink);padding:7px 10px;cursor:pointer;font:600 9.5px/1 "ar-digits", ui-monospace,Consolas,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--ink)}
 .btn:hover{background:var(--ink);color:var(--paper)}
 .btn.on{border-color:var(--green);color:var(--green)}
-.monthbar{display:grid;grid-template-columns:repeat(12,1fr);gap:2px;margin-top:8px}
-.monthbar div{border:1px solid var(--line);background:var(--paper);font:600 9px/1.9 "ar-digits", ui-monospace,monospace;text-align:center;color:#6E6552}
-.monthbar div.now{background:var(--clay);border-color:var(--clay);color:#fff}
+.months{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.months span{border:1px solid var(--line);background:var(--paper);padding:4px 8px;font:600 10px/1.4 "ar-digits", ui-monospace,Consolas,monospace;color:#6E6552}
+.months span.now{background:var(--clay);border-color:var(--clay);color:#fff}
 .nowlist{list-style:none;margin:0;padding:0}
 .nowlist li{background:var(--paper);border:1px solid var(--line);padding:8px 10px;margin-bottom:7px;font-size:13px;display:flex;justify-content:space-between;gap:10px}
 .nowlist .d{font:400 10.5px/1.5 "ar-digits", ui-monospace,monospace;color:#6E6552}
@@ -53,4 +53,3 @@ footer a{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
 
 .strip{flex-wrap:wrap}
 .strip>span{white-space:normal}
-.months span{display:inline-block;margin:0 0 5px 5px}
