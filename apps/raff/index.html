@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RAFF · رف</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="strip"><span id="stripcontact"></span><span id="stripseason"></span></div>
+  <header class="top">
+    <a class="brand" href="#/"><b id="brandname">RAFF</b><span id="brandsub">shelf count</span></a>
+    <nav>
+      <a href="#/" id="navroute">Shelves</a>
+      <a href="#/tickets" id="navtickets">Cases</a>
+      <a href="guide.html" id="navguide">Guide</a>
+      <button type="button" id="lang">العربية</button>
+    </nav>
+  </header>
+
+  <section id="routeview">
+    <p class="kick" id="kicker"></p>
+    <h1 id="h1"></h1>
+    <p class="lead" id="lead"></p>
+    <p class="sample" id="sample"></p>
+
+    <div class="pane">
+      <svg id="case" viewBox="0 0 320 170" role="img" aria-labelledby="caselbl">
+        <title id="caselbl">Bookcase</title>
+        <g id="caseg"></g>
+      </svg>
+      <p class="who" id="wholine"></p>
+      <p class="chip" id="chipline"></p>
+    </div>
+
+    <div class="card">
+      <label class="flab" for="height" id="lheight"></label>
+      <input type="text" inputmode="numeric" id="height" value="200">
+      <p class="err" id="eheight" hidden></p>
+
+      <label class="flab" for="book" id="lbook"></label>
+      <input type="text" inputmode="numeric" id="book" value="24">
+      <p class="err" id="ebook" hidden></p>
+
+      <label class="flab" for="board" id="lboard"></label>
+      <input type="text" inputmode="numeric" id="board" value="2">
+      <p class="err" id="eboard" hidden></p>
+
+      <button type="button" class="go" id="go">Work out the shelves and save it</button>
+      <p class="ok" id="msg" hidden></p>
+    </div>
+
+    <div class="figs">
+      <div class="fig"><p class="flab" id="fshelves"></p><b id="vshelves">0</b></div>
+      <div class="fig"><p class="flab" id="fused"></p><b id="vused">0</b></div>
+      <div class="fig"><p class="flab" id="fspare"></p><b id="vspare">0</b></div>
+    </div>
+  </section>
+
+  <section id="tickets" hidden>
+    <h2 id="th2"></h2>
+    <p class="empty" id="tempty"></p>
+    <table id="ttable" hidden>
+      <thead><tr>
+        <th id="hRef"></th><th id="hHeight"></th><th id="hBook"></th><th id="hBoard"></th>
+        <th id="hShelves"></th><th id="hUsed"></th><th id="hSpare"></th><th id="hDay"></th><th></th>
+      </tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p><span id="fname">احمد عصام محمد توفيق حسن</span> · 01203151804 · <a href="https://wa.me/201203151804" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p id="fnote"></p>
+    <p><a href="guide.html" id="fguide"></a></p>
+  </footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>

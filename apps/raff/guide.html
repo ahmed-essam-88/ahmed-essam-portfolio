@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>RAFF · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Segoe UI",Helvetica,Arial,sans-serif;color:#1A1A1A;font-size:10.3pt;line-height:1.55;margin:0}
+h1{font-family:"Times New Roman",Times,serif;font-size:20pt;margin:0 0 2mm}
+h2{font-family:"Times New Roman",Times,serif;font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #1A1A1A;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.2pt}
+th,td{border-bottom:1px solid #1A1A1A;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{border-bottom:2px solid #1A1A1A;background:#F2EFE8}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#F2EFE8;padding:0 .6mm;white-space:nowrap}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.ar h1,.ar h2{font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-weight:800}
+.hd{border-bottom:3px solid #D14B2C;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#6E7A88;font-size:8.8pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>RAFF · رف</h1><p class="k">Shelf count · حساب الأرفف · 01203151804</p></div>
+
+<h1>How to use RAFF</h1>
+<p>RAFF works out how many shelves fit in a bookcase. You give the height of the case, the height of one book and the thickness of one board, and it works out how many shelves fit, how much of the height they take and how much is left over. The case is drawn with that many shelves and books standing on them. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample case. The saved cases are demo records kept in this browser only. Nothing is sent. 01203151804 is a contact number only, not a number to call a carpenter on.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Shelves</td><td>The case, the three fields and the three figures. This is where a case is worked out.</td></tr>
+<tr><td>Cases</td><td>Every case saved in this browser, newest first, with the reference, the height, the book, the board, the shelves, the height used and what is left over. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The drawing</h2>
+<p>The drawing is the bookcase from the front: the outer frame, one board for every shelf, and four books standing on each board. Each shelf is drawn the same height because the page counts a shelf as one book plus one board, and the books are drawn in two colours so you can count the shelves at a glance. A case with twenty-seven shelves draws the boards close together and the books small; a case with one shelf draws a single board with room above it.</p>
+<p>In Arabic the case mirrors, so the books stand at the other end.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Case height (cm)</td><td>A whole number of centimetres from 60 to 300, measured inside the case.</td><td>Enter a case height from 60 to 300 cm.</td></tr>
+<tr><td>Book height (cm)</td><td>A whole number from 10 to 35. Take the tallest book the shelf has to hold.</td><td>Enter a book height from 10 to 35 cm.</td></tr>
+<tr><td>Board thickness (cm)</td><td>A whole number from 1 to 5.</td><td>Enter a board thickness from 1 to 5 cm.</td></tr>
+</table>
+<p>The drawing and the figures follow as you type, and a field that is out of range leaves the last valid case standing. The errors appear under their own fields when you press the button, one at a time, in the order case height, book height, board thickness.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Shelves</td><td>The case height divided by the height of one book plus one board, rounded down. A 200 cm case with 24 cm books and 2 cm boards divides into 26 cm units, so seven shelves fit.</td></tr>
+<tr><td>Height used (cm)</td><td>The shelves times the unit, seven times 26, which is 182 cm.</td></tr>
+<tr><td>Left over (cm)</td><td>The case height minus the height used, so the part of the case no shelf reaches.</td></tr>
+</table>
+<p>The line under the drawing gives the shelves and the unit each one takes, and the line under that gives the case height, the book, the board and what is left over.</p>
+
+<h2>5. Work out the shelves and save it</h2>
+<p>The button checks the three fields. If they pass it saves the case and shows <b>Case saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
+<p>A saved case keeps its reference, the height, the book, the board, the shelves, the height used and the leftover. The reference is <code>RFF-26-0001</code>, then <code>RFF-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Case</th><th>Book</th><th>Board</th><th>Unit</th><th>Shelves</th><th>Used</th><th>Left over</th></tr>
+<tr><td>200</td><td>24</td><td>2</td><td>26</td><td>7</td><td>182</td><td>18</td></tr>
+<tr><td>180</td><td>20</td><td>3</td><td>23</td><td>7</td><td>161</td><td>19</td></tr>
+<tr><td>60</td><td>35</td><td>5</td><td>40</td><td>1</td><td>40</td><td>20</td></tr>
+<tr><td>300</td><td>10</td><td>1</td><td>11</td><td>27</td><td>297</td><td>3</td></tr>
+<tr><td>90</td><td>25</td><td>2</td><td>27</td><td>3</td><td>81</td><td>9</td></tr>
+<tr><td>240</td><td>30</td><td>4</td><td>34</td><td>7</td><td>238</td><td>2</td></tr>
+</table>
+<p>Check the second row by hand: a 180 cm case with 20 cm books and 3 cm boards gives a 23 cm unit, and 180 divided by 23 is 7.8, so seven shelves; seven times 23 is 161 cm, leaving 19 cm. The third row is the tight case: a 60 cm case with 35 cm books and 5 cm boards gives a 40 cm unit, so one shelf and 20 cm left. The fourth row is the dense case: 10 cm books with 1 cm boards give an 11 cm unit, so twenty-seven shelves and 3 cm left over.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>One shelf:</b> allowed, and it is what a small case with tall books gives.</li>
+<li><b>An exact fit:</b> the left over reads 0 when the unit divides the height exactly.</li>
+<li><b>Twenty-seven shelves:</b> the most the page will draw, from 10 cm books and 1 cm boards in a 300 cm case.</li>
+<li><b>Books taller than the case:</b> refused before it starts, because a 35 cm book needs a case taller than 60 cm, and the fields already keep the case at 60 cm or more.</li>
+<li><b>The last shelf:</b> the page counts a board under every shelf, so the top of the case is the last board; that is why the unit is a book plus a board and not a book alone.</li>
+<li><b>Cases with none saved:</b> shows <b>No cases yet. Work one out and it lands here.</b></li>
+<li><b>Delete:</b> the case goes at once and <b>Case deleted.</b> appears at the top of the Cases tab. There is no undo.</li>
+<li><b>Reloading:</b> the saved cases stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, the case mirrors so the books stand at the other end, and every figure is written in Arabic-Indic digits (٩ not 9). The three fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. The shelves follow the Arabic number rules: one is رف واحد, two is رفين, three to ten is أرفف and eleven and up takes the singular, ٢٧ رف. References such as <code>RFF-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, الارتفاع المستخدم (سم) and الفاضل (سم), so each figure stays clean.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام رف</h1>
+<p>رف بيحسب كام رف يدخل في دولاب. بتدي ارتفاع الدولاب، وارتفاع الكتاب، وسُمك اللوح، وهو بيحسب كام رف يدخل، والارتفاع اللي هياخدوه، والفاضل قد إيه. والدولاب بيترسم بعدد الأرفف ده والكتب واقفة عليها. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده دولاب تجريبي. الدواليب المحفوظة سجلات تجريبية محفوظة في المتصفح ده بس. مفيش حاجة بتتبعت. 01203151804 رقم للتواصل بس، مش رقم تتصل بيه على نجار.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الأرفف</td><td>الدولاب والتلات خانات والتلات أرقام. هنا الدولاب بيتحسب.</td></tr>
+<tr><td>المحفوظ</td><td>كل دولاب محفوظ في المتصفح ده، الأحدث الأول، بالرقم والارتفاع والكتاب واللوح والأرفف والارتفاع المستخدم والفاضل. كل واحد ينفع يتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الرسم</h2>
+<p>الرسم الدولاب من قدام: الإطار الخارجي، ولوح لكل رف، وأربع كتب واقفة على كل لوح. وكل رف بيترسم بنفس الارتفاع لأن الصفحة بتحسب الرف كتاب زايد لوح، والكتب بلونين عشان تعد الأرفف بسرعة. والدولاب اللي فيه سبعة وعشرين رف بيرسم الألواح قريبة من بعضها والكتب صغيرة؛ والدولاب اللي فيه رف واحد بيرسم لوح واحد وفوقه مساحة.</p>
+<p>وفي الإنجليزي الدولاب بيتقلب، فالكتب تقف على الناحية التانية.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>ارتفاع الدولاب (سم)</td><td>رقم صحيح بالسنتيمتر من ٦٠ لـ ٣٠٠، مقيس من جوّه الدولاب.</td><td>اكتب ارتفاع دولاب من ٦٠ لـ ٣٠٠ سم.</td></tr>
+<tr><td>ارتفاع الكتاب (سم)</td><td>رقم صحيح من ١٠ لـ ٣٥. خد أطول كتاب الرف لازم يشيله.</td><td>اكتب ارتفاع كتاب من ١٠ لـ ٣٥ سم.</td></tr>
+<tr><td>سُمك اللوح (سم)</td><td>رقم صحيح من ١ لـ ٥.</td><td>اكتب سُمك لوح من ١ لـ ٥ سم.</td></tr>
+</table>
+<p>الرسم والأرقام بيتحركوا وانت بتكتب، والخانة اللي برة المدى بتسيب آخر دولاب صحيح زي ما هو. والخطأ بيظهر تحت خانته لما تدوس على الزرار، واحد كل مرة، بترتيب ارتفاع الدولاب، ارتفاع الكتاب، سُمك اللوح.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>عدد الأرفف</td><td>ارتفاع الدولاب على ارتفاع الكتاب زايد اللوح، مقرّب لتحت. دولاب ٢٠٠ سم بكتب ٢٤ سم وألواح ٢ سم بيتقسم لوحدات ٢٦ سم، فبيدخل سبعة أرفف.</td></tr>
+<tr><td>الارتفاع المستخدم (سم)</td><td>الأرفف في الوحدة، سبعة في ٢٦، يعني ١٨٢ سم.</td></tr>
+<tr><td>الفاضل (سم)</td><td>ارتفاع الدولاب ناقص الارتفاع المستخدم، يعني الجزء اللي مفيش رف بيوصله.</td></tr>
+</table>
+<p>والسطر اللي تحت الرسم بيدي الأرفف والوحدة اللي كل واحد بياخدها، والسطر اللي تحته بيدي ارتفاع الدولاب والكتاب واللوح والفاضل.</p>
+
+<h2>٥. احسب الأرفف واحفظها</h2>
+<p>الزرار بيتأكد من التلات خانات. لو عدّوا بيحفظ الدولاب وبيكتب <b>الدولاب اتحفظ.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة اللي وقعت.</p>
+<p>والدولاب المحفوظ بيحفظ رقمه والارتفاع والكتاب واللوح والأرفف والارتفاع المستخدم والفاضل. والرقم بيبقى <code>RFF-26-0001</code> وبعده <code>RFF-26-0002</code> بترتيب الحفظ؛ وحذف واحد مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>الدولاب</th><th>الكتاب</th><th>اللوح</th><th>الوحدة</th><th>الأرفف</th><th>المستخدم</th><th>الفاضل</th></tr>
+<tr><td>٢٠٠</td><td>٢٤</td><td>٢</td><td>٢٦</td><td>٧</td><td>١٨٢</td><td>١٨</td></tr>
+<tr><td>١٨٠</td><td>٢٠</td><td>٣</td><td>٢٣</td><td>٧</td><td>١٦١</td><td>١٩</td></tr>
+<tr><td>٦٠</td><td>٣٥</td><td>٥</td><td>٤٠</td><td>١</td><td>٤٠</td><td>٢٠</td></tr>
+<tr><td>٣٠٠</td><td>١٠</td><td>١</td><td>١١</td><td>٢٧</td><td>٢٩٧</td><td>٣</td></tr>
+<tr><td>٩٠</td><td>٢٥</td><td>٢</td><td>٢٧</td><td>٣</td><td>٨١</td><td>٩</td></tr>
+<tr><td>٢٤٠</td><td>٣٠</td><td>٤</td><td>٣٤</td><td>٧</td><td>٢٣٨</td><td>٢</td></tr>
+</table>
+<p>اتأكد من الصف التاني بإيدك: دولاب ١٨٠ سم بكتب ٢٠ سم وألواح ٣ سم بيدي وحدة ٢٣ سم، و١٨٠ على ٢٣ يعني ٧٫٨، فسبعة أرفف؛ وسبعة في ٢٣ يعني ١٦١ سم، والفاضل ١٩ سم. والصف التالت هو الدولاب الضيق: ٦٠ سم بكتب ٣٥ سم وألواح ٥ سم بيدي وحدة ٤٠ سم، فرف واحد و٢٠ سم فاضلين. والصف الرابع هو الدولاب الكثيف: كتب ١٠ سم بألواح ١ سم بتدي وحدة ١١ سم، فسبعة وعشرين رف و٣ سم فاضلين.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>رف واحد:</b> مقبول، وهو اللي بيطلع من دولاب صغير بكتب طويلة.</li>
+<li><b>ملائم بالظبط:</b> الفاضل بيقرا ٠ لما الوحدة تقسم الارتفاع بالظبط.</li>
+<li><b>سبعة وعشرين رف:</b> أقصى حاجة الصفحة بترسمها، من كتب ١٠ سم وألواح ١ سم في دولاب ٣٠٠ سم.</li>
+<li><b>كتب أطول من الدولاب:</b> مرفوضة من الأول، لأن كتاب ٣٥ سم محتاج دولاب أطول من ٦٠ سم، والخانات بتحبس الدولاب على ٦٠ سم أو أكتر.</li>
+<li><b>آخر رف:</b> الصفحة بتحسب لوح تحت كل رف، وفوق الدولاب هو آخر لوح؛ وعشان كده الوحدة كتاب زايد لوح مش كتاب لوحده.</li>
+<li><b>الدواليب من غير حاجة:</b> بيكتب <b>مفيش دواليب لسه. احسب واحد وهتلاقيه هنا.</b></li>
+<li><b>الحذف:</b> الدولاب بيروح على طول و<b>الدولاب اتحذف.</b> بيظهر فوق تبويب المحفوظ. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> الدواليب بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، والدولاب بيتقلب فالكتب تقف على الناحية التانية، وكل رقم بيتكتب أرقام لاتينية (9 مش ٩). والخانات التلاتة بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. والأرفف بتتكتب 1 shelf و7 shelves. والأرقام المرجعية زي <code>RFF-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Height used (cm) و Left over (cm)، فكل رقم بيفضل رقم نضيف.</p>
+</div>
+</body>
+</html>
