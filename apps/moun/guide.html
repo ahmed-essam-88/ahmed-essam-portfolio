@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>MOUN — complete usage guide</title>
+<style>
+@page{size:A4;margin:15mm}
+body{font:11.5px/1.6 "Helvetica Neue",Arial,sans-serif;color:#1F2422;max-width:820px;margin:0 auto;padding:20px;font-variant-numeric:tabular-nums;background:#fff}
+h1{font:800 24px/1.2 "Arial Narrow",Arial,sans-serif;margin:0 0 4px;letter-spacing:.02em}
+h2{font:800 15px/1.2 "Arial Narrow",Arial,sans-serif;margin:18px 0 6px;border-bottom:2px solid #1F2422;padding-bottom:3px;page-break-after:avoid;text-transform:uppercase}
+h3{font:700 11px/1.3 ui-monospace,Consolas,monospace;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.12em;color:#C44536;page-break-after:avoid}
+.k{font:700 10px/1 ui-monospace,Consolas,monospace;letter-spacing:.18em;text-transform:uppercase;color:#C44536}
+ol,ul{margin:5px 0 0;padding-inline-start:18px}li{margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin-top:6px;font-size:10.5px}
+th,td{border:1px solid #DCDDD8;padding:4px 6px;text-align:start;vertical-align:top}
+th{background:#F2C14E}
+code{font:600 10.5px/1.4 ui-monospace,monospace;background:#EDEDE9;padding:1px 4px}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.box{border:1px solid #DCDDD8;border-inline-start:5px solid #1F2422;background:#F7F7F5;padding:8px 10px;margin:10px 0}
+footer{margin-top:18px;border-top:3px double #1F2422;padding-top:8px;font-size:10.5px;color:#6C736F}
+.pb{page-break-before:always}
+a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+</style></head><body>
+<p class="k">MOUN · complete usage guide · version 2026-12-17</p>
+<h1>MOUN — every control on the pantry shelf</h1>
+<p>MOUN is a pantry written as supermarket shelf-edge labels. Four shelves hold what you have; each row shows the item, how much is left, what it cost, and a coloured dot for the date. Anything down to its last one drops onto the shopping list by itself. This guide names every control in order, gives the exact refusal messages, and walks two items from an empty form to a ticked-off shopping line with real numbers.</p>
+<div class="box"><b>Everything here is a demo.</b> The six items already on the shelves are sample records kept in this browser. Nothing is bought or delivered, and <b>01203151804</b> is a contact number printed in the strip and the footer, not a payment target.</div>
+
+<h2>1 · The screens, in order</h2>
+<h3>1.1 The strip and the header</h3>
+<ul>
+<li>The strip carries <b>01203151804</b> and <b>pantry shelf</b> (<b>رف المونة</b>).</li>
+<li>The wordmark is <b>MOUN</b> with <b>مون</b> beside it, and it returns to the top of the page.</li>
+<li>On the right: the language button and <b>Guide</b> (<b>دليل</b>).</li>
+</ul>
+<h3>1.2 The head block</h3>
+<ul>
+<li>Kicker <b>shelf by shelf · what you have, what runs out</b>, headline <b>Your pantry, priced and dated.</b>, and a lead paragraph.</li>
+<li>Four stat cards: <b>items on the shelves</b>, <b>running out</b>, <b>going off soon</b> (seven days or less, including anything already past), and <b>shelf value</b> (each item's price times its quantity, added up).</li>
+</ul>
+<h3>1.3 The tools</h3>
+<ul>
+<li>A search field with the placeholder <b>Search the shelves…</b> and the button <b>Add an item</b>.</li>
+</ul>
+<h3>1.4 The add form</h3>
+<ul>
+<li>Six controls: <b>Item</b> (placeholder <b>Milk</b>), <b>Shelf</b>, <b>How many</b> (placeholder <b>2</b>), <b>Unit</b>, <b>Price each</b> (placeholder <b>32</b>), <b>Goes off on</b> (placeholder <b>dd/mm/yyyy</b>), then <b>Put it on the shelf</b> and <b>Cancel</b>.</li>
+<li>Each control has its own red error line under it.</li>
+</ul>
+<h3>1.5 A shelf</h3>
+<ul>
+<li>A yellow rail across the top with the shelf name and the number of items on it.</li>
+<li>Under the rail, one row per item: a coloured date dot and the item name, a <b>Low</b> tag when it is down to one, the date line under the name, then the quantity with <b>−</b> and <b>+</b> buttons and the unit, then the line value with the price per unit under it, then <b>Delete</b>.</li>
+<li>The four shelves are <b>Dry goods</b>, <b>Fridge</b>, <b>Freezer</b>, <b>Cleaning</b> (<b>جاف</b>, <b>التلاجة</b>, <b>الفريزر</b>, <b>منظفات</b>). A shelf with nothing on it is not drawn.</li>
+</ul>
+<h3>1.6 The date dot</h3>
+<table>
+<tr><th>Dot</th><th>Means</th><th>Date line</th></tr>
+<tr><td>Green</td><td>More than a week left</td><td>9 days left</td></tr>
+<tr><td>Amber</td><td>Seven days or fewer</td><td>3 days left</td></tr>
+<tr><td>Red</td><td>The date has passed</td><td>2 days past</td></tr>
+<tr><td>Grey</td><td>No date written</td><td>no date</td></tr>
+<tr><td>—</td><td>The date is today</td><td>goes off today</td></tr>
+</table>
+<h3>1.7 The shopping list</h3>
+<ul>
+<li>Headline <b>Shopping list</b>, the line <b>Anything down to its last one lands here by itself. Tick it off when it is bought.</b>, then one line per thing to buy.</li>
+<li>Each line has a square tick, the item name, and a small reason: <b>running out</b> or <b>added by hand</b>.</li>
+<li>Ticking strikes the line through and dims it. Ticking again undoes it. The list is not emptied: a ticked line stays until the item is deleted or restocked.</li>
+</ul>
+
+<h2>2 · The six sample items</h2>
+<table>
+<tr><th>Item</th><th>Shelf</th><th>How many</th><th>Unit</th><th>Price each</th><th>Line value</th><th>Date</th></tr>
+<tr><td>Milk</td><td>Fridge</td><td>1</td><td>litre</td><td>32</td><td>32</td><td>3 days left (amber)</td></tr>
+<tr><td>Eggs</td><td>Fridge</td><td>12</td><td>pcs</td><td>4</td><td>48</td><td>9 days left (green)</td></tr>
+<tr><td>Rice</td><td>Dry goods</td><td>2</td><td>kg</td><td>38</td><td>76</td><td>no date (grey)</td></tr>
+<tr><td>Pasta</td><td>Dry goods</td><td>4</td><td>pcs</td><td>14</td><td>56</td><td>210 days left (green)</td></tr>
+<tr><td>Frozen peas</td><td>Freezer</td><td>1</td><td>pcs</td><td>26</td><td>26</td><td>120 days left (green)</td></tr>
+<tr><td>Dish soap</td><td>Cleaning</td><td>2</td><td>litre</td><td>45</td><td>90</td><td>no date (grey)</td></tr>
+</table>
+<p>Total shelf value 328. Two items are down to one (Milk and Frozen peas), so two are on the shopping list; one is inside the seven-day window (Milk), which is the <b>going off soon</b> count.</p>
+
+<h2>3 · Adding an item, field by field</h2>
+<table>
+<tr><th>Field</th><th>Rule</th><th>Exact error</th></tr>
+<tr><td><b>Item</b></td><td>At least 2 characters after trimming</td><td>Write the item, at least 2 letters.</td></tr>
+<tr><td><b>Shelf</b></td><td>One of the four shelves</td><td>Pick a shelf.</td></tr>
+<tr><td><b>How many</b></td><td>A number from 0.5 to 99, decimals allowed</td><td>Write a number from 0.5 to 99.</td></tr>
+<tr><td><b>Unit</b></td><td>pcs, kg or litre</td><td>Pick a unit.</td></tr>
+<tr><td><b>Price each</b></td><td>A number, 0 or more</td><td>Write the price, or 0 if it is free.</td></tr>
+<tr><td><b>Goes off on</b></td><td>Optional. If written: day/month/year, and a real date</td><td>Write the date as day/month/year.</td></tr>
+</table>
+<ul>
+<li>Arabic-Indic digits and the Arabic decimal mark are accepted in the quantity, the price and the date: <code>١٥/٠٦/٢٠٢٧</code> is read as 15/06/2027.</li>
+<li>An item added with a quantity of 1 or less lands on the shopping list at once, marked <b>running out</b>.</li>
+<li>The form closes and empties, and the item appears on its shelf in the order it was added.</li>
+</ul>
+
+<h2>4 · The two buttons on a row</h2>
+<ul>
+<li><b>+</b> adds one to the quantity, up to 99. The line value and the shelf value follow.</li>
+<li><b>−</b> takes one away, down to 0. When the quantity reaches 1 or less, the item joins the shopping list if it is not already there, marked <b>running out</b>.</li>
+<li><b>Delete</b> asks <b>Delete this item from the shelf?</b> first. Confirming removes the item, its shopping line, and the shelf when it was the last item on it. Cancelling changes nothing.</li>
+<li>Restocking with <b>+</b> does not remove a shopping line by itself: the line stays until it is ticked, so a half-finished shop is not silently rewritten.</li>
+</ul>
+
+<h2>5 · Worked example one: milk runs out</h2>
+<ol>
+<li>Open the app. The stats read <b>6</b> items, <b>2</b> running out, <b>1</b> going off soon, shelf value <b>328</b>.</li>
+<li>The Fridge shelf shows <b>Milk</b> with a <b>Low</b> tag, the line <b>3 days left</b>, quantity <b>1</b>, value <b>32</b> with <b>32 / litre</b> under it.</li>
+<li>Press <b>−</b> on Milk. The quantity drops to <b>0</b>, the line value to <b>0</b>, and the shelf value to <b>296</b>.</li>
+<li>The shopping list already held Milk, so nothing is added twice; its line still reads <b>Milk · running out</b>.</li>
+<li>Press <b>+</b> twice. The quantity is back to <b>2</b>, the line value <b>64</b>, the shelf value <b>360</b>, and the <b>Low</b> tag is gone.</li>
+<li>Tick Milk on the shopping list: the line is struck through. Tick again and it comes back.</li>
+</ol>
+<div class="box"><b>What this example proves.</b> The three figures always agree (quantity, line value, shelf value), the shopping list never doubles an item, and a tick is reversible.</div>
+
+<h2>6 · Worked example two: coffee, with a refusal</h2>
+<ol>
+<li>Press <b>Add an item</b> and press <b>Put it on the shelf</b> at once. Five errors appear: <b>Write the item, at least 2 letters.</b>, <b>Pick a shelf.</b>, <b>Write a number from 0.5 to 99.</b>, <b>Pick a unit.</b>, <b>Write the price, or 0 if it is free.</b> Nothing is added.</li>
+<li>Type <b>Coffee</b>, choose <b>Dry goods</b>, quantity <b>1</b>, unit <b>pcs</b>, price <b>120</b>, and the date <b>31/02/2027</b>. Press again: <b>Write the date as day/month/year.</b>, because February 2027 has 28 days.</li>
+<li>Change the date to <b>١٥/٠٦/٢٠٢٧</b> and press. The item is added on the Dry goods shelf with the line <b>15/06/2027</b> in green and <b>1 pcs</b>.</li>
+<li>Because the quantity is 1, Coffee is on the shopping list already, marked <b>running out</b>.</li>
+<li>Press <b>+</b> once: the quantity is 2, the <b>Low</b> tag goes, and the shopping line stays until it is ticked.</li>
+<li>Press <b>Delete</b> and cancel: nothing changes. Press it again and confirm: the row goes, its shopping line goes, and the shelf stays because Pasta and Rice are still on it.</li>
+</ol>
+
+<h2>7 · Search</h2>
+<ul>
+<li>The search box matches the item name and the shelf name. <b>rice</b> leaves one row; <b>fridge</b> leaves the whole Fridge shelf.</li>
+<li>When nothing matches, the shelves are replaced by <b>Nothing on the shelves matches that search.</b></li>
+<li>Clearing the box brings every shelf back.</li>
+</ul>
+
+<h2>8 · Edge cases, and what happens</h2>
+<ul>
+<li><b>A quantity of 0.5.</b> Accepted: half a kilo is a real amount. The line value is half the price.</li>
+<li><b>A quantity of 0.</b> Accepted through <b>−</b>, but not through the form, which asks for 0.5 or more.</li>
+<li><b>A price of 0.</b> Accepted, for something given to you. The shelf value counts it as nothing.</li>
+<li><b>No date.</b> The dot is grey and the line reads <b>no date</b>; the item never counts as going off soon.</li>
+<li><b>A date already past.</b> The dot is red and the line reads <b>2 days past</b>; it still counts in <b>going off soon</b>.</li>
+<li><b>Two items with the same name.</b> Allowed. They are separate rows with separate quantities, and the shopping list keeps them apart.</li>
+<li><b>Deleting the last item on a shelf.</b> The shelf disappears from the page.</li>
+<li><b>Clearing site data.</b> Every item and the whole shopping list are deleted. There is no account, no server and no copy anywhere else.</li>
+<li><b>A narrow screen.</b> Each row becomes a two-column card: name across the top, quantity and value under it, the buttons on their own line. Nothing scrolls sideways.</li>
+<li><b>The Arabic view.</b> Every label, error, placeholder, shelf name, unit and reason is Arabic, and the page runs right to left. Numbers and dates are written in Arabic-Indic digits.</li>
+</ul>
+
+<div class="pb"></div>
+<div class="ar">
+<p class="k">مون · دليل الاستخدام الكامل · إصدار ٢٠٢٦-١٢-١٧</p>
+<h1>مون — كل زرار على رف المونة</h1>
+<p>مون مونة مكتوبة على شكل ليبلات رف سوبرماركت. أربع أرفف شايلة اللي عندك؛ وكل سطر بيوري الحاجة والفاضل منها وسعرها ونقطة ملوّنة للميعاد. وأي حاجة وصلت لآخر واحدة بتنزل على لستة الشرا لوحدها. الدليل ده بيسمّي كل زرار بالترتيب، وبيقول نص كل رسالة رفض بالحرف، وبيشرح حاجتين من استمارة فاضية لحد سطر متعلّم عليه في لستة الشرا بأرقام حقيقية.</p>
+<div class="box"><b>كل حاجة هنا نموذج.</b> الست حاجات اللي على الأرفف سجلات تجريبية في المتصفح ده. مفيش شرا ومفيش توصيل، و<b>01203151804</b> رقم للتواصل مطبوع في الشريط والفوتر، مش وسيلة دفع.</div>
+
+<h2>١ · الشاشات بالترتيب</h2>
+<h3>١.١ الشريط والهيدر</h3>
+<ul>
+<li>الشريط فيه <b>01203151804</b> و<b>رف المونة</b>.</li>
+<li>الاسم <b>MOUN</b> وجنبه <b>مون</b>، وبيرجعك لأول الصفحة.</li>
+<li>وعلى اليمين زرار اللغة و<b>دليل</b>.</li>
+</ul>
+<h3>١.٢ بلوك العنوان</h3>
+<ul>
+<li>سطر فوق: <b>رف رف · اللي عندك واللي بيخلص</b>، والعنوان <b>مونتك، بسعرها وميعادها.</b>، وفقرة تعريف.</li>
+<li>أربع كروت: <b>حاجة على الأرفف</b>، <b>قربت تخلص</b>، <b>قربت تبوظ</b> (سبعة أيام أو أقل، واللي عدّى داخل)، و<b>قيمة الرف</b> (سعر كل حاجة × كميتها، مجموعين).</li>
+</ul>
+<h3>١.٣ الأدوات</h3>
+<ul>
+<li>خانة بحث مكتوب فيها <b>ابحث في الأرفف…</b> وزرار <b>ضيف حاجة</b>.</li>
+</ul>
+<h3>١.٤ استمارة الإضافة</h3>
+<ul>
+<li>ست خانات: <b>الحاجة</b> (مكتوب فيها <b>لبن</b>)، <b>الرف</b>، <b>كام</b> (مكتوب فيها <b>٢</b>)، <b>الوحدة</b>، <b>سعر الواحدة</b> (مكتوب فيها <b>٣٢</b>)، <b>بيخلص في</b> (مكتوب فيها <b>يوم/شهر/سنة</b>)، وبعدهم <b>حطها على الرف</b> و<b>إلغاء</b>.</li>
+<li>وكل خانة ليها سطر خطأ أحمر تحتها.</li>
+</ul>
+<h3>١.٥ الرف</h3>
+<ul>
+<li>سكة صفرا فوق فيها اسم الرف وعدد الحاجات عليه.</li>
+<li>وتحت السكة سطر لكل حاجة: نقطة ملوّنة للتاريخ واسم الحاجة، وتاج <b>قليل</b> لما تبقى واحدة، وسطر التاريخ تحت الاسم، وبعده الكمية بأزرار <b>−</b> و<b>+</b> والوحدة، وبعده قيمة السطر وتحتها سعر الوحدة، وبعده <b>امسح</b>.</li>
+<li>الأربع أرفف: <b>جاف</b>، <b>التلاجة</b>، <b>الفريزر</b>، <b>منظفات</b>. والرف الفاضي مش بيترسم.</li>
+</ul>
+<h3>١.٦ نقطة التاريخ</h3>
+<table>
+<tr><th>النقطة</th><th>معناها</th><th>سطر التاريخ</th></tr>
+<tr><td>خضرا</td><td>فاضل أكتر من أسبوع</td><td>٩ يوم فاضل</td></tr>
+<tr><td>عسلي</td><td>سبعة أيام أو أقل</td><td>٣ يوم فاضل</td></tr>
+<tr><td>حمرا</td><td>الميعاد عدّى</td><td>٢ يوم عدّى</td></tr>
+<tr><td>رمادي</td><td>مفيش تاريخ</td><td>من غير تاريخ</td></tr>
+<tr><td>—</td><td>الميعاد النهاردة</td><td>بيخلص النهاردة</td></tr>
+</table>
+<h3>١.٧ لستة الشرا</h3>
+<ul>
+<li>العنوان <b>لستة الشرا</b>، والسطر <b>أي حاجة وصلت لآخر واحدة بتنزل هنا لوحدها. علّم عليها لما تتشري.</b>، وبعدهم سطر لكل حاجة تتشري.</li>
+<li>كل سطر فيه مربع تعليم، واسم الحاجة، والسبب مكتوب صغير: <b>قربت تخلص</b> أو <b>اتضافت بإيدك</b>.</li>
+<li>التعليم بيشطب السطر وبيبهته. والتعليم تاني بيرجّعه. واللستة مش بتتفضى: السطر المتعلّم بيفضل لحد ما الحاجة تتمسح أو تتزود.</li>
+</ul>
+
+<h2>٢ · الست حاجات التجريبية</h2>
+<table>
+<tr><th>الحاجة</th><th>الرف</th><th>كام</th><th>الوحدة</th><th>سعر الواحدة</th><th>قيمة السطر</th><th>التاريخ</th></tr>
+<tr><td>لبن</td><td>التلاجة</td><td>١</td><td>لتر</td><td>٣٢</td><td>٣٢</td><td>٣ يوم فاضل (عسلي)</td></tr>
+<tr><td>بيض</td><td>التلاجة</td><td>١٢</td><td>قطعة</td><td>٤</td><td>٤٨</td><td>٩ يوم فاضل (خضرا)</td></tr>
+<tr><td>رز</td><td>جاف</td><td>٢</td><td>كجم</td><td>٣٨</td><td>٧٦</td><td>من غير تاريخ (رمادي)</td></tr>
+<tr><td>مكرونة</td><td>جاف</td><td>٤</td><td>قطعة</td><td>١٤</td><td>٥٦</td><td>٢١٠ يوم فاضل (خضرا)</td></tr>
+<tr><td>بسلة مجمدة</td><td>الفريزر</td><td>١</td><td>قطعة</td><td>٢٦</td><td>٢٦</td><td>١٢٠ يوم فاضل (خضرا)</td></tr>
+<tr><td>سايل مواعين</td><td>منظفات</td><td>٢</td><td>لتر</td><td>٤٥</td><td>٩٠</td><td>من غير تاريخ (رمادي)</td></tr>
+</table>
+<p>إجمالي قيمة الرف ٣٢٨. وحاجتين وصلوا لواحدة (اللبن والبسلة)، فاتنين على لستة الشرا؛ وواحدة جوه السبعة أيام (اللبن)، وده عدد <b>قربت تبوظ</b>.</p>
+
+<h2>٣ · إضافة حاجة، خانة خانة</h2>
+<table>
+<tr><th>الخانة</th><th>القاعدة</th><th>نص الخطأ</th></tr>
+<tr><td><b>الحاجة</b></td><td>حرفين على الأقل بعد شيل المسافات</td><td>اكتب الحاجة، حرفين على الأقل.</td></tr>
+<tr><td><b>الرف</b></td><td>واحد من الأربع أرفف</td><td>اختار رف.</td></tr>
+<tr><td><b>كام</b></td><td>رقم من ٠٫٥ لـ ٩٩، والكسور مسموحة</td><td>اكتب رقم من ٠٫٥ لـ ٩٩.</td></tr>
+<tr><td><b>الوحدة</b></td><td>قطعة أو كجم أو لتر</td><td>اختار وحدة.</td></tr>
+<tr><td><b>سعر الواحدة</b></td><td>رقم، ٠ أو أكتر</td><td>اكتب السعر، أو ٠ لو ببلاش.</td></tr>
+<tr><td><b>بيخلص في</b></td><td>اختيارية. ولو مكتوبة: يوم/شهر/سنة، وتاريخ حقيقي</td><td>اكتب التاريخ يوم/شهر/سنة.</td></tr>
+</table>
+<ul>
+<li>الأرقام العربي والعلامة العشرية العربي مقبولين في الكمية والسعر والتاريخ: <code>١٥/٠٦/٢٠٢٧</code> بتتقري 15/06/2027.</li>
+<li>أي حاجة تتضاف بكمية ١ أو أقل بتنزل على لستة الشرا على طول، مكتوب عليها <b>قربت تخلص</b>.</li>
+<li>والاستمارة بتتقفل وتتفضى، والحاجة بتظهر على رفها بترتيب الإضافة.</li>
+</ul>
+
+<h2>٤ · الزرارين على كل سطر</h2>
+<ul>
+<li><b>+</b> بيزود واحد على الكمية، لحد ٩٩. وقيمة السطر وقيمة الرف بيتحركوا معاه.</li>
+<li><b>−</b> بيشيل واحد، لحد ٠. ولما الكمية توصل ١ أو أقل، الحاجة بتنزل على لستة الشرا لو مكانتش فيها، مكتوب عليها <b>قربت تخلص</b>.</li>
+<li><b>امسح</b> بيسأل الأول <b>تمسح الحاجة دي من الرف؟</b>. ولو أكدت، الحاجة وسطرها في اللستة بيتشالوا، والرف بيتشال لو كانت آخر حاجة فيه. ولو لغيت، مفيش حاجة بتتغير.</li>
+<li>التزويد بـ <b>+</b> مش بيشيل سطر الشرا لوحده: السطر بيفضل لحد ما يتعلّم عليه، فالنص شوب مش بيتكتب من جديد في سرك.</li>
+</ul>
+
+<h2>٥ · مثال كامل أول: اللبن خلص</h2>
+<ol>
+<li>افتح التطبيق. الإحصاءات بتقول <b>٦</b> حاجات، <b>٢</b> قربت تخلص، <b>١</b> قربت تبوظ، وقيمة الرف <b>٣٢٨</b>.</li>
+<li>رف التلاجة بيوري <b>لبن</b> بتاج <b>قليل</b>، وسطر <b>٣ يوم فاضل</b>، وكمية <b>١</b>، وقيمة <b>٣٢</b> وتحتها <b>٣٢ / لتر</b>.</li>
+<li>دوس <b>−</b> على اللبن. الكمية بتنزل <b>٠</b>، وقيمة السطر <b>٠</b>، وقيمة الرف <b>٢٩٦</b>.</li>
+<li>لستة الشرا كان فيها اللبن أصلًا، فمفيش حاجة اتضافت مرتين؛ السطر لسه <b>لبن · قربت تخلص</b>.</li>
+<li>دوس <b>+</b> مرتين. الكمية رجعت <b>٢</b>، وقيمة السطر <b>٦٤</b>، وقيمة الرف <b>٣٦٠</b>، وتاج <b>قليل</b> اختفى.</li>
+<li>علّم على اللبن في لستة الشرا: السطر بيتشطب. وعلّم تاني ويرجع.</li>
+</ol>
+<div class="box"><b>المثال ده بيثبت إيه.</b> إن التلات أرقام متطابقين دايمًا (الكمية وقيمة السطر وقيمة الرف)، وإن اللستة عمرها ما بتكرر حاجة، وإن التعليم بيترجع.</div>
+
+<h2>٦ · مثال كامل تاني: قهوة، ورفض</h2>
+<ol>
+<li>دوس <b>ضيف حاجة</b> ودوس <b>حطها على الرف</b> على طول. خمس أخطاء بتظهر: <b>اكتب الحاجة، حرفين على الأقل.</b>، <b>اختار رف.</b>، <b>اكتب رقم من ٠٫٥ لـ ٩٩.</b>، <b>اختار وحدة.</b>، <b>اكتب السعر، أو ٠ لو ببلاش.</b> ومفيش حاجة بتتضاف.</li>
+<li>اكتب <b>قهوة</b>، واختار <b>جاف</b>، والكمية <b>١</b>، والوحدة <b>قطعة</b>، والسعر <b>١٢٠</b>، والتاريخ <b>31/02/2027</b>. دوس تاني: <b>اكتب التاريخ يوم/شهر/سنة.</b>، لأن فبراير ٢٠٢٧ فيه ٢٨ يوم.</li>
+<li>غيّر التاريخ لـ <b>١٥/٠٦/٢٠٢٧</b> ودوس. الحاجة بتتضاف على رف <b>جاف</b> بسطر <b>15/06/2027</b> بالأخضر و<b>١ قطعة</b>.</li>
+<li>وبما إن الكمية ١، القهوة بقت على لستة الشرا، مكتوب عليها <b>قربت تخلص</b>.</li>
+<li>دوس <b>+</b> مرة: الكمية <b>٢</b>، وتاج <b>قليل</b> بيمشي، وسطر الشرا بيفضل لحد ما يتعلّم عليه.</li>
+<li>دوس <b>امسح</b> والغي: مفيش حاجة بتتغير. دوس تاني وأكد: السطر بيمشي، وسطره في اللستة بيمشي، والرف بيفضل لأن المكرونة والرز لسه عليه.</li>
+</ol>
+
+<h2>٧ · البحث</h2>
+<ul>
+<li>خانة البحث بتطابق اسم الحاجة واسم الرف. <b>رز</b> بيسيب سطر واحد؛ و<b>التلاجة</b> بتسيب رف التلاجة كله.</li>
+<li>ولو مفيش حاجة طابقت، الأرفف بتتبدل بـ <b>مفيش حاجة على الأرفف مطابقة للبحث.</b></li>
+<li>وتفضية الخانة بترجع كل الأرفف.</li>
+</ul>
+
+<h2>٨ · الحالات الغريبة، وبيحصل فيها إيه</h2>
+<ul>
+<li><b>كمية ٠٫٥.</b> مقبولة: نص كيلو كمية حقيقية. وقيمة السطر نص السعر.</li>
+<li><b>كمية ٠.</b> مقبولة عن طريق <b>−</b>، مش عن طريق الاستمارة اللي بتطلب ٠٫٥ أو أكتر.</li>
+<li><b>سعر ٠.</b> مقبول، لحاجة جاتلك ببلاش. وقيمة الرف بتحسبها صفر.</li>
+<li><b>من غير تاريخ.</b> النقطة رمادي والسطر بيقول <b>من غير تاريخ</b>؛ والحاجة عمرها ما بتتحسب إنها قربت تبوظ.</li>
+<li><b>تاريخ عدّى.</b> النقطة حمرا والسطر بيقول <b>٢ يوم عدّى</b>؛ وبرضه بتتحسب في <b>قربت تبوظ</b>.</li>
+<li><b>حاجتين بنفس الاسم.</b> مسموح. سطرين منفصلين بكميات منفصلة، ولستة الشرا بتفرق بينهم.</li>
+<li><b>مسح آخر حاجة على رف.</b> الرف بيختفي من الصفحة.</li>
+<li><b>مسح بيانات الموقع.</b> كل الحاجات ولستة الشرا بتتمسح. مفيش حساب ولا سيرفر ولا نسخة في حتة تانية.</li>
+<li><b>شاشة ضيقة.</b> كل سطر بيبقى كارت بعمودين: الاسم فوق، والكمية والقيمة تحته، والأزرار على سطر لوحدها. ومفيش سكرول أفقي.</li>
+<li><b>الواجهة العربية.</b> كل ليبل وخطأ وplaceholder واسم رف ووحدة وسبب بالعربي، والصفحة بتمشي من اليمين للشمال. والأرقام والتواريخ بتتكتب بالأرقام العربي.</li>
+</ul>
+</div>
+<footer>
+<p><b>مون / MOUN</b> · <bdi dir="rtl">احمد عصام محمد توفيق حسن</bdi> · 01203151804 · <a href="https://wa.me/201203151804">WhatsApp</a></p>
+<p>Demo pantry: every item, price and date on this site is a sample record kept in the browser. Nothing is bought or delivered and 01203151804 is a contact number only.</p>
+</footer>
+</body></html>

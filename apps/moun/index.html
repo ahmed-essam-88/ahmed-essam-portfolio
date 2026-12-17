@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MOUN — pantry shelf</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="strip"><span id="stripcontact">01203151804</span><span class="barcode"></span><span id="brandsub">pantry shelf</span></div>
+<header class="top">
+  <a class="brand" href="#/"><b>MOUN</b><span id="brandname">مون</span></a>
+  <nav><button id="lang" type="button">العربية</button><a href="guide.html" id="navguide">Guide</a></nav>
+</header>
+<main>
+  <p class="kicker" id="kicker">shelf by shelf · what you have, what runs out</p>
+  <h1 id="h1">Your pantry, priced and dated.</h1>
+  <p class="lead" id="lead">Every shelf holds its items as shelf-edge labels: how much is left, what it cost, and when it goes off. Anything down to its last one drops onto the shopping list by itself, and an expiry dot turns amber then red before you find out the hard way.</p>
+  <div class="rails" id="stats">
+    <div class="stat"><span class="n" id="statItems">0</span><span class="l" id="statItemsL">items on the shelves</span></div>
+    <div class="stat"><span class="n" id="statLow">0</span><span class="l" id="statLowL">running out</span></div>
+    <div class="stat"><span class="n" id="statSoon">0</span><span class="l" id="statSoonL">going off soon</span></div>
+    <div class="stat"><span class="n" id="statValue">0</span><span class="l" id="statValueL">shelf value</span></div>
+  </div>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Search the shelves…" aria-label="Search the shelves">
+    <button class="btn" id="addtoggle" type="button">Add an item</button>
+  </div>
+  <form id="addform" class="addform" hidden novalidate>
+    <div class="frow">
+      <div class="f"><label for="fname">Item</label><input id="fname" placeholder="Milk"><div class="err" id="e_name"></div></div>
+      <div class="f"><label for="fcat">Shelf</label><select id="fcat"></select><div class="err" id="e_cat"></div></div>
+    </div>
+    <div class="frow">
+      <div class="f"><label for="fqty">How many</label><input id="fqty" inputmode="decimal" placeholder="2"><div class="err" id="e_qty"></div></div>
+      <div class="f"><label for="funit">Unit</label><select id="funit"></select><div class="err" id="e_unit"></div></div>
+      <div class="f"><label for="fprice">Price each</label><input id="fprice" inputmode="decimal" placeholder="32"><div class="err" id="e_price"></div></div>
+    </div>
+    <div class="frow">
+      <div class="f"><label for="fexp">Goes off on</label><input id="fexp" inputmode="numeric" placeholder="dd/mm/yyyy"><div class="err" id="e_exp"></div></div>
+    </div>
+    <div class="btnrow"><button class="btn" type="submit">Put it on the shelf</button><button class="btn ghost" id="addcancel" type="button">Cancel</button></div>
+  </form>
+  <section id="shelves" class="shelves"></section>
+  <section class="list">
+    <h2 id="listH">Shopping list</h2>
+    <p class="note" id="listP">Anything down to its last one lands here by itself. Tick it off when it is bought.</p>
+    <ul id="shop" class="shop"></ul>
+  </section>
+</main>
+<footer>
+  <p><b><bdi dir="rtl">احمد عصام محمد توفيق حسن</bdi></b> · <span id="footcontact">01203151804</span> · <a href="https://wa.me/201203151804">WhatsApp</a></p>
+  <p id="fnote">Demo pantry: items, prices and dates are sample records kept in this browser. Nothing is bought or delivered and 01203151804 is a contact number only.</p>
+  <p><a href="guide.html" id="footguide">How to use MOUN (PDF)</a></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
