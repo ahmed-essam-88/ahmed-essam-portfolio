@@ -100,3 +100,6 @@ footer p{margin:0 0 6px}
   .stat{flex:1 1 40%}
   .labelacts button{flex:1 1 46%}
 }
+
+/* footer links: underline drawn as a border so Arabic text is never crossed by the line */
+footer a,footer a:visited{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;border-bottom:0;padding-bottom:0}

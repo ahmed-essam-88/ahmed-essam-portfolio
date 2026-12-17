@@ -38,6 +38,11 @@ function load() {
 let items = load();
 const save = () => localStorage.setItem(K, JSON.stringify(items));
 const titleOf = (it) => (typeof it.title === "object" ? (it.title[lang] || it.title.en) : it.title);
+const ar2en = (v) => String(v).replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660));
+const dmy = (iso) => { const p = String(iso).split("-"); return p.length === 3 ? p[2] + "/" + p[1] + "/" + p[0] : String(iso); };
+const iso = (v) => { const m = ar2en(v).trim().match(/^([0-9]{1,2})\/([0-9]{1,2})\/([0-9]{4})$/); if (!m) return "";
+  const d = Number(m[1]), mo = Number(m[2]), y = Number(m[3]); const t = new Date(y, mo - 1, d);
+  if (t.getFullYear() !== y || t.getMonth() !== mo - 1 || t.getDate() !== d) return ""; return y + "-" + String(mo).padStart(2, "0") + "-" + String(d).padStart(2, "0"); };
 const daysOf = (it) => Math.max(0, Math.round((new Date(today() + "T00:00:00") - new Date(it.since + "T00:00:00")) / 86400000));
 
 function applyLang() {
@@ -51,6 +56,7 @@ function applyLang() {
   document.getElementById("title").placeholder = t("ph");
   document.getElementById("title").setAttribute("aria-label", t("ph"));
   document.getElementById("since").setAttribute("aria-label", t("since"));
+  document.getElementById("since").placeholder = lang === "ar" ? "يوم/شهر/سنة" : "dd/mm/yyyy";
   document.getElementById("addbtn").textContent = t("add");
 }
 
@@ -68,7 +74,7 @@ function render() {
         <button class="lamp" data-toggle="${esc(it.id)}" aria-label="${esc(titleOf(it))}"></button>
         <div class="body">
           <b>${esc(titleOf(it))}</b>
-          <span>${t("since")} ${esc(it.since)} · ${d === 0 ? t("today") : d + " " + (d === 1 ? t("day") : t("days"))}</span>
+          <span>${t("since")} ${esc(dmy(it.since))} · ${d === 0 ? t("today") : d + " " + (d === 1 ? t("day") : t("days"))}</span>
         </div>
         <span class="stamp">${t("arrived")}</span>
         <button class="del" data-del="${esc(it.id)}" aria-label="${t("del")}">×</button>
@@ -86,14 +92,14 @@ function render() {
   }));
 }
 
-document.getElementById("since").value = today();
+document.getElementById("since").value = dmy(today());
 document.getElementById("addf").addEventListener("submit", (e) => {
   e.preventDefault();
   const title = document.getElementById("title").value.trim();
   const msg = document.getElementById("msg");
   if (!title) { msg.textContent = t("need"); return; }
   msg.textContent = "";
-  items.unshift({ id: "i" + Date.now(), title: title.slice(0, 60), since: document.getElementById("since").value || today(), arrived: false });
+  items.unshift({ id: "i" + Date.now(), title: title.slice(0, 60), since: iso(document.getElementById("since").value) || today(), arrived: false });
   save();
   document.getElementById("title").value = "";
   render();

@@ -123,3 +123,6 @@ footer p{margin:0 0 6px}
   .tw td:before{content:attr(data-label);display:block;font:400 9px/1 "Courier New",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--ink2);margin-bottom:3px}
   .tw td b{white-space:nowrap}
 }
+
+/* footer links: underline drawn as a border so Arabic text is never crossed by the line */
+footer a,footer a:visited{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;border-bottom:0;padding-bottom:0}

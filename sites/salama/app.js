@@ -69,6 +69,12 @@ const saveBookings = (l) => localStorage.setItem(KEYB, JSON.stringify(l));
 const ymd = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
 const today = () => ymd(new Date());
 
+const ar2en = (v) => String(v).replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660));
+const dmy = (v) => { const p = String(v).split("-"); return p.length === 3 ? p[2] + "/" + p[1] + "/" + p[0] : String(v); };
+const isoOf = (v) => { const m = ar2en(v).trim().match(/^([0-9]{1,2})\/([0-9]{1,2})\/([0-9]{4})$/); if (!m) return "";
+  const d = Number(m[1]), mo = Number(m[2]), y = Number(m[3]); const t = new Date(y, mo - 1, d);
+  if (t.getFullYear() !== y || t.getMonth() !== mo - 1 || t.getDate() !== d) return ""; return y + "-" + String(mo).padStart(2, "0") + "-" + String(d).padStart(2, "0"); };
+const PH = () => (lang === "ar" ? "يوم/شهر/سنة" : "dd/mm/yyyy");
 function nextDue(u) { const d = new Date(u.last + "T00:00:00"); d.setFullYear(d.getFullYear() + 1); return ymd(d); }
 function daysTo(u) { return Math.round((new Date(nextDue(u) + "T00:00:00") - new Date(today() + "T00:00:00")) / 86400000); }
 function st(u) { const d = daysTo(u); return d < 0 ? "late" : d <= 60 ? "soon" : "ok"; }
@@ -114,7 +120,7 @@ function renderHome(app) {
       <div class="tw"><table><thead><tr><th>${t("code")}</th><th>${t("zone")}</th><th>${t("type")}</th><th>${t("size")}</th><th>${t("last")}</th><th>${t("next")}</th><th>${t("status")}</th><th></th></tr></thead>
       <tbody>${list.map((u) => `<tr class="${st(u) === "late" ? "overdue" : ""}">
         <td data-label="${t("code")}"><b>${esc(u.code)}</b></td><td data-label="${t("zone")}">${zoneName(u.zone)}</td><td data-label="${t("type")}">${typeName(u.type)}</td><td data-label="${t("size")}">${esc(u.size)}</td>
-        <td data-label="${t("last")}">${esc(u.last)}</td><td data-label="${t("next")}">${nextDue(u)}</td>
+        <td data-label="${t("last")}">${esc(dmy(u.last))}</td><td data-label="${t("next")}">${esc(dmy(nextDue(u)))}</td>
         <td data-label="${t("status")}"><span class="light ${st(u)}"></span><span class="tag">${t(st(u))}</span></td>
         <td class="acts"><a class="btn ghost" href="#/book/${u.id}" style="padding:8px 10px;font-size:11px">${t("book")}</a></td>
       </tr>`).join("")}</tbody></table></div>
@@ -125,8 +131,8 @@ function renderHome(app) {
           <label>${t("zone")}<select name="zone">${ZONES.map((z) => `<option value="${z[0]}">${z[lang === "ar" ? 2 : 1]}</option>`).join("")}</select></label>
           <label>${t("type")}<select name="type">${TYPES.map((x) => `<option value="${x[0]}">${x[lang === "ar" ? 2 : 1]}</option>`).join("")}</select></label>
           <label>${t("size")}<input name="size" maxlength="12" placeholder="6 kg"></label>
-          <label>${t("installed")}<input name="installed" type="date" value="${today()}" required></label>
-          <label>${t("last")}<input name="last" type="date" value="${today()}" required></label>
+          <label>${t("installed")}<input name="installed" type="text" inputmode="numeric" autocomplete="off" placeholder="${PH()}" value="${dmy(today())}" required></label>
+          <label>${t("last")}<input name="last" type="text" inputmode="numeric" autocomplete="off" placeholder="${PH()}" value="${dmy(today())}" required></label>
         </div>
         <p style="margin-top:14px"><button class="btn" type="submit">${t("save")}</button></p>
       </form>
@@ -136,7 +142,7 @@ function renderHome(app) {
     const f = new FormData(e.target);
     const l = units();
     l.unshift({ id: "u" + Date.now(), code: String(f.get("code")).slice(0, 20), zone: f.get("zone"), type: f.get("type"),
-      size: String(f.get("size") || "").slice(0, 12), installed: f.get("installed"), last: f.get("last") });
+      size: String(f.get("size") || "").slice(0, 12), installed: isoOf(String(f.get("installed"))) || today(), last: isoOf(String(f.get("last"))) || today() });
     saveUnits(l); render();
   });
 }
@@ -153,7 +159,7 @@ function renderBook(app, id) {
         <div class="grid">
           <label>${t("name")}<input name="name" required maxlength="50"></label>
           <label>${t("phone")}<input name="phone" required maxlength="20" inputmode="tel"></label>
-          <label>${t("date")}<input name="date" type="date" value="${today()}" required></label>
+          <label>${t("date")}<input name="date" type="text" inputmode="numeric" autocomplete="off" placeholder="${PH()}" value="${dmy(today())}" required></label>
           <label>${t("note")}<input name="note" maxlength="120"></label>
         </div>
         <p style="margin-top:14px"><button class="btn" type="submit">${t("send")}</button></p>
@@ -166,11 +172,11 @@ function renderBook(app, id) {
     const ref = "SL-" + Math.random().toString(36).slice(2, 6).toUpperCase();
     const l = bookings();
     l.unshift({ ref, unit: u.id, code: u.code, name: String(f.get("name")).slice(0, 50), phone: String(f.get("phone")).slice(0, 20),
-      date: f.get("date"), note: String(f.get("note") || "").slice(0, 120), at: today() });
+      date: isoOf(String(f.get("date"))) || today(), note: String(f.get("note") || "").slice(0, 120), at: today() });
     saveBookings(l);
     e.target.style.display = "none";
     document.getElementById("out").innerHTML = `<div class="ticket"><p class="tag">${t("done")}</p><p class="code">${ref}</p>
-      <p>${esc(u.code)} · ${esc(String(f.get("date")))}</p><p class="note" style="margin-bottom:0">${t("sample")}</p></div>`;
+      <p>${esc(u.code)} · ${esc(dmy(isoOf(String(f.get("date"))) || today()))}</p><p class="note" style="margin-bottom:0">${t("sample")}</p></div>`;
   });
 }
 
@@ -178,7 +184,7 @@ function renderBookings(app) {
   const l = bookings();
   app.innerHTML = `<section class="sheet"><h2>${t("bookings")}</h2><p class="lead">${t("bookingsLead")}</p>
     ${l.length ? `<div class="tw"><table><thead><tr><th>${t("ref")}</th><th>${t("unit")}</th><th>${t("when")}</th><th>${t("contact")}</th></tr></thead><tbody>
-      ${l.map((b) => `<tr><td data-label="${t("ref")}"><b>${esc(b.ref)}</b></td><td data-label="${t("unit")}">${esc(b.code)}</td><td data-label="${t("when")}">${esc(b.date)}</td><td data-label="${t("contact")}">${esc(b.name)}<br><span class="tag">${esc(b.phone)}</span></td></tr>`).join("")}
+      ${l.map((b) => `<tr><td data-label="${t("ref")}"><b>${esc(b.ref)}</b></td><td data-label="${t("unit")}">${esc(b.code)}</td><td data-label="${t("when")}">${esc(dmy(b.date))}</td><td data-label="${t("contact")}">${esc(b.name)}<br><span class="tag">${esc(b.phone)}</span></td></tr>`).join("")}
     </tbody></table></div>` : `<p class="empty">${t("none")}</p>`}</section>`;
 }
 
@@ -186,7 +192,7 @@ function renderDesk(app) {
   const l = bookings();
   app.innerHTML = `<section class="sheet"><h2>${t("desk")}</h2><p class="lead">${t("deskLead")}</p>
     ${l.length ? `<div class="tw"><table><thead><tr><th>${t("ref")}</th><th>${t("unit")}</th><th>${t("when")}</th><th>${t("contact")}</th><th>${t("note")}</th><th></th></tr></thead><tbody>
-      ${l.map((b, i) => `<tr><td data-label="${t("ref")}"><b>${esc(b.ref)}</b></td><td data-label="${t("unit")}">${esc(b.code)}</td><td data-label="${t("when")}">${esc(b.date)}</td>
+      ${l.map((b, i) => `<tr><td data-label="${t("ref")}"><b>${esc(b.ref)}</b></td><td data-label="${t("unit")}">${esc(b.code)}</td><td data-label="${t("when")}">${esc(dmy(b.date))}</td>
         <td data-label="${t("contact")}">${esc(b.name)}<br><span class="tag">${esc(b.phone)}</span></td><td data-label="${t("note")}">${esc(b.note || "—")}</td>
         <td class="acts"><button class="btn" data-mark="${i}" style="padding:9px 11px;font-size:11px">${t("mark")}</button></td></tr>`).join("")}
     </tbody></table></div>` : `<p class="empty">${t("none")}</p>`}</section>`;

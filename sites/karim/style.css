@@ -71,3 +71,6 @@ th{background:#14453C;color:var(--mustard);font:700 10.5px/1 ui-monospace,monosp
   .tw td.acts{padding-top:10px}
   .tw td.acts .chip{margin-top:6px}
 }
+
+/* footer links: underline drawn as a border so Arabic text is never crossed by the line */
+footer a,footer a:visited{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;border-bottom:0;padding-bottom:0}

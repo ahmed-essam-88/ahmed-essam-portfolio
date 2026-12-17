@@ -139,3 +139,6 @@ footer p{margin:4px 0}
   .rail{width:14px;background-size:14px 18px}
   .page{margin-inline-start:14px}
 }
+
+/* footer links: underline drawn as a border so Arabic text is never crossed by the line */
+footer a,footer a:visited{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;border-bottom:0;padding-bottom:0}

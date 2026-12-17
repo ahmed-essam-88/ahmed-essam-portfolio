@@ -125,3 +125,6 @@ footer p{margin:5px 0}
   .tw td.acts{white-space:normal !important;padding-top:10px}
   .tw td.acts .btn{margin-inline-end:6px;margin-top:6px}
 }
+
+/* footer links: underline drawn as a border so Arabic text is never crossed by the line */
+footer a,footer a:visited{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;border-bottom:0;padding-bottom:0}

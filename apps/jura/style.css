@@ -50,3 +50,6 @@ button.submit{margin-top:14px;font:700 12px/1 "Space Mono",ui-monospace,monospac
 footer{border-top:1px solid var(--line);padding:14px 16px 24px;font-size:11px;color:var(--mute)}
 footer p{margin:4px 0}
 @media (max-width:620px){ .grid{grid-template-columns:1fr} main{padding:16px 12px 26px} }
+
+/* footer links: underline drawn as a border so Arabic text is never crossed by the line */
+footer a,footer a:visited{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;border-bottom:0;padding-bottom:0}

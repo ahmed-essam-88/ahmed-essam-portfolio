@@ -34,3 +34,6 @@ input{font:600 22px/1.2 Archivo,monospace;padding:14px 12px;border:2px solid var
 .fnote{margin:0;color:#6b6b66;font-size:12.5px;max-width:56ch}
 .fcontact{font:600 12.5px/1.7 ui-monospace,monospace}
 .back{border:0;background:none;font:600 12px/1 ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;cursor:pointer;color:#6b6b66;padding:0;margin-bottom:18px}
+
+/* footer links: underline drawn as a border so Arabic text is never crossed by the line */
+footer a,footer a:visited{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;border-bottom:0;padding-bottom:0}

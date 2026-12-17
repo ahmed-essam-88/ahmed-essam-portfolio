@@ -41,3 +41,6 @@ h1{font-family:"Space Grotesk","Segoe UI",sans-serif;font-size:22px;margin:0 0 4
 footer{border-top:1px solid var(--line);padding:12px 16px 20px;font-size:11px;color:var(--mute);max-width:680px;margin:0 auto}
 footer p{margin:4px 0}
 @media (max-width:520px){ .addbar form{flex-wrap:wrap} .addbar input#since{width:100%} .addbar button{width:100%} }
+
+/* footer links: underline drawn as a border so Arabic text is never crossed by the line */
+footer a,footer a:visited{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;border-bottom:0;padding-bottom:0}

@@ -91,3 +91,6 @@ footer p{margin:4px 0}
   .hooks{overflow-x:auto}
   .hook{flex:0 0 78%}
 }
+
+/* footer links: underline drawn as a border so Arabic text is never crossed by the line */
+footer a,footer a:visited{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;border-bottom:0;padding-bottom:0}

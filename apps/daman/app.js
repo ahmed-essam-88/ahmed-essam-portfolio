@@ -49,6 +49,12 @@ const L = {
   restored: ["Backup restored.", "النسخة رجعت."],
   badfile: ["That file is not a DAMAN backup.", "الملف ده مش نسخة من ضمان."]
 };
+const ar2en = (v) => String(v).replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660));
+const dmy = (v) => { const p = String(v).split("-"); return p.length === 3 ? p[2] + "/" + p[1] + "/" + p[0] : String(v); };
+const isoOf = (v) => { const m = ar2en(v).trim().match(/^([0-9]{1,2})\/([0-9]{1,2})\/([0-9]{4})$/); if (!m) return "";
+  const d = Number(m[1]), mo = Number(m[2]), y = Number(m[3]); const t = new Date(y, mo - 1, d);
+  if (t.getFullYear() !== y || t.getMonth() !== mo - 1 || t.getDate() !== d) return ""; return y + "-" + String(mo).padStart(2, "0") + "-" + String(d).padStart(2, "0"); };
+const PH = () => (lang === "ar" ? "يوم/شهر/سنة" : "dd/mm/yyyy");
 const CATS = [["appliance","Appliance","أجهزة منزلية"],["electronics","Electronics","إلكترونيات"],["furniture","Furniture","أثاث"],["vehicle","Vehicle","عربية"],["other","Other","حاجات تانية"]];
 const KEY = "daman.items.v1";
 let lang = localStorage.getItem("daman.lang") || "en";
@@ -105,6 +111,8 @@ function applyLang() {
     const parts = el.getAttribute("data-ph").split("|");
     el.placeholder = lang === "ar" ? (parts[1] || parts[0]) : parts[0];
   });
+  const bi = document.querySelector('input[name="bought"]');
+  if (bi) bi.placeholder = PH();
   const imp = document.querySelector(".file");
   if (imp) imp.childNodes[0].nodeValue = t("import");
   document.getElementById("q").placeholder = t("search");
@@ -142,13 +150,13 @@ function renderList() {
     return `<article class="item">
       <div>
         <h3>${esc(i.name)} <span class="pill ${st}">${statusText(st)}</span></h3>
-        <p class="meta">${catName(i.cat)} · ${t("shop")}: ${esc(i.shop || "—")} · ${t("bought")}: ${esc(i.bought)}${endDate(i) ? " · " + t("ends") + ": " + endDate(i) : ""} · ${Number(i.price || 0).toLocaleString("en-US")} EGP</p>
+        <p class="meta">${catName(i.cat)} · ${t("shop")}: ${esc(i.shop || "—")} · ${t("bought")}: ${esc(dmy(i.bought))}${endDate(i) ? " · " + t("ends") + ": " + dmy(endDate(i)) : ""} · ${Number(i.price || 0).toLocaleString("en-US")} EGP</p>
         ${i.note ? `<p class="meta">${esc(i.note)}</p>` : ""}
         <div class="log">
           <h4>${t("service")}</h4>
           ${(i.log || []).length ? `<ul>${i.log.map((s) => `<li><b>${esc(s.d)}</b> — ${esc(s.n)}</li>`).join("")}</ul>` : `<p class="meta">—</p>`}
           <form class="acts2" data-log="${i.id}">
-            <input type="date" name="d" value="${today()}" required style="width:auto">
+            <input type="text" name="d" inputmode="numeric" autocomplete="off" placeholder="${PH()}" value="${dmy(today())}" required style="width:auto">
             <input name="n" required maxlength="120" placeholder="${t("svcnote")}" style="width:auto;flex:1">
             <button class="ghost" type="submit">${t("addservice")}</button>
           </form>
@@ -169,7 +177,7 @@ function renderList() {
     const fd = new FormData(f), list2 = load(), it = list2.find((x) => x.id === f.dataset.log);
     if (!it) return;
     it.log = it.log || [];
-    it.log.push({ d: String(fd.get("d")), n: String(fd.get("n")).slice(0, 120) });
+    it.log.push({ d: isoOf(String(fd.get("d"))) || today(), n: String(fd.get("n")).slice(0, 120) });
     save(list2); renderAll();
   }));
 }
@@ -203,7 +211,7 @@ document.getElementById("add").addEventListener("submit", (e) => {
   const list = load();
   list.unshift({
     id: "i" + Date.now(), name: String(fd.get("name")).slice(0, 60), cat: String(fd.get("cat")),
-    shop: String(fd.get("shop") || "").slice(0, 40), bought: String(fd.get("bought")),
+    shop: String(fd.get("shop") || "").slice(0, 40), bought: isoOf(String(fd.get("bought"))) || today(),
     months: Number(fd.get("months") || 0), price: Number(fd.get("price") || 0),
     note: String(fd.get("note") || "").slice(0, 200), log: []
   });

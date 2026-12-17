@@ -33,6 +33,11 @@ let lang = localStorage.getItem("jura.lang") || "en";
 const t = (k) => (UI[k] ? UI[k][lang === "ar" ? 1 : 0] : k);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const ymd = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
+const ar2en = (v) => String(v).replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660));
+const dmy = (iso) => { const p = String(iso).split("-"); return p.length === 3 ? p[2] + "/" + p[1] + "/" + p[0] : String(iso); };
+const iso = (v) => { const m = ar2en(v).trim().match(/^([0-9]{1,2})\/([0-9]{1,2})\/([0-9]{4})$/); if (!m) return "";
+  const d = Number(m[1]), mo = Number(m[2]), y = Number(m[3]); const t = new Date(y, mo - 1, d);
+  if (t.getFullYear() !== y || t.getMonth() !== mo - 1 || t.getDate() !== d) return ""; return y + "-" + String(mo).padStart(2, "0") + "-" + String(d).padStart(2, "0"); };
 const today = () => ymd(new Date());
 const dayIndex = (start) => Math.round((new Date(today() + "T00:00:00") - new Date(start + "T00:00:00")) / 86400000) + 1;
 
@@ -79,7 +84,7 @@ function render() {
       return `<section class="med">
         <button class="kill" data-del="${esc(m.id)}" aria-label="${t("remove")}">×</button>
         <h2>${esc(nameOf(m))}</h2>
-        <p class="meta">${m.per} ${t("perDay")} · ${m.days} ${t("forDays")} · ${t("started")} ${esc(m.start)}${over ? " · " + t("finished") : ""}</p>
+        <p class="meta">${m.per} ${t("perDay")} · ${m.days} ${t("forDays")} · ${t("started")} ${esc(dmy(m.start))}${over ? " · " + t("finished") : ""}</p>
         <div class="doses">${Array.from({ length: m.per }, (_, i) => `<button class="dose ${m.taken.includes(i) ? "on" : ""}" data-med="${esc(m.id)}" data-i="${i}" ${over ? "disabled" : ""}>${t("dose")} ${i + 1}</button>`).join("")}</div>
         <p class="prog">${m.taken.length} ${t("of")} ${m.per} ${t("taken")}${over ? "" : " · " + t("today")}</p>
       </section>`;
@@ -90,7 +95,7 @@ function render() {
         <label>${t("name")}<input id="mname" maxlength="40" placeholder="${t("namePh")}"></label>
         <label>${t("perDayF")}<select id="mper"><option>1</option><option selected>2</option><option>3</option><option>4</option></select></label>
         <label>${t("daysF")}<select id="mdays"><option>3</option><option selected>7</option><option>10</option><option>14</option><option>30</option></select></label>
-        <label>${t("startF")}<input id="mstart" type="date"></label>
+        <label>${t("startF")}<input id="mstart" type="text" inputmode="numeric" autocomplete="off" placeholder="${lang === "ar" ? "يوم/شهر/سنة" : "dd/mm/yyyy"}"></label>
       </div>
       <button class="submit" type="submit">${t("add")}</button>
       <p class="msg" id="msg"></p>
@@ -105,7 +110,7 @@ function render() {
     plan = plan.filter((x) => x.id !== b.dataset.del); save(); render();
   }));
   const startEl = document.getElementById("mstart");
-  startEl.value = today();
+  startEl.value = dmy(today());
   document.getElementById("addf").addEventListener("submit", (e) => {
     e.preventDefault();
     const nm = document.getElementById("mname").value.trim();
@@ -113,7 +118,7 @@ function render() {
     if (!nm) { msg.textContent = t("need"); return; }
     msg.textContent = "";
     plan.push({ id: "m" + Date.now(), name: nm.slice(0, 40), per: Number(document.getElementById("mper").value),
-      days: Number(document.getElementById("mdays").value), start: startEl.value || today(), taken: [] });
+      days: Number(document.getElementById("mdays").value), start: iso(startEl.value) || today(), taken: [] });
     save(); render();
   });
 }

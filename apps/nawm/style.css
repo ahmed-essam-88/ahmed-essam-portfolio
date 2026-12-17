@@ -39,3 +39,6 @@ main{max-width:560px;margin:0 auto;padding:18px 16px 210px;position:relative}
 h1{font:700 20px/1.3 Sora,sans-serif;margin:0 0 4px}
 .sub{color:var(--muted);margin:0 0 14px;font-size:14px}
 @media(max-width:420px){.wheel{width:280px;height:280px;inset-inline-end:-70px}}
+
+/* footer links: underline drawn as a border so Arabic text is never crossed by the line */
+footer a,footer a:visited{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;border-bottom:0;padding-bottom:0}

@@ -32,3 +32,6 @@ input,select{font:600 20px/1.2 Barlow,monospace;padding:12px;border:1px solid va
 h1{font:700 26px/1.2 "Barlow Condensed",Barlow,sans-serif;letter-spacing:.02em;margin:0 0 4px}
 .sub{color:#9aa1ab;margin:0 0 18px;font-size:14.5px}
 .ghost{border:1px solid var(--line);background:#33383f;color:var(--text);font:600 12px/1 ui-monospace,monospace;padding:9px 12px;cursor:pointer;text-decoration:none;display:inline-block;letter-spacing:.06em}
+
+/* footer links: underline drawn as a border so Arabic text is never crossed by the line */
+footer a,footer a:visited{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;border-bottom:0;padding-bottom:0}

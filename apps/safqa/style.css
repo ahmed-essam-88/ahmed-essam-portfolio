@@ -49,3 +49,6 @@ input{font:inherit;padding:12px 13px;border:1px solid var(--line);border-radius:
 .fnote{margin:0;color:var(--mute);font-size:12.5px;max-width:58ch}
 .fcontact{font:600 12.5px/1.7 ui-monospace,monospace}
 @media(max-width:620px){.answers{grid-template-columns:1fr}.top{flex-wrap:wrap}}
+
+/* footer links: underline drawn as a border so Arabic text is never crossed by the line */
+footer a,footer a:visited{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;border-bottom:0;padding-bottom:0}
