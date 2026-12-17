@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>MARAKIB · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Helvetica Neue",Arial,sans-serif;color:#12242E;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #CBD6DC;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt}
+th,td{border:1px solid #B9C6CD;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#F7FAFB}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#F7FAFB;padding:0 .6mm}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #12303F;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#5C6F7A;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>MARAKIB · مراكب</h1><p class="k">Boatyard slipway · حوض الترسانة · 01203151804</p></div>
+
+<h1>How to use MARAKIB</h1>
+<p>MARAKIB books a hull onto the slip. You give the hull's length and beam in whole metres and pick a job. The page gives the hours on the hull, the working days on the slip, the launch date and the price. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample boatyard. The jobs, the rates and the orders are demo records kept in this browser. No hull is scraped and nothing is charged. 01203151804 is a contact number only, not a number to transfer to.</p>
+
+<h2>1. The two tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Slipway</td><td>The hull drawing, the three inputs, the three job figures and the five figures. This is where a hull is booked in.</td></tr>
+<tr><td>Orders</td><td>Every order saved in this browser, newest first, with the job, both measures, the hours, the days, the rate, the price, the launch date and the day it was booked. Each one can be deleted.</td></tr>
+</table>
+<p>Guide opens this document. The last button in the tab row switches the page between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The hull</h2>
+<p>The hull is drawn in section, to scale. The dashed line across the middle is the waterline. The cream part above it is the freeboard, the part of the hull out of the water, and the copper part below it is the antifoul band, the part the job actually covers. A longer hull draws longer and a wider one draws deeper, so 4 metres is a short shallow section and 24 metres is a long deep one. The line above the hull names the length and the job; the two chips under the pane name the waterline and the draft.</p>
+
+<h2>3. The inputs</h2>
+<table>
+<tr><th>Field</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Length (m)</td><td>A whole number of metres from 4 to 24.</td><td>Enter a length in whole metres, from 4 to 24.</td></tr>
+<tr><td>Beam (m)</td><td>A whole number of metres from 1 to 6. The beam changes the drawing only; it does not change the hours or the price.</td><td>Enter a beam in whole metres, from 1 to 6.</td></tr>
+<tr><td>Job</td><td>Scrape and sand at 2 hours per metre and 250 EGP/m, Antifoul at 3 and 480, Polish topsides at 1 and 180. Both the hours and the rate are written into the option.</td><td>Choose a job. (One is always selected, so this cannot appear.)</td></tr>
+</table>
+<p>The error appears under its own field and clears as soon as the value is valid. While a field is invalid the drawing and the figures keep the last valid numbers.</p>
+
+<h2>4. Hours, days and the launch</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Hours on the hull</td><td>The length in metres times the job's hours per metre: 12 metres of antifoul at 3 is 36 hours.</td></tr>
+<tr><td>Working days</td><td>The hours divided by six hours on the slip a day, rounded up, so a part day still takes a day: 36 hours is 6 days, and 21 hours is 4 days.</td></tr>
+<tr><td>Launch on</td><td>Today plus the working days, written as a day, a month name and a year.</td></tr>
+<tr><td>Price (EGP)</td><td>The length times the job rate, in whole pounds.</td></tr>
+<tr><td>Rate (EGP/m)</td><td>The job rate as a clean number: the unit is in the label, not on the figure.</td></tr>
+</table>
+
+<h2>5. Book the slip and save order</h2>
+<p>The button checks the two numbers. If they pass it saves an order and shows <b>Order saved.</b>; if not, nothing is saved and the error appears under the field.</p>
+<p>An order keeps its reference, the job, the length, the beam, the hours, the days, the rate, the price, the launch date and the day it was booked. The reference is <code>MRK-26-0001</code>, then <code>MRK-26-0002</code>, in the order they were saved; deleting one does not renumber the rest, and an order keeps the hours and the price it was issued at.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Length</th><th>Beam</th><th>Job</th><th>Hours</th><th>Working days</th><th>Price (EGP)</th></tr>
+<tr><td>12 m</td><td>4 m</td><td>Antifoul, 3 h/m, 480</td><td>36</td><td>6</td><td>5,760</td></tr>
+<tr><td>7 m</td><td>2 m</td><td>Antifoul, 3 h/m, 480</td><td>21</td><td>4</td><td>3,360</td></tr>
+<tr><td>9 m</td><td>3 m</td><td>Scrape and sand, 2 h/m, 250</td><td>18</td><td>3</td><td>2,250</td></tr>
+<tr><td>24 m</td><td>6 m</td><td>Scrape and sand, 2 h/m, 250</td><td>48</td><td>8</td><td>6,000</td></tr>
+<tr><td>4 m</td><td>1 m</td><td>Polish topsides, 1 h/m, 180</td><td>4</td><td>1</td><td>720</td></tr>
+</table>
+<p>Check the second row by hand, because it is the one that rounds: 7 metres of antifoul at 3 hours is 21 hours, and 21 hours at six a day is three and a half days, which is four working days on the slip. The price is 7 at 480, which is 3,360.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>3 or 25 in the length:</b> the field error appears and nothing is saved.</li>
+<li><b>0 or 7 in the beam:</b> the same, with the beam error.</li>
+<li><b>12.5 in either field:</b> rejected, because both are whole metres.</li>
+<li><b>A part day:</b> always rounds up, so the launch is never promised before the work can finish.</li>
+<li><b>A very short job:</b> 4 metres of polish is 4 hours, which is one working day, not a fraction of one.</li>
+<li><b>Orders with none saved:</b> shows <b>No orders yet. Book a hull on the Slipway tab and it lands here.</b></li>
+<li><b>Delete:</b> the order goes at once and <b>Order deleted.</b> appears at the top of the Orders tab. There is no undo.</li>
+<li><b>Reloading:</b> the orders stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, and every number is written in Arabic-Indic digits (١٢ not 12). References such as <code>MRK-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. A date is a day, a month name and a year, ٢٣ ديسمبر ٢٠٢٦, never digits with hyphens. The labels carry their units, السعر (جنيه) and الفئة (جنيه/م), so each figure stays a clean number.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام مراكب</h1>
+<p>مراكب بتحجز جسم في الحوض. بتدي طول الجسم وعرضه بالمتر الصحيح وتختار الشغل. والصفحة بتطلع الساعات على الجسم، وأيام الشغل في الحوض، ويوم النزول، والسعر. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>دي ترسانة تجريبية. الأعمال والأسعار والأوردرات سجلات تجريبية محفوظة في المتصفح ده. مفيش جسم بيتكشط ولا فلوس بتتحصل. 01203151804 رقم للتواصل بس، مش رقم للتحويل.</p>
+
+<h2>١. التبويبين</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الحوض</td><td>رسمة الجسم والتلات مدخلات وتلات أرقام الشغل والخمس أرقام. هنا الجسم بيتحجز.</td></tr>
+<tr><td>الأوردرات</td><td>كل أوردر محفوظ في المتصفح ده، الأحدث الأول، بالشغل والمقاسين والساعات والأيام والفئة والسعر ويوم النزول ويوم الحجز. كل واحد ينفع يتحذف.</td></tr>
+</table>
+<p>الدليل بيفتح المستند ده. وآخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الجسم</h2>
+<p>الجسم مرسوم مقطع بمقياس. الخط المتقطّع في النص هو خط الماء. الجزء الكريمي اللي فوقه هو الطفو، الجزء اللي بره المية، والجزء النحاسي اللي تحته هو شريط الدهان ضد الطحالب، وهو الجزء اللي الشغل بيغطيه فعلًا. الجسم الأطول بيترسم أطول والأعرض بيترسم أعمق، فـ ٤ متر مقطع قصير وضحل و٢٤ متر مقطع طويل وعميق. والسطر فوق الجسم بيكتب الطول والشغل، والشيبستين تحت اللوحة بيسموا خط الماء والغاطس.</p>
+
+<h2>٣. المدخلات</h2>
+<table>
+<tr><th>الحقل</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>الطول (م)</td><td>رقم صحيح بالمتر من ٤ لـ ٢٤.</td><td>اكتب طول بالمتر الصحيح، من ٤ لـ ٢٤.</td></tr>
+<tr><td>العرض (م)</td><td>رقم صحيح بالمتر من ١ لـ ٦. العرض بيغيّر الرسمة بس؛ مبيغيّرش الساعات ولا السعر.</td><td>اكتب عرض بالمتر الصحيح، من ١ لـ ٦.</td></tr>
+<tr><td>الشغل</td><td>تكشيط وصنفرة بـ ٢ ساعة/م و٢٥٠ جنيه/م، دهان ضد الطحالب بـ ٣ و٤٨٠، تلميع الجوانب بـ ١ و١٨٠. الساعات والفئة الاتنين مكتوبين جوه الاختيار.</td><td>اختر الشغل. (فيه واحد مختار دايمًا، فالخطأ ده مش بيظهر.)</td></tr>
+</table>
+<p>الخطأ بيظهر تحت حقله وبيتشال أول ما القيمة تبقى صح. وطول ما فيه حقل غلط، الرسمة والأرقام بيفضلوا على آخر قيم صحيحة.</p>
+
+<h2>٤. الساعات والأيام والنزول</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>الساعات على الجسم</td><td>الطول بالمتر في ساعات الشغل للمتر: ١٢ متر دهان عند ٣ = ٣٦ ساعة.</td></tr>
+<tr><td>أيام الشغل</td><td>الساعات مقسومة على ست ساعات في اليوم في الحوض، مرفوعة لأعلى، فاليوم الناقص بياخد يوم: ٣٦ ساعة = ٦ أيام، و٢١ ساعة = ٤ أيام.</td></tr>
+<tr><td>النزول في</td><td>النهاردة زائد أيام الشغل، مكتوب يوم وشهر بالسنة.</td></tr>
+<tr><td>السعر (جنيه)</td><td>الطول في فئة الشغل، بالجنيه الصحيح.</td></tr>
+<tr><td>الفئة (جنيه/م)</td><td>فئة الشغل كرقم نضيف: الوحدة في اللافتة، مش على الرقم.</td></tr>
+</table>
+
+<h2>٥. احجز الحوض واحفظ الأوردر</h2>
+<p>الزرار بيتأكد من الرقمين. لو عدّوا بيحفظ أوردر وبيكتب <b>الأوردر اتحفظ.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الحقل.</p>
+<p>الأوردر بتحفظ رقمها والشغل والطول والعرض والساعات والأيام والفئة والسعر ويوم النزول ويوم الحجز. الرقم بيبقى <code>MRK-26-0001</code> وبعده <code>MRK-26-0002</code> بترتيب الحفظ؛ وحذف واحد مبيرقّمش الباقي من جديد، والأوردر بيفضل بساعاته وسعره زي ما اتصدر.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>الطول</th><th>العرض</th><th>الشغل</th><th>الساعات</th><th>أيام الشغل</th><th>السعر (جنيه)</th></tr>
+<tr><td>١٢ م</td><td>٤ م</td><td>دهان ضد الطحالب، ٣ س/م، ٤٨٠</td><td>٣٦</td><td>٦</td><td>٥٬٧٦٠</td></tr>
+<tr><td>٧ م</td><td>٢ م</td><td>دهان ضد الطحالب، ٣ س/م، ٤٨٠</td><td>٢١</td><td>٤</td><td>٣٬٣٦٠</td></tr>
+<tr><td>٩ م</td><td>٣ م</td><td>تكشيط وصنفرة، ٢ س/م، ٢٥٠</td><td>١٨</td><td>٣</td><td>٢٬٢٥٠</td></tr>
+<tr><td>٢٤ م</td><td>٦ م</td><td>تكشيط وصنفرة، ٢ س/م، ٢٥٠</td><td>٤٨</td><td>٨</td><td>٦٬٠٠٠</td></tr>
+<tr><td>٤ م</td><td>١ م</td><td>تلميع الجوانب، ١ س/م، ١٨٠</td><td>٤</td><td>١</td><td>٧٢٠</td></tr>
+</table>
+<p>اتأكد من الصف التاني بإيدك، لأنه هو اللي بيتقرّب: ٧ متر دهان عند ٣ ساعات = ٢١ ساعة، و٢١ ساعة على ستة في اليوم = تلات أيام ونص، يعني أربع أيام شغل في الحوض. والسعر ٧ في ٤٨٠ = ٣٬٣٦٠.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>٣ أو ٢٥ في الطول:</b> خطأ الحقل بيظهر ومفيش حاجة بتتحفظ.</li>
+<li><b>٠ أو ٧ في العرض:</b> نفس الحكاية، بخطأ العرض.</li>
+<li><b>١٢٫٥ في أي حقل:</b> مرفوض، لأن الاتنين متر صحيح.</li>
+<li><b>يوم ناقص:</b> بيترفع لأعلى دايمًا، فالنزول مش بيتوعد قبل ما الشغل يخلص.</li>
+<li><b>شغل قصير جدًا:</b> ٤ متر تلميع = ٤ ساعات، يعني يوم شغل واحد، مش جزء من يوم.</li>
+<li><b>الأوردرات من غير حاجة:</b> بيكتب <b>مفيش أوردرات لسه. احجز جسم من تبويب الحوض وهتلاقيه هنا.</b></li>
+<li><b>الحذف:</b> الأوردر بتروح على طول و<b>الأوردر اتحذف.</b> بيظهر فوق تبويب الأوردرات. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> الأوردرات بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، وكل رقم بيتكتب أرقام لاتينية (12 مش ١٢). والأرقام المرجعية زي <code>MRK-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. والتاريخ يوم وشهر بالسنة، 23 Dec 2026، مش أرقام بشرط. واللافتات شايلة وحداتها، السعر (جنيه) والفئة (جنيه/م)، فالرقم نفسه بيفضل نضيف.</p>
+</div>
+</body>
+</html>
