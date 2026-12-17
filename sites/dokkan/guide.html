@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>DOKKAN — complete usage guide</title>
+<style>
+@page{size:A4;margin:15mm}
+body{font:11.5px/1.6 "Barlow","Segoe UI",Arial,sans-serif;color:#2B2118;max-width:820px;margin:0 auto;padding:20px;font-variant-numeric:tabular-nums}
+h1{font:600 24px/1.2 "Barlow Condensed","Segoe UI",sans-serif;margin:0 0 4px;letter-spacing:.02em}
+h2{font:600 15px/1.2 "Barlow Condensed","Segoe UI",sans-serif;margin:18px 0 6px;border-bottom:2px solid #2B2118;padding-bottom:3px;page-break-after:avoid;letter-spacing:.06em}
+h3{font:700 11px/1.3 "Barlow",sans-serif;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.1em;color:#276749;page-break-after:avoid}
+.k{font:700 10px/1 "Barlow",sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#D9480F}
+ol,ul{margin:5px 0 0;padding-inline-start:18px}li{margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin-top:6px;font-size:10.5px}
+th,td{border:1px solid #D6C6A9;padding:4px 6px;text-align:start;vertical-align:top}
+th{background:#F1E7D6}
+code{font:600 10.5px/1.4 ui-monospace,monospace;background:#F1E7D6;padding:1px 4px}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.box{border:1px solid #D6C6A9;border-inline-start:5px solid #276749;background:#FBF6EC;padding:8px 10px;margin:10px 0}
+footer{margin-top:18px;border-top:3px solid #2B2118;padding-top:8px;font-size:10.5px;color:#6B5842}
+.pb{page-break-before:always}
+</style></head><body>
+<p class="k">DOKKAN · complete usage guide · version 2026-12-17</p>
+<h1>DOKKAN — every control on the repair pegboard</h1>
+<p>DOKKAN hangs every repair on a hardware-store pegboard: the services are tags grouped by phones, laptops and appliances, an order is a work order clipped to the board, and the queue is a row of hooks that fills as orders come in. This guide names every control in order, gives the exact rule behind each status and the hook row, states what each field accepts, and clips two work orders and walks one to done.</p>
+<div class="box"><b>Everything here is a demo.</b> Services, prices, work orders and the hook row are sample records kept in this browser. No payment is taken and nothing is repaired for real. <b>01203151804</b> is a contact number printed in the strip and footer, not a payment target.</div>
+
+<h2>1 · The screens, in order</h2>
+<h3>1.1 The strip and the header</h3>
+<ul>
+<li><b>Contact 01203151804</b> and <b>the repair pegboard</b> (<b>للتواصل 01203151804</b>, <b>لوحة الصيانة</b>).</li>
+<li><b>DOKKAN</b> with <b>دكان</b>, then four links: <b>Board</b>, <b>Work orders</b>, <b>Bench</b>, <b>Guide</b> (<b>اللوحة</b>, <b>أوامر الشغل</b>, <b>الترابيزة</b>, <b>دليل</b>) and the language button.</li>
+</ul>
+<h3>1.2 The board</h3>
+<ul>
+<li>A dotted pegboard background, a headline <b>Every repair hangs</b> / <b>on its own hook.</b>, a paragraph on how an order travels, and the sample note.</li>
+<li>Three group headings: <b>Phones</b>, <b>Laptops</b>, <b>Appliances</b> (<b>موبايلات</b>, <b>لابتوبات</b>, <b>أجهزة منزلية</b>), each with a dashed shelf line.</li>
+<li>Eight hanging tags, each with a hook, the price, the service name, a one-line note and an <b>Order this</b> button. The tags sit at slightly different angles and straighten when you hover them.</li>
+<li>Phones: Screen 850, Battery 420, Charging port 480. Laptops: Board repair 1,650, Keyboard 750. Appliances: Deep clean 350, Washing machine motor 1,200, Fridge gas top-up 950.</li>
+</ul>
+<h3>1.3 The work order</h3>
+<ul>
+<li><b>Back</b>, then <b>The work order</b> and a line with the service and its price.</li>
+<li>The form is drawn as a paper order with a strip of tape across its top.</li>
+<li>Four fields: <b>Device model</b>, <b>What is wrong</b>, <b>Your name</b>, <b>Phone</b>, then <b>Clip it to the board</b>.</li>
+</ul>
+<h3>1.4 The clipped order</h3>
+<p>After clipping, a ticket shows <b>Clipped to the board</b>, the order code such as <b>DK-1AYX</b>, the service, the device and the price, the sample note and a <b>Work orders</b> button.</p>
+<h3>1.5 Work orders</h3>
+<ul>
+<li>A row of hooks, one card per open order: the code, the service, the device and the status.</li>
+<li>When nothing is open the row reads <b>No open orders.</b> (<b>مفيش أوامر مفتوحة.</b>)</li>
+<li>Under it a table of every order: <b>Order</b>, <b>Service</b> with the device under it, <b>Customer</b> with the phone under it, and <b>Status</b>.</li>
+</ul>
+<h3>1.6 The bench</h3>
+<p>The same table with two buttons per row: <b>Move along</b> while the order is not done, and <b>Cancel</b> on every row.</p>
+<h3>1.7 The footer</h3>
+<p>The owner's name, <b>01203151804</b>, <b>WhatsApp</b>, the sample note, <b>How to use DOKKAN (PDF)</b> and <b>Offline · Arabic and English</b>.</p>
+
+<h2>2 · Clipping a work order, step by step</h2>
+<ol>
+<li><b>Open the board.</b> Eight tags in three groups, each with its price.</li>
+<li><b>Pick a tag.</b> Press <b>Order this</b> on Screen. The work order opens with <b>850 EGP</b>.</li>
+<li><b>Try it empty.</b> Press <b>Clip it to the board</b> with nothing filled: the browser blocks it and points at the device field.</li>
+<li><b>Fill it.</b> Device <code>Redmi Note 12</code>, what is wrong <code>Screen cracked at the corner</code>, name and phone.</li>
+<li><b>Clip it.</b> Press <b>Clip it to the board</b>. The ticket shows <b>DK-1AYX</b>, the service, the device and the price.</li>
+<li><b>Clip a second one.</b> Go back and order Washing machine motor for a different device.</li>
+<li><b>See the hooks.</b> Open <b>Work orders</b>: two hooks are filled, each with its code, service and device, and the table below lists both.</li>
+<li><b>Move the first along.</b> At the bench press <b>Move along</b> on the first order: its status becomes <b>On the bench</b>.</li>
+<li><b>Finish it.</b> Press <b>Move along</b> again: the status becomes <b>Done</b>, the button disappears, and the hook row drops to one card.</li>
+<li><b>Cancel one.</b> Press <b>Cancel</b> on any row and it disappears at once.</li>
+</ol>
+
+<h2>3 · Statuses and the hook row</h2>
+<ul>
+<li>An order starts <b>Hanging</b>. The bench moves it to <b>On the bench</b>, then to <b>Done</b>. Two presses and it is finished.</li>
+<li>The <b>hook row</b> on the Work orders page holds every order that is not done, in the order it was clipped, and fills from the start of the row.</li>
+<li>A done order leaves the hook row but stays in the table below, so the history is never lost here.</li>
+<li>The bench table lists every order in the order it was clipped, oldest first.</li>
+<li>The price on the tag is copied onto the order when it is clipped and does not change afterwards. Nothing totals the prices and nothing is charged.</li>
+<li>Order codes are <b>DK-</b> plus four random letters or digits; nothing checks for a duplicate.</li>
+</ul>
+
+<h2>4 · Field reference</h2>
+<table>
+<tr><th>Field</th><th>Limit</th><th>What to type</th><th>When empty or wrong</th></tr>
+<tr><td>Device model</td><td>60 characters, example <b>Redmi Note 12</b></td><td>The phone, laptop or appliance model</td><td>Required: empty blocks the order and the browser points at the field. Longer text is cut at 60.</td></tr>
+<tr><td>What is wrong</td><td>120 characters, example <b>Screen cracked at the corner</b></td><td>A short fault description</td><td>Optional; empty is allowed and the order is still clipped.</td></tr>
+<tr><td>Your name</td><td>50 characters</td><td>The name on the order</td><td>Required: empty blocks the order.</td></tr>
+<tr><td>Phone</td><td>20 characters, phone keypad on mobile</td><td>A phone number</td><td>Required. Any text is accepted, including letters.</td></tr>
+</table>
+
+<h2>5 · What each control does</h2>
+<table>
+<tr><th>Control</th><th>The exact result</th></tr>
+<tr><td><b>Order this</b> on a tag</td><td>Opens the work order for that service with its price.</td></tr>
+<tr><td><b>Clip it to the board</b></td><td>Saves the order as Hanging with a <b>DK-</b> code, shows the clipped ticket and hides the form.</td></tr>
+<tr><td><b>Move along</b></td><td>Advances one order a single step: Hanging to On the bench, On the bench to Done. No confirmation, no undo.</td></tr>
+<tr><td><b>Cancel</b></td><td>Deletes the order at once, with no question, and removes its hook.</td></tr>
+<tr><td><b>Back</b></td><td>Returns from the work order to the board.</td></tr>
+<tr><td>The language button</td><td>Switches every label, the group names, the service names and notes, the statuses, the form, the ticket, both tables and the page direction. The language is remembered.</td></tr>
+</table>
+
+<h2>6 · A complete example with real numbers</h2>
+<table>
+<tr><th>Step</th><th>What you do</th><th>What you see</th></tr>
+<tr><td>1</td><td>Clip an order for Screen: device <code>Redmi Note 12</code>, fault <code>Screen cracked at the corner</code>, name <code>Ahmed</code>, phone <code>01203151804</code></td><td><b>DK-1AYX</b> · Screen · 850 EGP · Hanging</td></tr>
+<tr><td>2</td><td>Clip an order for Washing machine motor: device <code>LG washer</code>, name <code>Mona</code></td><td><b>DK-</b> plus four characters · 1,200 EGP · Hanging</td></tr>
+<tr><td>3</td><td>Open Work orders</td><td>Two hooks filled, in the order clipped; the table lists both with their customers</td></tr>
+<tr><td>4</td><td>Press <b>Move along</b> on the first order</td><td>Status <b>On the bench</b>, still on the hooks</td></tr>
+<tr><td>5</td><td>Press <b>Move along</b> again</td><td>Status <b>Done</b>, the button disappears, and the hook row shows one card</td></tr>
+<tr><td>6</td><td>Look at the table</td><td>Both orders are still listed; the finished one reads Done</td></tr>
+<tr><td>7</td><td>Press <b>Cancel</b> on the second order</td><td>It disappears from the table and the hook row reads <b>No open orders.</b></td></tr>
+</table>
+
+<h2>7 · Edge cases and what DOKKAN does</h2>
+<table>
+<tr><th>Situation</th><th>What happens</th></tr>
+<tr><td>Every order done</td><td>The hook row reads <b>No open orders.</b> and the table still shows the finished ones.</td></tr>
+<tr><td>Pressing move along on a done order</td><td>Not possible: the button is not drawn once the order is done.</td></tr>
+<tr><td>Two orders with the same code</td><td>Possible in theory, because the code is four random characters and nothing checks for a clash.</td></tr>
+<tr><td>Two orders for the same service</td><td>Both are kept with their own codes and their own status.</td></tr>
+<tr><td>Refreshing the page</td><td>Orders and statuses stay, because they are saved in this browser. A half-filled form is lost.</td></tr>
+<tr><td>A different browser or device</td><td>An empty board of orders.</td></tr>
+<tr><td>Clearing browser data</td><td>Every order is lost.</td></tr>
+<tr><td>Paying</td><td>Nothing is charged. The prices are printed on the tags and on the order, and nothing adds them up.</td></tr>
+</table>
+
+<h2>8 · Arabic and English</h2>
+<p>The header button switches the whole page: the strip, the links, the headline and its paragraph, the three group names, the service names and notes, the work order and its placeholders, the clipped ticket, the hook cards, both tables and the footer. The page flips to right to left and the hooks move with it; prices, codes and dates keep their Latin digits.</p>
+
+<div class="pb"></div>
+<p class="k ar">دكان · دليل الاستخدام الكامل · ٢٠٢٦-١٢-١٧</p>
+<h1 class="ar">دكان — كل عنصر على لوحة الصيانة</h1>
+<div class="ar">
+<p>دكان بيعلّق كل صيانة على لوحة دكان أدوات: الخدمات تاجات متجمعة في موبايلات ولابتوبات وأجهزة منزلية، والأمر أمر شغل متعلّق على اللوحة، والطابور صف حُكام بيتملي مع كل أمر جديد. الدليل ده بيسمي كل عنصر بالترتيب، ويدي القاعدة اللي ورا كل حالة وصف الحُكام، ويقول كل خانة بتاخد إيه، وبيعلّق أمرين ويمشي واحد لحد خلص.</p>
+<div class="box"><b>كل حاجة هنا تجريبية.</b> الخدمات والأسعار وأوامر الشغل وصف الحُكام سجلات نموذجية محفوظة في المتصفح ده. مفيش فلوس بتتحصل ومفيش حاجة بتتصلح بجد. و<b>01203151804</b> رقم تواصل مطبوع في الشريط والفوتر، مش وسيلة دفع.</div>
+
+<h2>١ · الشاشات بالترتيب</h2>
+<h3>١.١ الشريط والهيدر</h3>
+<ul>
+<li><b>للتواصل 01203151804</b> و<b>لوحة الصيانة</b>.</li>
+<li><b>DOKKAN</b> ومعاها <b>دكان</b>، وبعدهم أربع لينكات: <b>اللوحة</b> و<b>أوامر الشغل</b> و<b>الترابيزة</b> و<b>دليل</b>، وزرار اللغة.</li>
+</ul>
+<h3>١.٢ اللوحة</h3>
+<ul>
+<li>خلفية لوحة منقّطة، وعنوان <b>كل صيانة معلّقة</b> / <b>على حُكّها.</b>، وفقرة عن رحلة الأمر، وملاحظة النموذج.</li>
+<li>تلات عناوين: <b>موبايلات</b> و<b>لابتوبات</b> و<b>أجهزة منزلية</b>، وكل واحد بخط رف متقطّع.</li>
+<li>تمانية تاجات معلّقة، كل واحدة بحُكّها والسعر واسم الخدمة وسطر عيب وزرار <b>اطلب دي</b>. والتاجات مايلة بزوايا مختلفة وبتستوي لما تقف عليها.</li>
+<li>موبايلات: شاشة 850، وبطارية 420، ومنفذ شحن 480. لابتوبات: إصلاح بورد 1,650، وكيبورد 750. أجهزة منزلية: تنظيف عميق 350، وموتور غسالة 1,200، وشحن غاز تلاجة 950.</li>
+</ul>
+<h3>١.٣ أمر الشغل</h3>
+<ul>
+<li><b>رجوع</b>، وبعدها <b>أمر الشغل</b> وسطر فيه الخدمة وسعرها.</li>
+<li>الفورم مرسوم كورقة أمر وعليها شريط لزق من فوق.</li>
+<li>أربع خانات: <b>موديل الجهاز</b> و<b>العيب إيه</b> و<b>اسمك</b> و<b>التليفون</b>، وبعدهم <b>علّقه على اللوحة</b>.</li>
+</ul>
+<h3>١.٤ الأمر المعلّق</h3>
+<p>بعد التعليق تظهر تذكرة فيها <b>اتعلّق على اللوحة</b>، وكود الأمر زي <b>DK-1AYX</b>، والخدمة والجهاز والسعر، وملاحظة النموذج، وزرار <b>أوامر الشغل</b>.</p>
+<h3>١.٥ أوامر الشغل</h3>
+<ul>
+<li>صف حُكام، كارت لكل أمر مفتوح: الكود والخدمة والجهاز والحالة.</li>
+<li>ولو مفيش حاجة مفتوحة الصف بيقرا <b>مفيش أوامر مفتوحة.</b></li>
+<li>وتحته جدول بكل الأوامر: <b>الأمر</b>، و<b>الخدمة</b> وتحتها الجهاز، و<b>العميل</b> وتحته التليفون، و<b>الحالة</b>.</li>
+</ul>
+<h3>١.٦ الترابيزة</h3>
+<p>نفس الجدول بزرارين في كل صف: <b>حرّك</b> طول ما الأمر مش خلص، و<b>إلغاء</b> في كل صف.</p>
+<h3>١.٧ الفوتر</h3>
+<p>اسم صاحب العمل، و<b>01203151804</b>، و<b>WhatsApp</b>، وملاحظة النموذج، و<b>طريقة استخدام دكان (PDF)</b>، و<b>بدون إنترنت · عربي وإنجليزي</b>.</p>
+
+<h2>٢ · تعليق أمر شغل، خطوة بخطوة</h2>
+<ol>
+<li><b>افتح اللوحة.</b> تمانية تاجات في تلات مجموعات، وكل واحدة بسعرها.</li>
+<li><b>اختار تاج.</b> اضغط <b>اطلب دي</b> على شاشة. أمر الشغل يفتح بـ<b>850 جنيه</b>.</li>
+<li><b>جربه فاضي.</b> اضغط <b>علّقه على اللوحة</b> ومفيش حاجة مكتوبة: المتصفح بيمنع ويشاور على خانة الجهاز.</li>
+<li><b>املا الفورم.</b> الجهاز <code>ريدمي نوت ١٢</code>، والعيب <code>الشاشة مكسورة من الجناب</code>، والاسم والتليفون.</li>
+<li><b>علّقه.</b> اضغط <b>علّقه على اللوحة</b>. التذكرة بتعرض <b>DK-1AYX</b>، والخدمة، والجهاز، والسعر.</li>
+<li><b>علّق أمر تاني.</b> ارجع واطلب موتور غسالة لجهاز مختلف.</li>
+<li><b>شوف الحُكام.</b> افتح <b>أوامر الشغل</b>: حُكّين متمليين، كل واحد بكوده وخدمته وجهازه، والجدول تحت بيعرض الاتنين.</li>
+<li><b>حرّك الأول.</b> على الترابيزة اضغط <b>حرّك</b> على أول أمر: حالته تبقى <b>على الترابيزة</b>.</li>
+<li><b>خلّصه.</b> اضغط <b>حرّك</b> تاني: الحالة تبقى <b>خلص</b>، والزرار يختفي، وصف الحُكام ينزل لكارت واحد.</li>
+<li><b>الغي واحد.</b> اضغط <b>إلغاء</b> على أي صف ويختفي فورًا.</li>
+</ol>
+
+<h2>٣ · الحالات وصف الحُكام</h2>
+<ul>
+<li>الأمر بيبدأ <b>معلّق</b>. والترابيزة بتنقله لـ<b>على الترابيزة</b>، وبعدها لـ<b>خلص</b>. ضغطتين ويخلص.</li>
+<li><b>صف الحُكام</b> في صفحة أوامر الشغل بياخد كل أمر لسه مش خلص، بترتيب تعليقه، وبيتملي من أول الصف.</li>
+<li>الأمر اللي خلص بيطلع من صف الحُكام ويفضل في الجدول تحته، فالسجل مش بيضيع هنا.</li>
+<li>جدول الترابيزة بيعرض كل الأوامر بترتيب تعليقها، الأقدم الأول.</li>
+<li>السعر اللي على التاج بينتقل على الأمر لحظة التعليق ومش بيتغير بعد كده. ومفيش حاجة بتجمع الأسعار ولا بتتحصل.</li>
+<li>كود الأمر <b>DK-</b> وأربع حروف أو أرقام عشوائية؛ ومفيش تحقق من التكرار.</li>
+</ul>
+
+<h2>٤ · مرجع الخانات</h2>
+<table>
+<tr><th>الخانة</th><th>الحد</th><th>تكتب إيه</th><th>لو فاضية أو غلط</th></tr>
+<tr><td>موديل الجهاز</td><td>٦٠ حرف، ومثاله <b>ريدمي نوت ١٢</b></td><td>موديل الموبايل أو اللابتوب أو الجهاز</td><td>مطلوب: فاضي بيمنع الأمر والمتصفح بيشاور على الخانة. والأطول بيتقطع عند ٦٠.</td></tr>
+<tr><td>العيب إيه</td><td>١٢٠ حرف، ومثاله <b>الشاشة مكسورة من الجناب</b></td><td>وصف قصير للعيب</td><td>اختياري؛ وفاضي مسموح والأمر بيتعلّق برضه.</td></tr>
+<tr><td>اسمك</td><td>٥٠ حرف</td><td>الاسم اللي على الأمر</td><td>مطلوب: فاضي بيمنع الأمر.</td></tr>
+<tr><td>التليفون</td><td>٢٠ حرف، ولوحة أرقام على الموبايل</td><td>رقم تليفون</td><td>مطلوب. وأي نص مقبول، حتى الحروف.</td></tr>
+</table>
+
+<h2>٥ · كل عنصر بيعمل إيه</h2>
+<table>
+<tr><th>العنصر</th><th>النتيجة بالظبط</th></tr>
+<tr><td><b>اطلب دي</b> على تاج</td><td>بيفتح أمر الشغل للخدمة دي بسعرها.</td></tr>
+<tr><td><b>علّقه على اللوحة</b></td><td>بيحفظ الأمر معلّق بكود <b>DK-</b>، ويعرض تذكرة التعليق، ويخفي الفورم.</td></tr>
+<tr><td><b>حرّك</b></td><td>بيقدّم أمر واحد خطوة واحدة: معلّق لـعلى الترابيزة، وعلى الترابيزة لـخلص. بدون تأكيد وبدون رجوع.</td></tr>
+<tr><td><b>إلغاء</b></td><td>بيشيل الأمر فورًا بدون سؤال، ويشيل حُكّه.</td></tr>
+<tr><td><b>رجوع</b></td><td>بيرجّع من أمر الشغل للوحة.</td></tr>
+<tr><td>زرار اللغة</td><td>بيقلب كل المسميات وأسماء المجموعات وأسماء الخدمات وملاحظاتها والحالات والفورم والتذكرة والجدولين واتجاه الصفحة. واللغة بتتحفظ.</td></tr>
+</table>
+
+<h2>٦ · مثال كامل بأرقام حقيقية</h2>
+<table>
+<tr><th>الخطوة</th><th>تعمل إيه</th><th>تشوف إيه</th></tr>
+<tr><td>١</td><td>تعلّق أمر شاشة: الجهاز <code>ريدمي نوت ١٢</code>، والعيب <code>الشاشة مكسورة من الجناب</code>، والاسم <code>احمد</code>، والتليفون <code>01203151804</code></td><td><b>DK-1AYX</b> · شاشة · 850 جنيه · معلّق</td></tr>
+<tr><td>٢</td><td>تعلّق أمر موتور غسالة: الجهاز <code>غسالة LG</code>، والاسم <code>منى</code></td><td><b>DK-</b> وأربع حروف · 1,200 جنيه · معلّق</td></tr>
+<tr><td>٣</td><td>تفتح أوامر الشغل</td><td>حُكّين متمليين بترتيب التعليق؛ والجدول بيعرض الاتنين بعملائهم</td></tr>
+<tr><td>٤</td><td>تضغط <b>حرّك</b> على أول أمر</td><td>الحالة <b>على الترابيزة</b>، ولسه على الحُكام</td></tr>
+<tr><td>٥</td><td>تضغط <b>حرّك</b> تاني</td><td>الحالة <b>خلص</b>، والزرار يختفي، وصف الحُكام يعرض كارت واحد</td></tr>
+<tr><td>٦</td><td>تبص على الجدول</td><td>الأمرين لسه معروضين؛ واللي خلص بيقرا خلص</td></tr>
+<tr><td>٧</td><td>تضغط <b>إلغاء</b> على الأمر التاني</td><td>يختفي من الجدول وصف الحُكام يقرا <b>مفيش أوامر مفتوحة.</b></td></tr>
+</table>
+
+<h2>٧ · الحالات الاستثنائية ودكان بيعمل إيه</h2>
+<table>
+<tr><th>الحالة</th><th>بيحصل إيه</th></tr>
+<tr><td>كل الأوامر خلصت</td><td>صف الحُكام بيقرا <b>مفيش أوامر مفتوحة.</b> والجدول لسه بيعرض اللي خلص.</td></tr>
+<tr><td>الضغط على حرّك في أمر خلص</td><td>مش ممكن: الزرار مش بيتعرض بعد ما الأمر يخلص.</td></tr>
+<tr><td>أمرين بنفس الكود</td><td>ممكن نظريًا، لأن الكود أربع حروف عشوائية ومفيش تحقق من التكرار.</td></tr>
+<tr><td>أمرين لنفس الخدمة</td><td>الاتنين بيفضلوا بكودهم وحالتهم.</td></tr>
+<tr><td>ريفريش الصفحة</td><td>الأوامر والحالات بتفضل، لأنها محفوظة في المتصفح ده. والفورم النص مليان بيضيع.</td></tr>
+<tr><td>متصفح أو جهاز تاني</td><td>لوحة أوامر فاضية.</td></tr>
+<tr><td>مسح بيانات المتصفح</td><td>كل الأوامر بتضيع.</td></tr>
+<tr><td>الدفع</td><td>مفيش أي مبلغ بيتحصل. الأسعار مطبوعة على التاجات وعلى الأمر، ومفيش حاجة بتجمعها.</td></tr>
+</table>
+
+<h2>٨ · العربي والإنجليزي</h2>
+<p>زرار الهيدر بيقلب الصفحة كلها: الشريط واللينكات والعنوان وفقره وأسماء المجموعات التلاتة وأسماء الخدمات وملاحظاتها وأمر الشغل وأمثلته وتذكرة التعليق وكروت الحُكام والجدولين والفوتر. والصفحة بتتحول لليمين لشمال والحُكام بتتحرك معاها؛ والأسعار والأكواد والتواريخ بتفضل بأرقام لاتينية.</p>
+
+<footer>
+<p><b>احمد عصام محمد توفيق حسن</b> · 01203151804 · WhatsApp</p>
+<p>دكان قطعة بورتفوليو: موقع ساكن، والأوامر في المتصفح ده، بدون قاعدة بيانات وبدون دفع وبدون تحليلات. النسخة الإنجليزية في النصف الأول بنفس مستوى التفصيل.</p>
+</footer>
+</div>
+</body></html>
