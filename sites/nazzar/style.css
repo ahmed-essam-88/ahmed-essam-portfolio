@@ -71,3 +71,5 @@ footer a{color:var(--red)}
   .tw td{border:0;padding:3px 0;display:flex;justify-content:space-between;gap:12px}
   .tw td:before{content:attr(data-label);font:600 10px/1.6 "ar-digits",ui-monospace,monospace;color:var(--soft)}
 }
+
+[dir=rtl] .chip{font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
