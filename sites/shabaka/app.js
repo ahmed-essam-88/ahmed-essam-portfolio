@@ -12,7 +12,7 @@
       strip: 'Net loft 01203151804', season: 'Tickets SHB-26',
       kicker: 'Net loft · sample workshop',
       h1: 'Every cell is a knot, and the mesh sets the cells',
-      lead: 'A panel is sold by its area, and the knots are one for every cell across and one for every cell down, so a finer mesh is far more work for the same metres. The area times the twine rate a square metre, plus forty pounds for every thousand knots, is the price.',
+      lead: 'A panel is sold by its area, and the knots are one for every cell across and one for every cell down, so a finer mesh is far more work for the same metres. The area times the twine rate a square metre, plus forty EGP for every thousand knots, is the price.',
       sample: 'This is a sample loft. The twines, the meshes and the tickets are demo records kept in this browser only. No net is knotted and nothing is charged. 01203151804 is a contact number, not a number to transfer to.',
       ltwine: 'Twine', lwid: 'Width (m)', lhgt: 'Height (m)', lmesh: 'Mesh (cm)',
       go: 'Knot it and save a ticket',

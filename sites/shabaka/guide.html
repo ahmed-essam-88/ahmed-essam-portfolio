@@ -54,7 +54,7 @@ code{font-family:"Courier New",monospace;font-size:9pt;background:#E7E0CF;paddin
 <tr><th>Figure</th><th>How it is worked out</th></tr>
 <tr><td>Area (m²)</td><td>The width times the height, to one decimal.</td></tr>
 <tr><td>Knots</td><td>The cells across times the cells down: the width in centimetres over the mesh, rounded, times the height in centimetres over the mesh, rounded. Every cell is one knot.</td></tr>
-<tr><td>Price (EGP)</td><td>The area times the twine rate a square metre, plus forty pounds for every thousand knots, rounded to the pound.</td></tr>
+<tr><td>Price (EGP)</td><td>The area times the twine rate a square metre, plus forty EGP for every thousand knots, rounded to a whole EGP.</td></tr>
 </table>
 <p>The mesh enters twice, once across and once down, which is why a fine mesh costs far more than the same panel in a coarse one even though the area is identical.</p>
 
@@ -71,15 +71,15 @@ code{font-family:"Courier New",monospace;font-size:9pt;background:#E7E0CF;paddin
 <tr><td>6 × 4 m</td><td>Fine</td><td>10 cm</td><td>24 m²</td><td>2400</td><td>2976 EGP</td></tr>
 <tr><td>1 × 1 m</td><td>Fine</td><td>10 cm</td><td>1 m²</td><td>100</td><td>124 EGP</td></tr>
 </table>
-<p>Check the first row by hand: ten metres by five is fifty square metres. Ten metres is a thousand centimetres, so a hundred cells across, and five metres is five hundred, so fifty cells down: five thousand knots. Fifty square metres of medium twine at 180 is nine thousand, and five thousand knots at forty a thousand is two hundred, so 9200. The second row shows the mesh at work: twelve square metres only, but a four centimetre mesh gives seven thousand five hundred knots, so the knots alone are three hundred pounds.</p>
+<p>Check the first row by hand: ten metres by five is fifty square metres. Ten metres is a thousand centimetres, so a hundred cells across, and five metres is five hundred, so fifty cells down: five thousand knots. Fifty square metres of medium twine at 180 is nine thousand, and five thousand knots at forty a thousand is two hundred, so 9200. The second row shows the mesh at work: twelve square metres only, but a four centimetre mesh gives seven thousand five hundred knots, so the knots alone are three hundred EGP.</p>
 
 <h2>7. Edge cases</h2>
 <ul>
 <li><b>0 or 21 in the width, 0 or 11 in the height:</b> the error appears under that field and nothing is saved.</li>
 <li><b>7.5 in either size:</b> rejected, because both sizes are whole metres.</li>
 <li><b>A panel past sixty thousand knots:</b> twenty metres by ten at a four centimetre mesh is a hundred and twenty five thousand knots, so the page refuses with <b>That panel is over sixty thousand knots, and the loft cannot knot it in a day.</b>, dashes the price and saves nothing.</li>
-<li><b>The smallest panel:</b> one metre by one at a ten centimetre mesh is one square metre, a hundred knots and 124 pounds on fine twine.</li>
-<li><b>Same area, different mesh:</b> six by four is twenty four square metres either way, but a ten centimetre mesh is 2400 knots and 2976 pounds on fine twine, while an eight centimetre mesh on medium is 3750 knots and 4470.</li>
+<li><b>The smallest panel:</b> one metre by one at a ten centimetre mesh is one square metre, a hundred knots and 124 EGP on fine twine.</li>
+<li><b>Same area, different mesh:</b> six by four is twenty four square metres either way, but a ten centimetre mesh is 2400 knots and 2976 EGP on fine twine, while an eight centimetre mesh on medium is 3750 knots and 4470.</li>
 <li><b>Big numbers:</b> the page writes 125000 and 9200 with no thousands separator, so no figure ever sits beside a decimal.</li>
 <li><b>Tickets with none saved:</b> shows <b>No tickets yet. Knot a panel at the loft and it lands here.</b></li>
 <li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Tickets tab. There is no undo.</li>
