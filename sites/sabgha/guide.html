@@ -45,7 +45,7 @@ bdi{font-style:normal}
 <ul>
 <li><b>The swatch.</b> A large colour chip that takes the colour of your mix, with the running total of the shares in its corner, as <span class="lit">60 / 100</span>.</li>
 <li><b>The recipe bar.</b> A thin bar under the swatch split into three, one segment per dye, each segment as wide as that dye's share, so a 60 / 25 / 15 mix looks like 60 / 25 / 15 of the width.</li>
-<li><b>The bench.</b> <span class="lit">Weight (kg)</span>, then three share fields, <span class="lit">Indigo</span>, <span class="lit">Weld</span> and <span class="lit">Madder</span>, each with its price per kilo on the right.</li>
+<li><b>The bench.</b> <span class="lit">Weight (kg)</span>, then three share fields, <span class="lit">Indigo</span>, <span class="lit">Weld</span> and <span class="lit">Madder</span>. Their rates sit in a column under the head <span class="lit">Rate (EGP/kg)</span>, so each figure there is pounds per kilo of that dye.</li>
 <li><b>The ticket.</b> <span class="lit">Total</span>, then the grams of each dye in the vat, then <span class="lit">Price</span>.</li>
 <li><b>The button.</b> <span class="lit">Start the batch</span>, and under it the batch you last started.</li>
 </ul>
@@ -78,7 +78,7 @@ bdi{font-style:normal}
 <tr><td>Weld</td><td>260</td><td>a soft yellow</td></tr>
 <tr><td>Madder</td><td>520</td><td>a warm red</td></tr>
 </tbody></table>
-<p>The swatch is the average of the three colours, each weighted by its share, so the mix you see is the mix the figures describe.</p>
+<p>The swatch mixes the three the way dyes do, by absorption rather than by averaging light: the more of a dye there is, the more it takes over the colour, so a 60-part indigo reads as indigo with warmth under it rather than as a grey. One dye alone shows that dye exactly.</p>
 
 <h2>6. The grams in the vat</h2>
 <p>Each dye's grams are the batch weight in kilos times a thousand, times that dye's share over a hundred, rounded to the nearest gram. At 5 kg and 60 / 25 / 15 the vat takes 3,000 g of indigo, 1,250 g of weld and 750 g of madder, which is 5 kg of dye in total.</p>
@@ -145,7 +145,7 @@ bdi{font-style:normal}
 <ul>
 <li><b>العيّنة.</b> شيب لون كبير بياخد لون خلطتك، وفي ركنه مجموع النسب الجاري، زي <span class="lit">٦٠ / ١٠٠</span>.</li>
 <li><b>شريط الخلطة.</b> شريط رفيع تحت العيّنة متقسم تلاتة، قطعة لكل صبغة، وعرض كل قطعة قد نسبة صبغتها، فخلطة ٦٠ / ٢٥ / ١٥ تبان ٦٠ / ٢٥ / ١٥ من العرض.</li>
-<li><b>الترابيزة.</b> <span class="lit">الوزن (كجم)</span>، وبعده تلات خانات نسب: <span class="lit">نيلة</span> و<span class="lit">عصفرة</span> و<span class="lit">قرمز</span>، وكل واحدة جنبها سعر الكيلو على اليمين.</li>
+<li><b>الترابيزة.</b> <span class="lit">الوزن (كجم)</span>، وبعده تلات خانات نسب: <span class="lit">نيلة</span> و<span class="lit">عصفرة</span> و<span class="lit">قرمز</span>. وسعر كل صبغة في عمود تحت عنوان <span class="lit">سعر الكيلو (جنيه)</span>، فكل رقم هناك جنيه للكيلو من الصبغة دي.</li>
 <li><b>التذكرة.</b> <span class="lit">المجموع</span>، وبعده جرامات كل صبغة في الحوض، وبعدهم <span class="lit">السعر (جنيه)</span>.</li>
 <li><b>الزرار.</b> <span class="lit">ابدأ الدفعة</span>، وتحته آخر دفعة بدأتها.</li>
 </ul>
@@ -178,7 +178,7 @@ bdi{font-style:normal}
 <tr><td>عصفرة</td><td>٢٦٠</td><td>أصفر هادي</td></tr>
 <tr><td>قرمز</td><td>٥٢٠</td><td>أحمر دافي</td></tr>
 </tbody></table>
-<p>العيّنة هي متوسط التلات ألوان، كل واحد متوزن بنسبته، فالخلطة اللي بتشوفها هي الخلطة اللي الأرقام بتوصفها.</p>
+<p>العيّنة بتخلط التلاتة زي ما الأصباغ بتتخلط، بالامتصاص مش بمتوسط الضوء: كل ما الصبغة تزيد، كل ما لونها يغلب، فخلطة فيها ٦٠ نيلة بتقرا نيلة وتحتها دفء مش رمادي. والصبغة الواحدة لوحدها بتوري لونها بالظبط.</p>
 
 <h2>٦. الجرامات في الحوض</h2>
 <p>جرامات كل صبغة هي وزن الدفعة بالكيلو في ألف، في نسبة الصبغة على مية، مقرّبة لأقرب جرام. عند ٥ كجم و٦٠ / ٢٥ / ١٥ الحوض بياخد ٣٬٠٠٠ جم نيلة و١٬٢٥٠ جم عصفرة و٧٥٠ جم قرمز، يعني ٥ كجم صبغة بالإجمالي.</p>
