@@ -1,27 +1,28 @@
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
 :root{
   --paper:#F4F1E8; --paper2:#E9E4D6; --ink:#22301F; --moss:#3F5A3A;
   --sage:#8FA68A; --clay:#B4623F; --gold:#C9A227; --line:#CFC9B6; --card:#FBFAF4;
 }
 *{box-sizing:border-box}
 html,body{margin:0}
-body{background:var(--paper);color:var(--ink);font:16px/1.6 "Iowan Old Style",Georgia,"Times New Roman",serif}
-body[dir=rtl]{font-family:"Segoe UI",Tahoma,Arial,sans-serif}
-.strip{background:var(--ink);color:var(--paper);display:flex;gap:10px;align-items:center;justify-content:center;padding:7px 12px;font:600 11px/1 "Segoe UI",Tahoma,sans-serif;letter-spacing:.14em;text-transform:uppercase}
+body{background:var(--paper);color:var(--ink);font:16px/1.6 "ar-digits", "Iowan Old Style",Georgia,"Times New Roman",serif}
+body[dir=rtl]{font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.strip{background:var(--ink);color:var(--paper);display:flex;gap:10px;align-items:center;justify-content:center;padding:7px 12px;font:600 11px/1 "ar-digits", "Segoe UI",Tahoma,sans-serif;letter-spacing:.14em;text-transform:uppercase}
 .strip .leaf{width:14px;height:14px;background:var(--sage);border-radius:0 100% 0 100%}
 .top{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 20px;background:var(--paper);border-bottom:1px solid var(--line);flex-wrap:wrap}
 .brand{text-decoration:none;color:var(--ink);display:flex;align-items:baseline;gap:10px}
-.brand b{font:700 27px/1 Georgia,serif;letter-spacing:.1em}
-.brand span{font:600 12px/1 "Segoe UI",Tahoma,sans-serif;color:var(--moss)}
+.brand b{font:700 27px/1 "ar-digits", Georgia,serif;letter-spacing:.1em}
+.brand span{font:600 12px/1 "ar-digits", "Segoe UI",Tahoma,sans-serif;color:var(--moss)}
 nav{display:flex;gap:14px;align-items:center;flex-wrap:wrap}
-nav a{color:var(--ink);text-decoration:none;font:600 11px/1 "Segoe UI",Tahoma,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding-bottom:4px;border-bottom:1px solid transparent}
+nav a{color:var(--ink);text-decoration:none;font:600 11px/1 "ar-digits", "Segoe UI",Tahoma,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding-bottom:4px;border-bottom:1px solid transparent}
 nav a:hover,nav a.on{border-bottom-color:var(--clay)}
-#lang{border:1px solid var(--ink);background:transparent;color:var(--ink);font:600 11px/1 "Segoe UI",Tahoma,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:7px 10px;cursor:pointer}
+#lang{border:1px solid var(--ink);background:transparent;color:var(--ink);font:600 11px/1 "ar-digits", "Segoe UI",Tahoma,sans-serif;letter-spacing:.14em;text-transform:uppercase;padding:7px 10px;cursor:pointer}
 #lang:hover{background:var(--ink);color:var(--paper)}
 main{max-width:1000px;margin:0 auto;padding:24px 20px 44px}
-.kicker{font:600 10px/1.4 "Segoe UI",Tahoma,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--clay);margin:0 0 8px}
-h1{font:700 38px/1.08 Georgia,serif;margin:0 0 10px}
-h2{font:700 21px/1.25 Georgia,serif;margin:26px 0 8px}
-h3{font:600 10px/1.4 "Segoe UI",Tahoma,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--moss);margin:16px 0 6px}
+.kicker{font:600 10px/1.4 "ar-digits", "Segoe UI",Tahoma,sans-serif;letter-spacing:.22em;text-transform:uppercase;color:var(--clay);margin:0 0 8px}
+h1{font:700 38px/1.08 "ar-digits", Georgia,serif;margin:0 0 10px}
+h2{font:700 21px/1.25 "ar-digits", Georgia,serif;margin:26px 0 8px}
+h3{font:600 10px/1.4 "ar-digits", "Segoe UI",Tahoma,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:var(--moss);margin:16px 0 6px}
 p{margin:0 0 10px}
 .lead{font-size:17px;max-width:64ch;color:#3A4636}
 .sample{border:1px solid var(--line);border-inline-start:4px solid var(--clay);background:var(--paper2);padding:9px 12px;margin:12px 0;font-size:14px}
@@ -29,23 +30,23 @@ p{margin:0 0 10px}
 .plant{border:1px solid var(--line);background:var(--card);padding:12px;cursor:pointer;text-align:start;font:inherit;color:var(--ink);position:relative;transition:transform .15s ease,box-shadow .15s ease}
 .plant:hover{transform:translateY(-2px);box-shadow:3px 3px 0 rgba(34,48,31,.15)}
 .plant.on{border-color:var(--moss);box-shadow:3px 3px 0 var(--moss)}
-.plant .nm{display:block;font:700 18px/1.25 Georgia,serif}
+.plant .nm{display:block;font:700 18px/1.25 "ar-digits", Georgia,serif}
 .plant .lat{display:block}
 .plant .meta{display:block}
-.plant .lat{font:italic 13px/1.5 Georgia,serif;color:var(--moss)}
-.plant .meta{font:600 10px/1.6 "Segoe UI",Tahoma,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#6E7A68;margin-top:6px}
+.plant .lat{font:italic 13px/1.5 "ar-digits", Georgia,serif;color:var(--moss)}
+.plant .meta{font:600 10px/1.6 "ar-digits", "Segoe UI",Tahoma,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#6E7A68;margin-top:6px}
 .syms{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
 .sym{display:flex;gap:8px;align-items:flex-start;border:1px solid var(--line);background:var(--card);padding:9px 11px;cursor:pointer;font-size:15px}
 .sym.on{border-color:var(--clay);background:#F7EEE7}
 .sym input{width:17px;height:17px;margin-top:3px;flex:0 0 auto}
 .card{border:1px solid var(--ink);background:var(--card);padding:16px;margin-top:16px;position:relative}
-.card .tag{position:absolute;top:0;inset-inline-end:0;background:var(--moss);color:var(--paper);font:600 9px/1 "Segoe UI",Tahoma,sans-serif;letter-spacing:.18em;text-transform:uppercase;padding:6px 10px}
-.card .diag{font:700 24px/1.25 Georgia,serif;margin:4px 0 6px}
+.card .tag{position:absolute;top:0;inset-inline-end:0;background:var(--moss);color:var(--paper);font:600 9px/1 "ar-digits", "Segoe UI",Tahoma,sans-serif;letter-spacing:.18em;text-transform:uppercase;padding:6px 10px}
+.card .diag{font:700 24px/1.25 "ar-digits", Georgia,serif;margin:4px 0 6px}
 .card .why{font-size:15.5px;max-width:60ch}
 .card dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;margin:12px 0 0;font-size:14px}
-.card dt{font:600 10px/1.9 "Segoe UI",Tahoma,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--moss)}
+.card dt{font:600 10px/1.9 "ar-digits", "Segoe UI",Tahoma,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--moss)}
 .card dd{margin:0}
-.btn{border:1px solid var(--ink);background:var(--ink);color:var(--paper);font:600 11px/1 "Segoe UI",Tahoma,sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:11px 15px;cursor:pointer}
+.btn{border:1px solid var(--ink);background:var(--ink);color:var(--paper);font:600 11px/1 "ar-digits", "Segoe UI",Tahoma,sans-serif;letter-spacing:.16em;text-transform:uppercase;padding:11px 15px;cursor:pointer}
 .btn:hover{background:var(--clay);border-color:var(--clay)}
 .btn.ghost{background:transparent;color:var(--ink)}
 .btn.ghost:hover{background:var(--ink);color:var(--paper)}
@@ -53,22 +54,22 @@ p{margin:0 0 10px}
 .form{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:10px}
 .f{display:flex;flex-direction:column;gap:4px}
 .wide{grid-column:1/-1}
-label{font:600 10px/1.4 "Segoe UI",Tahoma,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--moss)}
-input,select,textarea{font:16px/1.4 Georgia,serif;color:var(--ink);background:var(--card);border:1px solid var(--line);padding:9px 10px;width:100%}
-body[dir=rtl] input,body[dir=rtl] select,body[dir=rtl] textarea{font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+label{font:600 10px/1.4 "ar-digits", "Segoe UI",Tahoma,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--moss)}
+input,select,textarea{font:16px/1.4 "ar-digits", Georgia,serif;color:var(--ink);background:var(--card);border:1px solid var(--line);padding:9px 10px;width:100%}
+body[dir=rtl] input,body[dir=rtl] select,body[dir=rtl] textarea{font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
 input:focus,select:focus,textarea:focus{outline:2px solid var(--clay);outline-offset:0;border-color:var(--clay)}
-.err{color:var(--clay);font:700 12px/1.4 "Segoe UI",Tahoma,sans-serif;min-height:15px}
+.err{color:var(--clay);font:700 12px/1.4 "ar-digits", "Segoe UI",Tahoma,sans-serif;min-height:15px}
 .note{font-size:13.5px;color:#6E7A68}
 .done{border:1px solid var(--moss);background:#EFF3EA;padding:14px;margin-top:12px}
-.done .ref{font:700 21px/1.2 Georgia,serif}
+.done .ref{font:700 21px/1.2 "ar-digits", Georgia,serif}
 .water{border:1px dashed var(--sage);padding:12px;margin-top:12px;background:#F2F5EE}
-.water .out{font:700 17px/1.4 Georgia,serif;margin-top:6px}
+.water .out{font:700 17px/1.4 "ar-digits", Georgia,serif;margin-top:6px}
 .notes{border:1px solid var(--line);background:var(--card);padding:12px;margin-top:10px}
 .notes ul{list-style:none;margin:8px 0 0;padding:0}
 .notes li{border-bottom:1px dotted var(--line);padding:7px 0;font-size:14.5px}
 .notes li:last-child{border-bottom:0}
 details{border-bottom:1px dotted var(--line);padding:10px 0}
-summary{cursor:pointer;font:700 16px/1.4 Georgia,serif}
+summary{cursor:pointer;font:700 16px/1.4 "ar-digits", Georgia,serif}
 footer{max-width:1000px;margin:0 auto;padding:16px 20px 40px;border-top:1px solid var(--line);font-size:12px;color:#6E7A68}
 footer a{color:var(--clay)}
 footer p{margin:0 0 6px}

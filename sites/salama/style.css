@@ -1,18 +1,19 @@
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
 
 :root{--bg:#23272B;--surface:#31373D;--text:#F5F6F7;--orange:#FF6A00;--steel:#9FB3C8;--line:#454c53;--green:#2FBF71;--amber:#FFB020;--red:#E04B3A}
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 "Barlow Semi Condensed","Segoe UI",Arial,sans-serif}
-body[dir=rtl]{font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.5 "ar-digits", "Barlow Semi Condensed","Segoe UI",Arial,sans-serif}
+body[dir=rtl]{font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
 a{color:inherit}
-.strip{display:flex;justify-content:space-between;gap:10px;background:var(--orange);color:#16181a;font:600 11px/1 ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;padding:8px 20px;flex-wrap:wrap}
+.strip{display:flex;justify-content:space-between;gap:10px;background:var(--orange);color:#16181a;font:600 11px/1 "ar-digits", ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;padding:8px 20px;flex-wrap:wrap}
 .top{display:flex;align-items:center;gap:18px;padding:16px 20px;background:#1b1f22;border-bottom:3px solid var(--orange);flex-wrap:wrap;position:sticky;top:0;z-index:6}
 .brand{display:flex;align-items:baseline;gap:10px;text-decoration:none}
-.brand b{font:400 28px/1 "Saira Stencil One","Barlow Semi Condensed",sans-serif;letter-spacing:.06em}
-.brand span{font:600 10.5px/1 ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--steel)}
+.brand b{font:400 28px/1 "ar-digits", "Saira Stencil One","Barlow Semi Condensed",sans-serif;letter-spacing:.06em}
+.brand span{font:600 10.5px/1 "ar-digits", ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--steel)}
 nav{display:flex;gap:16px;margin-inline-start:auto;flex-wrap:wrap}
-nav a{font:600 12px/1 ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--steel);border-bottom:2px solid transparent;padding:5px 0}
+nav a{font:600 12px/1 "ar-digits", ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;color:var(--steel);border-bottom:2px solid transparent;padding:5px 0}
 nav a:hover{color:var(--orange);border-color:var(--orange)}
-.lang{border:2px solid var(--orange);background:transparent;color:var(--orange);font:700 11px/1 ui-monospace,monospace;padding:8px 12px;cursor:pointer;letter-spacing:.1em}
+.lang{border:2px solid var(--orange);background:transparent;color:var(--orange);font:700 11px/1 "ar-digits", ui-monospace,monospace;padding:8px 12px;cursor:pointer;letter-spacing:.1em}
 main{min-height:62vh}
 .hero{padding:40px 20px 30px;border-bottom:1px solid var(--line)}
 .hero h1{font:400 clamp(30px,5.4vw,60px)/1.05 "Saira Stencil One","Barlow Semi Condensed",sans-serif;margin:0;letter-spacing:.02em}
@@ -20,32 +21,32 @@ main{min-height:62vh}
 .hero p{color:var(--steel);max-width:56ch;margin:14px 0 0}
 .signs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;padding:18px 20px}
 .sign{background:var(--surface);border:2px solid var(--line);border-inline-start:8px solid var(--orange);padding:14px 16px;text-decoration:none}
-.sign b{display:block;font:400 20px/1.1 "Saira Stencil One",sans-serif;letter-spacing:.04em}
-.sign span{font:600 11.5px/1 ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--steel)}
+.sign b{display:block;font:400 20px/1.1 "ar-digits", "Saira Stencil One",sans-serif;letter-spacing:.04em}
+.sign span{font:600 11.5px/1 "ar-digits", ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--steel)}
 .sheet{padding:26px 20px;max-width:980px;margin:0 auto}
 .sheet h2{font:400 clamp(24px,3.6vw,36px)/1.1 "Saira Stencil One",sans-serif;margin:0 0 6px;letter-spacing:.03em}
 .sheet .lead{color:var(--steel);margin:0 0 16px}
 table{width:100%;border-collapse:collapse;font-size:14.5px;background:var(--surface)}
 th,td{border:1px solid var(--line);padding:10px;text-align:start;vertical-align:top}
-th{background:#1b1f22;color:var(--steel);font:700 11px/1 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase}
+th{background:#1b1f22;color:var(--steel);font:700 11px/1 "ar-digits", ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase}
 tr.overdue td{background:#3a2a26}
 .light{display:inline-block;width:11px;height:11px;border-radius:50%;margin-inline-end:7px;vertical-align:middle}
 .light.ok{background:var(--green);box-shadow:0 0 8px var(--green)}
 .light.soon{background:var(--amber);box-shadow:0 0 8px var(--amber)}
 .light.late{background:var(--red);box-shadow:0 0 8px var(--red)}
-.tag{font:700 10.5px/1 ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--steel)}
+.tag{font:700 10.5px/1 "ar-digits", ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--steel)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:12px;margin-top:14px}
-label{display:grid;gap:6px;font:600 11px/1 ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--steel)}
+label{display:grid;gap:6px;font:600 11px/1 "ar-digits", ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--steel)}
 input,select,textarea{font:inherit;padding:11px 12px;border:1px solid var(--line);background:#262b2f;color:var(--text);width:100%}
-.btn{border:0;background:var(--orange);color:#16181a;font:700 13px/1 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;padding:14px 18px;cursor:pointer;text-decoration:none;display:inline-block}
+.btn{border:0;background:var(--orange);color:#16181a;font:700 13px/1 "ar-digits", ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase;padding:14px 18px;cursor:pointer;text-decoration:none;display:inline-block}
 .btn.ghost{background:transparent;color:var(--orange);border:2px solid var(--orange)}
 .note{border-inline-start:6px solid var(--orange);background:#2a2f33;padding:11px 14px;color:var(--steel);font-size:13.5px;margin:16px 0}
 .ticket{border:2px dashed var(--orange);padding:18px;margin:18px 0;background:var(--surface)}
-.ticket .code{font:700 26px/1 ui-monospace,monospace;letter-spacing:.1em;color:var(--orange)}
+.ticket .code{font:700 26px/1 "ar-digits", ui-monospace,monospace;letter-spacing:.1em;color:var(--orange)}
 .foot{border-top:3px solid var(--orange);display:flex;justify-content:space-between;gap:18px;padding:22px 20px;flex-wrap:wrap;background:#1b1f22}
 .fname{font-weight:700;margin:0 0 5px}
 .fnote{margin:0;color:var(--steel);font-size:12.5px;max-width:58ch}
-.fcontact{font:600 12.5px/1.7 ui-monospace,monospace;color:var(--orange)}
+.fcontact{font:600 12.5px/1.7 "ar-digits", ui-monospace,monospace;color:var(--orange)}
 .empty{color:var(--steel);padding:20px 2px}
 .tw{overflow-x:auto;max-width:100%}
 .tw table{min-width:620px}
@@ -57,7 +58,7 @@ input,select,textarea{font:inherit;padding:11px 12px;border:1px solid var(--line
   .tw thead{display:none}
   .tw tr{border:1px solid #454d55;background:var(--surface);padding:10px 12px;margin-bottom:10px}
   .tw td{border:0;padding:5px 0;font-size:13px}
-  .tw td:before{content:attr(data-label);display:block;font:700 9px/1 "Source Sans 3",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#9FB3C8;margin-bottom:3px}
+  .tw td:before{content:attr(data-label);display:block;font:700 9px/1 "ar-digits", "Source Sans 3",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#9FB3C8;margin-bottom:3px}
   .tw td b{white-space:nowrap}
   .tw td span{display:block}
   .tw td.acts{padding-top:10px}

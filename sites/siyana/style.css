@@ -1,3 +1,4 @@
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
 :root{
   --paper:#F2E9D5; --paper2:#E7DBBF; --ink:#33291C; --ink2:#6B5A44;
   --avocado:#6E7F33; --harvest:#D9A227; --rust:#B94A22; --line:#C9B994; --card:#FBF5E6;
@@ -9,31 +10,31 @@ body{
   background-image:radial-gradient(rgba(51,41,28,.06) 1px, transparent 1px);
   background-size:4px 4px;
   color:var(--ink);
-  font:16px/1.62 "Helvetica Neue",Helvetica,Arial,sans-serif;
+  font:16px/1.62 "ar-digits", "Helvetica Neue",Helvetica,Arial,sans-serif;
 }
-body[dir=rtl]{font-family:"Segoe UI",Tahoma,Arial,sans-serif}
-.strip{background:var(--ink);color:var(--paper);font:400 11px/1 "Courier New",monospace;letter-spacing:.18em;text-transform:uppercase;display:flex;gap:10px;align-items:center;justify-content:center;padding:7px 12px;flex-wrap:wrap}
+body[dir=rtl]{font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.strip{background:var(--ink);color:var(--paper);font:400 11px/1 "ar-digits", "Courier New",monospace;letter-spacing:.18em;text-transform:uppercase;display:flex;gap:10px;align-items:center;justify-content:center;padding:7px 12px;flex-wrap:wrap}
 .strip .dot{width:5px;height:5px;background:var(--harvest);border-radius:50%}
 .top{display:flex;align-items:flex-end;justify-content:space-between;gap:14px;padding:16px 22px;border-bottom:3px double var(--ink);background:var(--paper);flex-wrap:wrap}
 .brand{text-decoration:none;color:var(--ink);display:flex;flex-direction:column;line-height:1}
-.brand b{font:700 30px/1 Georgia,"Times New Roman",serif;letter-spacing:.06em}
-.brand span{font:400 10px/1.6 "Courier New",monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--ink2);margin-top:5px}
+.brand b{font:700 30px/1 "ar-digits", Georgia,"Times New Roman",serif;letter-spacing:.06em}
+.brand span{font:400 10px/1.6 "ar-digits", "Courier New",monospace;letter-spacing:.22em;text-transform:uppercase;color:var(--ink2);margin-top:5px}
 nav{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
-nav a{color:var(--ink);text-decoration:none;font:400 11px/1 "Courier New",monospace;letter-spacing:.16em;text-transform:uppercase;padding-bottom:4px;border-bottom:2px solid transparent}
+nav a{color:var(--ink);text-decoration:none;font:400 11px/1 "ar-digits", "Courier New",monospace;letter-spacing:.16em;text-transform:uppercase;padding-bottom:4px;border-bottom:2px solid transparent}
 nav a:hover,nav a.on{border-bottom-color:var(--rust)}
-#lang{border:2px solid var(--ink);background:transparent;color:var(--ink);font:400 11px/1 "Courier New",monospace;letter-spacing:.16em;text-transform:uppercase;padding:7px 11px;cursor:pointer}
+#lang{border:2px solid var(--ink);background:transparent;color:var(--ink);font:400 11px/1 "ar-digits", "Courier New",monospace;letter-spacing:.16em;text-transform:uppercase;padding:7px 11px;cursor:pointer}
 #lang:hover{background:var(--ink);color:var(--paper)}
 main{max-width:1120px;margin:0 auto;padding:26px 22px 40px}
 .page{background:var(--paper);border:2px solid var(--ink);padding:26px 26px 30px;position:relative;box-shadow:6px 6px 0 rgba(51,41,28,.14)}
 .page:before{content:"";position:absolute;inset:7px;border:1px solid var(--line);pointer-events:none}
-.kicker{font:400 10px/1 "Courier New",monospace;letter-spacing:.24em;text-transform:uppercase;color:var(--rust);margin:0 0 10px}
-h1{font:700 40px/1.05 Georgia,"Times New Roman",serif;letter-spacing:-.01em;margin:0 0 10px;text-transform:uppercase}
-h1 .thin{display:block;font:400 13px/1.5 "Courier New",monospace;letter-spacing:.2em;color:var(--ink2);margin-top:10px;text-transform:uppercase}
+.kicker{font:400 10px/1 "ar-digits", "Courier New",monospace;letter-spacing:.24em;text-transform:uppercase;color:var(--rust);margin:0 0 10px}
+h1{font:700 40px/1.05 "ar-digits", Georgia,"Times New Roman",serif;letter-spacing:-.01em;margin:0 0 10px;text-transform:uppercase}
+h1 .thin{display:block;font:400 13px/1.5 "ar-digits", "Courier New",monospace;letter-spacing:.2em;color:var(--ink2);margin-top:10px;text-transform:uppercase}
 .lead{font-size:17px;max-width:64ch;margin:0 0 18px;color:var(--ink)}
 .rule{border:0;border-top:1px dotted var(--ink2);margin:18px 0}
-h2{font:700 20px/1.2 Georgia,"Times New Roman",serif;margin:22px 0 8px;text-transform:uppercase;letter-spacing:.02em}
+h2{font:700 20px/1.2 "ar-digits", Georgia,"Times New Roman",serif;margin:22px 0 8px;text-transform:uppercase;letter-spacing:.02em}
 h2 .no{color:var(--rust);margin-inline-end:8px}
-h3{font:400 11px/1.4 "Courier New",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--ink2);margin:16px 0 6px}
+h3{font:400 11px/1.4 "ar-digits", "Courier New",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--ink2);margin:16px 0 6px}
 p{margin:0 0 10px}
 .sample{border:2px solid var(--rust);background:#FBEFE3;padding:10px 12px;margin:14px 0;font-size:14px}
 .sample b{text-transform:uppercase;letter-spacing:.06em;font-size:12px}
@@ -41,30 +42,30 @@ p{margin:0 0 10px}
 .chapters{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:6px}
 .chap{border:2px solid var(--ink);background:var(--card);padding:14px 14px 12px;text-decoration:none;color:var(--ink);display:flex;flex-direction:column;gap:6px;position:relative;transition:transform .18s ease,box-shadow .18s ease}
 .chap:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--ink)}
-.chap .rn{font:700 13px/1 Georgia,serif;letter-spacing:.1em;color:var(--rust)}
-.chap .nm{font:700 18px/1.2 Georgia,serif}
-.chap .ar{font:400 12px/1.5 "Segoe UI",Tahoma,sans-serif;color:var(--ink2)}
-.chap .fig{font:400 9px/1 "Courier New",monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--avocado);margin-top:auto}
+.chap .rn{font:700 13px/1 "ar-digits", Georgia,serif;letter-spacing:.1em;color:var(--rust)}
+.chap .nm{font:700 18px/1.2 "ar-digits", Georgia,serif}
+.chap .ar{font:400 12px/1.5 "ar-digits", "Segoe UI",Tahoma,sans-serif;color:var(--ink2)}
+.chap .fig{font:400 9px/1 "ar-digits", "Courier New",monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--avocado);margin-top:auto}
 /* figures */
 figure{margin:14px 0;border:1px solid var(--line);background:var(--card);padding:14px}
 figure svg{display:block;width:100%;height:auto;max-height:190px}
-figcaption{font:400 10px/1.5 "Courier New",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);margin-top:8px;border-top:1px dotted var(--ink2);padding-top:6px}
+figcaption{font:400 10px/1.5 "ar-digits", "Courier New",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2);margin-top:8px;border-top:1px dotted var(--ink2);padding-top:6px}
 /* tables */
 .tw{overflow-x:auto;margin:8px 0 4px}
 table{width:100%;border-collapse:collapse;font-size:14px}
 th,td{border:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}
-th{background:var(--paper2);font:400 10px/1.4 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase}
+th{background:var(--paper2);font:400 10px/1.4 "ar-digits", "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase}
 td b{white-space:nowrap}
 .num{font-variant-numeric:tabular-nums;white-space:nowrap}
 /* forms */
 .form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:8px}
 .f{display:flex;flex-direction:column;gap:5px}
 .f.wide{grid-column:1/-1}
-label{font:400 10px/1.4 "Courier New",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2)}
-input,select,textarea{font:16px/1.4 "Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--card);border:2px solid var(--ink);padding:9px 10px;width:100%}
+label{font:400 10px/1.4 "ar-digits", "Courier New",monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--ink2)}
+input,select,textarea{font:16px/1.4 "ar-digits", "Helvetica Neue",Arial,sans-serif;color:var(--ink);background:var(--card);border:2px solid var(--ink);padding:9px 10px;width:100%}
 input:focus,select:focus,textarea:focus{outline:3px solid var(--harvest);outline-offset:0}
-.err{color:var(--rust);font:700 12px/1.4 "Helvetica Neue",Arial,sans-serif;min-height:16px}
-.btn{border:2px solid var(--ink);background:var(--ink);color:var(--paper);font:400 11px/1 "Courier New",monospace;letter-spacing:.18em;text-transform:uppercase;padding:12px 16px;cursor:pointer}
+.err{color:var(--rust);font:700 12px/1.4 "ar-digits", "Helvetica Neue",Arial,sans-serif;min-height:16px}
+.btn{border:2px solid var(--ink);background:var(--ink);color:var(--paper);font:400 11px/1 "ar-digits", "Courier New",monospace;letter-spacing:.18em;text-transform:uppercase;padding:12px 16px;cursor:pointer}
 .btn:hover{background:var(--rust);border-color:var(--rust)}
 .btn.ghost{background:transparent;color:var(--ink)}
 .btn.ghost:hover{background:var(--ink);color:var(--paper)}
@@ -76,27 +77,27 @@ input:focus,select:focus,textarea:focus{outline:3px solid var(--harvest);outline
 .symopt input{width:18px;height:18px;margin-top:2px;flex:0 0 auto}
 .symopt.on{border-color:var(--avocado);background:#EFF1DF}
 .verdict{border:2px solid var(--avocado);background:#EFF1DF;padding:12px 14px;margin:12px 0}
-.verdict .hd{font:400 10px/1.4 "Courier New",monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--avocado);margin-bottom:6px}
-.verdict .big{font:700 19px/1.3 Georgia,serif}
+.verdict .hd{font:400 10px/1.4 "ar-digits", "Courier New",monospace;letter-spacing:.2em;text-transform:uppercase;color:var(--avocado);margin-bottom:6px}
+.verdict .big{font:700 19px/1.3 "ar-digits", Georgia,serif}
 /* interval */
 .ivl{border:1px dashed var(--ink2);padding:14px;margin:12px 0;background:var(--card)}
-.ivl .out{font:700 17px/1.4 Georgia,serif;margin-top:8px}
+.ivl .out{font:700 17px/1.4 "ar-digits", Georgia,serif;margin-top:8px}
 .ivl .due{color:var(--avocado)}
 .ivl .soon{color:var(--rust)}
 /* calls */
 .call{border:2px solid var(--ink);background:var(--card);padding:12px 14px;margin-bottom:12px}
-.call .ref{font:400 10px/1 "Courier New",monospace;letter-spacing:.2em;color:var(--rust)}
-.call .who{font:700 17px/1.3 Georgia,serif;margin:4px 0}
+.call .ref{font:400 10px/1 "ar-digits", "Courier New",monospace;letter-spacing:.2em;color:var(--rust)}
+.call .who{font:700 17px/1.3 "ar-digits", Georgia,serif;margin:4px 0}
 .call .meta{font-size:14px;color:var(--ink2)}
 .trail{display:flex;gap:0;margin:10px 0 6px;flex-wrap:wrap}
-.trail span{font:400 9px/1 "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;padding:6px 9px;border:1px solid var(--line);color:var(--ink2);background:var(--paper)}
+.trail span{font:400 9px/1 "ar-digits", "Courier New",monospace;letter-spacing:.14em;text-transform:uppercase;padding:6px 9px;border:1px solid var(--line);color:var(--ink2);background:var(--paper)}
 .trail span.done{background:var(--avocado);border-color:var(--avocado);color:#fff}
 .demo{border:1px dashed var(--rust);padding:8px 10px;margin-top:8px;font-size:12px;color:var(--rust)}
 .demo .btn{padding:7px 10px;font-size:10px;margin-inline-start:6px}
 .empty{border:2px dashed var(--line);padding:20px;text-align:center;color:var(--ink2)}
 /* faq */
 details{border-bottom:1px dotted var(--ink2);padding:10px 0}
-summary{cursor:pointer;font:700 16px/1.4 Georgia,serif}
+summary{cursor:pointer;font:700 16px/1.4 "ar-digits", Georgia,serif}
 details p{margin:8px 0 0;font-size:15px}
 footer{max-width:1120px;margin:0 auto;padding:18px 22px 40px;font-size:12px;color:var(--ink2);border-top:3px double var(--ink)}
 footer a{color:var(--rust)}
@@ -120,7 +121,7 @@ footer p{margin:0 0 6px}
   .tw thead{display:none}
   .tw tr{border:1px solid var(--line);background:var(--card);padding:10px 12px;margin-bottom:10px}
   .tw td{border:0;padding:5px 0;font-size:14px}
-  .tw td:before{content:attr(data-label);display:block;font:400 9px/1 "Courier New",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--ink2);margin-bottom:3px}
+  .tw td:before{content:attr(data-label);display:block;font:400 9px/1 "ar-digits", "Courier New",monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--ink2);margin-bottom:3px}
   .tw td b{white-space:nowrap}
 }
 

@@ -67,7 +67,7 @@ function packetsPage() {
     <h2>${t("nowH")} · ${esc(L(MONTHS[now]))}</h2>
     ${nowList.length ? `<ul class="nowlist">${nowList.map((p) => `<li><span>${esc(L(p.name))} <span class="d">· ${esc(L(p.note))}</span></span><span class="d"><bdi>${num(p.harvest)}</bdi> ${t("days")}</span></li>`).join("")}</ul>` : `<div class="sample">${t("empty")}</div>`}
     <h2>${t("monthsH")}</h2>
-    <div class="monthbar">${MONTHS.map((m, i) => `<div class="${i === now ? "now" : ""}">${esc(m[lang === "ar" ? "ar" : "en"].slice(0, 3))}</div>`).join("")}</div>
+    <div class="months">${MONTHS.map((m, i) => `<span class="${i === now ? "now" : ""}">${esc(L(m))}</span>`).join("")}</div>
     <h2>${t("packetsH")}</h2>
     <div class="packets">${PACKETS.map((p) => `<div class="packet">
       <div class="nm">${esc(L(p.name))}</div><div class="lt">${esc(p.latin)}</div>

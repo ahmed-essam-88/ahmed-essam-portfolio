@@ -1,40 +1,41 @@
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
 :root{--paper:#FBF9F4;--ink:#232323;--grey:#8A877E;--line:#D8D4C8;--red:#A5342A;--green:#2F6B4F}
 *{box-sizing:border-box}
-body{margin:0;background:#E7E4DA;color:var(--ink);font:14px/1.55 ui-monospace,Consolas,monospace}
+body{margin:0;background:#E7E4DA;color:var(--ink);font:14px/1.55 "ar-digits", ui-monospace,Consolas,monospace}
 .paper{max-width:430px;margin:18px auto;background:var(--paper);padding:0 0 18px;box-shadow:0 1px 0 #D8D4C8,0 8px 24px rgba(0,0,0,.08);position:relative}
 .paper:before,.paper:after{content:"";position:absolute;left:0;right:0;height:8px;background:radial-gradient(circle at 6px 0,transparent 6px,#E7E4DA 6px) repeat-x;background-size:12px 8px}
 .paper:before{top:0}.paper:after{bottom:0;transform:rotate(180deg)}
 .top{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:16px 16px 10px;border-bottom:1px dashed var(--line);flex-wrap:wrap}
 .brand{display:flex;align-items:baseline;gap:8px;text-decoration:none;color:var(--ink)}
-.brand b{font:700 19px/1 ui-monospace,monospace;letter-spacing:.28em}
+.brand b{font:700 19px/1 "ar-digits", ui-monospace,monospace;letter-spacing:.28em}
 .brand span{font-size:11px;color:var(--grey)}
 nav{display:flex;gap:12px;align-items:baseline;flex-wrap:wrap}
 nav a{color:var(--ink);text-decoration:none;font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding-bottom:2px;border-bottom:1px solid transparent}
 nav a.on{border-bottom-color:var(--ink)}
-nav button{background:none;border:1px solid var(--ink);padding:4px 7px;cursor:pointer;font:600 9.5px/1 ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
+nav button{background:none;border:1px solid var(--ink);padding:4px 7px;cursor:pointer;font:600 9.5px/1 "ar-digits", ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:var(--ink)}
 main{padding:14px 16px 6px}
 .kicker{font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--grey);margin:0 0 8px}
-h1{font:700 19px/1.3 ui-monospace,monospace;margin:0 0 8px;letter-spacing:-.01em}
+h1{font:700 19px/1.3 "ar-digits", ui-monospace,monospace;margin:0 0 8px;letter-spacing:-.01em}
 .lead{margin:0 0 10px;font-size:12px;color:#4A473F}
 .sample{border:1px dashed var(--line);padding:7px 9px;margin:0 0 14px;font-size:10.5px;color:var(--grey)}
 h2{font-size:10px;letter-spacing:.18em;text-transform:uppercase;margin:18px 0 8px;padding-bottom:4px;border-bottom:1px dashed var(--line);color:#4A473F}
 .den{display:grid;grid-template-columns:1fr auto auto;gap:0;border-bottom:1px dashed var(--line)}
-.den .v{font:700 13px/1 ui-monospace,monospace;padding:9px 0;align-self:center}
-.den input{width:64px;font:600 13px/1 ui-monospace,monospace;text-align:center;color:var(--ink);background:#fff;border:1px solid var(--line);padding:6px 4px;margin:4px 0}
-.den .lv{font:600 12px/1 ui-monospace,monospace;padding:9px 0 9px 10px;text-align:end;color:#4A473F;min-width:74px}
-.tot{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:9px 0;margin-top:10px;font:700 15px/1 ui-monospace,monospace;letter-spacing:.06em}
-.diff{display:flex;justify-content:space-between;padding:8px 0;font:700 14px/1 ui-monospace,monospace}
+.den .v{font:700 13px/1 "ar-digits", ui-monospace,monospace;padding:9px 0;align-self:center}
+.den input{width:64px;font:600 13px/1 "ar-digits", ui-monospace,monospace;text-align:center;color:var(--ink);background:#fff;border:1px solid var(--line);padding:6px 4px;margin:4px 0}
+.den .lv{font:600 12px/1 "ar-digits", ui-monospace,monospace;padding:9px 0 9px 10px;text-align:end;color:#4A473F;min-width:74px}
+.tot{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);border-bottom:1px solid var(--ink);padding:9px 0;margin-top:10px;font:700 15px/1 "ar-digits", ui-monospace,monospace;letter-spacing:.06em}
+.diff{display:flex;justify-content:space-between;padding:8px 0;font:700 14px/1 "ar-digits", ui-monospace,monospace}
 .diff.over{color:var(--green)}.diff.short{color:var(--red)}
 .f{display:flex;flex-direction:column;gap:3px;margin-top:8px}
 label{font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--grey)}
-input,select{font:400 13px/1.4 ui-monospace,monospace;color:var(--ink);background:#fff;border:1px solid var(--line);padding:7px 8px;width:100%}
+input,select{font:400 13px/1.4 "ar-digits", ui-monospace,monospace;color:var(--ink);background:#fff;border:1px solid var(--line);padding:7px 8px;width:100%}
 input:focus,select:focus{outline:1px solid var(--ink)}
 .err{font-size:10.5px;color:var(--red);min-height:0}
-.btn{background:none;border:1px solid var(--ink);color:var(--ink);padding:8px 11px;cursor:pointer;font:600 10px/1 ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase}
+.btn{background:none;border:1px solid var(--ink);color:var(--ink);padding:8px 11px;cursor:pointer;font:600 10px/1 "ar-digits", ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase}
 .btn:hover{background:var(--ink);color:var(--paper)}
 .act{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 .out{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px}
-.out .ref{font:700 17px/1 ui-monospace,monospace;letter-spacing:.04em}
+.out .ref{font:700 17px/1 "ar-digits", ui-monospace,monospace;letter-spacing:.04em}
 .slips{list-style:none;margin:0;padding:0}
 .slips li{border-bottom:1px dashed var(--line);padding:9px 0;font-size:11.5px;display:flex;justify-content:space-between;gap:10px}
 .slips b{font-size:12px}
@@ -42,6 +43,6 @@ input:focus,select:focus{outline:1px solid var(--ink)}
 .empty{border:1px dashed var(--line);padding:11px;font-size:11.5px;color:var(--grey)}
 footer{border-top:1px dashed var(--line);margin-top:14px;padding:11px 16px 0;font-size:10px;line-height:1.7;color:var(--grey)}
 footer a{color:var(--ink);text-decoration:underline;text-underline-offset:3px}
-[dir=rtl] body{font-family:"Segoe UI",Tahoma,ui-monospace,monospace}
+[dir=rtl] body{font-family:"ar-digits","Segoe UI",Tahoma,ui-monospace,monospace}
 [dir=rtl] .kicker,[dir=rtl] h2,[dir=rtl] footer,[dir=rtl] label{letter-spacing:normal;text-transform:none}
 @media(max-width:480px){.paper{margin:8px}.den input{width:56px}}

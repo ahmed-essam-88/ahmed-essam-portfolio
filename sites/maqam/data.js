@@ -4,7 +4,7 @@ const COURSES = [
   { id:"oud", name:{en:"Oud, first year",ar:"عود، سنة أولى"}, perMonth:600, day:1, at:"17:00", teacher:"karim",
     note:{en:"Hold, plectrum, and the first five maqams. Bring your own oud.",ar:"المسكة والريشة وأول خمس مقامات. هات عودك."} },
   { id:"piano", name:{en:"Piano, beginners",ar:"بيانو، مبتدئين"}, perMonth:700, day:3, at:"18:00", teacher:"mona",
-    note:{en:"Both hands from the first month, reading a staff from the second.",ar:"الإيدين من أول شهر، وقراية النوته من الشهر التاني."} },
+    note:{en:"Both hands from the first month, reading a staff from the second.",ar:"الإيدين من أول شهر، وقراية النوتة من الشهر التاني."} },
   { id:"voice", name:{en:"Voice and breath",ar:"صوت ونَفَس"}, perMonth:550, day:2, at:"19:00", teacher:"hala",
     note:{en:"Breathing first, then the song. No audition to join.",ar:"النَفَس الأول، وبعدها الأغنية. مفيش اختبار للدخول."} },
   { id:"nay", name:{en:"Nay, one year in",ar:"ناي، بعد سنة"}, perMonth:600, day:4, at:"17:30", teacher:"karim",
