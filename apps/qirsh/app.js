@@ -32,7 +32,7 @@ const KEY = "qirsh.receipts.v1";
 const t = (k) => (UI[k] ? UI[k][lang === "ar" ? 1 : 0] : k);
 const L = (o) => (typeof o === "string" ? o : (lang === "ar" ? (o.ar || o.en) : (o.en || o.ar)));
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const toLatin = (v) => String(v).replace(/[٠-٩]/g, (d) => String("٠١٢٣٤٥٦٧٨٩".indexOf(d)));
+const toLatin = (v) => String(v).replace(/[٠-٩]/g, (d) => String("٠١٢٣٤٥٦٧٨٩".indexOf(d))).replace(/\u066B/g, ".").replace(/\u066C/g, "");
 const money = (n) => FMT.num(Math.round(n * 100) / 100, lang, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const round25 = (n) => Math.round(n / COUNTER.step) * COUNTER.step;
 const receipts = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } };
