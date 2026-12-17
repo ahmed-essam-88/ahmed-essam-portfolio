@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>SANDOQ — complete usage guide</title>
+<style>
+@page{size:A4;margin:15mm}
+body{font:11.5px/1.6 "Barlow Condensed","Arial Narrow",Arial,sans-serif;color:#2B2622;max-width:820px;margin:0 auto;padding:20px;font-variant-numeric:tabular-nums;background:#fff}
+h1{font:700 24px/1.2 "Segoe Script","Bradley Hand",cursive;margin:0 0 4px}
+h2{font:700 15px/1.2 Arial,sans-serif;margin:18px 0 6px;border-bottom:2px solid #2B2622;padding-bottom:3px;page-break-after:avoid;text-transform:uppercase;letter-spacing:.06em}
+h3{font:700 11px/1.3 Arial,sans-serif;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.12em;color:#C0392B;page-break-after:avoid}
+.k{font:700 10px/1 "Barlow Condensed",Arial,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#C0392B}
+ol,ul{margin:5px 0 0;padding-inline-start:18px}li{margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin-top:6px;font-size:10.5px}
+th,td{border:1px solid #C8A97E;padding:4px 6px;text-align:start;vertical-align:top}
+th{background:#E8DCC4}
+code{font:600 10.5px/1.4 ui-monospace,monospace;background:#F4EFE4;padding:1px 4px}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.box{border:1px solid #C8A97E;border-inline-start:5px solid #2B2622;background:#F8F4EA;padding:8px 10px;margin:10px 0}
+footer{margin-top:18px;border-top:3px double #2B2622;padding-top:8px;font-size:10.5px;color:#5b4a33}
+.pb{page-break-before:always}
+</style></head><body>
+<p class="k">SANDOQ · complete usage guide · version 2026-12-17</p>
+<h1>SANDOQ — every control in the moving-box inventory</h1>
+<p>SANDOQ is an inventory for a house move written as shipping labels. Every box is a kraft label with a stamped number, the room written across the top, a ruled list of what went inside, and a red corner when the box is fragile. Sealing a box puts the tape on it, unpack mode turns the lists into tick-off lines, and one search box finds a thing across the whole move. This guide names every control in order, gives the exact wording of every refusal, and walks two boxes from an empty form to a sealed, unpacked state with real contents.</p>
+<div class="box"><b>Everything here is a demo.</b> The three boxes already on the page are sample records kept in this browser. Nothing is shipped, no address is used, and <b>01203151804</b> is a contact number printed in the strip and the footer, not a payment target.</div>
+
+<h2>1 · The screens, in order</h2>
+<h3>1.1 The strip and the header</h3>
+<ul>
+<li>The black strip carries <b>01203151804</b> and <b>moving box inventory</b> (<b>حصر صناديق النقل</b>).</li>
+<li>The wordmark is <b>SANDOQ</b> with <b>صندوق</b> beside it, and it links back to the top of the page.</li>
+<li>On the right: the language button and <b>Guide</b> (<b>دليل</b>). The button reads <b>العربية</b> in English and <b>English</b> in Arabic.</li>
+</ul>
+<h3>1.2 The head block</h3>
+<ul>
+<li>Kicker <b>one label per box · write it as you pack</b>.</li>
+<li>Headline <b>Know what is in every box.</b></li>
+<li>Lead paragraph explaining the method.</li>
+<li>Three stat cards: <b>boxes sealed</b> as a fraction such as <b>1/3</b>, <b>things listed</b> as a count, and <b>still in boxes</b> as a count of everything not yet ticked.</li>
+</ul>
+<h3>1.3 The controls</h3>
+<ul>
+<li>A row of room tabs. The first is always <b>All rooms</b> with the total number of boxes under it, then one tab per room that actually has a box, each with its own count. The tab you are on is raised and lighter.</li>
+<li>A search field with the placeholder <b>Search contents…</b>, and the button <b>Unpack mode</b> beside it.</li>
+<li>When unpack mode is on, a line under the controls reads <b>Unpack mode is on: tap a line to tick it off.</b></li>
+</ul>
+<h3>1.4 A label</h3>
+<ul>
+<li>A stamped box number top-left, <b>BOX 2</b> (Arabic <b>صندوق ٢</b>), on a paper-coloured tag with a heavy border.</li>
+<li>The room written large across the top, underlined, in the handwriting face.</li>
+<li>The note line under it when the label has one, such as <b>Behind the sofa</b>.</li>
+<li>A paper-coloured contents block: one line per thing, each with a square tick box on the left and a dotted rule between lines. A ticked line is struck through and dimmed.</li>
+<li>Two buttons at the foot: <b>Seal the box</b> (which becomes <b>Open it again</b> once sealed) and <b>Delete</b>.</li>
+<li>A red <b>Fragile</b> tag in the top-right corner of a box marked fragile.</li>
+</ul>
+<h3>1.5 The add strip</h3>
+<ul>
+<li>The <b>New box</b> button opens a form in place: <b>Room</b> (a list), <b>Box number</b> (placeholder <b>auto</b>), <b>What is inside, one thing per line</b> (five rows, placeholder <b>Kettle / Two mugs / Tea tin</b>), <b>Note on the label</b> (placeholder <b>Under the sink</b>), the checkbox <b>Mark the box fragile</b>, then <b>Stick the label</b> and <b>Cancel</b>.</li>
+<li>Each control has its own red error line under it.</li>
+</ul>
+<h3>1.6 The footer</h3>
+<ul>
+<li>Your name, <b>01203151804</b>, a WhatsApp link, the demo statement, and the PDF link <b>How to use SANDOQ (PDF)</b>.</li>
+</ul>
+
+<h2>2 · Adding a box, field by field</h2>
+<table>
+<tr><th>Field</th><th>Rule</th><th>Exact error</th></tr>
+<tr><td><b>Room</b></td><td>One of the six rooms: Kitchen, Living room, Bedroom, Bathroom, Office, Storage</td><td>Pick a room.</td></tr>
+<tr><td><b>Box number</b></td><td>Empty means the next free number is given. Typed, it must be 1 to 3 digits and not already used</td><td>Write a box number, or leave it empty and one is given. / That box number is used already.</td></tr>
+<tr><td><b>What is inside</b></td><td>At least one non-empty line; blank lines are dropped; one thing per line</td><td>Write at least one thing inside.</td></tr>
+<tr><td><b>Note on the label</b></td><td>Optional, up to 60 characters</td><td>The note is too long, keep it under 60 letters.</td></tr>
+</table>
+<h3>2.1 What the form does when it is right</h3>
+<ul>
+<li>The box is added unsealed, with every line unticked, at the end of the list, and the page scrolls to it.</li>
+<li>The room tab for that room appears if it was not there, with its count raised by one, and the three stats update.</li>
+<li>The form closes and empties, the room filter goes back to <b>All rooms</b> and the search box is cleared, so the new box is visible even if you were filtered to another room.</li>
+</ul>
+<h3>2.2 The auto number</h3>
+<ul>
+<li>Left empty, the number is the highest number in the list plus one. With boxes 1, 2 and 3 it is <b>4</b>. Delete box 2 and the next box is still <b>4</b>, because the highest is 3.</li>
+<li>Typed, any free number is accepted, including a number lower than the highest: after boxes 1, 2 and 3, typing <b>2</b> is refused, typing <b>7</b> is accepted.</li>
+</ul>
+
+<h2>3 · Sealing, opening and deleting</h2>
+<ul>
+<li><b>Seal the box</b> marks the box sealed: the label darkens, a strip of tape appears across its edge, the button becomes <b>Open it again</b>, and the sealed count in the stats goes up by one.</li>
+<li><b>Open it again</b> reverses it exactly: the label returns to kraft, the tape goes, the count goes back down.</li>
+<li>Sealing does not change the contents and does not stop unpack mode from ticking a line; it only records that the tape is on.</li>
+<li><b>Delete</b> asks <b>Delete this box and its list?</b> first. Confirming removes the box and its lines, updates the stats, and removes the room tab when that was the last box in that room. Cancelling leaves everything as it was.</li>
+</ul>
+
+<h2>4 · Unpack mode</h2>
+<ul>
+<li><b>Unpack mode</b> turns the square ticks into controls. Tap a line and it is struck through, dimmed and counted as unpacked: <b>still in boxes</b> drops by one.</li>
+<li>Tap it again and it goes back to unticked.</li>
+<li>With unpack mode off, tapping a line does nothing at all. That is deliberate: while packing you do not want a stray tap to mark something unpacked.</li>
+<li>The mode is not saved: reloading the page starts with unpack mode off.</li>
+</ul>
+
+<h2>5 · Search and the room tabs</h2>
+<ul>
+<li>The search box matches the words of every line, the note, the room name, and the box number.</li>
+<li>A box is kept when anything inside it matches, and the contents block then shows only the matching lines, so a search for <b>cable</b> shows the box with one line: <b>HDMI cable, 2 m</b>.</li>
+<li>Typing <b>3</b> finds box 3 by its number.</li>
+<li>When nothing matches, the list is replaced by <b>No box matches that search.</b></li>
+<li>Search and the room tabs work together: pick <b>Kitchen</b> and type <b>glasses</b> and only kitchen boxes with that word are shown.</li>
+<li>Clearing the search box brings the full contents back.</li>
+</ul>
+
+<h2>6 · Worked example one: the kitchen box</h2>
+<ol>
+<li>Press <b>New box</b>. Choose <b>Kitchen</b>, leave the number empty, and type three lines: <b>Kettle</b>, <b>Two mugs</b>, <b>Tea tin</b>.</li>
+<li>Type the note <b>Under the sink</b>. Do not tick fragile. Press <b>Stick the label</b>.</li>
+<li>A new label appears as <b>BOX 4</b> (the list already holds boxes 1, 2 and 3), room <b>Kitchen</b>, note <b>Under the sink</b>, three lines unticked. The stats read <b>1/4</b> sealed, <b>12</b> things listed, <b>11</b> still in boxes.</li>
+<li>Press <b>Seal the box</b>. The stats become <b>2/4</b> sealed and the button reads <b>Open it again</b>.</li>
+<li>Switch on <b>Unpack mode</b> and tap <b>Kettle</b>. It is struck through and <b>still in boxes</b> drops from <b>11</b> to <b>10</b>.</li>
+<li>Tap <b>Two mugs</b> as well: <b>9</b> left. Tap <b>Kettle</b> again to undo it: back to <b>10</b>.</li>
+<li>Type <b>mugs</b> in the search box: the label stays, and its contents block shows one line, <b>Two mugs</b>, still ticked.</li>
+</ol>
+<div class="box"><b>What this example proves.</b> The auto number skips to the highest plus one, the sealed count moves with the tape, a tick changes the unpacked count in both directions, and a search narrows the lines inside a label rather than hiding the label.</div>
+
+<h2>7 · Worked example two: a fragile box, and a refusal</h2>
+<ol>
+<li>Press <b>New box</b> and press <b>Stick the label</b> straight away. Two errors appear: <b>Pick a room.</b> and <b>Write at least one thing inside.</b> Nothing is added.</li>
+<li>Choose <b>Storage</b>, type the number <b>1</b>, and one line <b>Old papers</b>. Press <b>Stick the label</b>. The number error appears: <b>That box number is used already.</b>, because box 1 is in the sample list.</li>
+<li>Clear the number field and add a note of 70 letters. Press again: <b>The note is too long, keep it under 60 letters.</b></li>
+<li>Cut the note to <b>The glasses</b>, tick <b>Mark the box fragile</b>, and press <b>Stick the label</b>. A label appears with a red <b>Fragile</b> corner, room <b>Storage</b>, one line.</li>
+<li>Press <b>Delete</b> on that label and then cancel the question: the label stays and nothing changes.</li>
+<li>Press <b>Delete</b> again and confirm: the label goes, the stats drop by one box and one thing, and the <b>Storage</b> tab disappears because no box is left in that room.</li>
+</ol>
+
+<h2>8 · Edge cases, and what happens</h2>
+<ul>
+<li><b>Blank lines in the contents box.</b> Ignored. Three lines with two blanks count as three things, and a contents box of nothing but blanks is refused with <b>Write at least one thing inside.</b></li>
+<li><b>A line with only spaces.</b> Same as blank: it is dropped before the check.</li>
+<li><b>A box number with letters or four digits.</b> Refused with <b>Write a box number, or leave it empty and one is given.</b></li>
+<li><b>A note of exactly 60 letters.</b> Accepted. 61 is refused.</li>
+<li><b>Two rooms, one name.</b> The six rooms are fixed, so a box cannot be filed under a room that does not exist and the tabs never disagree with the labels.</li>
+<li><b>Deleting the last box.</b> The list is replaced by <b>No boxes yet. Press New box and stick the first label.</b>, and the tabs fall back to <b>All rooms</b> with a zero.</li>
+<li><b>Arabic contents.</b> Text you type is kept exactly as typed, in either view; only the built-in labels, errors, placeholders and the three sample boxes are translated.</li>
+<li><b>Clearing site data.</b> Every box goes with it. There is no account, no server and no copy anywhere else, and a private window starts empty.</li>
+<li><b>A narrow screen.</b> At 390 pixels the label turns into a single column: the number sits above the room, the fragile tag moves into the flow so it cannot cover the buttons, and the two buttons split the width. Nothing scrolls sideways.</li>
+<li><b>The Arabic view.</b> Every label, error, placeholder, room name and stat is Arabic and the page runs right to left. The three sample boxes carry Arabic contents as well, so the demo reads correctly in both languages.</li>
+</ul>
+
+<div class="pb"></div>
+<div class="ar">
+<p class="k">صندوق · دليل الاستخدام الكامل · إصدار ٢٠٢٦-١٢-١٧</p>
+<h1>صندوق — كل زرار في حصر صناديق النقل</h1>
+<p>صندوق حصر لشنطة النقل مكتوب على شكل ليبلات شحن. كل صندوق ليبل كرتون فيه رقم متختم، والأوضة مكتوبة بعرض الليبل، ولستة مسطرة باللي دخل جواه، وركن أحمر لو الصندوق قابل للكسر. قفل الصندوق بيحط اللزق عليه، ووضع التفكيك بيحوّل اللستات لسطور بتعلّم عليها، وخانة بحث واحدة بتلاقي أي حاجة في النقلة كلها. الدليل ده بيسمّي كل زرار بالترتيب، وبيقول نص كل رسالة رفض بالحرف، وبيشرح صندوقين من الاستمارة الفاضية لحد ما يتقفلوا ويتفكوا بمحتويات حقيقية.</p>
+<div class="box"><b>كل حاجة هنا نموذج.</b> التلات صناديق اللي على الصفحة سجلات تجريبية في المتصفح ده. مفيش حاجة بتتشحن، ومفيش عنوان بيستخدم، و<b>01203151804</b> رقم للتواصل مطبوع في الشريط والفوتر، مش وسيلة دفع.</div>
+
+<h2>١ · الشاشات بالترتيب</h2>
+<h3>١.١ الشريط والهيدر</h3>
+<ul>
+<li>الشريط الأسود فيه <b>01203151804</b> و<b>حصر صناديق النقل</b>.</li>
+<li>الاسم <b>SANDOQ</b> وجنبه <b>صندوق</b>، وبيرجعك لأول الصفحة.</li>
+<li>وعلى اليمين زرار اللغة و<b>دليل</b>. الزرار مكتوب عليه <b>العربية</b> في الإنجليزي و<b>English</b> في العربي.</li>
+</ul>
+<h3>١.٢ بلوك العنوان</h3>
+<ul>
+<li>سطر فوق: <b>ليبل لكل صندوق · اكتبه وانت بتحزم</b>.</li>
+<li>العنوان <b>اعرف كل حاجة في أي صندوق.</b></li>
+<li>فقرة بتشرح الطريقة.</li>
+<li>تلات كروت إحصاء: <b>صندوق مقفول</b> على شكل كسر زي <b>١/٣</b>، و<b>حاجة متسجلة</b> بالعدد، و<b>لسه في الصناديق</b> بعدد اللي لسه متعلّمش عليه.</li>
+</ul>
+<h3>١.٣ أدوات التحكم</h3>
+<ul>
+<li>صف تابات للأوض. الأول دايمًا <b>كل الأوض</b> وتحته العدد الكلي، وبعده تاب لكل أوضة فيها صندوق فعلًا وكل واحد ب عدده. والتاب اللي انت فيه بيعلى وبيبقى أفتح لونًا.</li>
+<li>خانة بحث مكتوب فيها <b>ابحث في المحتوى…</b>، وجنبها زرار <b>وضع التفكيك</b>.</li>
+<li>ولما وضع التفكيك يشتغل، سطر تحت الأدوات بيقول <b>وضع التفكيك شغال: دوس على السطر عشان تعلّم عليه.</b></li>
+</ul>
+<h3>١.٤ الليبل</h3>
+<ul>
+<li>رقم صندوق متختم فوق في أول الليبل، <b>صندوق ٢</b>، على تاج لونه ورق وبحدود تخينة.</li>
+<li>الأوضة مكتوبة كبيرة بعرض الليبل وتحتها خط.</li>
+<li>سطر الملاحظة تحتها لو الليبل فيه ملاحظة، زي <b>ورا الكنبة</b>.</li>
+<li>بلوك محتوى لونه ورق: سطر لكل حاجة، وكل سطر فيه مربع تعليم على الشمال ونقطة بين السطور. والسطر المتعلّم عليه بيتشطب وبيبهت.</li>
+<li>زرارين تحت: <b>اقفل الصندوق</b> (وبيبقى <b>افتحه تاني</b> بعد القفل) و<b>امسح</b>.</li>
+<li>تاج أحمر <b>قابل للكسر</b> في ركن الصندوق لو معلّم عليه كده.</li>
+</ul>
+<h3>١.٥ شريط الإضافة</h3>
+<ul>
+<li>زرار <b>صندوق جديد</b> بيفتح استمارة في مكانها: <b>الأوضة</b> (لستة)، و<b>رقم الصندوق</b> (مكتوب فيه <b>تلقائي</b>)، و<b>اللي جوه، حاجة في كل سطر</b> (خمس سطور)، و<b>ملاحظة على الليبل</b> (مكتوب فيها <b>تحت الحوض</b>)، والتشيك <b>علّم إن الصندوق قابل للكسر</b>، وبعدهم <b>حط الليبل</b> و<b>إلغاء</b>.</li>
+<li>وكل خانة ليها سطر خطأ أحمر تحتها.</li>
+</ul>
+<h3>١.٦ الفوتر</h3>
+<ul>
+<li>اسمك، و<b>01203151804</b>، ولينك واتساب، ونص النموذج، ولينك الـ PDF <b>طريقة استخدام صندوق (PDF)</b>.</li>
+</ul>
+
+<h2>٢ · إضافة صندوق، خانة خانة</h2>
+<table>
+<tr><th>الخانة</th><th>القاعدة</th><th>نص الخطأ</th></tr>
+<tr><td><b>الأوضة</b></td><td>واحدة من ست أوض: المطبخ، الصالة، غرفة النوم، الحمام، المكتب، المخزن</td><td>اختار أوضة.</td></tr>
+<tr><td><b>رقم الصندوق</b></td><td>فاضي يعني هياخد أول رقم فاضي. ولو كتبته لازم يكون من رقم لـ ٣ أرقام وميكونش مستخدم</td><td>اكتب رقم الصندوق، أو سيبه فاضي وهو هيتحدد لوحده. / رقم الصندوق ده مستخدم.</td></tr>
+<tr><td><b>اللي جوه</b></td><td>سطر واحد على الأقل مش فاضي؛ السطور الفاضية بتتشال؛ حاجة واحدة في كل سطر</td><td>اكتب حاجة واحدة على الأقل جوه.</td></tr>
+<tr><td><b>ملاحظة على الليبل</b></td><td>اختيارية، لحد ٦٠ حرف</td><td>الملاحظة طويلة، خليها أقل من ٦٠ حرف.</td></tr>
+</table>
+<h3>٢.١ الاستمارة لما تبقى صح</h3>
+<ul>
+<li>الصندوق بيتضاف مفتوح، وكل سطر مش متعلّم عليه، وفي آخر اللستة، والصفحة بتتحرك عليه.</li>
+<li>وتاب الأوضة بتاعته بيظهر لو مكانش موجود، وعدده بيزيد واحد، والتلات إحصاءات بتتحدث.</li>
+<li>والاستمارة بتتقفل وتتفضى، وفلتر الأوضة بيرجع <b>كل الأوض</b>، وخانة البحث بتتفضى، فالصندوق الجديد يبان حتى لو كنت مفلتر على أوضة تانية.</li>
+</ul>
+<h3>٢.٢ الرقم التلقائي</h3>
+<ul>
+<li>لو سيبته فاضي، الرقم بيبقى أعلى رقم في اللستة زايد واحد. ولو عندك ١ و٢ و٣ بيبقى <b>٤</b>. ولو مسحت الصندوق ٢، الصندوق الجاي برضه <b>٤</b>، لأن الأعلى ٣.</li>
+<li>ولو كتبته، أي رقم فاضي بيتقبل، حتى لو أقل من الأعلى: بعد ١ و٢ و٣، كتابة <b>٢</b> مرفوضة وكتابة <b>٧</b> مقبولة.</li>
+</ul>
+
+<h2>٣ · القفل والفتح والمسح</h2>
+<ul>
+<li><b>اقفل الصندوق</b> بيعلّم الصندوق مقفول: الليبل بيغمق، وشريط لزق بيظهر على طرفه، والزرار بيبقى <b>افتحه تاني</b>، وعدد المقفول في الإحصاءات بيزيد واحد.</li>
+<li><b>افتحه تاني</b> بيرجع كل حاجة زي ما كانت بالظبط: الليبل يرجع كرتون، واللزق يمشي، والعدد يرجع ينقص.</li>
+<li>القفل مش بيغير المحتوى ومش بيمنع وضع التفكيك من تعليم سطر؛ هو بس بيسجل إن اللزق اتحط.</li>
+<li><b>امسح</b> بيسأل الأول <b>تمسح الصندوق ده ولستته؟</b>. لو أكدت، الصندوق وسطوره بيتشالوا، والإحصاءات بتتحدث، وتاب الأوضة بيتشال لو ده كان آخر صندوق فيها. ولو لغيت، كل حاجة بتفضل زي ما هي.</li>
+</ul>
+
+<h2>٤ · وضع التفكيك</h2>
+<ul>
+<li><b>وضع التفكيك</b> بيحوّل المربعات لأزرار. دوس على سطر وبيتشطب ويبهت ويتحسب إنه اتفك: <b>لسه في الصناديق</b> بيقل واحد.</li>
+<li>ودوس عليه تاني ويرجع مش متعلّم.</li>
+<li>ولو وضع التفكيك مقفول، الدوس على السطر مش بيعمل حاجة خالص. وده مقصود: وانت بتحزم مش عايز دوسة بالغلط تعلّم حاجة إنها اتفكت.</li>
+<li>الوضع مش بيتحفظ: الريفريش بيبدأ ووضع التفكيك مقفول.</li>
+</ul>
+
+<h2>٥ · البحث وتابات الأوض</h2>
+<ul>
+<li>خانة البحث بتطابق كلام كل سطر، والملاحظة، واسم الأوضة، ورقم الصندوق.</li>
+<li>الصندوق بيفضل لو أي حاجة جواه طابقت، وبلوك المحتوى بيعرض السطور المطابقة بس، فالبحث عن <b>سلك</b> بيوري الصندوق بسطر واحد: <b>سلك شاشة، ٢ متر</b>.</li>
+<li>وكتابة <b>٣</b> بتلاقي الصندوق ٣ برقمه.</li>
+<li>ولو مفيش حاجة طابقت، اللستة بتتبدل بـ <b>مفيش صندوق مطابق للبحث.</b></li>
+<li>البحث والتابات بيشتغلوا مع بعض: اختار <b>المطبخ</b> واكتب <b>كوبايات</b> ومش هيظهر غير صناديق المطبخ اللي فيها الكلمة دي.</li>
+<li>وتفضية خانة البحث بترجع المحتوى كله.</li>
+</ul>
+
+<h2>٦ · مثال كامل أول: صندوق المطبخ</h2>
+<ol>
+<li>دوس <b>صندوق جديد</b>. اختار <b>المطبخ</b>، وسيب الرقم فاضي، واكتب تلات سطور: <b>كنكة</b>، <b>كوبين</b>، <b>علبة شاي</b>.</li>
+<li>اكتب الملاحظة <b>تحت الحوض</b>. ومتعلّمش على قابل للكسر. دوس <b>حط الليبل</b>.</li>
+<li>ليبل جديد بيظهر <b>صندوق ٤</b> (اللستة فيها ١ و٢ و٣)، أوضة <b>المطبخ</b>، ملاحظة <b>تحت الحوض</b>، تلات سطور مش متعلّم عليها. والإحصاءات بتبقى <b>١/٤</b> مقفول، <b>١٢</b> حاجة متسجلة، <b>١١</b> لسه في الصناديق.</li>
+<li>دوس <b>اقفل الصندوق</b>. الإحصاءات بتبقى <b>٢/٤</b> مقفول والزرار بيبقى <b>افتحه تاني</b>.</li>
+<li>شغّل <b>وضع التفكيك</b> ودوس على <b>كنكة</b>. بيتشطب و<b>لسه في الصناديق</b> بيقل من <b>١١</b> لـ <b>١٠</b>.</li>
+<li>دوس على <b>كوبين</b> كمان: <b>٩</b> فاضلين. ودوس على <b>كنكة</b> تاني ترجّعه: يرجع <b>١٠</b>.</li>
+<li>اكتب <b>كوبين</b> في خانة البحث: الليبل بيفضل، وبلوك المحتوى بيوري سطر واحد، <b>كوبين</b>، لسه متعلّم عليه.</li>
+</ol>
+<div class="box"><b>المثال ده بيثبت إيه.</b> إن الرقم التلقائي بينط للأعلى زايد واحد، وإن عدد المقفول بيمشي مع اللزق، وإن التعليم بيغير عدد اللي اتفك في الاتجاهين، وإن البحث بيضيّق السطور جوه الليبل مش بيخفي الليبل.</div>
+
+<h2>٧ · مثال كامل تاني: صندوق قابل للكسر، ورفض</h2>
+<ol>
+<li>دوس <b>صندوق جديد</b> ودوس <b>حط الليبل</b> على طول. خطأين بيظهروا: <b>اختار أوضة.</b> و<b>اكتب حاجة واحدة على الأقل جوه.</b> ومفيش حاجة بتتضاف.</li>
+<li>اختار <b>المخزن</b>، واكتب الرقم <b>١</b>، وسطر واحد <b>ورق قديم</b>. دوس <b>حط الليبل</b>. خطأ الرقم بيظهر: <b>رقم الصندوق ده مستخدم.</b>، لأن الصندوق ١ موجود في اللستة التجريبية.</li>
+<li>فضّي خانة الرقم واكتب ملاحظة ٧٠ حرف. دوس تاني: <b>الملاحظة طويلة، خليها أقل من ٦٠ حرف.</b></li>
+<li>قصّر الملاحظة لـ <b>الكوبايات</b>، وعلّم على <b>علّم إن الصندوق قابل للكسر</b>، ودوس <b>حط الليبل</b>. ليبل بيظهر بركن أحمر <b>قابل للكسر</b>، أوضة <b>المخزن</b>، سطر واحد.</li>
+<li>دوس <b>امسح</b> على الليبل ده وبعدها الغي السؤال: الليبل بيفضل ومفيش حاجة بتتغير.</li>
+<li>دوس <b>امسح</b> تاني وأكد: الليبل بيمشي، والإحصاءات بتقل صندوق وحاجة، وتاب <b>المخزن</b> بيختفي لأن مفيش صندوق فاضل فيه.</li>
+</ol>
+
+<h2>٨ · الحالات الغريبة، وبيحصل فيها إيه</h2>
+<ul>
+<li><b>سطور فاضية في خانة المحتوى.</b> بتتشال. تلات سطور مع سطرين فاضيين بيتحسبوا تلات حاجات، وخانة كلها فاضية بترفض بـ <b>اكتب حاجة واحدة على الأقل جوه.</b></li>
+<li><b>سطر فيه مسافات بس.</b> زي الفاضي بالظبط: بيتشال قبل الفحص.</li>
+<li><b>رقم صندوق فيه حروف أو أربع أرقام.</b> مرفوض بـ <b>اكتب رقم الصندوق، أو سيبه فاضي وهو هيتحدد لوحده.</b></li>
+<li><b>ملاحظة ٦٠ حرف بالظبط.</b> مقبولة. و٦١ مرفوضة.</li>
+<li><b>أوضتين بنفس الاسم.</b> الست أوض ثابتة، فالصندوق مش ممكن يتسجل في أوضة مش موجودة والتابات عمرها ما تختلف مع الليبلات.</li>
+<li><b>مسح آخر صندوق.</b> اللستة بتتبدل بـ <b>مفيش صناديق لسه. دوس صندوق جديد وحط أول ليبل.</b>، والتابات بترجع <b>كل الأوض</b> بصفر.</li>
+<li><b>محتوى عربي.</b> النص اللي بتكتبه بيتحفظ زي ما كتبته بالظبط، في أي لغة؛ اللي بيترجم هو الليبلات المبنية في الموقع والأخطاء والـ placeholders والتلات صناديق التجريبية.</li>
+<li><b>مسح بيانات الموقع.</b> كل الصناديق بتمشي معاها. مفيش حساب ولا سيرفر ولا نسخة في حتة تانية، والنافذة الخاصة بتبدأ فاضية.</li>
+<li><b>شاشة ضيقة.</b> على ٣٩٠ بكسل الليبل بيبقى عمود واحد: الرقم فوق الأوضة، وتاج قابل للكسر بينزل في مسار الصفحة عشان ميتغطاش على الأزرار، والزرارين بيتقاسموا العرض. ومفيش سكرول أفقي.</li>
+<li><b>الواجهة العربية.</b> كل ليبل وخطأ وplaceholder واسم أوضة وإحصاء بالعربي والصفحة بتمشي من اليمين للشمال. والتلات صناديق التجريبية محتواها بالعربي كمان، فالنموذج بيتقري صح في اللغتين.</li>
+</ul>
+</div>
+<footer>
+<p><b>صندوق / SANDOQ</b> · <bdi dir="rtl">احمد عصام محمد توفيق حسن</bdi> · 01203151804 · <a href="https://wa.me/201203151804">WhatsApp</a></p>
+<p>Demo inventory: every box and its contents on this site are sample records kept in the browser. Nothing is shipped and 01203151804 is a contact number only.</p>
+</footer>
+</body></html>

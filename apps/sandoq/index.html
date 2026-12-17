@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SANDOQ — moving box inventory</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="strip"><span id="stripcontact">01203151804</span><span class="tape"></span><span id="brandsub">moving box inventory</span></div>
+<header class="top">
+  <a class="brand" href="#/"><b>SANDOQ</b><span id="brandname">صندوق</span></a>
+  <nav>
+    <button id="lang" type="button">العربية</button>
+    <a href="guide.html" id="navguide">Guide</a>
+  </nav>
+</header>
+<main>
+  <section class="head">
+    <p class="kicker" id="kicker">one label per box · write it as you pack</p>
+    <h1 id="h1">Know what is in every box.</h1>
+    <p class="lead" id="lead">Write a box number, the room it belongs to and what went inside. Seal the box when the tape goes on, tick things off as you unpack, and search the whole move when one cable is missing.</p>
+    <div class="stats">
+      <div class="stat"><span class="n" id="statPacked">0/0</span><span class="l" id="statPackedL">boxes sealed</span></div>
+      <div class="stat"><span class="n" id="statItems">0</span><span class="l" id="statItemsL">things listed</span></div>
+      <div class="stat"><span class="n" id="statLeft">0</span><span class="l" id="statLeftL">still in boxes</span></div>
+    </div>
+  </section>
+
+  <section class="controls">
+    <div class="tabs" id="tabs"></div>
+    <div class="searchrow">
+      <input id="q" type="search" placeholder="Search contents…" aria-label="Search contents">
+      <button class="ghost" id="unpackbtn" type="button">Unpack mode</button>
+    </div>
+    <div class="hint" id="unpackhint" hidden>Unpack mode is on: tap a line to tick it off.</div>
+  </section>
+
+  <section id="list" class="labels"></section>
+
+  <section class="addbar">
+    <button class="btn" id="addtoggle" type="button">New box</button>
+    <form id="addform" class="addform" hidden>
+      <div class="frow">
+        <div class="f"><label for="froom">Room</label><select id="froom"></select><div class="err" id="e_room"></div></div>
+        <div class="f"><label for="fnum">Box number</label><input id="fnum" inputmode="numeric" placeholder="auto"><div class="err" id="e_num"></div></div>
+      </div>
+      <div class="f"><label for="fcont">What is inside, one thing per line</label><textarea id="fcont" rows="5" placeholder="Kettle&#10;Two mugs&#10;Tea tin"></textarea><div class="err" id="e_cont"></div></div>
+      <div class="f"><label for="f_notetext">Note on the label</label><input id="f_notetext" placeholder="Under the sink"><div class="err" id="e_note"></div></div>
+      <label class="check"><input type="checkbox" id="ffrag"> <span>Mark the box fragile</span></label>
+      <div class="err" id="e_frag"></div>
+      <div class="btnrow"><button class="btn" type="submit">Stick the label</button><button class="ghost" id="addcancel" type="button">Cancel</button></div>
+    </form>
+  </section>
+</main>
+<footer>
+  <p><b><bdi dir="rtl">احمد عصام محمد توفيق حسن</bdi></b> · <span id="footcontact">01203151804</span> · <a href="https://wa.me/201203151804">WhatsApp</a></p>
+  <p id="fnote">Demo inventory: boxes and contents are sample records kept in this browser. Nothing is shipped and 01203151804 is a contact number only.</p>
+  <p><a href="guide.html" id="footguide">How to use SANDOQ (PDF)</a></p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
