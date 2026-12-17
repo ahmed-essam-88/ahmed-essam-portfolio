@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KHIYATA — how to use it</title>
+<style>
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
+:root{--ink:#23201C;--line:#D6CFBE;--soft:#6E675C;--chalk:#4A6E8A;--paper:#F7F4EC}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"ar-digits",Georgia,"Times New Roman",serif;line-height:1.62}
+.wrap{max-width:830px;margin:0 auto;padding:34px 26px 60px}
+header{border-bottom:2px solid var(--ink);padding-bottom:13px;margin-bottom:20px}
+h1{font-size:28px;margin:0 0 4px}
+.sub{color:var(--soft);font-size:13.5px;margin:0}
+h2{font-size:18px;margin:27px 0 8px;border-bottom:1px solid var(--line);padding-bottom:6px;color:var(--chalk)}
+h3{font-size:14.5px;margin:15px 0 5px}
+p,li{font-size:14px}
+table{width:100%;border-collapse:collapse;margin:9px 0 4px;font-size:13px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:start;vertical-align:top}
+th{background:#EDE8DB;font-weight:600}
+code,.ref{font-family:"ar-digits",ui-monospace,Consolas,monospace;font-size:12.5px;background:#EDE8DB;padding:1px 5px;border-radius:3px}
+.ar{direction:rtl;text-align:right;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.note{background:#EFEBDE;border-inline-start:3px solid var(--chalk);padding:10px 14px;font-size:13px;margin:11px 0}
+.split{border:0;border-top:2px solid var(--ink);margin:40px 0 22px}
+footer{margin-top:32px;border-top:1px solid var(--line);padding-top:12px;font-size:12px;color:var(--soft)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>KHIYATA — how to use it</h1>
+<p class="sub">Atelier measurement card · garment, six measurements, order · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804</p>
+</header>
+
+<h2>1. What this page is</h2>
+<p>KHIYATA is a measurement card for a small tailoring atelier. You pick the garment, write six measurements in centimetres, and the card tells you whether each one is inside the range the atelier accepts. When all six are in range, one button writes an order with a reference you can bring back.</p>
+<p>Everything is sample data. The garments, the measurements and the orders are demo records kept in this browser. Nothing is ordered and 01203151804 is a contact number only.</p>
+
+<h2>2. The controls, in the order you meet them</h2>
+<table>
+<tr><th>Control</th><th>Exact label</th><th>What it does</th></tr>
+<tr><td>Language button</td><td><code>العربية</code> / <code>English</code></td><td>Switches the page between English and Arabic. In Arabic the card turns right to left and the button reads <code>English</code>.</td></tr>
+<tr><td>Card tab</td><td><code>Card</code></td><td>The measurement card: garment chips, six fields, the price and the order block.</td></tr>
+<tr><td>Orders tab</td><td><code>Orders</code></td><td>Every order written in this browser, newest first, in a table.</td></tr>
+<tr><td>Guide tab</td><td><code>Guide</code></td><td>Opens this document.</td></tr>
+<tr><td>Garment chips</td><td><code>Thobe</code>, <code>Jacket</code>, <code>Trousers</code></td><td>Picks the garment. Under the chips the page prints that garment's note, and the price at the foot changes with it.</td></tr>
+<tr><td>Six measurement fields</td><td><code>Chest</code>, <code>Waist</code>, <code>Shoulder</code>, <code>Sleeve</code>, <code>Length</code>, <code>Neck</code></td><td>Each takes a number in centimetres. Under each field its accepted range is printed, and a chalk tick appears beside it the moment the number is inside that range.</td></tr>
+<tr><td>Write button</td><td><code>Write the order</code></td><td>Checks all six fields, then stores the order and prints its reference.</td></tr>
+<tr><td>Guide link in the footer</td><td><code>How to use KHIYATA (PDF)</code></td><td>Opens this document again.</td></tr>
+<tr><td>WhatsApp link in the footer</td><td><code>WhatsApp</code></td><td>Opens a chat with 01203151804.</td></tr>
+</table>
+
+<h2>3. The garments, the ranges and the price</h2>
+<table>
+<tr><th>Garment</th><th>Price</th><th>Note printed under the chips</th></tr>
+<tr><td>Thobe</td><td>850 EGP</td><td>Long cut, one fitting.</td></tr>
+<tr><td>Jacket</td><td>1,200 EGP</td><td>Two fittings, canvas front.</td></tr>
+<tr><td>Trousers</td><td>520 EGP</td><td>One fitting, hem left open.</td></tr>
+</table>
+<table>
+<tr><th>Measurement</th><th>Range accepted</th><th>Unit</th></tr>
+<tr><td>Chest</td><td>70 to 140</td><td>cm</td></tr>
+<tr><td>Waist</td><td>55 to 135</td><td>cm</td></tr>
+<tr><td>Shoulder</td><td>35 to 60</td><td>cm</td></tr>
+<tr><td>Sleeve</td><td>45 to 75</td><td>cm</td></tr>
+<tr><td>Length</td><td>55 to 165</td><td>cm</td></tr>
+<tr><td>Neck</td><td>30 to 52</td><td>cm</td></tr>
+</table>
+<p>The price is the garment's own price; there is no per-measurement charge and no extras. The figure at the foot and the figure in the order are the same constant, so they cannot disagree.</p>
+
+<h2>4. Worked example, from an empty card to a reference</h2>
+<ol>
+<li>Open the page. Thobe is selected, the six fields hold 96, 84, 46, 62, 148 and 40, every field shows its tick, and the price reads 850 EGP.</li>
+<li>Type 200 in <code>Chest</code>. Its tick disappears and the field loses its outline.</li>
+<li>Press <code>Write the order</code>. Nothing is written and the message under the fields reads <code>Write a number inside the range printed under the field.</code> followed by the names of the fields that are out of range, here <code>Chest</code>.</li>
+<li>Type 96 back in <code>Chest</code>, then press <code>Jacket</code>. The price becomes 1,200 EGP.</li>
+<li>Press <code>Write the order</code>. The order block prints <code>KHY-26-0001</code> and under it Jacket · 1,200 EGP.</li>
+<li>Press it again and you get <code>KHY-26-0002</code>. Every press is a new order.</li>
+<li>Open <code>Orders</code>. The table lists both, newest first, with the order, the garment, the price and the date written.</li>
+</ol>
+<p>The reference is built from the year and the count of stored orders: <code>KHY</code>, the last two digits of the year, then a four-digit counter from <code>0001</code>. It is an identifier, so it stays Latin in both languages.</p>
+
+<h3>The one error the page can show</h3>
+<table>
+<tr><th>When</th><th>Message, English</th><th>Message, Arabic</th></tr>
+<tr><td><code>Write the order</code> pressed with any field outside its range, empty or not a number</td><td>Write a number inside the range printed under the field.</td><td>اكتب رقم جوه المدى المكتوب تحت الخانة.</td></tr>
+</table>
+<p>The message is followed by the names of the fields that failed, separated by a comma, so a card with two bad fields names both.</p>
+
+<h2>5. Edge cases worth knowing</h2>
+<ul>
+<li><b>A field left empty.</b> An empty field counts as out of range, so the order is refused and the field is named.</li>
+<li><b>The exact ends of a range.</b> 70 and 140 both pass for the chest; 69 and 141 do not.</li>
+<li><b>Arabic-Indic digits.</b> In the Arabic view the fields show and accept Arabic-Indic digits, and Latin digits typed there are read correctly too.</li>
+<li><b>A reload.</b> The garment, the six measurements and the last order come back, because all of it is kept in this browser.</li>
+<li><b>Switching language.</b> The measurements stay as they are and the reference stays Latin; only the words change.</li>
+<li><b>Clearing site data.</b> The orders go with it.</li>
+</ul>
+
+<hr class="split">
+
+<div class="ar">
+<h2>١. الصفحة دي إيه</h2>
+<p>خياطة كارت قياسات لأتيليه صغير. بتختار القطعة، وبتكتب ست قياسات بالسنتيمتر، والكارت بيقولك كل قياس جوه المدى اللي الأتيليه بيقبله ولا لأ. ولما الستة يبقوا في المدى، زرار واحد بيكتب أوردر برقم ترجع بيه.</p>
+<p>كل حاجة بيانات تجريبية. القطع والقياسات والأوردرات سجلات تجريبية في المتصفح ده. مفيش حاجة بتتطلب و01203151804 رقم للتواصل بس.</p>
+
+<h2>٢. الأزرار بالترتيب اللي هتقابله بيه</h2>
+<table>
+<tr><th>الزرار</th><th>مكتوب عليه</th><th>بيعمل إيه</th></tr>
+<tr><td>زرار اللغة</td><td><code>العربية</code> / <code>English</code></td><td>بيقلب الصفحة بين الإنجليزي والعربي. في العربي الكارت بيتقلب من اليمين للشمال والزرار بيبقى مكتوب عليه <code>English</code>.</td></tr>
+<tr><td>تبويب الكارت</td><td><code>الكارت</code></td><td>كارت القياسات: أزرار القطع، والست خانات، والسعر، وبلوك الأوردر.</td></tr>
+<tr><td>تبويب الأوردرات</td><td><code>الأوردرات</code></td><td>كل أوردر اتكتب في المتصفح ده، الأحدث الأول، في جدول.</td></tr>
+<tr><td>تبويب الدليل</td><td><code>دليل</code></td><td>بيفتح الورقة دي.</td></tr>
+<tr><td>أزرار القطع</td><td><code>ثوب</code>، <code>جاكيت</code>، <code>بنطلون</code></td><td>بيختار القطعة. وتحت الأزرار الصفحة بتطبع ملاحظة القطعة، والسعر تحت بيتغير معاها.</td></tr>
+<tr><td>الست خانات</td><td><code>الصدر</code>، <code>الوسط</code>، <code>الكتف</code>، <code>الكم</code>، <code>الطول</code>، <code>الرقبة</code></td><td>كل خانة بتاخد رقم بالسنتيمتر. وتحت كل خانة مداها، وعلامة صح بالطباشير بتظهر جنبها أول ما الرقم يبقى جوه المدى.</td></tr>
+<tr><td>زرار الكتابة</td><td><code>اكتب الأوردر</code></td><td>بيتأكد من الست خانات، وبعدها بيحفظ الأوردر ويطبع رقمه.</td></tr>
+<tr><td>لينك الدليل في الفوتر</td><td><code>طريقة استخدام خياطة (PDF)</code></td><td>بيفتح الورقة دي تاني.</td></tr>
+<tr><td>لينك واتساب في الفوتر</td><td><code>WhatsApp</code></td><td>بيفتح شات مع 01203151804.</td></tr>
+</table>
+
+<h2>٣. القطع والمدى والسعر</h2>
+<table>
+<tr><th>القطعة</th><th>السعر</th><th>الملاحظة اللي تحت الأزرار</th></tr>
+<tr><td>ثوب</td><td>٨٥٠ جنيه</td><td>قصّة طويلة، قياسة واحدة.</td></tr>
+<tr><td>جاكيت</td><td>١٢٠٠ جنيه</td><td>قياستين، وبطانة كتان.</td></tr>
+<tr><td>بنطلون</td><td>٥٢٠ جنيه</td><td>قياسة واحدة، والطرف سايب.</td></tr>
+</table>
+<table>
+<tr><th>القياس</th><th>المدى المقبول</th><th>الوحدة</th></tr>
+<tr><td>الصدر</td><td>٧٠ لـ ١٤٠</td><td>سم</td></tr>
+<tr><td>الوسط</td><td>٥٥ لـ ١٣٥</td><td>سم</td></tr>
+<tr><td>الكتف</td><td>٣٥ لـ ٦٠</td><td>سم</td></tr>
+<tr><td>الكم</td><td>٤٥ لـ ٧٥</td><td>سم</td></tr>
+<tr><td>الطول</td><td>٥٥ لـ ١٦٥</td><td>سم</td></tr>
+<tr><td>الرقبة</td><td>٣٠ لـ ٥٢</td><td>سم</td></tr>
+</table>
+<p>السعر هو سعر القطعة نفسها؛ مفيش فلوس على كل قياس ومفيش إضافات. والرقم اللي تحت هو نفسه اللي في الأوردر، من نفس الثابت، فمش ممكن يختلفوا.</p>
+
+<h2>٤. مثال كامل، من كارت فاضي لحد رقم</h2>
+<ol>
+<li>افتح الصفحة. ثوب مختار، والست خانات فيهم ٩٦ و٨٤ و٤٦ و٦٢ و١٤٨ و٤٠، وكل خانة عليها علامة صح، والسعر ٨٥٠ جنيه.</li>
+<li>اكتب ٢٠٠ في <code>الصدر</code>. علامة الصح بتختفي والخانة تفقد إطارها.</li>
+<li>دوس <code>اكتب الأوردر</code>. مفيش حاجة بتتكتب والرسالة تحت الخانات بتقول <code>اكتب رقم جوه المدى المكتوب تحت الخانة.</code> وبعدها أسماء الخانات اللي برة المدى، هنا <code>الصدر</code>.</li>
+<li>اكتب ٩٦ تاني في <code>الصدر</code>، وبعدها دوس <code>جاكيت</code>. السعر بيبقى ١٢٠٠ جنيه.</li>
+<li>دوس <code>اكتب الأوردر</code>. بلوك الأوردر بيطبع <code>KHY-26-0001</code> وتحته جاكيت · ١٢٠٠ جنيه.</li>
+<li>دوس تاني وهتاخد <code>KHY-26-0002</code>. كل دوسة أوردر جديد.</li>
+<li>افتح <code>الأوردرات</code>. الجدول بيسرد الاتنين، الأحدث الأول، بالأوردر والقطعة والسعر والتاريخ.</li>
+</ol>
+<p>الرقم بيتبني من السنة وعدد الأوردرات المحفوظة: <code>KHY</code>، وبعدها آخر رقمين من السنة، وبعدها عدّاد أربع خانات من <code>0001</code>. ده مُعرّف، فبيفضل لاتيني في اللغتين.</p>
+
+<h3>الغلطة الوحيدة اللي الصفحة بتوريها</h3>
+<table>
+<tr><th>إمتى</th><th>الرسالة بالإنجليزي</th><th>الرسالة بالعربي</th></tr>
+<tr><td>دوست <code>اكتب الأوردر</code> وأي خانة برة مداها أو فاضية أو مش رقم</td><td>Write a number inside the range printed under the field.</td><td>اكتب رقم جوه المدى المكتوب تحت الخانة.</td></tr>
+</table>
+<p>والرسالة بيجي بعدها أسماء الخانات اللي فشلت، مفصولة بفاصلة، فكارت فيه خانتين غلط بيسمّي الاتنين.</p>
+
+<h2>٥. حاجات تستاهل تعرفها</h2>
+<ul>
+<li><b>خانة فاضية.</b> الخانة الفاضية بتتحسب برة المدى، فالأوردر بيترفض والخانة بتتسمى.</li>
+<li><b>أول المدى وآخره.</b> ٧٠ و١٤٠ بيمشوا للصدر؛ ٦٩ و١٤١ لأ.</li>
+<li><b>أرقام عربية-هندية.</b> في الشاشة العربية الخانات بتوري وتقبل أرقام عربية-هندية، والأرقام اللاتينية اللي تتكتب فيها بتتقري صح كمان.</li>
+<li><b>لو عملت ريفريش.</b> القطعة والست قياسات وآخر أوردر بيرجعوا، لأن كل ده محفوظ في المتصفح ده.</li>
+<li><b>لو غيّرت اللغة.</b> القياسات بيفضلوا زي ما هما والرقم بيفضل لاتيني؛ الكلام بس اللي بيتغير.</li>
+<li><b>لو مسحت بيانات الموقع.</b> الأوردرات بتروح معاها.</li>
+</ul>
+</div>
+
+<footer>
+<p>KHIYATA · atelier measurement card · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804 · sample records only, kept in this browser.</p>
+</footer>
+</div>
+</body>
+</html>
