@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>DABBAGH · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:Georgia,"Times New Roman",serif;color:#2A1E14;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #D9CFBB;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt}
+th,td{border:1px solid #C4B79E;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#F4F1E8}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#F4F1E8;padding:0 .6mm}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #6B4A2F;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#7A6A57;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>DABBAGH · دباغة</h1><p class="k">Tannery floor · أرض المدبغة · 01203151804</p></div>
+
+<h1>How to use DABBAGH</h1>
+<p>DABBAGH books a hide into the pit. You give the hide's weight in whole kilos and its area in whole square feet, and pick a finish. The page works out the days in each of the three stages, the total days in the pit, the day the hide is ready, and the price from the area at the finish rate. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample tannery. The finishes, the rates and the tickets are demo records kept in this browser. No hide is soaked and nothing is charged. 01203151804 is a contact number only, not a number to transfer to.</p>
+
+<h2>1. The two tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Pit</td><td>The hide, the three inputs, the three stages and the four figures. This is where a hide goes in.</td></tr>
+<tr><td>Hides</td><td>Every ticket saved in this browser, newest first, with the finish, both measures, the days, the rate, the price and the ready date. Each one can be deleted.</td></tr>
+</table>
+<p>Guide opens this document. The last button in the tab row switches the whole page between English and العربية; the direction flips with it and the choice is kept when you come back to the page.</p>
+
+<h2>2. The hide</h2>
+<p>The hide is the picture of the wait, not a control. Its outline is filled from the belly up by the tan's share of the days in the pit: the tan is the longest stage, so the filled part is the part of the wait that is tanning. With a 24 kg hide the tan is 12 days of 17, so about seventy percent of the hide is filled, and the line under it reads <b>Tan 12 / 17 days</b>. Change the weight and both the fill and the line move; change the finish and only the total moves.</p>
+
+<h2>3. The inputs</h2>
+<table>
+<tr><th>Field</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Weight (kg)</td><td>A whole number of kilos from 1 to 40. No decimals, no units.</td><td>Enter a weight in whole kilos, from 1 to 40.</td></tr>
+<tr><td>Area (ft²)</td><td>A whole number of square feet from 8 to 60.</td><td>Enter an area in whole square feet, from 8 to 60.</td></tr>
+<tr><td>Finish</td><td>Vegetable tan at 55 EGP/ft² and 2 days, Chrome tan at 45 and 1 day, Bark tan at 60 and 3 days. Both the rate and the finish days are written into the option.</td><td>Choose a finish. (One is always selected, so this cannot appear.)</td></tr>
+</table>
+<p>The error appears under its own field and clears as soon as the value is valid. While a field is invalid the hide and the figures keep the last valid numbers; nothing shows a half-typed value.</p>
+
+<h2>4. The three stages</h2>
+<table>
+<tr><th>Stage</th><th>How many days</th></tr>
+<tr><td>Soak</td><td>3 days, for every hide, whatever its weight.</td></tr>
+<tr><td>Tan</td><td>Half the weight in days, rounded up: 24 kg is 12 days, 25 kg is 13 days, 1 kg is 1 day.</td></tr>
+<tr><td>Finish</td><td>The finish's own days: vegetable tan 2, chrome tan 1, bark tan 3.</td></tr>
+</table>
+<p>The three stages are listed under the hide with their days, so the total can be added by eye: 3 plus 12 plus 2 is 17.</p>
+
+<h2>5. The four figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Days in the pit</td><td>The soak, the tan and the finish added: 3 + half the weight rounded up + the finish days.</td></tr>
+<tr><td>Ready on</td><td>Today plus the days in the pit, written as a day, a month name and a year.</td></tr>
+<tr><td>Price (EGP)</td><td>The area in square feet times the finish rate, in whole pounds.</td></tr>
+<tr><td>Rate (EGP/ft²)</td><td>The finish rate as a clean number: the unit is in the label, not on the figure.</td></tr>
+</table>
+<p>Nothing here has a fraction in it, so a decimal and a thousands figure never sit next to each other in the Arabic readout.</p>
+
+<h2>6. Put in the pit and save ticket</h2>
+<p>The button checks the two numbers. If they pass it saves a ticket and shows <b>Ticket saved.</b>; if not, nothing is saved and the error appears under the field.</p>
+<p>A ticket keeps its reference, the finish, the weight, the area, the days, the rate, the price, the ready date and the day it was issued. The reference is <code>DBB-26-0001</code>, then <code>DBB-26-0002</code>, in the order the hides were saved; deleting one does not renumber the rest, and a ticket's price and days stay as they were issued even if a rate changes later.</p>
+
+<h2>7. Worked examples</h2>
+<table>
+<tr><th>Weight</th><th>Area</th><th>Finish</th><th>Soak</th><th>Tan</th><th>Finish days</th><th>Days in the pit</th><th>Price (EGP)</th></tr>
+<tr><td>24 kg</td><td>42 ft²</td><td>Vegetable, 55</td><td>3</td><td>12</td><td>2</td><td>17</td><td>2,310</td></tr>
+<tr><td>1 kg</td><td>8 ft²</td><td>Chrome, 45</td><td>3</td><td>1</td><td>1</td><td>5</td><td>360</td></tr>
+<tr><td>25 kg</td><td>30 ft²</td><td>Vegetable, 55</td><td>3</td><td>13</td><td>2</td><td>18</td><td>1,650</td></tr>
+<tr><td>40 kg</td><td>60 ft²</td><td>Bark, 60</td><td>3</td><td>20</td><td>3</td><td>26</td><td>3,600</td></tr>
+</table>
+<p>Check the first row by hand: half of 24 is 12 days of tan, so 3 plus 12 plus 2 is 17 days in the pit, and 42 square feet at 55 is 2,310. The last row is the heaviest hide the fields allow: 40 kg gives 20 days of tan, so 26 days in the pit, and 60 square feet at 60 is 3,600.</p>
+
+<h2>8. Edge cases</h2>
+<ul>
+<li><b>0 or 41 in the weight:</b> the field error appears and nothing is saved.</li>
+<li><b>7 or 61 in the area:</b> the same, with the area error.</li>
+<li><b>24.5 in either field:</b> rejected, because both are whole numbers.</li>
+<li><b>An odd weight:</b> the tan rounds up, so 25 kg is 13 days, not 12 and a half.</li>
+<li><b>Changing the finish:</b> the days and the price both move, because the finish carries its own days and its own rate.</li>
+<li><b>Hides with no tickets:</b> shows <b>No hides yet. Put one in the pit on the Pit tab and it lands here.</b></li>
+<li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Hides tab. There is no undo.</li>
+<li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>9. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, and every number is written in Arabic-Indic digits (٢٤ not 24). References such as <code>DBB-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. A date is written as a day, a month name and a year, ٣ يناير ٢٠٢٧, never as digits with hyphens, because hyphens between Arabic-Indic digits reverse in a right-to-left line. The labels carry their units, السعر (جنيه) and الفئة (جنيه/قدم²), so each figure stays a clean number.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام دباغة</h1>
+<p>دباغة بتحجز جلد في الحوض. بتدي وزن الجلد بالكيلو الصحيح ومساحته بالقدم المربع الصحيح، وتختار تشطيب. والصفحة بتطلع أيام كل مرحلة من التلاتة، وكل الأيام في الحوض، واليوم اللي الجلد يبقى جاهز فيه، والسعر من المساحة على فئة التشطيب. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>دي مدبغة تجريبية. التشطيبات والأسعار والتذاكر سجلات تجريبية محفوظة في المتصفح ده. مفيش جلد بينقع ولا فلوس بتتحصل. 01203151804 رقم للتواصل بس، مش رقم للتحويل.</p>
+
+<h2>١. التبويبين</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الحوض</td><td>الجلد والتلات مدخلات والتلات مراحل والأربع أرقام. هنا الجلد بيدخل.</td></tr>
+<tr><td>الجلود</td><td>كل تذكرة محفوظة في المتصفح ده، الأحدث الأول، بالتشطيب والمقاسين والأيام والفئة والسعر ويوم الجاهزية. كل واحدة ينفع تتحذف.</td></tr>
+</table>
+<p>الدليل بيفتح المستند ده. وآخر زرار في صف التبويبات بيقلب الصفحة كلها بين English والعربية، والاتجاه بيتقلب معاها، والاختيار بيفضل لما ترجع للصفحة.</p>
+
+<h2>٢. الجلد</h2>
+<p>الجلد هو صورة الانتظار، مش زرار. شكله بيتملي من تحت لفوق بنسبة الدباغ من أيام الحوض: الدباغ هو أطول مرحلة، فالجزء المتملي هو الجزء اللي بيتدبغ. بجلد ٢٤ كجم الدباغ ١٢ يوم من ١٧، يعني حوالي سبعين في المية من الجلد متملي، والسطر تحته بيقرا <b>الدباغ ١٢ / ١٧ يوم</b>. غيّر الوزن فيتحرك المليان والسطر، وغيّر التشطيب فيتحرك الكلي بس.</p>
+
+<h2>٣. المدخلات</h2>
+<table>
+<tr><th>الحقل</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>الوزن (كجم)</td><td>رقم صحيح بالكيلو من ١ لـ ٤٠. مفيش كسور ومفيش وحدات.</td><td>اكتب وزن بالكيلو الصحيح، من ١ لـ ٤٠.</td></tr>
+<tr><td>المساحة (قدم²)</td><td>رقم صحيح بالقدم المربع من ٨ لـ ٦٠.</td><td>اكتب مساحة بالقدم المربع الصحيح، من ٨ لـ ٦٠.</td></tr>
+<tr><td>التشطيب</td><td>دباغ نباتي بـ ٥٥ جنيه/قدم² و٢ يوم، دباغ كروم بـ ٤٥ ويوم واحد، دباغ لحاء بـ ٦٠ و٣ أيام. الفئة وأيام التشطيب مكتوبين جوه الاختيار.</td><td>اختر تشطيب. (فيه واحد مختار دايمًا، فالخطأ ده مش بيظهر.)</td></tr>
+</table>
+<p>الخطأ بيظهر تحت حقله وبيتشال أول ما القيمة تبقى صح. وطول ما فيه حقل غلط، الجلد والأرقام بيفضلوا على آخر قيم صحيحة؛ مفيش قيمة نصها مكتوب بتتعرض.</p>
+
+<h2>٤. التلات مراحل</h2>
+<table>
+<tr><th>المرحلة</th><th>كام يوم</th></tr>
+<tr><td>النقع</td><td>٣ أيام، لكل جلد، مهما كان وزنه.</td></tr>
+<tr><td>الدباغ</td><td>نص الوزن بالأيام مرفوع لأقرب يوم: ٢٤ كجم = ١٢ يوم، ٢٥ كجم = ١٣ يوم، ١ كجم = يوم واحد.</td></tr>
+<tr><td>التشطيب</td><td>أيام التشطيب نفسه: نباتي ٢، كروم ١، لحاء ٣.</td></tr>
+</table>
+<p>التلات مراحل مكتوبة تحت الجلد بأيامها، فالكلي يتجمع بالعين: ٣ زائد ١٢ زائد ٢ = ١٧.</p>
+
+<h2>٥. الأربع أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>الأيام في الحوض</td><td>النقع والدباغ والتشطيب مجموعين: ٣ + نص الوزن مرفوع + أيام التشطيب.</td></tr>
+<tr><td>جاهز في</td><td>النهاردة زائد أيام الحوض، مكتوب يوم وشهر بالسنة.</td></tr>
+<tr><td>السعر (جنيه)</td><td>المساحة بالقدم المربع في فئة التشطيب، بالجنيه الصحيح.</td></tr>
+<tr><td>الفئة (جنيه/قدم²)</td><td>فئة التشطيب كرقم نضيف: الوحدة في اللافتة، مش على الرقم.</td></tr>
+</table>
+<p>مفيش كسور في الصفحة دي، فمفيش رقم بكسور ورقم بالآلاف بيقعدوا جنب بعض في القراءة العربي.</p>
+
+<h2>٦. حطّه في الحوض واحفظ التذكرة</h2>
+<p>الزرار بيتأكد من الرقمين. لو عدّوا بيحفظ تذكرة وبيكتب <b>التذكرة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الحقل.</p>
+<p>التذكرة بتحفظ رقمها والتشطيب والوزن والمساحة والأيام والفئة والسعر ويوم الجاهزية واليوم اللي اتصدرت فيه. الرقم بيبقى <code>DBB-26-0001</code> وبعده <code>DBB-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد، وسعر التذكرة وأيامها بيفضلوا زي ما اتصدروا لو الفئة اتغيرت بعدين.</p>
+
+<h2>٧. أمثلة محلولة</h2>
+<table>
+<tr><th>الوزن</th><th>المساحة</th><th>التشطيب</th><th>النقع</th><th>الدباغ</th><th>أيام التشطيب</th><th>الأيام في الحوض</th><th>السعر (جنيه)</th></tr>
+<tr><td>٢٤ كجم</td><td>٤٢ قدم²</td><td>نباتي، ٥٥</td><td>٣</td><td>١٢</td><td>٢</td><td>١٧</td><td>٢٬٣١٠</td></tr>
+<tr><td>١ كجم</td><td>٨ قدم²</td><td>كروم، ٤٥</td><td>٣</td><td>١</td><td>١</td><td>٥</td><td>٣٦٠</td></tr>
+<tr><td>٢٥ كجم</td><td>٣٠ قدم²</td><td>نباتي، ٥٥</td><td>٣</td><td>١٣</td><td>٢</td><td>١٨</td><td>١٬٦٥٠</td></tr>
+<tr><td>٤٠ كجم</td><td>٦٠ قدم²</td><td>لحاء، ٦٠</td><td>٣</td><td>٢٠</td><td>٣</td><td>٢٦</td><td>٣٬٦٠٠</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: نص ٢٤ = ١٢ يوم دباغ، فـ ٣ زائد ١٢ زائد ٢ = ١٧ يوم في الحوض، و٤٢ قدم مربع في ٥٥ = ٢٬٣١٠. والصف الأخير هو أتقل جلد بتقبله الحقول: ٤٠ كجم بتدي ٢٠ يوم دباغ، يعني ٢٦ يوم في الحوض، و٦٠ قدم مربع في ٦٠ = ٣٬٦٠٠.</p>
+
+<h2>٨. حالات الحدود</h2>
+<ul>
+<li><b>٠ أو ٤١ في الوزن:</b> خطأ الحقل بيظهر ومفيش حاجة بتتحفظ.</li>
+<li><b>٧ أو ٦١ في المساحة:</b> نفس الحكاية، بخطأ المساحة.</li>
+<li><b>٢٤٫٥ في أي حقل:</b> مرفوض، لأن الاتنين أرقام صحيحة.</li>
+<li><b>وزن فردي:</b> الدباغ بيترفع لأعلى، فـ ٢٥ كجم = ١٣ يوم، مش ١٢ ونص.</li>
+<li><b>تغيير التشطيب:</b> الأيام والسعر الاتنين بيتحركوا، لأن التشطيب ليه أيامه وفئته.</li>
+<li><b>الجلود من غير تذاكر:</b> بيكتب <b>مفيش جلود لسه. حطّ جلد في الحوض من تبويب الحوض وهتلاقيه هنا.</b></li>
+<li><b>الحذف:</b> التذكرة بتروح على طول و<b>التذكرة اتحذفت.</b> بيظهر فوق تبويب الجلود. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التذاكر بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٩. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، وكل رقم بيتكتب أرقام لاتينية (24 مش ٢٤). والأرقام المرجعية زي <code>DBB-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. والتاريخ بيتكتب يوم وشهر بالسنة، 3 Jan 2027، مش أرقام بشرط، لأن الشرط بين الأرقام العربية بتتقلب في سطر من اليمين للشمال. واللافتات شايلة وحداتها، السعر (جنيه) والفئة (جنيه/قدم²)، فالرقم نفسه بيفضل نضيف.</p>
+</div>
+</body>
+</html>
