@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>TIRS · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Segoe UI",Helvetica,Arial,sans-serif;color:#1B1D1F;font-size:10.3pt;line-height:1.55;margin:0}
+h1{font-family:"Arial Narrow","Helvetica Neue",Arial,sans-serif;font-size:20pt;margin:0 0 2mm;text-transform:uppercase}
+h2{font-family:"Arial Narrow","Helvetica Neue",Arial,sans-serif;font-size:12pt;margin:6mm 0 2mm;border-bottom:1px solid #1B1D1F;padding-bottom:1mm;text-transform:uppercase}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.2pt}
+th,td{border:1px solid #1B1D1F;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#E7EAEB}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#E7EAEB;padding:0 .6mm;white-space:nowrap}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.ar h1,.ar h2{font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-weight:800}
+.hd{border-bottom:3px solid #FF6A2B;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#5A6469;font-size:8.8pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>TIRS · ترس</h1><p class="k">Drivetrain · مجموعة الجر · 01203151804</p></div>
+
+<h1>How to use TIRS</h1>
+<p>TIRS works out a bicycle drivetrain. You give the chainring, the cog, the wheel circumference and the cadence you turn, and it works out the gear ratio, the metres one turn of the crank carries you and the speed at that cadence. The two sprockets are drawn to their teeth. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample setup. The saved setups are demo records kept in this browser only. Nothing is sent. 01203151804 is a contact number only, not a number to call a mechanic on.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Gears</td><td>The drawing, the four fields and the three figures. This is where a gear is worked out.</td></tr>
+<tr><td>Setups</td><td>Every setup saved in this browser, newest first, with the reference, the chainring, the cog, the wheel, the cadence, the ratio, the metres a turn and the speed. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The drawing</h2>
+<p>The drawing is a drivetrain seen from the side: the chainring on one side, the cog on the other, a chain running round both, and a tooth mark around each rim. Each sprocket is drawn to its teeth, so a 50 tooth ring next to an 11 tooth cog looks like the gearing it is. The dot in each centre is the axle.</p>
+<p>In Arabic the drawing mirrors, so the chainring sits on the other side.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Chainring (teeth)</td><td>A whole number from 28 to 58. This is the count printed on the front ring.</td><td>Enter a chainring from 28 to 58 teeth.</td></tr>
+<tr><td>Cog (teeth)</td><td>A whole number from 11 to 32, the count on the rear sprocket you are in.</td><td>Enter a cog from 11 to 32 teeth.</td></tr>
+<tr><td>Wheel circumference (cm)</td><td>A whole number from 120 to 230. A 700 by 25 tyre is about 210 cm; measure it by rolling the bike one wheel turn.</td><td>Enter a wheel circumference from 120 to 230 cm.</td></tr>
+<tr><td>Cadence (turns a minute)</td><td>A whole number from 50 to 120.</td><td>Enter a cadence from 50 to 120 turns a minute.</td></tr>
+</table>
+<p>The drawing and the figures follow as you type, and a field that is out of range leaves the last valid setup standing. The errors appear under their own fields when you press the button, one at a time, in the order chainring, cog, wheel, cadence.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Ratio (to one)</td><td>The chainring divided by the cog, to two decimals. A 50 by 16 is 3.13 to one: one turn of the crank turns the wheel three and a bit times.</td></tr>
+<tr><td>One crank turn (m)</td><td>The ratio times the wheel circumference in metres. This is the development, the ground one turn of the pedals covers.</td></tr>
+<tr><td>Speed (km/h)</td><td>The development times the cadence, turned from metres a minute into kilometres an hour, to one decimal.</td></tr>
+</table>
+<p>The line under the drawing gives the two tooth counts and the ratio, and the line under that gives the development, the speed at the cadence you typed and the wheel.</p>
+
+<h2>5. Work out the gear and save it</h2>
+<p>The button checks the four fields. If they pass it saves the setup and shows <b>Setup saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
+<p>A saved setup keeps its reference, the chainring, the cog, the wheel, the cadence, the ratio, the development and the speed. The reference is <code>TRS-26-0001</code>, then <code>TRS-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Ring</th><th>Cog</th><th>Wheel</th><th>Cadence</th><th>Ratio</th><th>A turn</th><th>Speed</th></tr>
+<tr><td>50</td><td>16</td><td>210</td><td>90</td><td>3.13</td><td>6.56</td><td>35.4</td></tr>
+<tr><td>34</td><td>28</td><td>205</td><td>80</td><td>1.21</td><td>2.49</td><td>11.9</td></tr>
+<tr><td>58</td><td>11</td><td>215</td><td>120</td><td>5.27</td><td>11.34</td><td>81.6</td></tr>
+<tr><td>28</td><td>32</td><td>230</td><td>50</td><td>0.88</td><td>2.01</td><td>6.0</td></tr>
+<tr><td>50</td><td>50</td><td>120</td><td>60</td><td>1</td><td>1.2</td><td>4.3</td></tr>
+<tr><td>39</td><td>18</td><td>200</td><td>100</td><td>2.17</td><td>4.33</td><td>26.0</td></tr>
+</table>
+<p>Check the first row by hand: 50 teeth over 16 is 3.125, which reads 3.13; times a 2.10 m wheel is 6.5625 m a turn, 6.56; times 90 turns a minute is 590.6 m a minute, which is 35.4 km/h. The fourth row is the low gear: 28 over 32 is 0.88, less than one, so one crank turn does not even turn the wheel once, and 50 turns a minute on 2.01 m a turn is 6 km/h. The fifth row is a one to one ratio, the simplest check the page can give you: the ratio reads 1 and the development is exactly the wheel.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>A ratio below one:</b> allowed, and it reads 0.88. A chainring smaller than the cog is a real low gear on some bikes.</li>
+<li><b>A whole ratio:</b> reads 1 or 2 with no decimal, not 1.00.</li>
+<li><b>The widest gear:</b> 58 by 11 at 120 turns on a 215 cm wheel is 81.6 km/h, the fastest the page will work out.</li>
+<li><b>The lowest gear:</b> 28 by 32 at 50 turns on a 230 cm wheel is 6 km/h.</li>
+<li><b>A wheel measured short:</b> 120 cm is a small wheel; the page takes it and every figure follows the circumference you typed, so a wrong circumference gives a wrong speed.</li>
+<li><b>Setups with none saved:</b> shows <b>No setups yet. Work one out and it lands here.</b></li>
+<li><b>Delete:</b> the setup goes at once and <b>Setup deleted.</b> appears at the top of the Setups tab. There is no undo.</li>
+<li><b>Reloading:</b> the saved setups stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, the drivetrain mirrors so the chainring sits on the other side, and every figure is written in Arabic-Indic digits (٩ not 9). A decimal point becomes the raised Arabic separator, so 3.13 reads ٣٫١٣ and 35.4 reads ٣٥٫٤. The four fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. References such as <code>TRS-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, النسبة (لواحد) and السرعة (كم/س), so each figure stays clean.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام ترس</h1>
+<p>ترس بيحسب مجموعة جر عجلة. بتدي سنّة الطبق الأمامي والترس الخلفي ومحيط العجلة وعدد اللفات في الدقيقة، وهو بيحسب نسبة التروس، والأمتار اللي بتقطعها لفة واحدة من البدال، والسرعة على اللفات دي. والترسين بيترسموا على قد سنانهم. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>دي ضبطة تجريبية. الضبطات المحفوظة سجلات تجريبية محفوظة في المتصفح ده بس. مفيش حاجة بتتبعت. 01203151804 رقم للتواصل بس، مش رقم تتصل بيه على ميكانيكي.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>التروس</td><td>الرسم والأربع خانات والتلات أرقام. هنا النسبة بتتحسب.</td></tr>
+<tr><td>المحفوظ</td><td>كل ضبطة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والطبق الأمامي والترس الخلفي والعجلة واللفات والنسبة والأمتار للفة والسرعة. كل واحدة ينفع تتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الرسم</h2>
+<p>الرسم مجموعة جر من الجنب: الطبق الأمامي على ناحية، والترس الخلفي على الناحية التانية، وسلسلة ماشية على الاتنين، وسنّة على محيط كل ترس. وكل ترس بيترسم على قد سنانه، فطبق ٥٠ سن جنب ترس ١١ سن بيبان زي النسبة اللي هو عليها. والنقطة في نص كل واحد هي المحور.</p>
+<p>وفي الإنجليزي الرسم بيتقلب، فالطبق الأمامي يقعد على الناحية التانية.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>الطبق الأمامي (سن)</td><td>رقم صحيح من ٢٨ لـ ٥٨. ده العدد المطبوع على الطبق الأمامي.</td><td>اكتب طبق أمامي من ٢٨ لـ ٥٨ سن.</td></tr>
+<tr><td>الترس الخلفي (سن)</td><td>رقم صحيح من ١١ لـ ٣٢، عدد الترس الخلفي اللي انت فيه.</td><td>اكتب ترس خلفي من ١١ لـ ٣٢ سن.</td></tr>
+<tr><td>محيط العجلة (سم)</td><td>رقم صحيح من ١٢٠ لـ ٢٣٠. كفر ٧٠٠ في ٢٥ حوالي ٢١٠ سم؛ وقيسه بإنك تلف العجلة لفة كاملة.</td><td>اكتب محيط عجلة من ١٢٠ لـ ٢٣٠ سم.</td></tr>
+<tr><td>اللفات في الدقيقة</td><td>رقم صحيح من ٥٠ لـ ١٢٠.</td><td>اكتب لفات من ٥٠ لـ ١٢٠ لفة في الدقيقة.</td></tr>
+</table>
+<p>الرسم والأرقام بيتحركوا وانت بتكتب، والخانة اللي برة المدى بتسيب آخر ضبطة صحيحة زي ما هي. والخطأ بيظهر تحت خانته لما تدوس على الزرار، واحد كل مرة، بترتيب الطبق الأمامي، الترس الخلفي، العجلة، اللفات.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>النسبة (لواحد)</td><td>الطبق الأمامي على الترس الخلفي، بعلامتين عشريتين. ٥٠ على ١٦ يعني ٣٫١٣ لواحد: لفة بدال واحدة بتلف العجلة تلات مرات وشوية.</td></tr>
+<tr><td>لفة بدال واحدة (م)</td><td>النسبة في محيط العجلة بالمتر. دي المسافة اللي بتقطعها لفة بدال واحدة.</td></tr>
+<tr><td>السرعة (كم/س)</td><td>المسافة في اللفات، محوّلة من متر في الدقيقة لكيلومتر في الساعة، بعلامة عشرية واحدة.</td></tr>
+</table>
+<p>والسطر اللي تحت الرسم بيدي عدد سنان الطبقين والنسبة، والسطر اللي تحته بيدي المسافة والسرعة على اللفات اللي كتبتها والعجلة.</p>
+
+<h2>٥. احسب النسبة واحفظها</h2>
+<p>الزرار بيتأكد من الأربع خانات. لو عدّوا بيحفظ الضبطة وبيكتب <b>الضبطة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة اللي وقعت.</p>
+<p>والضبطة المحفوظة بتحفظ رقمها والطبق الأمامي والترس الخلفي والعجلة واللفات والنسبة والمسافة والسرعة. والرقم بيبقى <code>TRS-26-0001</code> وبعده <code>TRS-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>الأمامي</th><th>الخلفي</th><th>العجلة</th><th>اللفات</th><th>النسبة</th><th>اللفة</th><th>السرعة</th></tr>
+<tr><td>٥٠</td><td>١٦</td><td>٢١٠</td><td>٩٠</td><td>٣٫١٣</td><td>٦٫٥٦</td><td>٣٥٫٤</td></tr>
+<tr><td>٣٤</td><td>٢٨</td><td>٢٠٥</td><td>٨٠</td><td>١٫٢١</td><td>٢٫٤٩</td><td>١١٫٩</td></tr>
+<tr><td>٥٨</td><td>١١</td><td>٢١٥</td><td>١٢٠</td><td>٥٫٢٧</td><td>١١٫٣٤</td><td>٨١٫٦</td></tr>
+<tr><td>٢٨</td><td>٣٢</td><td>٢٣٠</td><td>٥٠</td><td>٠٫٨٨</td><td>٢٫٠١</td><td>٦</td></tr>
+<tr><td>٥٠</td><td>٥٠</td><td>١٢٠</td><td>٦٠</td><td>١</td><td>١٫٢</td><td>٤٫٣</td></tr>
+<tr><td>٣٩</td><td>١٨</td><td>٢٠٠</td><td>١٠٠</td><td>٢٫١٧</td><td>٤٫٣٣</td><td>٢٦</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: ٥٠ سن على ١٦ يعني ٣٫١٢٥، وبتتقرا ٣٫١٣؛ في عجلة ٢٫١٠ م يعني ٦٫٥٦٢٥ م للفة، ٦٫٥٦؛ في ٩٠ لفة في الدقيقة يعني ٥٩٠٫٦ م في الدقيقة، وده ٣٥٫٤ كم/س. والصف الرابع هو الغيار الواطي: ٢٨ على ٣٢ يعني ٠٫٨٨، أقل من واحد، فلفة بدال واحدة مش بتلف العجلة لفة كاملة، و٥٠ لفة في الدقيقة على ٢٫٠١ م للفة يعني ٦ كم/س. والصف الخامس نسبة واحد لواحد، أبسط تأكيد الصفحة بتديه: النسبة بتقرا ١ والمسافة هي العجلة بالظبط.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>نسبة أقل من واحد:</b> مقبولة، وبتقرا ٠٫٨٨. طبق أصغر من الترس الخلفي غيار واطي حقيقي في عجل كتير.</li>
+<li><b>نسبة صحيحة:</b> بتقرا ١ أو ٢ من غير علامة عشرية، مش ١٫٠٠.</li>
+<li><b>أعلى غيار:</b> ٥٨ على ١١ بـ ١٢٠ لفة وعجلة ٢١٥ سم يعني ٨١٫٦ كم/س، أسرع حاجة الصفحة بتحسبها.</li>
+<li><b>أوطى غيار:</b> ٢٨ على ٣٢ بـ ٥٠ لفة وعجلة ٢٣٠ سم يعني ٦ كم/س.</li>
+<li><b>عجلة مقيسة قصيرة:</b> ١٢٠ سم عجلة صغيرة؛ الصفحة بتاخدها وكل رقم بيمشي على المحيط اللي كتبته، فمحيط غلط بيدي سرعة غلط.</li>
+<li><b>الضبطات من غير حاجة:</b> بيكتب <b>مفيش ضبطات لسه. احسب واحدة وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> الضبطة بتروح على طول و<b>الضبطة اتحذفت.</b> بيظهر فوق تبويب المحفوظ. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> الضبطات بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، ومجموعة الجر بتتقلب فالطبق الأمامي يقعد على الناحية التانية، وكل رقم بيتكتب أرقام لاتينية (9 مش ٩). والعلامة العشرية بتبقى نقطة على السطر، فـ ٣٫١٣ بتتكتب 3.13 و٣٥٫٤ بتتكتب 35.4. والأربع خانات بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. والأرقام المرجعية زي <code>TRS-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Ratio (to one) و Speed (km/h)، فكل رقم بيفضل رقم نضيف.</p>
+</div>
+</body>
+</html>
