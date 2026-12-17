@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>SALLAM · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Segoe UI",Helvetica,Arial,sans-serif;color:#1F2A26;font-size:10.3pt;line-height:1.55;margin:0}
+h1{font-family:Georgia,"Times New Roman",serif;font-size:19pt;margin:0 0 2mm}
+h2{font-family:Georgia,"Times New Roman",serif;font-size:12pt;margin:6mm 0 2mm;border-bottom:1px solid #1F3A2E;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.2pt}
+th,td{border:1px solid #1F3A2E;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#E6EBE3}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#E6EBE3;padding:0 .6mm;white-space:nowrap}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.ar h1,.ar h2{font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-weight:800}
+.hd{border-bottom:3px double #1F3A2E;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#55665C;font-size:8.8pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>SALLAM · سلّم</h1><p class="k">Stair rule · حساب السلّم · 01203151804</p></div>
+
+<h1>How to use SALLAM</h1>
+<p>SALLAM works out a straight stair. You give the total rise from floor to floor, the riser height you would like and the depth of one tread, and it rounds the number of risers to the nearest whole one, works out the riser you actually get, and gives the horizontal run and the stringer. The flight is drawn to scale beside the figures. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample stair. The saved stairs are demo records kept in this browser only. Nothing is sent. 01203151804 is a contact number only, not a number to call a builder on.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Stair</td><td>The drawing, the three fields and the three figures. This is where a stair is worked out.</td></tr>
+<tr><td>Stairs</td><td>Every stair saved in this browser, newest first, with the reference, the rise, the wanted riser, the tread, the risers, the riser you get, the run, the stringer and the day. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The drawing</h2>
+<p>The flight is drawn to scale: each tread is as wide as the tread depth you typed and each step rises by the riser you actually get, so a steep stair looks steep and a shallow one looks shallow. The dark line is the profile you climb, the dashed ochre line under it is the horizontal run, and the dashed brick line at the far end is the total rise.</p>
+<p>In Arabic the flight mirrors: it climbs from the right to the left, the same way the page reads.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Total rise (cm)</td><td>A whole number of centimetres from 30 to 400. This is floor to floor, not one storey's clear height.</td><td>Enter a rise from 30 to 400 cm.</td></tr>
+<tr><td>Riser you would like (cm)</td><td>A whole number from 10 to 25. The page aims at this and then rounds the count of risers.</td><td>Enter a riser you would like from 10 to 25 cm.</td></tr>
+<tr><td>Tread depth (cm)</td><td>A whole number from 20 to 35. This is the going of one tread, front edge to front edge.</td><td>Enter a tread depth from 20 to 35 cm.</td></tr>
+</table>
+<p>The drawing and the figures follow as you type, and a field that is out of range leaves the last valid stair standing. The errors appear under their own fields when you press the button, one at a time, in the order rise, wanted riser, tread depth.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Risers</td><td>The rise divided by the riser you wanted, rounded to the nearest whole riser, and never fewer than two.</td></tr>
+<tr><td>Riser height (cm)</td><td>The rise divided by that whole number of risers, to one decimal. This is the riser you actually build, and it is the number to mark on the stringer.</td></tr>
+<tr><td>Horizontal run (cm)</td><td>The number of risers minus one, times the tread depth. A flight of fifteen risers has fourteen treads, because the top of the last riser is the upper floor and not a tread.</td></tr>
+</table>
+<p>The line under the drawing gives the risers and the treads with their depth, and the line under that gives the rise, the tread depth and the stringer. The stringer is the diagonal from the bottom of the first riser to the top of the last, worked out from the run and the rise.</p>
+
+<h2>5. Work out the stair and save it</h2>
+<p>The button checks the three fields. If they pass it saves the stair and shows <b>Stair saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
+<p>A saved stair keeps its reference, the rise, the wanted riser, the tread, the risers, the riser height, the run, the stringer and the day. The reference is <code>SLM-26-0001</code>, then <code>SLM-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Rise</th><th>Wanted</th><th>Tread</th><th>Risers</th><th>Riser</th><th>Run</th><th>Stringer</th></tr>
+<tr><td>270</td><td>18</td><td>28</td><td>15</td><td>18</td><td>392</td><td>476</td></tr>
+<tr><td>280</td><td>18</td><td>28</td><td>16</td><td>17.5</td><td>420</td><td>504.8</td></tr>
+<tr><td>100</td><td>15</td><td>25</td><td>7</td><td>14.3</td><td>150</td><td>180.3</td></tr>
+<tr><td>400</td><td>25</td><td>20</td><td>16</td><td>25</td><td>300</td><td>500</td></tr>
+<tr><td>30</td><td>10</td><td>20</td><td>3</td><td>10</td><td>40</td><td>50</td></tr>
+<tr><td>350</td><td>16</td><td>32</td><td>22</td><td>15.9</td><td>672</td><td>757.7</td></tr>
+</table>
+<p>Check the second row by hand: 280 over 18 is 15.56, which rounds to 16 risers, so the riser you build is 280 over 16, 17.5 cm. Sixteen risers means fifteen treads at 28 cm, 420 cm of run, and the stringer is the square root of 420 squared plus 280 squared, 504.8 cm. The fourth row is the one that catches people out: 400 over 25 is exactly 16, so the riser stays at 25 and nothing is rounded away.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>A rise that divides exactly:</b> the riser comes out whole and is written without a decimal, 25 not 25.0.</li>
+<li><b>A short flight:</b> a 30 cm rise at a wanted 10 gives three risers and two treads, the smallest stair the page will draw.</li>
+<li><b>A long flight:</b> 400 cm at a wanted 10 gives 40 risers and 39 treads; the drawing scales the flight down to fit but the figures stay exact.</li>
+<li><b>Two risers only:</b> the page never goes below two, because a stair with one riser is a step.</li>
+<li><b>A wanted riser the rise cannot honour:</b> the page rounds the count, so the riser you get can land a centimetre or two off the one you asked for; the riser figure is always the true one.</li>
+<li><b>Stairs with none saved:</b> shows <b>No stairs yet. Work one out and it lands here.</b></li>
+<li><b>Delete:</b> the stair goes at once and <b>Stair deleted.</b> appears at the top of the Stairs tab. There is no undo.</li>
+<li><b>Reloading:</b> the saved stairs stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, the flight climbs from the right, and every figure is written in Arabic-Indic digits (٩ not 9). A decimal point becomes the raised Arabic separator, so 17.5 reads ١٧٫٥. The three fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. The counts follow the Arabic number rules: two risers is قايمتين, three to ten is قوايم, and eleven and up takes the singular, ١٥ قايمة. References such as <code>SLM-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, ارتفاع القايمة (سم) and المسافة الأفقية (سم), so each figure stays clean.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام سلّم</h1>
+<p>سلّم بيحسب سلّم مستقيم. بتدي الارتفاع الكلي من دور لدور، وارتفاع القايمة اللي عايزه، وعمق الدرجة، وهو بيقرّب عدد القوايم لأقرب رقم صحيح، ويحسب القايمة اللي هتطلع فعلًا، وبيدي المسافة الأفقية والوتر. والقلبة بتترسم بمقياسها جنب الأرقام. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده سلّم تجريبي. السلالم المحفوظة سجلات تجريبية محفوظة في المتصفح ده بس. مفيش حاجة بتتبعت. 01203151804 رقم للتواصل بس، مش رقم تتصل بيه على مقاول.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>السلّم</td><td>الرسم والتلات خانات والتلات أرقام. هنا السلّم بيتحسب.</td></tr>
+<tr><td>المحفوظ</td><td>كل سلّم محفوظ في المتصفح ده، الأحدث الأول، بالرقم والارتفاع والقايمة المطلوبة والدرجة والقوايم والقايمة اللي هتطلع والمسافة والوتر واليوم. كل واحد ينفع يتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الرسم</h2>
+<p>القلبة بتترسم بمقياسها: كل درجة بعرض عمق الدرجة اللي كتبته، وكل قايمة بترتفع على قد القايمة اللي هتطلع فعلًا، فالسلّم الحاد بيبان حاد والواطي بيبان واطي. والخط الغامق هو البروفايل اللي بتطلع عليه، والخط المتقطع النحاسي تحته هو المسافة الأفقية، والخط المتقطع الطوبي في الطرف هو الارتفاع الكلي.</p>
+<p>وفي الإنجليزي القلبة بتتقلب: بتطلع من الشمال لليمين، زي ما الصفحة بتتقري.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>الارتفاع الكلي (سم)</td><td>رقم صحيح بالسنتيمتر من ٣٠ لـ ٤٠٠. ده من دور لدور، مش الارتفاع الصافي لدور واحد.</td><td>اكتب ارتفاع من ٣٠ لـ ٤٠٠ سم.</td></tr>
+<tr><td>ارتفاع القايمة اللي عايزه (سم)</td><td>رقم صحيح من ١٠ لـ ٢٥. الصفحة بتستهدفه وبعدها بتقرّب عدد القوايم.</td><td>اكتب ارتفاع قايمة من ١٠ لـ ٢٥ سم.</td></tr>
+<tr><td>عمق الدرجة (سم)</td><td>رقم صحيح من ٢٠ لـ ٣٥. ده عرض الدرجة من الحرف للحرف.</td><td>اكتب عمق درجة من ٢٠ لـ ٣٥ سم.</td></tr>
+</table>
+<p>الرسم والأرقام بيتحركوا وانت بتكتب، والخانة اللي برة المدى بتسيب آخر سلّم صحيح زي ما هو. والخطأ بيظهر تحت خانته لما تدوس على الزرار، واحد كل مرة، بترتيب الارتفاع، القايمة المطلوبة، عمق الدرجة.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>عدد القوايم</td><td>الارتفاع على القايمة اللي عايزها، مقرّب لأقرب قايمة صحيحة، ومش أقل من اتنين أبدًا.</td></tr>
+<tr><td>ارتفاع القايمة (سم)</td><td>الارتفاع على عدد القوايم الصحيح، بعلامة عشرية واحدة. دي القايمة اللي هتبنيها فعلًا، والرقم اللي تعلمه على العصب.</td></tr>
+<tr><td>المسافة الأفقية (سم)</td><td>عدد القوايم ناقص واحد، في عمق الدرجة. سلّم فيه ١٥ قايمة فيه ١٤ درجة، لأن فوق آخر قايمة هو الدور اللي فوق ومش درجة.</td></tr>
+</table>
+<p>والسطر اللي تحت الرسم بيدي القوايم والدرجات بعرضها، والسطر اللي تحته بيدي الارتفاع وعمق الدرجة والوتر. والوتر هو القطر من تحت أول قايمة لفوق آخر قايمة، محسوب من المسافة والارتفاع.</p>
+
+<h2>٥. احسب السلّم واحفظه</h2>
+<p>الزرار بيتأكد من التلات خانات. لو عدّوا بيحفظ السلّم وبيكتب <b>السلّم اتحفظ.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة اللي وقعت.</p>
+<p>والسلّم المحفوظ بيحفظ رقمه والارتفاع والقايمة المطلوبة والدرجة والقوايم وارتفاع القايمة والمسافة والوتر واليوم. والرقم بيبقى <code>SLM-26-0001</code> وبعده <code>SLM-26-0002</code> بترتيب الحفظ؛ وحذف واحد مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>الارتفاع</th><th>المطلوب</th><th>الدرجة</th><th>القوايم</th><th>القايمة</th><th>المسافة</th><th>الوتر</th></tr>
+<tr><td>٢٧٠</td><td>١٨</td><td>٢٨</td><td>١٥</td><td>١٨</td><td>٣٩٢</td><td>٤٧٦</td></tr>
+<tr><td>٢٨٠</td><td>١٨</td><td>٢٨</td><td>١٦</td><td>١٧٫٥</td><td>٤٢٠</td><td>٥٠٤٫٨</td></tr>
+<tr><td>١٠٠</td><td>١٥</td><td>٢٥</td><td>٧</td><td>١٤٫٣</td><td>١٥٠</td><td>١٨٠٫٣</td></tr>
+<tr><td>٤٠٠</td><td>٢٥</td><td>٢٠</td><td>١٦</td><td>٢٥</td><td>٣٠٠</td><td>٥٠٠</td></tr>
+<tr><td>٣٠</td><td>١٠</td><td>٢٠</td><td>٣</td><td>١٠</td><td>٤٠</td><td>٥٠</td></tr>
+<tr><td>٣٥٠</td><td>١٦</td><td>٣٢</td><td>٢٢</td><td>١٥٫٩</td><td>٦٧٢</td><td>٧٥٧٫٧</td></tr>
+</table>
+<p>اتأكد من الصف التاني بإيدك: ٢٨٠ على ١٨ يعني ١٥٫٥٦، وبتتقرّب ١٦ قايمة، فالقايمة اللي هتبنيها ٢٨٠ على ١٦، ١٧٫٥ سم. و١٦ قايمة يعني ١٥ درجة بعرض ٢٨ سم، ٤٢٠ سم مسافة، والوتر جذر ٤٢٠ تربيع زايد ٢٨٠ تربيع، ٥٠٤٫٨ سم. والصف الرابع هو اللي بيغلّط الناس: ٤٠٠ على ٢٥ بيطلع ١٦ بالظبط، فالقايمة بتفضل ٢٥ ومفيش حاجة بتتقرّب.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>ارتفاع بيقسم بالظبط:</b> القايمة بتطلع صحيحة وبتتكتب من غير علامة عشرية، ٢٥ مش ٢٥٫٠.</li>
+<li><b>قلبة قصيرة:</b> ارتفاع ٣٠ سم على قايمة مطلوبة ١٠ بيدي ٣ قوايم ودرجتين، أصغر سلّم الصفحة بترسمه.</li>
+<li><b>قلبة طويلة:</b> ٤٠٠ سم على قايمة مطلوبة ١٠ بيدي ٤٠ قايمة و٣٩ درجة؛ والرسم بيصغّر القلبة عشان تدخل، والأرقام بتفضل مظبوطة.</li>
+<li><b>قايمتين بس:</b> الصفحة مبتنزلش تحت اتنين، لأن سلّم بقايمة واحدة يبقى درجة.</li>
+<li><b>قايمة مطلوبة الارتفاع مش قادر عليها:</b> الصفحة بتقرّب العدد، فالقايمة اللي بتطلع ممكن تبقى بعيدة سنتيمتر أو اتنين عن اللي طلبته؛ ورقم القايمة دايمًا هو الصح.</li>
+<li><b>السلالم من غير حاجة:</b> بيكتب <b>مفيش سلالم لسه. احسب سلّم وهتلاقيه هنا.</b></li>
+<li><b>الحذف:</b> السلّم بيروح على طول و<b>السلّم اتحذف.</b> بيظهر فوق تبويب المحفوظ. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> السلالم بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، والقلبة بتطلع من الشمال، وكل رقم بيتكتب أرقام لاتينية (9 مش ٩). والعلامة العشرية بتبقى نقطة على السطر، فـ ١٧٫٥ بتتكتب 17.5. والتلات خانات بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. والعدد بيتكتب 15 risers و14 treads. والأرقام المرجعية زي <code>SLM-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Riser height (cm) و Horizontal run (cm)، فكل رقم بيفضل رقم نضيف.</p>
+</div>
+</body>
+</html>
