@@ -1,0 +1,296 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>SHAGARA — complete usage guide</title>
+<style>
+@page{size:A4;margin:15mm}
+body{font:11.5px/1.6 Inter,Arial,sans-serif;color:#23282D;max-width:820px;margin:0 auto;padding:20px;font-variant-numeric:tabular-nums;background:#fff}
+h1{font:800 24px/1.2 Inter,Arial,sans-serif;margin:0 0 4px;letter-spacing:-.01em}
+h2{font:800 15px/1.2 Inter,Arial,sans-serif;margin:18px 0 6px;border-bottom:2px solid #23282D;padding-bottom:3px;page-break-after:avoid}
+h3{font:700 11px/1.3 ui-monospace,Consolas,monospace;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.12em;color:#3F6B3A;page-break-after:avoid}
+.k{font:700 10px/1 ui-monospace,Consolas,monospace;letter-spacing:.18em;text-transform:uppercase;color:#3F6B3A}
+ol,ul{margin:5px 0 0;padding-inline-start:18px}li{margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin-top:6px;font-size:10.5px}
+th,td{border:1px solid #C9CDD2;padding:4px 6px;text-align:start;vertical-align:top}
+th{background:#EDEFF1}
+code{font:600 10.5px/1.4 ui-monospace,monospace;background:#EDEFF1;padding:1px 4px}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.box{border:1px solid #C9CDD2;border-inline-start:5px solid #23282D;background:#F7F8F9;padding:8px 10px;margin:10px 0}
+footer{margin-top:18px;border-top:3px double #23282D;padding-top:8px;font-size:10.5px;color:#6B7178}
+.pb{page-break-before:always}
+a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+</style></head><body>
+<p class="k">SHAGARA · complete usage guide · version 2026-12-17</p>
+<h1>SHAGARA — the plant clinic, every control</h1>
+<p>SHAGARA is a small plant clinic that runs in one page. Six plants stand on a bench; you pick one, tick the symptoms you can actually see, and the clinic scores every likely cause and writes the treatment on one prescription card, with the runner-up underneath. The same plant then keeps its own watering date, counted from its own interval in days, so the next drink is a date rather than a guess. Cases you keep collect on a notes page, and a four-field form logs a clinic visit and prints a reference. This guide names every control in order, gives the exact wording of every message the page can print, publishes the full weighting table the diagnosis uses, and walks two cases and one visit from empty to finished with real numbers.</p>
+<div class="box"><b>Everything here is a demo.</b> Plants, symptoms and visits are sample records kept in this browser only. No visit is booked, nothing is sent anywhere, and <b>01203151804</b> is a contact number printed in the strip and the footer, not a booking line.</div>
+
+<h2>1 · The screens, in order</h2>
+<h3>1.1 The strip and the header</h3>
+<ul>
+<li>The strip across the top carries <b>Clinic line 01203151804</b> on one side and <b>plant clinic</b> on the other, with a small leaf mark between them.</li>
+<li>Below it the wordmark <b>SHAGARA</b> sits beside <b>عيادة النباتات</b> in both languages; tapping it returns to the clinic.</li>
+<li>Four links: <b>Clinic</b>, <b>Notes</b>, <b>Advice</b>, <b>Guide</b> (<b>العيادة</b>, <b>ملاحظات</b>, <b>نصايح</b>, <b>دليل</b>). The open screen is underlined.</li>
+<li>The last item is the language button. In English it reads <b>العربية</b>; in Arabic it reads <b>English</b>. It switches the whole page and remembers the choice.</li>
+</ul>
+<h3>1.2 The head block</h3>
+<ul>
+<li>Kicker <b>pick the plant · tick what you see · read the prescription</b>, headline <b>Bring the plant, not the worry.</b>, then a lead paragraph explaining the bench, the ticks and the card.</li>
+<li>Under the lead, the sample note in a box with a green edge: <b>Sample clinic: the plants, symptoms and visits are demo records kept in this browser. No visit is booked and 01203151804 is a contact number only.</b></li>
+</ul>
+<h3>1.3 The bench</h3>
+<ul>
+<li>Headline <b>The bench</b>, note <b>Six plants on the bench. Tap one to start a case.</b></li>
+<li>Six cards: <b>Monstera</b>, <b>Basil</b>, <b>Snake plant</b>, <b>Mint</b>, <b>Fiddle-leaf fig</b>, <b>Pothos</b> (<b>مونستيرا</b>, <b>ريحان</b>, <b>نبات الثعبان</b>, <b>نعناع</b>, <b>فيكس</b>, <b>بوتس</b>).</li>
+<li>Each card prints three lines: the name, the Latin name in small type, and the light plus watering interval, for example <b>full sun · 2 days</b>.</li>
+<li>The chosen card turns dark green with a light border. Choosing a different plant moves the highlight and re-renders the card and the diary for the new plant. The ticks you already made stay ticked, because they describe the plant in front of you, not the previous one.</li>
+</ul>
+<h3>1.4 The symptoms</h3>
+<ul>
+<li>Headline <b>What do you see?</b>, note <b>Tick everything that is true. Two ticks are better than one.</b></li>
+<li>Eight checkboxes, each a full-width card that turns green when ticked: <b>Yellow leaves</b>, <b>Brown dry tips</b>, <b>Drooping</b>, <b>Dark spots</b>, <b>No new growth</b>, <b>Small insects</b>, <b>Pale, washed-out leaves</b>, <b>Crisp edges</b>.</li>
+<li>Ticking or unticking one re-scores the case immediately. If a plant is picked and at least one box is ticked, the prescription card appears or updates under the button without you pressing anything.</li>
+</ul>
+<h3>1.5 The prescription button and card</h3>
+<ul>
+<li>Button <b>Read the prescription</b>. With no plant picked it prints a card reading <b>Pick a plant first.</b>; with a plant but no ticks it prints <b>Tick at least one symptom.</b> Neither message removes your ticks.</li>
+<li>With a plant and at least one tick, the card carries the tag <b>Prescription</b>, the cause in large type, a paragraph explaining what to do about it, then labelled rows: <b>Likely cause</b>, <b>Light</b>, <b>Watering</b>, and <b>Also check</b> when a second cause scored.</li>
+<li><b>Watering</b> reads as a sentence about the plant, for example <b>every 2 days</b>, <b>every 21 days</b>; in Arabic the two-day case is written <b>كل يومين</b>, not <b>كل ٢ أيام</b>.</li>
+<li>The card ends with the button <b>Keep this case</b>. Pressing it stores the case with today's date and the button label changes to <b>Case kept.</b> until the card is redrawn.</li>
+</ul>
+<h3>1.6 The watering diary</h3>
+<ul>
+<li>Appears as soon as a plant is picked. Headline <b>Watering diary</b>, note <b>Write the last day you watered it. The clinic counts the next one from this plant's own interval.</b></li>
+<li>One field, <b>Last watered</b>, a plain text box with the placeholder <b>dd/mm/yyyy</b>, then the button <b>Save the date</b>.</li>
+<li>Under the button the result line reads <b>Next watering: 17/12/2026 · today</b>, or <b>· 14 days left</b>, or <b>· 3 days late</b>, depending on the arithmetic. A saved date adds <b>Saved in this browser.</b> beside it.</li>
+<li>An unreadable or impossible date prints <b>Write a date first.</b> and saves nothing.</li>
+</ul>
+<h3>1.7 The visit form</h3>
+<ul>
+<li>Headline <b>Ask the clinic to visit</b>, note <b>Four fields, and the reference is printed under them.</b></li>
+<li>Four fields: <b>Your name</b>, <b>Phone</b>, <b>Plant</b> (a list with <b>Choose…</b> on top and the six plants under it), and <b>What you noticed</b>. Each has a placeholder showing the shape of the answer.</li>
+<li>Button <b>Send the request</b>. On success a card appears under the form with the reference in large type, for example <b>SHG-26-0001</b>, and the note <b>The reference is below. It is kept in this browser with the case.</b> The form empties itself.</li>
+<li>Each field prints its own red line underneath when it fails, and nothing is saved until all four pass.</li>
+</ul>
+<h3>1.8 The notes page</h3>
+<ul>
+<li>Opened from <b>Notes</b>. Headline <b>Clinic notes</b>, note <b>Every case you closed in this browser, newest first.</b></li>
+<li>Each entry prints the plant and the cause on one line, then the symptoms you ticked, comma-separated, and the date as <b>17/12/2026</b>.</li>
+<li>With nothing kept the page prints <b>No cases yet. Pick a plant and read a prescription.</b></li>
+</ul>
+<h3>1.9 The advice page</h3>
+<ul>
+<li>Opened from <b>Advice</b>. Headline <b>Advice</b>, note <b>How the clinic reads symptoms, and what it will not do.</b></li>
+<li>Four folded questions, each opening on tap: <b>How is the cause chosen?</b>, <b>Why does the watering interval differ?</b>, <b>Is this a real diagnosis?</b>, <b>Where are the notes kept?</b></li>
+<li>The sample note closes the page in its green-edged box.</li>
+</ul>
+<h3>1.10 The footer</h3>
+<ul>
+<li><b>احمد عصام محمد توفيق حسن</b>, then <b>01203151804</b>, then a <b>WhatsApp</b> link to <code>wa.me/201203151804</code>. All three are underlined.</li>
+<li>The sample note again, and the link <b>How to use SHAGARA (PDF)</b> to this file.</li>
+</ul>
+<h2>2 · The full weighting table</h2>
+<p>Every tick adds points to the causes it points at. The cause with the highest total wins the card; the next highest becomes <b>Also check</b>. A cause that received no points never appears. Ties are broken by the order the causes were first scored, which follows the order of the symptom list above.</p>
+<table>
+<tr><th>Symptom</th><th>العرض</th><th>Points added</th></tr>
+<tr><td>Yellow leaves</td><td class="ar">ورق أصفر</td><td>Too much water 3 · Not enough light 1</td></tr>
+<tr><td>Brown dry tips</td><td class="ar">أطراف بنية ناشفة</td><td>Too little water 3 · Too much direct sun 2</td></tr>
+<tr><td>Drooping</td><td class="ar">متهدل</td><td>Too little water 3 · A cold draught 1</td></tr>
+<tr><td>Dark spots</td><td class="ar">بقع غامقة</td><td>Too much water 3 · Insects on the leaves 1</td></tr>
+<tr><td>No new growth</td><td class="ar">مفيش نمو جديد</td><td>Not enough light 3 · Too little water 1</td></tr>
+<tr><td>Small insects</td><td class="ar">حشرات صغيرة</td><td>Insects on the leaves 4</td></tr>
+<tr><td>Pale, washed-out leaves</td><td class="ar">ورق باهت</td><td>Not enough light 3 · Too much water 1</td></tr>
+<tr><td>Crisp edges</td><td class="ar">حواف ناشفة</td><td>Too much direct sun 3 · Too little water 2</td></tr>
+</table>
+<p>The six causes and their treatment lines are fixed: <b>Too much water</b> (let the top two fingers of soil dry, check the pot has a hole), <b>Too little water</b> (water until it runs out of the bottom, then wait for the soil to dry to your first knuckle), <b>Not enough light</b> (move it one step closer to a window, out of direct midday sun), <b>Too much direct sun</b> (pull it back behind a curtain or into morning sun only), <b>A cold draught</b> (move it away from the window gap or the air conditioner), <b>Insects on the leaves</b> (check under the leaves for webbing or shells, wipe with a damp cloth, repeat every three days).</p>
+
+<h2>3 · Every message the page can print</h2>
+<table>
+<tr><th>Where</th><th>English</th><th>Arabic</th></tr>
+<tr><td>Prescription, no plant</td><td>Pick a plant first.</td><td class="ar">اختار نبات الأول.</td></tr>
+<tr><td>Prescription, no ticks</td><td>Tick at least one symptom.</td><td class="ar">علّم على عرض واحد على الأقل.</td></tr>
+<tr><td>Case kept</td><td>Case kept.</td><td class="ar">الحالة اتحفظت.</td></tr>
+<tr><td>Diary, bad date</td><td>Write a date first.</td><td class="ar">اكتب تاريخ الأول.</td></tr>
+<tr><td>Diary, saved</td><td>Saved in this browser.</td><td class="ar">اتسجل في المتصفح ده.</td></tr>
+<tr><td>Diary, due today</td><td>Next watering: 17/12/2026 · today</td><td class="ar">الرية الجاية: ١٧/١٢/٢٠٢٦ · النهاردة</td></tr>
+<tr><td>Notes, empty</td><td>No cases yet. Pick a plant and read a prescription.</td><td class="ar">مفيش حالات لسه. اختار نبات واقرا روشتة.</td></tr>
+<tr><td>Name fails</td><td>Write your name, at least 3 letters.</td><td class="ar">اكتب اسمك، ٣ حروف على الأقل.</td></tr>
+<tr><td>Phone fails</td><td>Write 11 digits starting 01.</td><td class="ar">اكتب ١١ رقم يبدأوا بـ 01.</td></tr>
+<tr><td>Plant fails</td><td>Pick the plant.</td><td class="ar">اختار النبات.</td></tr>
+<tr><td>Note fails</td><td>Write what you noticed, at least 6 letters.</td><td class="ar">اكتب اللي لاحظته، ٦ حروف على الأقل.</td></tr>
+<tr><td>Visit logged</td><td>Reference SHG-26-0001</td><td class="ar">الرقم SHG-26-0001</td></tr>
+</table>
+<p>These are the page's own lines. The form carries <code>novalidate</code> and the date field is a plain text box, so the browser never prints a bubble of its own in either language.</p>
+
+<h2>4 · Worked example A: basil, yellow leaves and dark spots</h2>
+<ol>
+<li>Tap <b>Basil</b> on the bench. The card turns green and the diary opens with the placeholder <b>dd/mm/yyyy</b>.</li>
+<li>Tick <b>Yellow leaves</b> and <b>Dark spots</b>. Nothing appears yet beyond the ticks, because no card has been read.</li>
+<li>Press <b>Read the prescription</b>. The card reads <b>Too much water</b>. Scoring: Yellow leaves gives Too much water 3 and Not enough light 1; Dark spots gives Too much water 3 and Insects on the leaves 1. Totals are Too much water 6, Not enough light 1, Insects on the leaves 1. The top cause is Too much water, and the runner-up is Not enough light because it was scored first.</li>
+<li>The rows under the cause read <b>Likely cause</b> Too much water, <b>Light</b> full sun, <b>Watering</b> every 2 days, <b>Also check</b> Not enough light.</li>
+<li>Press <b>Keep this case</b>. The button reads <b>Case kept.</b> and the notes page now holds one entry: <b>Basil · Too much water</b>, then <b>Yellow leaves, Dark spots · 17/12/2026</b>.</li>
+<li>In the diary type <b>15/12/2026</b> and press <b>Save the date</b>. Basil waters every two days, so the next drink falls on 17/12/2026, which is today: the line reads <b>Next watering: 17/12/2026 · today</b> with <b>Saved in this browser.</b> beside it.</li>
+</ol>
+
+<h2>5 · Worked example B: snake plant, three symptoms, a late date</h2>
+<ol>
+<li>Tap <b>Snake plant</b>. Its card reads <b>low light · 21 days</b>.</li>
+<li>Tick <b>Brown dry tips</b>, <b>Crisp edges</b> and <b>No new growth</b>. Scoring: Too little water 3 + 2 + 1 = 6; Too much direct sun 2 + 3 = 5; Not enough light 3.</li>
+<li>Press <b>Read the prescription</b>. The card reads <b>Too little water</b>, <b>Light</b> low light, <b>Watering</b> every 21 days, <b>Also check</b> Too much direct sun.</li>
+<li>Type <b>10/12/2026</b> in the diary and save. Ten plus twenty-one days is 31/12/2026, which is 14 days after today, so the line reads <b>Next watering: 31/12/2026 · 14 days left</b>.</li>
+<li>Change the field to <b>14/12/2026</b> and save again. The due date is 16/12/2026, one day behind today, so the line reads <b>Next watering: 16/12/2026 · 1 day late</b>. The older date is replaced, not added to.</li>
+<li>Type <b>31/02/2026</b> and press save. The line reads <b>Write a date first.</b> and the stored date stays at 14/12/2026.</li>
+</ol>
+
+<h2>6 · The watering diary, rule by rule</h2>
+<ul>
+<li>The field accepts <b>d/m/yyyy</b> with one or two digits for the day and the month and four for the year, and it accepts Arabic-Indic digits, so <b>١٥/١٢/٢٠٢٦</b> and <b>15/12/2026</b> are the same date.</li>
+<li>The date must exist on the calendar. 31/02, 00/05 and 15/13 are all refused with <b>Write a date first.</b></li>
+<li>The due date is the stored date plus that plant's interval: Monstera 7, Basil 2, Snake plant 21, Mint 2, Fiddle-leaf fig 10, Pothos 9.</li>
+<li>The count is in whole days from today, so a due date of today prints <b>today</b>, a future one prints the days left, and a past one prints the days late.</li>
+<li>Each plant keeps one date. Saving again overwrites it, and switching plants shows that plant's own date, or the empty placeholder if it has none.</li>
+<li>Nothing is scheduled and no reminder is sent. The diary is arithmetic on a stored date, nothing more.</li>
+</ul>
+
+<h2>7 · The visit form, field by field</h2>
+<table>
+<tr><th>Field</th><th>Passes when</th><th>Exact refusal</th></tr>
+<tr><td>Your name</td><td>Three letters or more after trimming spaces</td><td>Write your name, at least 3 letters.</td></tr>
+<tr><td>Phone</td><td>Exactly eleven digits, starting 010, 011, 012 or 015</td><td>Write 11 digits starting 01.</td></tr>
+<tr><td>Plant</td><td>One of the six plants chosen from the list</td><td>Pick the plant.</td></tr>
+<tr><td>What you noticed</td><td>Six letters or more after trimming spaces</td><td>Write what you noticed, at least 6 letters.</td></tr>
+</table>
+<p>All four are checked on every submit, so a form with three faults prints three lines at once and saves nothing. On success the reference is built as <b>SHG</b>, the last two digits of the year, then a four-digit counter, so the first request of 2026 is <b>SHG-26-0001</b> and the second is <b>SHG-26-0002</b>. The counter follows the number of requests already stored in this browser, so clearing site data restarts it at 0001. The plant list opens on whichever plant is picked on the bench.</p>
+
+<h2>8 · Edge cases and the phone</h2>
+<ul>
+<li>Changing the language re-draws the screen but keeps the picked plant, the ticks, the stored dates and the kept cases, because all four live in the browser, not in the page.</li>
+<li>Clearing site data deletes the cases, the dates and the visit counter. There is no account and no copy anywhere else.</li>
+<li>Ticking a symptom before picking a plant stores the tick; the card waits until a plant is chosen, then scores the ticks against it.</li>
+<li>At 390 pixels wide the bench, the symptom list and the card all stack into one column, and the prescription rows become labelled stacked pairs so no value is cut. The Arabic view is right to left throughout, with the numerals in Arabic-Indic form and the reference left in Latin letters.</li>
+<li>Every date on screen is written day first, and the date field never opens a calendar, so the same digits mean the same thing in both languages.</li>
+</ul>
+<div class="pb"></div>
+<div class="ar">
+<p class="k">شجرة · دليل الاستخدام الكامل · نسخة ٢٠٢٦-١٢-١٧</p>
+<h1>شجرة — عيادة النباتات، كل زرار فيها</h1>
+<p>شجرة عيادة نباتات صغيرة شغالة في صفحة واحدة. ست نباتات على الترابيزة، تختار واحد، وتعلّم على الأعراض اللي شايفها بعينك، والعيادة بتحسب كل سبب محتمل وتكتب العلاج على كارت روشتة واحد، وتحته السبب التاني. وبعدها كل نبات بيفضل محتفظ بتاريخ ريّته، محسوب من ميعاده بالأيام، فالرية الجاية بقت تاريخ مش تخمين. والحالات اللي بتحفظها بتتجمع في صفحة ملاحظات، وفورم من أربع خانات بيسجل زيارة ويطبع رقم. الدليل ده بيسمّي كل زرار بالترتيب، وبيقول نص كل رسالة الصفحة بتطبعها بالحرف، وبينشر جدول الأوزان الكامل اللي التشخيص بيمشي عليه، وبيمشي على حالتين وزيارة واحدة من الأول للآخر بأرقام حقيقية.</p>
+<div class="box"><b>كل اللي هنا نموذج.</b> النباتات والأعراض والزيارات سجلات تجريبية في المتصفح ده بس. مفيش زيارة بتتحجز، ومفيش حاجة بتتبعت لحتة، و<b>01203151804</b> رقم تواصل مطبوع في الشريط والفوتر، مش خط حجز.</div>
+
+<h2>١ · الشاشات بالترتيب</h2>
+<h3>١.١ الشريط والهيدر</h3>
+<ul>
+<li>الشريط اللي فوق فيه <b>خط العيادة 01203151804</b> على جنب و<b>عيادة النباتات</b> على الجنب التاني، وبينهم علامة ورقة صغيرة.</li>
+<li>تحته اسم <b>SHAGARA</b> وجنبه <b>عيادة النباتات</b> في اللغتين؛ والدوس عليه بيرجّعك للعيادة.</li>
+<li>أربع لينكات: <b>العيادة</b>، <b>ملاحظات</b>، <b>نصايح</b>، <b>دليل</b>. والشاشة المفتوحة تحتها خط.</li>
+<li>آخر حاجة زرار اللغة: في الإنجليزي مكتوب <b>العربية</b>، وفي العربي مكتوب <b>English</b>. بيقلب الصفحة كلها وبيفتكر الاختيار.</li>
+</ul>
+<h3>١.٢ بلوك المقدمة</h3>
+<ul>
+<li>سطر صغير <b>اختار النبات · علّم على اللي شايفه · اقرا الروشتة</b>، وبعده العنوان <b>هات النبات، مش القلق.</b>، وبعده مقدمة بتشرح الترابيزة والعلامات والكارت.</li>
+<li>تحت المقدمة نوتة النموذج في بوكس بحرف أخضر: <b>عيادة نموذجية: النباتات والأعراض والزيارات سجلات تجريبية في المتصفح ده. مفيش زيارة بتتحجز و01203151804 رقم للتواصل بس.</b></li>
+</ul>
+<h3>١.٣ الترابيزة</h3>
+<ul>
+<li>عنوان <b>الترابيزة</b>، ونوتة <b>ست نباتات على الترابيزة. دوس على واحد تبدأ حالة.</b></li>
+<li>ست كروت: <b>مونستيرا</b>، <b>ريحان</b>، <b>نبات الثعبان</b>، <b>نعناع</b>، <b>فيكس</b>، <b>بوتس</b>.</li>
+<li>كل كارت بيطبع تلات سطور: الاسم، والاسم اللاتيني بخط صغير، والضوء وميعاد الريّ، مثلاً <b>شمس مباشرة · يومين</b>.</li>
+<li>الكارت المختار بيبقى غامق أخضر بحد فاتح. ولو اخترت نبات تاني، التحديد بيتحرك والكارت ودفتر الريّ بيتعاد رسمهم للنبات الجديد. العلامات اللي علّمتها بتفضل زي ما هي، لأنها بتوصف النبات اللي قدامك مش اللي قبله.</li>
+</ul>
+<h3>١.٤ الأعراض</h3>
+<ul>
+<li>عنوان <b>بتشوف إيه؟</b>، ونوتة <b>علّم على كل اللي صح. علامتين أحسن من واحدة.</b></li>
+<li>تمانية صناديق، كل واحد كارت بعرض الصفحة وبيبقى أخضر لما يتعلّم: <b>ورق أصفر</b>، <b>أطراف بنية ناشفة</b>، <b>متهدل</b>، <b>بقع غامقة</b>، <b>مفيش نمو جديد</b>، <b>حشرات صغيرة</b>، <b>ورق باهت</b>، <b>حواف ناشفة</b>.</li>
+<li>أي تعليم أو إلغاء تعليم بيعيد حساب الحالة على طول. ولو فيه نبات مختار وعرض واحد على الأقل متعلّم، كارت الروشتة بيظهر أو بيتحدث تحت الزرار من غير ما تدوس حاجة.</li>
+</ul>
+<h3>١.٥ زرار الروشتة والكارت</h3>
+<ul>
+<li>زرار <b>اقرا الروشتة</b>. من غير نبات بيطبع كارت مكتوب فيه <b>اختار نبات الأول.</b>؛ وبنبات من غير علامات بيطبع <b>علّم على عرض واحد على الأقل.</b> ومفيش من الرسالتين بيمسح علاماتك.</li>
+<li>بنبات وعرض واحد على الأقل، الكارت بيشيل تاج <b>الروشتة</b>، والسبب بخط كبير، وفقرة بتشرح تعمل إيه، وبعدها سطور بعناوين: <b>السبب الأقرب</b>، <b>الضوء</b>، <b>الريّ</b>، و<b>اتأكد كمان من</b> لما يكون فيه سبب تاني خد نقط.</li>
+<li><b>الريّ</b> بيتكتب جملة عن النبات، مثلاً <b>كل يومين</b> أو <b>كل ٢١ يوم</b>، مش رقم سايب.</li>
+<li>الكارت بينتهي بزرار <b>احفظ الحالة</b>. الدوس عليه بيخزّن الحالة بتاريخ النهاردة، ونص الزرار بيتغير لـ<b>الحالة اتحفظت.</b> لحد ما الكارت يتعاد رسمه.</li>
+</ul>
+<h3>١.٦ دفتر الريّ</h3>
+<ul>
+<li>بيظهر أول ما تختار نبات. عنوان <b>دفتر الريّ</b>، ونوتة <b>اكتب آخر يوم سقيت فيه. العيادة بتحسب اللي جاية من ميعاد النبات ده.</b></li>
+<li>خانة واحدة، <b>آخر ريّة</b>، بوكس كتابة عادي والـ placeholder بتاعه <b>يوم/شهر/سنة</b>، وبعده زرار <b>سجّل التاريخ</b>.</li>
+<li>تحت الزرار سطر النتيجة: <b>الرية الجاية: ١٧/١٢/٢٠٢٦ · النهاردة</b>، أو <b>· فاضل ١٤ يوم</b>، أو <b>· متأخر ٣ أيام</b>، حسب الحساب. والتاريخ المحفوظ بيزوّد <b>اتسجل في المتصفح ده.</b> جنبه.</li>
+<li>تاريخ مش مقروء أو مش موجود في التقويم بيطبع <b>اكتب تاريخ الأول.</b> ومش بيحفظ حاجة.</li>
+</ul>
+<h3>١.٧ فورم الزيارة</h3>
+<ul>
+<li>عنوان <b>اطلب زيارة من العيادة</b>، ونوتة <b>أربع خانات، والرقم بيطلع تحتهم.</b></li>
+<li>أربع خانات: <b>اسمك</b>، <b>التليفون</b>، <b>النبات</b> (لستة فوقها <b>اختار…</b> وتحتها الست نباتات)، و<b>لاحظت إيه</b>. وكل خانة فيها placeholder بيوري شكل الإجابة.</li>
+<li>زرار <b>ابعت الطلب</b>. لو نجح، كارت بيظهر تحت الفورم وفيه الرقم بخط كبير، مثلاً <b>SHG-26-0001</b>، ونوتة <b>الرقم تحت. بيتحفظ في المتصفح ده مع الحالة.</b> والفورم بيفضى نفسه.</li>
+<li>كل خانة بتطبع سطر أحمر تحتها لو فشلت، ومفيش حاجة بتتحفظ قبل ما الأربعة يعدّوا.</li>
+</ul>
+<h3>١.٨ صفحة الملاحظات</h3>
+<ul>
+<li>بتتفتح من <b>ملاحظات</b>. عنوان <b>ملاحظات العيادة</b>، ونوتة <b>كل حالة قفلتها في المتصفح ده، الأحدث الأول.</b></li>
+<li>كل مدخل بيطبع النبات والسبب في سطر، وبعدهم الأعراض اللي علّمتها مفصولة بفاصلة، والتاريخ <b>١٧/١٢/٢٠٢٦</b>.</li>
+<li>من غير أي حالة محفوظة الصفحة بتطبع <b>مفيش حالات لسه. اختار نبات واقرا روشتة.</b></li>
+</ul>
+<h3>١.٩ صفحة النصايح</h3>
+<ul>
+<li>بتتفتح من <b>نصايح</b>. عنوان <b>نصايح</b>، ونوتة <b>العيادة بتقرا الأعراض إزاي، واللي مش هتعمله.</b></li>
+<li>أربع أسئلة مطوية بتتفتح بالدوس: <b>السبب بيتحدد إزاي؟</b>، <b>ليه ميعاد الريّ بيختلف؟</b>، <b>ده تشخيص حقيقي؟</b>، <b>الملاحظات بتتحفظ فين؟</b></li>
+<li>ونوتة النموذج بتقفل الصفحة في بوكسها الأخضر.</li>
+</ul>
+<h3>١.١٠ الفوتر</h3>
+<ul>
+<li><b>احمد عصام محمد توفيق حسن</b>، وبعده <b>01203151804</b>، وبعده لينك <b>WhatsApp</b> على <code>wa.me/201203151804</code>. التلاتة تحتهم خط.</li>
+<li>نوتة النموذج تاني، ولينك <b>طريقة استخدام شجرة (PDF)</b> على الملف ده.</li>
+</ul>
+
+<h2>٢ · جدول الأوزان كامل</h2>
+<p>كل علامة بتضيف نقط للأسباب اللي بتشاور عليها. السبب اللي مجموع نقاطه أعلى بيكسب الكارت، واللي بعده بيطلع في <b>اتأكد كمان من</b>. والسبب اللي مجابش ولا نقطة مش بيظهر خالص. ولو فيه تعادل، الترتيب بيمشي على ترتيب ما السبب اتسجل أول مرة، وده بيتبع ترتيب لستة الأعراض فوق.</p>
+<p>الأعراض اللي بتضيف نقط: <b>ورق أصفر</b> مياه زيادة ٣ وضوء قليل ١؛ <b>أطراف بنية ناشفة</b> مياه قليلة ٣ وشمس مباشرة زيادة ٢؛ <b>متهدل</b> مياه قليلة ٣ وتيار هوا بارد ١؛ <b>بقع غامقة</b> مياه زيادة ٣ وحشرات على الورق ١؛ <b>مفيش نمو جديد</b> ضوء قليل ٣ ومياه قليلة ١؛ <b>حشرات صغيرة</b> حشرات على الورق ٤؛ <b>ورق باهت</b> ضوء قليل ٣ ومياه زيادة ١؛ <b>حواف ناشفة</b> شمس مباشرة زيادة ٣ ومياه قليلة ٢.</p>
+<p>والأسباب الستة وسطور العلاج بتوعها ثابتة: <b>مياه زيادة</b> (سيب أول طبقة من التراب تنشف، واتأكد إن الحوض فيه خرم)، <b>مياه قليلة</b> (اسقي لحد ما المية تطلع من تحت، وبعدها استنى التراب ينشف لحد أول مفصلة في صباعك)، <b>ضوء قليل</b> (قرّبه خطوة ناحية الشباك، بعيد عن شمس الضهر)، <b>شمس مباشرة زيادة</b> (رجّعه ورا ستارة أو مكان بياخد شمس الصبح بس)، <b>تيار هوا بارد</b> (بعدّه عن فتحة الشباك أو التكييف)، <b>حشرات على الورق</b> (بص تحت الورق على خيوط أو قشور، امسحها بقماشة مبلولة وكرر كل تلات أيام).</p>
+
+<h2>٣ · كل رسالة الصفحة بتطبعها</h2>
+<p>الرسايل كلها موجودة في جدول القسم ٣ في النص الإنجليزي فوق بنفس النصوص العربية بالحرف: <b>اختار نبات الأول.</b> · <b>علّم على عرض واحد على الأقل.</b> · <b>الحالة اتحفظت.</b> · <b>اكتب تاريخ الأول.</b> · <b>اتسجل في المتصفح ده.</b> · <b>الرية الجاية: ١٧/١٢/٢٠٢٦ · النهاردة</b> · <b>مفيش حالات لسه. اختار نبات واقرا روشتة.</b> · <b>اكتب اسمك، ٣ حروف على الأقل.</b> · <b>اكتب ١١ رقم يبدأوا بـ 01.</b> · <b>اختار النبات.</b> · <b>اكتب اللي لاحظته، ٦ حروف على الأقل.</b> · <b>الرقم SHG-26-0001</b>.</p>
+<p>دي رسايل الصفحة نفسها. الفورم شايل <code>novalidate</code> وخانة التاريخ بوكس كتابة عادي، فالمتصفح عمره ما بيطلع فقاعته الخاصة في أي لغة.</p>
+
+<h2>٤ · مثال شغّال أ: ريحان، ورق أصفر وبقع غامقة</h2>
+<ol>
+<li>دوس <b>ريحان</b> على الترابيزة. الكارت بيبقى أخضر ودفتر الريّ بيفتح بـ placeholder <b>يوم/شهر/سنة</b>.</li>
+<li>علّم <b>ورق أصفر</b> و<b>بقع غامقة</b>. مش بيظهر حاجة غير العلامات، لأن مفيش كارت اتقرا لسه.</li>
+<li>دوس <b>اقرا الروشتة</b>. الكارت بيقول <b>مياه زيادة</b>. الحساب: ورق أصفر بيدي مياه زيادة ٣ وضوء قليل ١؛ وبقع غامقة بتدي مياه زيادة ٣ وحشرات على الورق ١. المجاميع: مياه زيادة ٦، ضوء قليل ١، حشرات على الورق ١. الأول مياه زيادة، والتاني ضوء قليل لأنه اتسجل الأول.</li>
+<li>السطور تحت السبب: <b>السبب الأقرب</b> مياه زيادة، <b>الضوء</b> شمس مباشرة، <b>الريّ</b> كل يومين، <b>اتأكد كمان من</b> ضوء قليل.</li>
+<li>دوس <b>احفظ الحالة</b>. الزرار بيقول <b>الحالة اتحفظت.</b> وصفحة الملاحظات بقت فيها مدخل واحد: <b>ريحان · مياه زيادة</b>، وتحته <b>ورق أصفر، بقع غامقة · ١٧/١٢/٢٠٢٦</b>.</li>
+<li>في الدفتر اكتب <b>١٥/١٢/٢٠٢٦</b> ودوس <b>سجّل التاريخ</b>. الريحان بيتسقي كل يومين، فالرية الجاية ١٧/١٢/٢٠٢٦، وده النهاردة: السطر بيقول <b>الرية الجاية: ١٧/١٢/٢٠٢٦ · النهاردة</b> وجنبه <b>اتسجل في المتصفح ده.</b></li>
+</ol>
+
+<h2>٥ · مثال شغّال ب: نبات الثعبان، تلات أعراض وتاريخ متأخر</h2>
+<ol>
+<li>دوس <b>نبات الثعبان</b>. كارتة بيقول <b>ضوء ضعيف · ٢١ يوم</b>.</li>
+<li>علّم <b>أطراف بنية ناشفة</b> و<b>حواف ناشفة</b> و<b>مفيش نمو جديد</b>. الحساب: مياه قليلة ٣+٢+١ = ٦؛ شمس مباشرة زيادة ٢+٣ = ٥؛ ضوء قليل ٣.</li>
+<li>دوس <b>اقرا الروشتة</b>. الكارت بيقول <b>مياه قليلة</b>، <b>الضوء</b> ضوء ضعيف، <b>الريّ</b> كل ٢١ يوم، <b>اتأكد كمان من</b> شمس مباشرة زيادة.</li>
+<li>اكتب <b>١٠/١٢/٢٠٢٦</b> في الدفتر واحفظ. عشرة زايد واحد وعشرين يوم = ٣١/١٢/٢٠٢٦، وده فاضل عليه ١٤ يوم من النهاردة، فالسطر بيقول <b>الرية الجاية: ٣١/١٢/٢٠٢٦ · فاضل ١٤ يوم</b>.</li>
+<li>غيّر الخانة لـ<b>١٤/١٢/٢٠٢٦</b> واحفظ تاني. الميعاد بيبقى ١٦/١٢/٢٠٢٦، أي متأخر يوم عن النهاردة، فالسطر بيقول <b>الرية الجاية: ١٦/١٢/٢٠٢٦ · متأخر يوم</b>. التاريخ القديم بيتستبدل مش بيتضاف.</li>
+<li>اكتب <b>٣١/٠٢/٢٠٢٦</b> ودوس حفظ. السطر بيقول <b>اكتب تاريخ الأول.</b> والتاريخ المحفوظ بيفضل ١٤/١٢/٢٠٢٦.</li>
+</ol>
+
+<h2>٦ · دفتر الريّ، قاعدة قاعدة</h2>
+<ul>
+<li>الخانة بتقبل <b>يوم/شهر/سنة</b> برقم أو رقمين لليوم والشهر وأربعة للسنة، وبتقبل الأرقام العربي، فـ<b>١٥/١٢/٢٠٢٦</b> و<b>15/12/2026</b> نفس التاريخ.</li>
+<li>التاريخ لازم يكون موجود في التقويم. ٣١/٠٢ و٠٠/٠٥ و١٥/١٣ كلهم بيترفضوا بـ<b>اكتب تاريخ الأول.</b></li>
+<li>الميعاد الجاي = التاريخ المحفوظ زايد ميعاد النبات: مونستيرا ٧، ريحان ٢، نبات الثعبان ٢١، نعناع ٢، فيكس ١٠، بوتس ٩.</li>
+<li>العد بالأيام الكاملة من النهاردة، فلو الميعاد النهاردة بيطبع <b>النهاردة</b>، ولو جاي بيطبع الأيام الفاضلة، ولو فات بيطبع الأيام المتأخرة.</li>
+<li>كل نبات بيحتفظ بتاريخ واحد. الحفظ تاني بيستبدله، وتغيير النبات بيوري تاريخه هو، أو الـ placeholder الفاضي لو مفيش.</li>
+<li>مفيش حاجة بتتجدول ومفيش تنبيه بيتبعت. الدفتر حساب على تاريخ متخزن، خلاص.</li>
+</ul>
+
+<h2>٧ · فورم الزيارة، خانة خانة</h2>
+<p><b>اسمك</b> بيعدّي لما يكون ٣ حروف أو أكتر بعد شيل المسافات، ورفضه <b>اكتب اسمك، ٣ حروف على الأقل.</b> · <b>التليفون</b> بيعدّي لما يكون ١١ رقم بالظبط يبدأوا 010 أو 011 أو 012 أو 015، ورفضه <b>اكتب ١١ رقم يبدأوا بـ 01.</b> · <b>النبات</b> بيعدّي لما تختار واحد من الستة من اللستة، ورفضه <b>اختار النبات.</b> · <b>لاحظت إيه</b> بيعدّي لما يكون ٦ حروف أو أكتر بعد شيل المسافات، ورفضه <b>اكتب اللي لاحظته، ٦ حروف على الأقل.</b></p>
+<p>الأربعة بيتفحصوا مع كل إرسال، ففورم فيه تلات غلطات بيطبع تلات سطور مرة واحدة ومش بيحفظ حاجة. ولو نجح، الرقم بيتبني من <b>SHG</b> وآخر رقمين من السنة وعدّاد أربع أرقام، فأول طلب في ٢٠٢٦ هو <b>SHG-26-0001</b> والتاني <b>SHG-26-0002</b>. والعدّاد بيمشي على عدد الطلبات المتخزنة في المتصفح ده، فمسح بيانات الموقع بيرجّعه لـ٠٠٠١. ولستة النباتات بتفتح على النبات المختار على الترابيزة.</p>
+
+<h2>٨ · الحالات الطرفية والموبايل</h2>
+<ul>
+<li>تغيير اللغة بيعيد رسم الشاشة وبيحتفظ بالنبات المختار والعلامات والتواريخ المحفوظة والحالات، لأن الأربعة عايشين في المتصفح مش في الصفحة.</li>
+<li>مسح بيانات الموقع بيمسح الحالات والتواريخ وعدّاد الطلبات. مفيش حساب ومفيش نسخة في أي حتة تانية.</li>
+<li>تعليم عرض قبل اختيار نبات بيحفظ العلامة؛ والكارت بيستنى لحد ما تختار نبات، وبعدها بيحسب العلامات عليه.</li>
+<li>على عرض ٣٩٠ الترابيزة ولستة الأعراض والكارت كلهم بيتحولوا لعمود واحد، وسطور الروشتة بتبقى أزواج متراكبة بعنوان لكل قيمة فمفيش قيمة بتتقص. والعرض العربي من اليمين للشمال في الصفحة كلها، والأرقام عربي، والرقم المسلسل بيفضل حروف لاتيني.</li>
+<li>كل تاريخ على الشاشة مكتوب يوم أول، وخانة التاريخ عمرها ما بتفتح تقويم، فنفس الأرقام معناها واحد في اللغتين.</li>
+</ul>
+</div>
+<footer>SHAGARA · عيادة النباتات · احمد عصام محمد توفيق حسن · 01203151804 · built 2026-12-17 · static HTML, CSS and JavaScript, no build step, no network calls.</footer>
+</body></html>

@@ -63,7 +63,8 @@ const UI = {
   fnote:["Demo pantry: items, prices and dates are sample records kept in this browser. Nothing is bought or delivered and 01203151804 is a contact number only.",
          "مونة تجريبية: الحاجات والأسعار والتواريخ سجلات تجريبية في المتصفح ده. مفيش شرا ومفيش توصيل و01203151804 رقم للتواصل بس."],
   footguide:["How to use MOUN (PDF)","طريقة استخدام مون (PDF)"],
-  catCount:["items","حاجة"]
+  catCount:["items","حاجة"],
+  catCount1:["item","حاجة"]
 };
 let lang = localStorage.getItem("moun.lang") || "en";
 let q = "";
@@ -155,7 +156,7 @@ function render() {
     shelves.innerHTML = CATS.map((c) => {
       const rows = shown.filter((i) => i.cat === c.id);
       if (!rows.length) return "";
-      return `<section class="shelf"><div class="railhead"><h3>${esc(L(c))}</h3><span>${num(rows.length)} ${t("catCount")}</span></div>
+      return `<section class="shelf"><div class="railhead"><h3>${esc(L(c))}</h3><span>${num(rows.length)} ${t(rows.length === 1 ? "catCount1" : "catCount")}</span></div>
         <div class="rows">${rows.map((i) => `<div class="row" data-id="${i.id}">
           <div class="nm"><span class="dot ${expClass(i)}"></span>${esc(L(i.name))}${isLow(i) ? `<span class="lowtag">${t("low")}</span>` : ""}
             <small>${expText(i)}</small></div>

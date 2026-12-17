@@ -22,6 +22,7 @@ const L = {
   lblprice: ["Price EGP", "السعر بالجنيه"],
   lblnote: ["Note", "ملاحظة"],
   statitems: ["items tracked", "حاجات متسجلة"],
+  statitems1: ["item tracked", "حاجة متسجلة"],
   statactive: ["In warranty", "في الضمان"],
   statsoon: ["Ending within 60 days", "هتخلص في ٦٠ يوم"],
   statpaid: ["Total paid", "إجمالي المدفوع"],
@@ -128,7 +129,7 @@ function renderStats(list) {
   const soon = list.filter((i) => status(i) === "soon").length;
   const paid = list.reduce((s, i) => s + Number(i.price || 0), 0);
   document.getElementById("stats").innerHTML = [
-    [list.length, t("statitems")],
+    [list.length, t(list.length === 1 ? "statitems1" : "statitems")],
     [active, t("statactive")],
     [soon, t("statsoon")],
     [paid.toLocaleString("en-US") + " EGP", t("statpaid")]
