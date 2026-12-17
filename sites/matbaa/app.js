@@ -26,6 +26,7 @@ const UI = {
   stocksP: ["Five stocks, weighed in grams and priced by the hundred sheets.", "خمس أنواع ورق، بالجرام، وسعرها لكل مية فرخ."],
   thstock: ["Stock", "النوع"], thgsm: ["Weight", "الوزن"], thsize: ["Sheet", "الفرخ"], thprice: ["Per 100", "لكل ١٠٠"],
   empty: ["—", "—"],
+  gsm: ["g/m²", "جم/م²"],
   footguide: ["How to use MATBA'A (PDF)", "طريقة استخدام مطبعة (PDF)"],
   fnote: ["Sample press: the stocks, the jobs and the tickets are demo records kept in this browser. Nothing is ordered and 01203151804 is a contact number only.",
           "مطبعة نموذجية: الورق والشغل والتذاكر سجلات تجريبية في المتصفح ده. مفيش حاجة بتتطلب و01203151804 رقم للتواصل بس."],
@@ -40,6 +41,8 @@ const t = (k) => (UI[k] ? UI[k][lang === "ar" ? 1 : 0] : k);
 const L = (o) => (typeof o === "string" ? o : (lang === "ar" ? (o.ar || o.en) : (o.en || o.ar)));
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const num = (n) => FMT.int(n, lang);
+const toLatin = (v) => String(v).replace(/[٠-٩]/g, (d) => String("٠١٢٣٤٥٦٧٨٩".indexOf(d)));
+const qtyText = () => (lang === "ar" ? FMT.digits(String(qty), "ar") : String(qty));
 const egp = () => (lang === "ar" ? "جنيه" : "EGP");
 const jb = () => JOBS.find((j) => j.id === job) || JOBS[0];
 const st = () => STOCKS.find((s) => s.id === stock) || STOCKS[0];
@@ -68,9 +71,9 @@ function quotePage() {
       <p class="hint">${esc(L(jb().note))}</p>
       <h2><i>02</i>${t("stockH")}</h2>
       <div class="chips">${STOCKS.map((s) => `<button type="button" class="chip${s.id === stock ? " on" : ""}" data-stock="${s.id}">${esc(L(s))}</button>`).join("")}</div>
-      <p class="hint"><bdi>${num(st().gsm)}</bdi> g/m² · <bdi>${num(st().w)} × ${num(st().h)}</bdi> ${lang === "ar" ? "سم" : "cm"} · <bdi>${num(st().price)}</bdi> ${egp()} ${lang === "ar" ? "لكل ١٠٠ فرخ" : "per 100 sheets"}</p>
+      <p class="hint"><bdi>${num(st().gsm)}</bdi> ${t("gsm")} · <bdi>${num(st().w)} × ${num(st().h)}</bdi> ${lang === "ar" ? "سم" : "cm"} · <bdi>${num(st().price)}</bdi> ${egp()} ${lang === "ar" ? "لكل ١٠٠ فرخ" : "per 100 sheets"}</p>
       <h2><i>03</i>${t("qtyH")}</h2>
-      <label class="field"><span>${t("qtyH")}</span><input id="qty" type="number" inputmode="numeric" min="50" max="5000" step="10" value="${qty}"><em>${t("qtyHelp")}</em></label>
+      <label class="field"><span>${t("qtyH")}</span><input id="qty" type="text" inputmode="numeric" autocomplete="off" value="${qtyText()}"><em>${t("qtyHelp")}</em></label>
       <div class="err" id="e_qty"></div>
       <div class="press"><button class="btn" id="write" type="button">${t("calc")}</button></div>
     </section>
@@ -93,7 +96,7 @@ function stocksPage() {
   <h1>${t("stocksH")}</h1>
   <p class="lead">${t("stocksP")}</p>
   <div class="tw"><table><thead><tr><th>${t("thstock")}</th><th>${t("thgsm")}</th><th>${t("thsize")}</th><th>${t("thprice")}</th></tr></thead><tbody>
-  ${STOCKS.map((s) => `<tr><td data-label="${t("thstock")}"><b>${esc(L(s))}</b></td><td data-label="${t("thgsm")}"><bdi>${num(s.gsm)}</bdi> g/m²</td><td data-label="${t("thsize")}"><bdi>${num(s.w)} × ${num(s.h)}</bdi> ${lang === "ar" ? "سم" : "cm"}</td><td data-label="${t("thprice")}"><bdi>${num(s.price)}</bdi> ${egp()}</td></tr>`).join("")}
+  ${STOCKS.map((s) => `<tr><td data-label="${t("thstock")}"><b>${esc(L(s))}</b></td><td data-label="${t("thgsm")}"><bdi>${num(s.gsm)}</bdi> ${t("gsm")}</td><td data-label="${t("thsize")}"><bdi>${num(s.w)} × ${num(s.h)}</bdi> ${lang === "ar" ? "سم" : "cm"}</td><td data-label="${t("thprice")}"><bdi>${num(s.price)}</bdi> ${egp()}</td></tr>`).join("")}
   </tbody></table></div>`;
 }
 
@@ -119,13 +122,13 @@ function bind() {
   }));
   const q = document.getElementById("qty");
   if (q) q.addEventListener("input", () => {
-    const v = Number(q.value);
+    const v = Number(toLatin(q.value).replace(/[^0-9]/g, ""));
     if (Number.isFinite(v) && v > 0) { qty = v; localStorage.setItem("matbaa.qty", String(qty)); }
   });
   const w = document.getElementById("write");
   if (w) w.addEventListener("click", () => {
     const e = document.getElementById("e_qty");
-    const v = Number(document.getElementById("qty").value);
+    const v = Number(toLatin(document.getElementById("qty").value).replace(/[^0-9]/g, ""));
     if (!Number.isFinite(v) || v < 50 || v > 5000) { e.textContent = t("errQty"); return; }
     e.textContent = "";
     qty = v; localStorage.setItem("matbaa.qty", String(qty));
