@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QIRSH — how to use it</title>
+<style>
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
+:root{--ink:#12201C;--line:#C8D3CB;--soft:#5B6B63;--led:#2F6B45;--brass:#9A7415;--paper:#F5F7F2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"ar-digits",Georgia,"Times New Roman",serif;line-height:1.62}
+.wrap{max-width:830px;margin:0 auto;padding:34px 26px 60px}
+header{border-bottom:2px solid var(--ink);padding-bottom:13px;margin-bottom:20px}
+h1{font-size:28px;margin:0 0 4px}
+.sub{color:var(--soft);font-size:13.5px;margin:0}
+h2{font-size:18px;margin:27px 0 8px;border-bottom:1px solid var(--line);padding-bottom:6px;color:var(--led)}
+h3{font-size:14.5px;margin:15px 0 5px}
+p,li{font-size:14px}
+table{width:100%;border-collapse:collapse;margin:9px 0 4px;font-size:13px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:start;vertical-align:top}
+th{background:#E8EEE7;font-weight:600}
+code,.ref{font-family:"ar-digits",ui-monospace,Consolas,monospace;font-size:12.5px;background:#E8EEE7;padding:1px 5px;border-radius:3px}
+.ar{direction:rtl;text-align:right;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.note{background:#EBF0E9;border-inline-start:3px solid var(--brass);padding:10px 14px;font-size:13px;margin:11px 0}
+.split{border:0;border-top:2px solid var(--ink);margin:40px 0 22px}
+footer{margin-top:32px;border-top:1px solid var(--line);padding-top:12px;font-size:12px;color:var(--soft)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>QIRSH — how to use it</h1>
+<p class="sub">Counter change machine · total, cash, change · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804</p>
+</header>
+
+<h2>1. What this page is</h2>
+<p>QIRSH is the front of a change machine for a shop counter. You write the bill total and the cash handed over; the machine rounds the total to the nearest quarter pound, works out the change, and breaks the change into the notes and coins the counter keeps. When the figures are right one button prints a receipt with a reference.</p>
+<p>Everything is sample data. The amounts and the receipts are demo records kept in this browser. Nothing is charged and 01203151804 is a contact number only.</p>
+
+<h2>2. The controls, in the order you meet them</h2>
+<table>
+<tr><th>Control</th><th>Exact label</th><th>What it does</th></tr>
+<tr><td>Language button</td><td><code>العربية</code> / <code>English</code></td><td>Switches the page between English and Arabic. In Arabic the panel turns right to left and the button reads <code>English</code>.</td></tr>
+<tr><td>Change tab</td><td><code>Change</code></td><td>The machine: the two amount fields, the two readouts, the coin rows and the print button.</td></tr>
+<tr><td>Receipts tab</td><td><code>Receipts</code></td><td>Every receipt printed in this browser, newest first, in a table.</td></tr>
+<tr><td>Guide tab</td><td><code>Guide</code></td><td>Opens this document.</td></tr>
+<tr><td>Bill total field</td><td><code>Bill total</code></td><td>The bill, in pounds and piastres. Any number from 1 to 5000.</td></tr>
+<tr><td>Cash given field</td><td><code>Cash given</code></td><td>The cash handed over. It must be at least the rounded total.</td></tr>
+<tr><td>Rounded total readout</td><td><code>Rounded total</code></td><td>The bill rounded to the nearest quarter pound. It updates as you type.</td></tr>
+<tr><td>Change readout</td><td><code>Change</code></td><td>The cash minus the rounded total, to two decimals.</td></tr>
+<tr><td>Print button</td><td><code>Print the receipt</code></td><td>Checks both fields, then stores the receipt and prints its reference.</td></tr>
+<tr><td>Guide link in the footer</td><td><code>How to use QIRSH (PDF)</code></td><td>Opens this document again.</td></tr>
+<tr><td>WhatsApp link in the footer</td><td><code>WhatsApp</code></td><td>Opens a chat with 01203151804.</td></tr>
+</table>
+
+<h2>3. The arithmetic</h2>
+<ul>
+<li><b>Rounded total</b> = the bill divided by 0.25, rounded to the nearest whole number, times 0.25. 137.40 becomes 137.50, because 137.40 is nearer 137.50 than 137.25.</li>
+<li><b>Change</b> = cash given minus the rounded total.</li>
+<li><b>The coin rows</b> are the change broken down largest first, using the nine denominations below, each one taken as many times as it fits.</li>
+</ul>
+<table>
+<tr><th>Denomination</th><th>Value</th></tr>
+<tr><td>200 note</td><td>200</td></tr>
+<tr><td>100 note</td><td>100</td></tr>
+<tr><td>50 note</td><td>50</td></tr>
+<tr><td>20 note</td><td>20</td></tr>
+<tr><td>10 note</td><td>10</td></tr>
+<tr><td>5 coin</td><td>5</td></tr>
+<tr><td>1 coin</td><td>1</td></tr>
+<tr><td>50 piastres</td><td>0.50</td></tr>
+<tr><td>25 piastres</td><td>0.25</td></tr>
+</table>
+
+<h2>4. Worked example, from an empty panel to a reference</h2>
+<ol>
+<li>Open the page. The bill total is 137.40 and the cash is 200. The rounded total reads 137.50 and the change reads 62.50.</li>
+<li>The coin rows read 50 note ×1, 10 note ×1, 1 coin ×2 and 50 piastres ×1, which is 50 + 10 + 2 + 0.50 = 62.50.</li>
+<li>Type 100 in <code>Cash given</code> and press <code>Print the receipt</code>. Nothing is printed and the message reads <code>Cash given must be at least the rounded total.</code></li>
+<li>Type 200 back and press <code>Print the receipt</code>. The receipt block prints <code>QRS-26-0001</code> and under it Total 137.50 · Cash 200.00 · Change 62.50.</li>
+<li>Press it again and you get <code>QRS-26-0002</code>. Every press is a new receipt.</li>
+<li>Open <code>Receipts</code>. The table lists both, newest first, with the total, the cash and the change.</li>
+</ol>
+<p>The reference is built from the year and the count of stored receipts: <code>QRS</code>, the last two digits of the year, then a four-digit counter from <code>0001</code>. It is an identifier, so it stays Latin in both languages. The receipt stores the rounded total, not the raw bill, so the total on the receipt and the change on the receipt always add up.</p>
+
+<h3>The two errors the page can show</h3>
+<table>
+<tr><th>When</th><th>Message, English</th><th>Message, Arabic</th></tr>
+<tr><td>Bill total below 1, above 5000, empty or not a number</td><td>Write a total from 1 to 5000.</td><td>اكتب إجمالي من ١ لـ ٥٠٠٠.</td></tr>
+<tr><td>Cash given below the rounded total</td><td>Cash given must be at least the rounded total.</td><td>الكاش المستلم لازم يكون على الأقل الإجمالي بعد التقريب.</td></tr>
+</table>
+
+<h2>5. Edge cases worth knowing</h2>
+<ul>
+<li><b>Exact cash.</b> Paying exactly the rounded total gives a change of 0.00 and a single row reading — rather than a breakdown.</li>
+<li><b>Rounding down.</b> 137.10 becomes 137.00, because 137.10 is nearer 137.00 than 137.25.</li>
+<li><b>The half step.</b> 137.125 is exactly between two quarters; the machine takes the higher one, 137.25.</li>
+<li><b>Arabic-Indic digits.</b> In the Arabic view the fields show and accept Arabic-Indic digits, and the decimal mark is the Arabic one.</li>
+<li><b>A reload.</b> The two amounts and the last receipt come back, because all of it is kept in this browser.</li>
+<li><b>Clearing site data.</b> The receipts go with it.</li>
+</ul>
+
+<hr class="split">
+
+<div class="ar">
+<h2>١. الصفحة دي إيه</h2>
+<p>فكة واجهة ماكينة فكة لكاشير محل. بتكتب إجمالي الفاتورة والكاش اللي اتسلّم؛ والماكينة بتقرّب الإجمالي لأقرب ربع جنيه، وبتطلع الفكة، وبتفصّل الفكة على الأوراق والعملات اللي الكاشير عنده. ولما الأرقام تبقى مظبوطة زرار واحد بيطبع إيصال برقم.</p>
+<p>كل حاجة بيانات تجريبية. المبالغ والإيصالات سجلات تجريبية في المتصفح ده. مفيش حاجة بتتحصل و01203151804 رقم للتواصل بس.</p>
+
+<h2>٢. الأزرار بالترتيب اللي هتقابله بيه</h2>
+<table>
+<tr><th>الزرار</th><th>مكتوب عليه</th><th>بيعمل إيه</th></tr>
+<tr><td>زرار اللغة</td><td><code>العربية</code> / <code>English</code></td><td>بيقلب الصفحة بين الإنجليزي والعربي. في العربي اللوحة بتتقلب من اليمين للشمال والزرار بيبقى مكتوب عليه <code>English</code>.</td></tr>
+<tr><td>تبويب الفكة</td><td><code>الفكة</code></td><td>الماكينة: خانتين المبالغ، والقراءتين، وسطور العملات، وزرار الطباعة.</td></tr>
+<tr><td>تبويب الإيصالات</td><td><code>الإيصالات</code></td><td>كل إيصال اتطبع في المتصفح ده، الأحدث الأول، في جدول.</td></tr>
+<tr><td>تبويب الدليل</td><td><code>دليل</code></td><td>بيفتح الورقة دي.</td></tr>
+<tr><td>خانة الإجمالي</td><td><code>إجمالي الفاتورة</code></td><td>الفاتورة، بالجنيه والقرش. أي رقم من ١ لـ ٥٠٠٠.</td></tr>
+<tr><td>خانة الكاش</td><td><code>الكاش المستلم</code></td><td>الكاش اللي اتسلّم. لازم يكون على الأقل الإجمالي بعد التقريب.</td></tr>
+<tr><td>قراية الإجمالي بعد التقريب</td><td><code>الإجمالي بعد التقريب</code></td><td>الفاتورة مقرّبة لأقرب ربع جنيه. بتتحدث وانت بتكتب.</td></tr>
+<tr><td>قراية الفكة</td><td><code>الفكة</code></td><td>الكاش ناقص الإجمالي بعد التقريب، بمنزلتين.</td></tr>
+<tr><td>زرار الطباعة</td><td><code>اطبع الإيصال</code></td><td>بيتأكد من الخانتين، وبعدها بيحفظ الإيصال ويطبع رقمه.</td></tr>
+<tr><td>لينك الدليل في الفوتر</td><td><code>طريقة استخدام فكة (PDF)</code></td><td>بيفتح الورقة دي تاني.</td></tr>
+<tr><td>لينك واتساب في الفوتر</td><td><code>WhatsApp</code></td><td>بيفتح شات مع 01203151804.</td></tr>
+</table>
+
+<h2>٣. الحساب</h2>
+<ul>
+<li><b>الإجمالي بعد التقريب</b> = الفاتورة مقسومة على ٠٫٢٥، مقرّبة لأقرب رقم صحيح، في ٠٫٢٥. ١٣٧٫٤٠ بتبقى ١٣٧٫٥٠، لأن ١٣٧٫٤٠ أقرب لـ ١٣٧٫٥٠ من ١٣٧٫٢٥.</li>
+<li><b>الفكة</b> = الكاش المستلم ناقص الإجمالي بعد التقريب.</li>
+<li><b>سطور العملات</b> هي الفكة مفصولة من الأكبر للأصغر، على التسع فئات اللي تحت، وكل فئة بتتاخد قد ما تنفع.</li>
+</ul>
+<table>
+<tr><th>الفئة</th><th>قيمتها</th></tr>
+<tr><td>ورقة ٢٠٠</td><td>٢٠٠</td></tr>
+<tr><td>ورقة ١٠٠</td><td>١٠٠</td></tr>
+<tr><td>ورقة ٥٠</td><td>٥٠</td></tr>
+<tr><td>ورقة ٢٠</td><td>٢٠</td></tr>
+<tr><td>ورقة ١٠</td><td>١٠</td></tr>
+<tr><td>عملة ٥</td><td>٥</td></tr>
+<tr><td>عملة ١</td><td>١</td></tr>
+<tr><td>٥٠ قرش</td><td>٠٫٥٠</td></tr>
+<tr><td>٢٥ قرش</td><td>٠٫٢٥</td></tr>
+</table>
+
+<h2>٤. مثال كامل، من لوحة فاضية لحد رقم</h2>
+<ol>
+<li>افتح الصفحة. الإجمالي ١٣٧٫٤٠ والكاش ٢٠٠. الإجمالي بعد التقريب بيقول ١٣٧٫٥٠ والفكة ٦٢٫٥٠.</li>
+<li>سطور العملات بتقول ورقة ٥٠ ×١، وورقة ١٠ ×١، وعملة ١ ×٢، و٥٠ قرش ×١، يعني ٥٠ + ١٠ + ٢ + ٠٫٥٠ = ٦٢٫٥٠.</li>
+<li>اكتب ١٠٠ في <code>الكاش المستلم</code> ودوس <code>اطبع الإيصال</code>. مفيش حاجة بتتطبع والرسالة بتقول <code>الكاش المستلم لازم يكون على الأقل الإجمالي بعد التقريب.</code></li>
+<li>اكتب ٢٠٠ تاني ودوس <code>اطبع الإيصال</code>. بلوك الإيصال بيطبع <code>QRS-26-0001</code> وتحته الإجمالي ١٣٧٫٥٠ · الكاش ٢٠٠٫٠٠ · الفكة ٦٢٫٥٠.</li>
+<li>دوس تاني وهتاخد <code>QRS-26-0002</code>. كل دوسة إيصال جديد.</li>
+<li>افتح <code>الإيصالات</code>. الجدول بيسرد الاتنين، الأحدث الأول، بالإجمالي والكاش والفكة.</li>
+</ol>
+<p>الرقم بيتبني من السنة وعدد الإيصالات المحفوظة: <code>QRS</code>، وبعدها آخر رقمين من السنة، وبعدها عدّاد أربع خانات من <code>0001</code>. ده مُعرّف، فبيفضل لاتيني في اللغتين. والإيصال بيحفظ الإجمالي بعد التقريب مش الفاتورة الخام، فالإجمالي على الإيصال والفكة على الإيصال بيجمعوا صح دايمًا.</p>
+
+<h3>الغلطتين اللي الصفحة بتوريهم</h3>
+<table>
+<tr><th>إمتى</th><th>الرسالة بالإنجليزي</th><th>الرسالة بالعربي</th></tr>
+<tr><td>الإجمالي أقل من ١ أو أكتر من ٥٠٠٠ أو فاضي أو مش رقم</td><td>Write a total from 1 to 5000.</td><td>اكتب إجمالي من ١ لـ ٥٠٠٠.</td></tr>
+<tr><td>الكاش المستلم أقل من الإجمالي بعد التقريب</td><td>Cash given must be at least the rounded total.</td><td>الكاش المستلم لازم يكون على الأقل الإجمالي بعد التقريب.</td></tr>
+</table>
+
+<h2>٥. حاجات تستاهل تعرفها</h2>
+<ul>
+<li><b>كاش مظبوط.</b> لو دفعت الإجمالي بعد التقريب بالظبط، الفكة تبقى ٠٫٠٠ وسطر واحد مكتوب عليه — بدل التفصيل.</li>
+<li><b>التقريب لتحت.</b> ١٣٧٫١٠ بتبقى ١٣٧٫٠٠، لأن ١٣٧٫١٠ أقرب لـ ١٣٧٫٠٠ من ١٣٧٫٢٥.</li>
+<li><b>نص الخطوة.</b> ١٣٧٫١٢٥ بين الربعين بالظبط؛ الماكينة بتاخد الأعلى، ١٣٧٫٢٥.</li>
+<li><b>أرقام عربية-هندية.</b> في الشاشة العربية الخانات بتوري وتقبل أرقام عربية-هندية، والعلامة العشرية عربية.</li>
+<li><b>لو عملت ريفريش.</b> المبلغين وآخر إيصال بيرجعوا، لأن كل ده محفوظ في المتصفح ده.</li>
+<li><b>لو مسحت بيانات الموقع.</b> الإيصالات بتروح معاها.</li>
+</ul>
+</div>
+
+<footer>
+<p>QIRSH · counter change machine · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804 · sample records only, kept in this browser.</p>
+</footer>
+</div>
+</body>
+</html>
