@@ -26,16 +26,17 @@ h2{font-size:12px;margin:24px 0 10px;font-family:"ar-digits",ui-monospace,monosp
 html[dir="rtl"] h2{font-size:15px;letter-spacing:0;text-transform:none;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
 .lead{max-width:62ch;margin:0 0 14px}
 .sample{background:var(--panel);border-inline-start:3px solid var(--steel);padding:11px 14px;font-size:13px;color:var(--mute);max-width:66ch;margin:0 0 8px}
-.gauge{position:relative;height:96px;background:linear-gradient(90deg,#BFE3EE,#8FD0E0 30%,#F2E3B6 62%,#F0B9A6 100%);border:1px solid var(--line);border-radius:4px;margin:0 0 18px;padding-top:52px}
+.gauge{position:relative;height:64px;background:linear-gradient(90deg,#BFE3EE,#8FD0E0 30%,#F2E3B6 62%,#F0B9A6 100%);border:1px solid var(--line);border-radius:4px;margin:0 0 18px;padding-top:0}
 .gauge .scale{position:absolute;inset:0 0 auto 0;height:100%}
 .gauge .scale span{position:absolute;top:4px;transform:translateX(-50%);font-family:"ar-digits",ui-monospace,monospace;font-size:11px;color:#1D2A30}
 html[dir="rtl"] .gauge .scale span{transform:translateX(50%)}
 .gauge .marker{position:absolute;top:0;bottom:0;width:0;transform:translateX(-50%)}
 html[dir="rtl"] .gauge .marker{transform:translateX(50%)}
-.gauge .marker i{position:absolute;top:22px;left:-1px;width:2px;height:66px;background:var(--steel);opacity:.45;display:block}
-.gauge .marker b{position:absolute;bottom:6px;left:-40px;width:80px;text-align:center;font-size:11.5px;font-weight:500;color:#1D2A30;opacity:.7}
+.gauge .marker i{position:absolute;top:8px;left:-1px;width:2px;height:48px;background:var(--steel);opacity:.45;display:block}
 .gauge .marker.on i{background:var(--warn);opacity:1;width:3px}
-.gauge .marker.on b{opacity:1;font-weight:700}
+.legend{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 18px;font-size:12.5px;color:var(--mute)}
+.legend span{padding:3px 8px;border:1px solid var(--line);border-radius:3px;background:var(--panel)}
+.legend span.on{border-color:var(--warn);color:var(--ink);font-weight:600}
 .bench{display:flex;flex-direction:column;gap:10px;border:1px solid var(--line);background:var(--panel);border-radius:4px;padding:14px 16px}
 .row{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
 .row label,.row .lb{font-size:13.5px;min-width:126px;color:var(--mute)}
@@ -68,8 +69,7 @@ footer a{color:var(--ink)}
   main{padding:18px 14px 8px}
   .top,.strip{padding-inline:14px}
   .row label,.row .lb{min-width:100%}
-  .gauge{height:84px;padding-top:44px}
-  .gauge .marker b{font-size:10.5px;left:-32px;width:64px}
+  .gauge{height:56px}
   .ticket{max-width:100%}
   .loads thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
   .loads tr{display:block;border:1px solid var(--line);border-radius:4px;background:#fff;margin:0 0 10px;padding:6px 10px}

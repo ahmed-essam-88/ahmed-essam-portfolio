@@ -44,7 +44,7 @@ const clock = (d) => { const h = d.getHours(), m = d.getMinutes(); return FMT.di
 const readyAt = () => { const d = new Date(); d.setMinutes(d.getMinutes() + pullDown() + 30); return d; };
 const roomLabel = (id) => { const r = ROOMS.find((x) => x.id === id); return r ? L(r) : id; };
 /* the gauge runs from -25 to +10 degrees */
-const pct = (deg) => Math.round(((deg + 25) / 35) * 100);
+const pct = (deg) => Math.round(4 + ((deg + 25) / 35) * 92);
 
 function intakePage() {
   const last = loads().slice(-1)[0];
@@ -56,11 +56,12 @@ function intakePage() {
   <h2>${t("roomsH")}</h2>
   <div class="gauge">
     <div class="scale">${[-25, -18, -10, 0, 10].map((d) => `<span style="inset-inline-start:${pct(d)}%">${FMT.digits(String(d), lang)}</span>`).join("")}</div>
-    ${ROOMS.map((r) => `<div class="marker${form.room === r.id ? " on" : ""}" style="inset-inline-start:${pct(r.set)}%"><i></i><b>${esc(L(r))}</b></div>`).join("")}
+    ${ROOMS.map((r) => `<div class="marker${form.room === r.id ? " on" : ""}" style="inset-inline-start:${pct(r.set)}%"><i></i></div>`).join("")}
   </div>
+  <p class="legend">${ROOMS.map((r) => `<span class="${form.room === r.id ? "on" : ""}">${esc(L(r))} · <bdi dir="ltr">${FMT.digits(String(r.set), lang)}</bdi> ${t("c")}</span>`).join("")}</p>
   <div class="bench">
     <div class="row"><span class="lb">${t("roomsH")}</span><div class="opts">${ROOMS.map((r) => `<button type="button" class="opt${form.room === r.id ? " on" : ""}" data-room="${r.id}">${esc(L(r))}</button>`).join("")}</div></div>
-    <div class="row"><span class="lb">${t("setH")}</span><span class="fig" data-set>${FMT.digits(String(roomOf(form.room).set), lang)} ${t("c")}</span></div>
+    <div class="row"><span class="lb">${t("setH")}</span><span class="fig" data-set><bdi dir="ltr">${FMT.digits(String(roomOf(form.room).set), lang)}</bdi> ${t("c")}</span></div>
     <div class="row"><span class="lb">${t("rateH")}</span><span class="fig" data-rate>${money(roomOf(form.room).rate)}</span></div>
     <div class="row"><label for="kg">${t("fKg")}</label><input id="kg" type="text" inputmode="numeric" autocomplete="off" value="${form.kg ? FMT.digits(String(form.kg), lang) : ""}"></div>
   </div>
@@ -102,7 +103,7 @@ function refresh() {
   const st = document.querySelector("[data-set]"), rt = document.querySelector("[data-rate]");
   if (p) p.textContent = ok ? FMT.int(pullDown(), lang) + " " + t("min") : "—";
   if (pr) pr.textContent = ok ? money(price()) : "—";
-  if (st) st.textContent = FMT.digits(String(roomOf(form.room).set), lang) + " " + t("c");
+  if (st) st.innerHTML = '<bdi dir="ltr">' + FMT.digits(String(roomOf(form.room).set), lang) + '</bdi> ' + t("c");
   if (rt) rt.textContent = money(roomOf(form.room).rate);
   store();
 }
