@@ -1,4 +1,4 @@
-/* RAYY — irrigation planner. Area times litres a square metre, split into whole tanks. */
+/* SAQY — irrigation planner. Area times litres a square metre, split into whole tanks. */
 var LIM = { sideMin: 1, sideMax: 40, perMin: 1, perMax: 10, tankMin: 100, tankMax: 2000, rowsMax: 12 };
 function plan(w, l, per, tank) {
   var area = w * l;

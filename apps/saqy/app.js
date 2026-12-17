@@ -8,8 +8,8 @@
 
   var T = {
     en: {
-      brand: 'RAYY', sub: 'irrigation plan', navPlan: 'Plan', navTickets: 'Tickets', navGuide: 'Guide', langBtn: 'العربية',
-      strip: 'Irrigation plan 01203151804', season: 'Tickets RYY-26',
+      brand: 'SAQY', sub: 'irrigation plan', navPlan: 'Plan', navTickets: 'Tickets', navGuide: 'Guide', langBtn: 'العربية',
+      strip: 'Irrigation plan 01203151804', season: 'Tickets SQY-26',
       kicker: 'Irrigation plan · sample field',
       h1: 'A field poured into tanks',
       lead: 'One row of ten pips for every tank the field needs. A full row is a full tank; the last row fills only as far as the last tank goes. Give the two sides of the field, the litres a square metre the crop wants, and the size of your tank.',
@@ -23,12 +23,12 @@
       eper: 'Enter litres a square metre from 1 to 10.', etank: 'Enter a tank from 100 to 2000 litres.',
       saved: 'Ticket saved.', deleted: 'Ticket deleted.',
       fnote: 'Sample field: the plans and the tickets are demo records kept in this browser. No water is ordered and nothing is sent, and 01203151804 is a contact number only.',
-      fguide: 'How to use RAYY (PDF)',
+      fguide: 'How to use SAQY (PDF)',
       litres: 'litres', metres: 'metres', metre: 'square metres', tanks: 'tanks', tank: 'tank', full: 'full', part: 'part', showing: 'showing the first', of: 'of', del: 'Delete'
     },
     ar: {
-      brand: 'ري', sub: 'خطة ري', navPlan: 'الخطة', navTickets: 'التذاكر', navGuide: 'الدليل', langBtn: 'English',
-      strip: 'خطة ري 01203151804', season: 'تذاكر RYY-26',
+      brand: 'سقي', sub: 'خطة ري', navPlan: 'الخطة', navTickets: 'التذاكر', navGuide: 'الدليل', langBtn: 'English',
+      strip: 'خطة ري 01203151804', season: 'تذاكر SQY-26',
       kicker: 'خطة ري · حقل تجريبي',
       h1: 'الحقل بيتقسم تانكات',
       lead: 'صف من عشر نقط لكل تانك الحقل محتاجه. الصف الكامل تانك كامل؛ وآخر صف بيتعبى على قد آخر تانك. اكتب ضلعين الحقل، واللترات اللي المتر المربع محتاجها، وحجم التانك بتاعك.',
@@ -42,7 +42,7 @@
       eper: 'اكتب لترات المتر من ١ لـ ١٠.', etank: 'اكتب تانك من ١٠٠ لـ ٢٠٠٠ لتر.',
       saved: 'التذكرة اتحفظت.', deleted: 'التذكرة اتحذفت.',
       fnote: 'حقل تجريبي: الخطط والتذاكر سجلات تجريبية محفوظة في المتصفح ده. مفيش مياه بتتطلب ولا حاجة بتتبعت، و01203151804 رقم للتواصل بس.',
-      fguide: 'إزاي تستخدم ري (PDF)',
+      fguide: 'إزاي تستخدم سقي (PDF)',
       litres: 'لتر', metres: 'متر', metre: 'متر مربع', tanks: 'تانكات', tank: 'تانك', full: 'كامل', part: 'جزء', showing: 'بيوري أول', of: 'من', del: 'حذف'
     }
   };
@@ -156,8 +156,8 @@
     renderTickets();
   }
 
-  function tickets() { return store('rayy_tickets_v1') || []; }
-  function saveTickets(list) { store('rayy_tickets_v1', list); }
+  function tickets() { return store('saqy_tickets_v1') || []; }
+  function saveTickets(list) { store('saqy_tickets_v1', list); }
 
   function renderTickets() {
     var list = tickets();
@@ -203,11 +203,11 @@
     w = a; l = b; per = c1; tank = d;
     var c = compute();
     var list = tickets();
-    var seq = store('rayy_seq_v1') || 0;
+    var seq = store('saqy_seq_v1') || 0;
     seq += 1;
-    store('rayy_seq_v1', seq);
+    store('saqy_seq_v1', seq);
     list.unshift({
-      ref: 'RYY-26-' + ('000' + seq).slice(-4), w: w, l: l, area: c.area, per: per, tank: tank,
+      ref: 'SQY-26-' + ('000' + seq).slice(-4), w: w, l: l, area: c.area, per: per, tank: tank,
       litres: c.litres, tanks: c.tanks, last: c.last, day: today()
     });
     saveTickets(list);
@@ -247,7 +247,7 @@
     });
     el('lang').addEventListener('click', function () {
       lang = lang === 'ar' ? 'en' : 'ar';
-      store('rayy.lang', lang);
+      store('saqy.lang', lang);
       document.documentElement.lang = lang;
       document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
       render();
@@ -255,7 +255,7 @@
     window.addEventListener('hashchange', function () { go(location.hash); });
   }
 
-  var savedLang = store('rayy.lang');
+  var savedLang = store('saqy.lang');
   if (savedLang === 'ar' || savedLang === 'en') lang = savedLang;
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
