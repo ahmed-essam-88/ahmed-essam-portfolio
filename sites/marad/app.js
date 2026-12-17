@@ -96,7 +96,7 @@ function label(w, open) {
     <span class="meta">
       <span>${t("lblYear")} ${yr(w.year)}</span>
       <span>${esc(L(w.medium))}</span>
-      <span>${t("lblSize")} <bdi>${esc(w.dims)}</bdi></span>
+      <span>${t("lblSize")} ${lang === "ar" ? `<bdi dir="rtl">${esc(dg(w.dims).replace(/cm/g, "سم"))}</bdi>` : `<bdi>${esc(w.dims)}</bdi>`}</span>
       <span>${t("lblEdition")} <bdi>${esc(dg(w.ed))}</bdi></span>
     </span>
     <span class="red"></span>
@@ -216,3 +216,36 @@ document.getElementById("lang").addEventListener("click", () => {
 });
 window.addEventListener("hashchange", render);
 render();
+
+/* Arabic unit pass: a unit or dimension printed inside an Arabic line carries Arabic-Indic
+   digits and an Arabic unit word. Latin codes, phone numbers and references are skipped. */
+(function () {
+  var UNITS = [[/\bEGP\b/g, "جنيه"], [/\bLE\b/g, "جنيه"], [/cm\b/g, "سم"], [/\bmm\b/g, "مم"],
+    [/m²/g, "م²"], [/\bm2\b/g, "م²"], [/\bkm\b/g, "كم"], [/\bkg\b/g, "كجم"], [/\bml\b/g, "مل"],
+    [/\blitres?\b/gi, "لتر"], [/\bliters?\b/gi, "لتر"], [/\bGB\b/g, "جيجا"], [/\bMB\b/g, "ميجا"]];
+  var AR = function (s) { return s.replace(/[0-9]/g, function (d) { return "٠١٢٣٤٥٦٧٨٩"[+d]; }); };
+  var busy = false;
+  function fix() {
+    if (busy || document.documentElement.lang !== "ar") return;
+    busy = true;
+    try {
+      var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
+      var n;
+      while ((n = w.nextNode())) {
+        var el = n.parentElement;
+        if (!el || el.closest("code,.ref,.acc,[data-latin],script,style,option,input,textarea")) continue;
+        var s = n.nodeValue, o = s, hit = false;
+        for (var i = 0; i < UNITS.length; i++) { if (UNITS[i][0].test(s)) { hit = true; s = s.replace(UNITS[i][0], UNITS[i][1]); } }
+        if (hit) s = AR(s);
+        if (s !== o) n.nodeValue = s;
+      }
+    } catch (e) {}
+    busy = false;
+  }
+  function start() {
+    fix();
+    try { new MutationObserver(fix).observe(document.body, { childList: true, subtree: true, characterData: true }); } catch (e) {}
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
+  document.addEventListener("click", function () { setTimeout(fix, 30); setTimeout(fix, 200); }, true);
+})();
