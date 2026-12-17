@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>DAWR · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Helvetica Neue",Arial,sans-serif;color:#1B1F26;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #C7CCD4;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt}
+th,td{border:1px solid #C7CCD4;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#E9ECF0}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#E9ECF0;padding:0 .6mm;white-space:nowrap}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #A3C644;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#5F6875;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>DAWR · دور</h1><p class="k">Duty ring · دور النوبتجية · 01203151804</p></div>
+
+<h1>How to use DAWR</h1>
+<p>DAWR works out whose turn it is on a rota where everyone takes the duty in order for the same number of days. You give the number of people, the days each one takes and how far into the rota you are, and the page gives the person on duty, the days left in their turn and the rounds completed. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample rota. The turns and the tickets are demo records kept in this browser. Nobody is assigned and nothing is sent. 01203151804 is a contact number only, not a number to transfer to.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Ring</td><td>The ring, the three fields and the three figures. This is where a turn is worked out.</td></tr>
+<tr><td>Tickets</td><td>Every ticket saved in this browser, newest first, with the reference, the people, the turn, the days in, the person on duty, the days left, the rounds and the day. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The ring</h2>
+<p>The pane draws one segment for every person on the rota, numbered from one, in a ring that starts at the marker at the top. The person on duty now is filled lime; the person after them is outlined in violet; everyone else is a plain slate segment. The ring turns leftwards in English and rightwards in Arabic, so the order reads the way each language reads. The line under the ring says who is on duty and out of how many, and the line under that names the people, the turn and the days in.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>People on the rota</td><td>A whole number of people from 2 to 8. The ring draws one segment each.</td><td>Enter a number of people from 2 to 8.</td></tr>
+<tr><td>Days each person takes</td><td>A whole number of days from 1 to 14.</td><td>Enter a turn of 1 to 14 days.</td></tr>
+<tr><td>Days into the rota</td><td>A whole number of days from 0 to 365, counting the first day of the rota as 0.</td><td>Enter days into the rota from 0 to 365.</td></tr>
+</table>
+<p>The figures follow as you type, and an invalid field leaves the last valid figures standing. The errors appear under their own fields when you press the button.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>On duty (person)</td><td>The days into the rota, divided by the turn and rounded down, then counted round the people from one. Day 0 is always the first person.</td></tr>
+<tr><td>Days left in the turn</td><td>The turn, minus the days already spent in it. On the first day of a turn that is the whole turn.</td></tr>
+<tr><td>Rounds done</td><td>The days into the rota, divided by the people times the turn, rounded down. A round is one full pass through everybody.</td></tr>
+</table>
+<p>Day 0 counts as the first day, not the day before it: the rota starts that day, the first person takes it, and the days left are the whole turn. That is why a rota of four people on seven day turns reads person one with seven days left at day 0, and person two with five days left at day 9.</p>
+
+<h2>5. Work out the turn and save a ticket</h2>
+<p>The button checks the three fields. If they pass it saves a ticket and shows <b>Ticket saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
+<p>A ticket keeps its reference, the people, the turn, the days in, the person on duty, the days left, the rounds and the day. The reference is <code>DWR-26-0001</code>, then <code>DWR-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>People</th><th>Turn</th><th>Days in</th><th>On duty</th><th>Days left</th><th>Rounds</th></tr>
+<tr><td>4</td><td>7</td><td>0</td><td>1</td><td>7</td><td>0</td></tr>
+<tr><td>4</td><td>7</td><td>3</td><td>1</td><td>4</td><td>0</td></tr>
+<tr><td>4</td><td>7</td><td>9</td><td>2</td><td>5</td><td>0</td></tr>
+<tr><td>4</td><td>7</td><td>29</td><td>1</td><td>6</td><td>1</td></tr>
+<tr><td>3</td><td>5</td><td>47</td><td>1</td><td>3</td><td>3</td></tr>
+<tr><td>8</td><td>1</td><td>100</td><td>5</td><td>1</td><td>12</td></tr>
+</table>
+<p>Check the third row by hand: nine days in, with a seven day turn, is one full turn done and two days into the second, so the person is the second one, and five days are left of their seven. No round is complete, because a round of four people on seven days is twenty eight days. The fourth row is twenty nine days: one round of twenty eight is done, and one day into the next round is the first person with six days left. The last row is the tightest rota the page allows, eight people taking a day each: a hundred days is twelve full rounds of eight, which is ninety six, and four days into the next round, so the fifth person.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>1 or 9 people:</b> rejected with the people error, and nothing is saved. The ring has eight segments.</li>
+<li><b>0 or 15 days on the turn:</b> rejected with the turn error.</li>
+<li><b>366 days in:</b> rejected with the days error. The page counts up to a year.</li>
+<li><b>Day 0:</b> the first person, the whole turn left, no rounds done. That is the day the rota starts.</li>
+<li><b>The last day of a turn:</b> four people on seven days at day 6 reads person one with one day left, and at day 7 it is already person two with seven days left.</li>
+<li><b>One day turns:</b> with eight people, every day is a new person and the rounds count moves on every eight days.</li>
+<li><b>Tickets with none saved:</b> shows <b>No tickets yet. Work out a turn and it lands here.</b></li>
+<li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Tickets tab. There is no undo.</li>
+<li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, the ring turns the other way so person one sits at the top going rightwards, and every figure is written in Arabic-Indic digits (٩ not 9). The three fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. References such as <code>DWR-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, أيام فاضلة في الدور and الدورات اللي خلصت, so each figure stays a clean number.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام دور</h1>
+<p>دور بيحسب الدور على مين في جدول كل واحد فيه بياخد النوبتجية بالترتيب وبنفس عدد الأيام. بتدي عدد الناس وأيام كل واحد وأنت فين في الجدول، والصفحة بتطلع اللي عليه الدور والأيام اللي فاضلة في دوره والدورات اللي خلصت. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده جدول تجريبي. الأدوار والتذاكر سجلات تجريبية محفوظة في المتصفح ده. مفيش حد بيتكلف ولا حاجة بتتبعت. 01203151804 رقم للتواصل بس، مش رقم للتحويل.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الحلقة</td><td>الحلقة وتلات خانات وتلات أرقام. هنا الدور بيتحسب.</td></tr>
+<tr><td>التذاكر</td><td>كل تذكرة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والناس والأيام واليوم اللي في الجدول واللي عليه الدور والأيام الفاضلة والدورات واليوم. كل واحدة ينفع تتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الحلقة</h2>
+<p>البانة بترسم قطاع لكل واحد في الجدول، مرقّم من واحد، في حلقة بتبدأ من العلامة اللي فوق. واللي عليه الدور دلوقتي مليان ليموني؛ واللي بعده إطاره بنفسجي؛ والباقي قطاعات رمادية. والحلقة بتلف شمال في الإنجليزي ويمين في العربي، فالترتيب بيتقري في اتجاه كل لغة. والسطر تحت الحلقة بيقول مين عليه الدور ومن كام واحد، والسطر اللي تحته بيسموا الناس والأيام واليوم اللي في الجدول.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>عدد الناس في الجدول</td><td>رقم صحيح من ٢ لـ ٨. والحلقة بترسم قطاع لكل واحد.</td><td>اكتب عدد ناس من ٢ لـ ٨.</td></tr>
+<tr><td>أيام كل واحد</td><td>رقم صحيح من ١ لـ ١٤ يوم.</td><td>اكتب مدة دور من ١ لـ ١٤ يوم.</td></tr>
+<tr><td>كام يوم في الجدول</td><td>رقم صحيح من ٠ لـ ٣٦٥، وأول يوم في الجدول هو ٠.</td><td>اكتب عدد أيام في الجدول من ٠ لـ ٣٦٥.</td></tr>
+</table>
+<p>الأرقام بتتحرك وانت بتكتب، والخانة الغلط بتسيب آخر أرقام صحيحة زي ما هي. والخطأ بيظهر تحت خانته لما تدوس على الزرار.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>الدور على (رقم)</td><td>الأيام اللي في الجدول على أيام الدور، مقرّبة لتحت، وبعدها بتتعد على الناس من واحد. واليوم ٠ هو دايمًا أول واحد.</td></tr>
+<tr><td>أيام فاضلة في الدور</td><td>أيام الدور ناقص الأيام اللي عدّت فيه. وفي أول يوم في الدور بيبقى الدور كله.</td></tr>
+<tr><td>الدورات اللي خلصت</td><td>الأيام اللي في الجدول على (الناس في أيام الدور)، مقرّبة لتحت. والدورة هي لفة كاملة على الكل.</td></tr>
+</table>
+<p>اليوم ٠ بيتحسب أول يوم، مش اليوم اللي قبله: الجدول بيبدأ فيه، وأول واحد بياخد الدور، والأيام الفاضلة هي الدور كله. عشان كده جدول أربعة على دور سبعة أيام بيقرا أول واحد وعليه سبعة أيام فاضلة في اليوم ٠، وتاني واحد وعليه خمسة أيام في اليوم ٩.</p>
+
+<h2>٥. احسب الدور واحفظ تذكرة</h2>
+<p>الزرار بيتأكد من التلات خانات. لو عدّوا بيحفظ تذكرة وبيكتب <b>التذكرة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة اللي وقعت.</p>
+<p>التذكرة بتحفظ رقمها والناس والأيام واليوم اللي في الجدول واللي عليه الدور والأيام الفاضلة والدورات واليوم. والرقم بيبقى <code>DWR-26-0001</code> وبعده <code>DWR-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>الناس</th><th>الأيام</th><th>يوم في الجدول</th><th>الدور على</th><th>فاضل</th><th>الدورات</th></tr>
+<tr><td>٤</td><td>٧</td><td>٠</td><td>١</td><td>٧</td><td>٠</td></tr>
+<tr><td>٤</td><td>٧</td><td>٣</td><td>١</td><td>٤</td><td>٠</td></tr>
+<tr><td>٤</td><td>٧</td><td>٩</td><td>٢</td><td>٥</td><td>٠</td></tr>
+<tr><td>٤</td><td>٧</td><td>٢٩</td><td>١</td><td>٦</td><td>١</td></tr>
+<tr><td>٣</td><td>٥</td><td>٤٧</td><td>١</td><td>٣</td><td>٣</td></tr>
+<tr><td>٨</td><td>١</td><td>١٠٠</td><td>٥</td><td>١</td><td>١٢</td></tr>
+</table>
+<p>اتأكد من الصف التالت بإيدك: تسعة أيام في الجدول، على دور سبعة أيام، يعني دور كامل خلص ويومين في التاني، فاللي عليه الدور هو التاني، وفاضل خمسة أيام من السبعة. ومفيش دورة كاملة، لأن دورة الأربعة على سبعة أيام = تمانية وعشرين يوم. والصف الرابع تسعة وعشرين يوم: دورة واحدة من تمانية وعشرين خلصت، ويوم واحد في الدورة الجديدة يعني أول واحد وفاضل ستة أيام. وآخر صف أضيق جدول بتقبله الصفحة، تمانية على يوم لكل واحد: مية يوم = اتناشر دورة كاملة من تمانية (٩٦ يوم)، وأربعة أيام في الدورة الجديدة، يعني الخامس.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>١ أو ٩ ناس:</b> مرفوض بخطأ الناس، ومفيش حاجة بتتحفظ. الحلقة فيها تمانية قطاعات.</li>
+<li><b>٠ أو ١٥ يوم في الدور:</b> مرفوض بخطأ الأيام.</li>
+<li><b>٣٦٦ يوم في الجدول:</b> مرفوض بخطأ الأيام. الصفحة بتعد لحد سنة.</li>
+<li><b>اليوم ٠:</b> أول واحد، والدور كله فاضل، ومفيش دورات. ده اليوم اللي الجدول بيبدأ فيه.</li>
+<li><b>آخر يوم في الدور:</b> أربعة على سبعة أيام في اليوم ٦ بيقرا أول واحد وفاضل يوم واحد، وفي اليوم ٧ بيبقى تاني واحد وعليه سبعة أيام.</li>
+<li><b>دور يوم واحد:</b> مع تمانية ناس، كل يوم واحد جديد والعدّاد بيتحرك كل تمانية أيام.</li>
+<li><b>التذاكر من غير حاجة:</b> بيكتب <b>مفيش تذاكر لسه. احسب دور وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> التذكرة بتروح على طول و<b>التذكرة اتحذفت.</b> بيظهر فوق تبويب التذاكر. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التذاكر بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، والحلقة بتلف في الاتجاه التاني فأول واحد بيقف فوق ويمشي لليمين، وكل رقم بيتكتب أرقام لاتينية (9 مش ٩). والخانات التلاتة بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. والأرقام المرجعية زي <code>DWR-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Days left in the turn و Rounds done، فكل رقم بيفضل رقم نضيف.</p>
+</div>
+</body>
+</html>

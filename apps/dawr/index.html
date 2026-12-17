@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DAWR · دور</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="strip"><span id="stripcontact"></span><span id="stripseason"></span></div>
+  <header class="top">
+    <a class="brand" href="#/"><b id="brandname">DAWR</b><span id="brandsub">duty ring</span></a>
+    <nav>
+      <a href="#/" id="navring">Ring</a>
+      <a href="#/tickets" id="navtickets">Tickets</a>
+      <a href="guide.html" id="navguide">Guide</a>
+      <button type="button" id="lang">العربية</button>
+    </nav>
+  </header>
+
+  <section id="ring">
+    <p class="kick" id="kicker"></p>
+    <h1 id="h1"></h1>
+    <p class="lead" id="lead"></p>
+    <p class="sample" id="sample"></p>
+
+    <div class="pane">
+      <svg id="dial" viewBox="0 0 320 300" role="img" aria-labelledby="diallbl">
+        <title id="diallbl">Duty ring</title>
+        <g id="dialg"></g>
+      </svg>
+      <p class="who" id="wholine"></p>
+      <p class="chip" id="chipline"></p>
+    </div>
+
+    <div class="card">
+      <label class="flab" for="people" id="lpeople"></label>
+      <input type="text" inputmode="numeric" id="people" value="4">
+      <p class="err" id="epeople" hidden></p>
+
+      <label class="flab" for="turn" id="lturn"></label>
+      <input type="text" inputmode="numeric" id="turn" value="7">
+      <p class="err" id="eturn" hidden></p>
+
+      <label class="flab" for="days" id="ldays"></label>
+      <input type="text" inputmode="numeric" id="days" value="9">
+      <p class="err" id="edays" hidden></p>
+
+      <button type="button" class="go" id="go">Work out the turn and save a ticket</button>
+      <p class="ok" id="msg" hidden></p>
+    </div>
+
+    <div class="figs">
+      <div class="fig"><p class="flab" id="fon"></p><b id="von">0</b></div>
+      <div class="fig"><p class="flab" id="fleft"></p><b id="vleft">0</b></div>
+      <div class="fig"><p class="flab" id="frounds"></p><b id="vrounds">0</b></div>
+    </div>
+  </section>
+
+  <section id="tickets" hidden>
+    <h2 id="th2"></h2>
+    <p class="empty" id="tempty"></p>
+    <table id="ttable" hidden>
+      <thead><tr>
+        <th id="hRef"></th><th id="hPeople"></th><th id="hTurn"></th><th id="hDays"></th>
+        <th id="hOn"></th><th id="hLeft"></th><th id="hRounds"></th><th id="hDay"></th><th></th>
+      </tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p><span id="fname">احمد عصام محمد توفيق حسن</span> · 01203151804 · <a href="https://wa.me/201203151804" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p id="fnote"></p>
+    <p><a href="guide.html" id="fguide"></a></p>
+  </footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
