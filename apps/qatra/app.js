@@ -13,7 +13,8 @@
       kicker: 'Drip rate · sample run',
       h1: 'Drops a minute, worked out',
       lead: 'Give the volume, the hours it runs over and the drop factor printed on the giving set. QATRA works out the drops a minute, the seconds between drops and the drops in all, and draws the chamber at that rate.',
-      sample: 'This is a sample run. The saved rates are demo records kept in this browser only. Nothing is sent anywhere. 01203151804 is a contact number, not a number to call about a patient.',
+      sample: 'This is a sample run. The saved rates are demo records kept in this browser only. Nothing is sent anywhere. 01203151804 is a contact number only, not a number to call about a drip rate.',
+      scope: 'A study and classroom tool, not for clinical use. The rate that counts is the one on the prescription and the giving set in front of you.',
       lvol: 'Volume (mL)', lhours: 'Hours', lfactor: 'Drop factor (drops a mL)',
       go: 'Work out the rate and save it',
       fper: 'Drops a minute', fsec: 'One drop every (s)', ftotal: 'Drops in all',
@@ -35,7 +36,8 @@
       kicker: 'حساب التنقيط · تشغيلة تجريبية',
       h1: 'كام قطرة في الدقيقة',
       lead: 'اكتب الحجم وعدد الساعات اللي بيشتغل فيها ومعامل التنقيط المكتوب على طقم المحلول. قطرة بيحسب القطرات في الدقيقة والثواني بين كل قطرة والقطرات كلها، وبيرسم الغرفة على السرعة دي.',
-      sample: 'دي تشغيلة تجريبية. المحفوظات سجلات تجريبية محفوظة في المتصفح ده بس. مفيش حاجة بتتبعت لأي مكان. 01203151804 رقم للتواصل بس، مش رقم تتصل بيه بخصوص مريض.',
+      sample: 'دي تشغيلة تجريبية. المحفوظات سجلات تجريبية محفوظة في المتصفح ده بس. مفيش حاجة بتتبعت لأي مكان. 01203151804 رقم للتواصل بس، مش رقم تتصل بيه بخصوص سرعة تنقيط.',
+      scope: 'دي أداة للمذاكرة والفصل، مش للاستخدام الإكليني. السرعة اللي تتحسب هي اللي في الروشتة وعلى طقم المحلول اللي قدامك.',
       lvol: 'الحجم (مل)', lhours: 'عدد الساعات', lfactor: 'معامل التنقيط (قطرة لكل مل)',
       go: 'احسب السرعة واحفظها',
       fper: 'قطرة في الدقيقة', fsec: 'قطرة كل (ثانية)', ftotal: 'القطرات كلها',
@@ -147,6 +149,7 @@
     el('h1').textContent = t('h1');
     el('lead').textContent = t('lead');
     el('sample').textContent = t('sample');
+    el('scope').textContent = t('scope');
     el('lvol').textContent = t('lvol'); el('lhours').textContent = t('lhours'); el('lfactor').textContent = t('lfactor');
     el('go').textContent = t('go');
     el('fper').textContent = t('fper'); el('fsec').textContent = t('fsec'); el('ftotal').textContent = t('ftotal');
