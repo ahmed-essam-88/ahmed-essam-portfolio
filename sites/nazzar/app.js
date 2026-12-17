@@ -21,6 +21,7 @@ const UI = {
   order: ["Write the order", "اكتب الأوردر"],
   none: ["No order yet. Write one and it stays in this browser.", "مفيش أوردر لسه. اكتب واحد وهيفضل في المتصفح ده."],
   thref: ["Order", "الأوردر"], thframe: ["Frame", "الإطار"], thlens: ["Lens", "العدسة"], thtotal: ["Total", "الإجمالي"],
+  rxRead: ["Read as", "المقروء"],
   errSph: ["SPH must be between -10 and 10, in steps of a quarter.", "الكروي لازم يكون بين ١٠- و١٠، بخطوات ربع."],
   errCyl: ["CYL must be between -4 and 0, in steps of a quarter.", "الأسطواني لازم يكون بين ٤- و٠، بخطوات ربع."],
   footguide: ["How to use NAZZAR (PDF)", "طريقة استخدام نظّار (PDF)"],
@@ -47,6 +48,15 @@ const orders = () => { try { return JSON.parse(localStorage.getItem(KEY)) || [];
 const step = (v) => Math.round(v * 4) / 4;
 const okSph = (v) => Number.isFinite(v) && v >= SHOP.sphMin && v <= SHOP.sphMax && Math.abs(v - step(v)) < 1e-9;
 const okCyl = (v) => Number.isFinite(v) && v >= SHOP.cylMin && v <= SHOP.cylMax && Math.abs(v - step(v)) < 1e-9;
+const rxFrac = (v) => {
+  const n = Number(v) || 0;
+  const sign = n < 0 ? "−" : "";
+  const abs = Math.abs(n);
+  const whole = Math.floor(abs);
+  const part = String(Math.round((abs - whole) * 100)).padStart(2, "0");
+  const sep = lang === "ar" ? "٫" : ".";
+  return `<span class="sg">${sign}</span><span class="pp">${FMT.int(whole, lang)}</span><span class="sep">${sep}</span><span class="fr">${FMT.digits(part, lang)}</span>`;
+};
 function quotePage() {
   const last = orders().slice(-1)[0];
   const box = (k, label) => `<label class="rxbox"><span>${label}</span><input id="rx_${k}" type="text" inputmode="text" autocomplete="off" value="${lang === "ar" ? FMT.digits(String(rx[k]), "ar").replace("-", "−") : rx[k]}"></label>`;
@@ -67,6 +77,10 @@ function quotePage() {
     <div class="eye"><h3>${t("eyeL")}</h3>${box("sphL", t("sph"))}${box("cylL", t("cyl"))}</div>
   </div>
   <div class="err" id="e_form"></div>
+  <div class="rxread"><span class="lbl">${t("rxRead")}</span>
+    <span class="eye1">${t("eyeR")} <b>${rxFrac(rx.sphR)}</b> / <b>${rxFrac(rx.cylR)}</b></span>
+    <span class="eye2">${t("eyeL")} <b>${rxFrac(rx.sphL)}</b> / <b>${rxFrac(rx.cylL)}</b></span>
+  </div>
   <div class="sum"><span>${t("priceH")}</span><b>${num(total())} ${t("egp")}</b></div>
   <div class="act"><button class="btn" id="write" type="button">${t("order")}</button></div>
   ${last ? `<div class="out"><div class="ref">${esc(last.ref)}</div><p class="hint">${esc(frameName(last))} · ${esc(lensName(last))} · ${num(last.total)} ${t("egp")}</p></div>` : `<p class="hint">${t("none")}</p>`}`;

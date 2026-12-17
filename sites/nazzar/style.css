@@ -31,6 +31,13 @@ h2{font:600 11px/1 "ar-digits",ui-monospace,monospace;letter-spacing:.18em;text-
 .rxbox span{display:block;font:600 10px/1 "ar-digits",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-bottom:5px}
 .rxbox input{width:100%;font:700 18px/1 "ar-digits",ui-monospace,Consolas,monospace;padding:9px 10px;border:1px solid var(--ink);background:#FCFCF8;color:var(--ink)}
 .err{min-height:18px;color:var(--red);font-size:12.5px;margin-top:10px}
+.rxread{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:baseline;border:1px solid var(--rule);background:#fff;padding:10px 12px;margin-top:12px}
+.rxread .lbl{font:600 10px/1 "ar-digits",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+.rxread .eye1,.rxread .eye2{font:600 12px/1.4 "ar-digits",ui-monospace,monospace;color:var(--ink)}
+.rxread b{display:inline-flex;align-items:flex-start;font:700 16px/1 "ar-digits",ui-monospace,monospace;color:var(--ink)}
+.rxread .sg{margin-inline-end:1px}
+.rxread .sep{font-size:.62em;align-self:flex-start;margin-top:.1em}
+.rxread .fr{font-size:.56em;align-self:flex-start;margin-top:.04em}
 .sum{display:flex;justify-content:space-between;align-items:baseline;border-top:2px solid var(--ink);margin-top:12px;padding-top:10px}
 .sum span{font:600 10px/1 "ar-digits",ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--red)}
 .sum b{font:700 26px/1 "ar-digits",ui-monospace,monospace}
