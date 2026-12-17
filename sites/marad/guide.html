@@ -1,0 +1,262 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>MA'RAD — complete usage guide</title>
+<style>
+@page{size:A4;margin:15mm}
+body{font:11.5px/1.6 Georgia,"Times New Roman",serif;color:#1A1A18;max-width:820px;margin:0 auto;padding:20px;background:#FAF9F6;font-variant-numeric:tabular-nums}
+h1{font:400 24px/1.2 Georgia,serif;margin:0 0 4px;letter-spacing:-.01em}
+h2{font:400 11px/1.2 ui-monospace,Consolas,monospace;margin:20px 0 8px;border-bottom:1px solid #1A1A18;padding-bottom:5px;text-transform:uppercase;letter-spacing:.2em;page-break-after:avoid}
+h3{font:400 10px/1.3 ui-monospace,Consolas,monospace;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.16em;color:#8C1C13;page-break-after:avoid}
+.k{font:400 9px/1 ui-monospace,Consolas,monospace;letter-spacing:.24em;text-transform:uppercase;color:#8C1C13}
+ol,ul{margin:5px 0 0;padding-inline-start:18px}li{margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin-top:6px;font-size:10.5px}
+th,td{border:1px solid #C9CDD2;padding:4px 6px;text-align:start;vertical-align:top}
+th{background:#EDEFF1;font-weight:400;font-family:ui-monospace,monospace;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase}
+code{font:600 10.5px/1.4 ui-monospace,monospace;background:#EDEFF1;padding:1px 4px}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Georgia,serif}
+.box{border:1px solid #E7E4DC;border-inline-start:3px solid #8C1C13;background:#F4F2EC;padding:8px 10px;margin:10px 0}
+footer{margin-top:18px;border-top:1px solid #1A1A18;padding-top:8px;font:10.5px/1.7 ui-monospace,monospace;color:#6E6A63}
+.pb{page-break-before:always}
+a{text-decoration:underline;text-underline-offset:3px}
+</style></head><body>
+<p class="k">MA'RAD · complete usage guide · version 2026-12-17</p>
+<h1>MA'RAD — the exhibition, every label and every control</h1>
+<p>MA'RAD is a small winter exhibition that runs in one page: eight photographs, three rooms, and one wall label per work. You walk the list or the floor plan, open a label to read the medium, the size and the edition, mark what you have seen, and ask for a viewing on any piece. The gallery counts your marks and stores your requests in this browser. This guide names every control in the order you meet it, prints the exact wording of every message the page can show, explains how an accession number and a reference are built, and walks two requests from an empty form to a printed reference with real numbers.</p>
+<div class="box"><b>Everything here is a demo.</b> The works, the rooms and the requests are sample records kept in this browser. Nothing is for sale, no viewing is booked, and <b>01203151804</b> is a contact number printed in the strip and the footer, not a sales line.</div>
+
+<h2>1 · The screens, in order</h2>
+<h3>1.1 The strip and the header</h3>
+<ul>
+<li>The strip carries <b>Gallery desk 01203151804</b> on one side and <b>winter exhibition</b> on the other, with a small red dot between them.</li>
+<li>The wordmark <b>MA'RAD</b> sits beside <b>معرض</b>, and tapping it returns to the exhibition.</li>
+<li>Three links: <b>Exhibition</b>, <b>Viewings</b>, <b>Guide</b> (<b>المعرض</b>, <b>الزيارات</b>, <b>دليل</b>). The open one is underlined in gallery red.</li>
+<li>The language button reads <b>العربية</b> in English and <b>English</b> in Arabic. It switches the whole page and remembers the choice.</li>
+</ul>
+<h3>1.2 The head block</h3>
+<ul>
+<li>Kicker <b>exhibition · eight works · three rooms</b>, headline <b>Eight photographs, three rooms, one winter.</b>, then a lead paragraph about the labels, the plan and the requests.</li>
+<li>The sample note sits in a box with a red edge: <b>Sample exhibition: the works, the rooms and the viewing requests are demo records kept in this browser. Nothing is for sale here and 01203151804 is a contact number only.</b></li>
+</ul>
+<h3>1.3 The exhibition block</h3>
+<ul>
+<li>Headline <b>The exhibition</b>, then three hairline columns: <b>Dates</b> <b>12 December 2026 to 28 February 2027</b>; <b>Hours</b> <b>Daily 10:00 to 20:00, closed Mondays</b>; <b>Where</b> <b>Three rooms, first floor</b>.</li>
+<li>At 390 pixels the three columns stack into one.</li>
+</ul>
+<h3>1.4 The room tabs and the count</h3>
+<ul>
+<li>Four tabs under <b>The works</b>: <b>All rooms</b>, <b>Room 1</b>, <b>Room 2</b>, <b>Room 3</b> (<b>كل القاعات</b>, <b>قاعة ١</b>, <b>قاعة ٢</b>, <b>قاعة ٣</b>).</li>
+<li>The chosen tab is underlined in red. A room shows only its own labels: room 1 holds three, room 2 three, room 3 two.</li>
+<li>Under the tabs the count reads <b>0 of 8 seen</b> and rises as you mark works. It always counts all eight works, not just the filtered room.</li>
+</ul>
+<h3>1.5 A wall label</h3>
+<ul>
+<li>Each work is one label separated by a hairline rule. The accession number sits at the outer edge in monospace, the title in serif italic, and four field lines under it: <b>Year</b>, the medium, <b>Size</b>, <b>Edition</b>.</li>
+<li>Tapping a label opens it: a red rule appears on the leading edge, the note in the artist's words appears under the fields, and two buttons appear: <b>Mark as seen</b> and <b>Request a viewing</b>.</li>
+<li>Tapping the same label again closes it and the buttons go away. Only one label is open at a time.</li>
+<li>After a work is marked, a red dot stamps onto the label and stays there whether the label is open or closed. The button then reads <b>Seen</b>, and pressing it again clears the mark.</li>
+</ul>
+<h3>1.6 The plan</h3>
+<ul>
+<li>Headline <b>The plan</b>, note <b>Three rooms on one floor. Tap a number to open its label.</b></li>
+<li>Three outlined rooms with a numbered circle per work, 1 to 8, in the order the works are listed. Tapping a number opens that label in the list above and scrolls to it.</li>
+<li>The open work's dot fills red. The plan never filters the list; the room tabs do that.</li>
+</ul>
+<h3>1.7 The viewing form</h3>
+<ul>
+<li>Headline <b>Request a viewing</b>, note <b>Four fields. The reference prints under them.</b></li>
+<li>Fields: <b>Your name</b>, <b>Phone</b>, <b>Work</b> (a list opening on <b>Choose…</b> with the eight titles), <b>Preferred day</b> (a plain text box with the placeholder <b>dd/mm/yyyy</b>), and <b>Anything to add</b> (a short note box).</li>
+<li>Button <b>Send the request</b>. On success a box appears under the form with the reference in large monospace, for example <b>MRD-26-0001</b>, and the note <b>The reference is below. It stays in this browser with the rest of your requests.</b> The form empties.</li>
+<li>Each field prints its own red monospace line under it when it fails, and nothing is stored until name, phone, work and day all pass. The note is optional.</li>
+</ul>
+<h3>1.8 The viewings page</h3>
+<ul>
+<li>Opened from <b>Viewings</b>. Headline <b>Your viewings</b>, note <b>Every request you logged in this browser, newest first.</b></li>
+<li>Each entry prints the reference in bold, the work title under it, then one line: the name, the phone, the preferred day and the note if you wrote one.</li>
+<li>With nothing stored the page prints <b>No requests yet. Open a work and ask for a viewing.</b></li>
+</ul>
+<h3>1.9 The footer</h3>
+<ul>
+<li><b>احمد عصام محمد توفيق حسن</b>, <b>01203151804</b>, and a <b>WhatsApp</b> link to <code>wa.me/201203151804</code>, all underlined.</li>
+<li>The sample note again, and the link <b>How to use MA'RAD (PDF)</b> to this file.</li>
+</ul>
+
+<h2>2 · How the numbers are built</h2>
+<table>
+<tr><th>Thing</th><th>Shape</th><th>Example</th><th>Where it comes from</th></tr>
+<tr><td>Accession number</td><td>MRD.2026.NN</td><td>MRD.2026.04</td><td>Fixed in the exhibition record; never changes</td></tr>
+<tr><td>Room</td><td>1 to 3</td><td>Room 2</td><td>Fixed per work</td></tr>
+<tr><td>Edition</td><td>print number of the run</td><td>3/12</td><td>Fixed per work</td></tr>
+<tr><td>Reference</td><td>MRD-YY-NNNN</td><td>MRD-26-0001</td><td>Year, then the count of requests already stored in this browser</td></tr>
+</table>
+<p>The accession number uses dots because it belongs to the collection; the request reference uses hyphens because it belongs to the desk. The first request of 2026 is <b>MRD-26-0001</b>, the second <b>MRD-26-0002</b>. Clearing site data restarts the counter at 0001, because the count is simply how many requests the browser is holding.</p>
+
+<h2>3 · The works on show</h2>
+<table>
+<tr><th>#</th><th>Room</th><th>Accession</th><th>Title</th><th>Year</th><th>Size</th><th>Edition</th></tr>
+<tr><td>1</td><td>1</td><td>MRD.2026.01</td><td>Salt on the Window</td><td>2024</td><td>24 × 30 cm</td><td>3/12</td></tr>
+<tr><td>2</td><td>1</td><td>MRD.2026.02</td><td>Three Chairs, Empty Yard</td><td>2023</td><td>40 × 50 cm</td><td>1/8</td></tr>
+<tr><td>3</td><td>1</td><td>MRD.2026.03</td><td>Fish Market, Six in the Morning</td><td>2025</td><td>30 × 40 cm</td><td>2/10</td></tr>
+<tr><td>4</td><td>2</td><td>MRD.2026.04</td><td>Alexandria, One Wall</td><td>2022</td><td>50 × 60 cm</td><td>1/6</td></tr>
+<tr><td>5</td><td>2</td><td>MRD.2026.05</td><td>Laundry Line, Wind</td><td>2024</td><td>24 × 30 cm</td><td>4/12</td></tr>
+<tr><td>6</td><td>2</td><td>MRD.2026.06</td><td>Bus Window, Rain</td><td>2025</td><td>30 × 45 cm</td><td>5/8</td></tr>
+<tr><td>7</td><td>3</td><td>MRD.2026.07</td><td>Corniche, Four in the Afternoon</td><td>2023</td><td>40 × 50 cm</td><td>2/12</td></tr>
+<tr><td>8</td><td>3</td><td>MRD.2026.08</td><td>Door, Painted Twice</td><td>2021</td><td>50 × 60 cm</td><td>1/5</td></tr>
+</table>
+<p>Four prints are gelatin silver, four are archival pigment. Each work carries one note in the artist's words, shown only when its label is open.</p>
+
+<h2>4 · Every message the page can print</h2>
+<table>
+<tr><th>Where</th><th>English</th><th>Arabic</th></tr>
+<tr><td>Count</td><td>0 of 8 seen</td><td class="ar">٠ من ٨ اتشاف</td></tr>
+<tr><td>Name fails</td><td>Write your name, at least 3 letters.</td><td class="ar">اكتب اسمك، ٣ حروف على الأقل.</td></tr>
+<tr><td>Phone fails</td><td>Write 11 digits starting 01.</td><td class="ar">اكتب ١١ رقم يبدأوا بـ 01.</td></tr>
+<tr><td>Work fails</td><td>Pick a work.</td><td class="ar">اختار عمل.</td></tr>
+<tr><td>Day fails</td><td>Write a day as dd/mm/yyyy.</td><td class="ar">اكتب اليوم كده: يوم/شهر/سنة.</td></tr>
+<tr><td>Request logged</td><td>MRD-26-0001</td><td class="ar">MRD-26-0001</td></tr>
+<tr><td>No requests</td><td>No requests yet. Open a work and ask for a viewing.</td><td class="ar">مفيش طلبات لسه. افتح عمل واطلب زيارة.</td></tr>
+</table>
+<p>The form carries <code>novalidate</code> and the day field is a plain text box, so the browser never prints a bubble of its own in either language; every refusal above is the page's own line, in the page's own language.</p>
+
+<h2>5 · Worked example A: two works seen, one request</h2>
+<ol>
+<li>Open the exhibition. The count reads <b>0 of 8 seen</b>.</li>
+<li>Tap the label <b>Alexandria, One Wall</b>, MRD.2026.04. The note appears and so do the two buttons.</li>
+<li>Press <b>Mark as seen</b>. The dot stamps onto the label, the button reads <b>Seen</b>, and the count becomes <b>1 of 8 seen</b>.</li>
+<li>Tap <b>Room 3</b>. The list cuts to the two works in room 3 and the count still reads <b>1 of 8 seen</b>, because the count covers the whole exhibition.</li>
+<li>Tap <b>Corniche, Four in the Afternoon</b>, MRD.2026.07, then <b>Request a viewing</b>. The page jumps to the form with that work already chosen in the <b>Work</b> list.</li>
+<li>Type the name, the phone <b>01203151804</b> and the day <b>20/12/2026</b>. Press <b>Send the request</b>. The box under the form prints <b>MRD-26-0001</b>.</li>
+<li>Open <b>Viewings</b>. One entry: <b>MRD-26-0001</b>, <b>Corniche, Four in the Afternoon</b>, then <b>Ahmed Essam · 01203151804 · 20/12/2026</b>.</li>
+</ol>
+
+<h2>6 · Worked example B: three faults, then a corrected request</h2>
+<ol>
+<li>Press <b>Request a viewing</b> on <b>Salt on the Window</b>. The form opens with the work chosen.</li>
+<li>Leave the name at two letters, the phone at <b>0120315</b>, and the day at <b>31/02/2026</b>. Press <b>Send the request</b>.</li>
+<li>Three lines appear at once: <b>Write your name, at least 3 letters.</b>, <b>Write 11 digits starting 01.</b> and <b>Write a day as dd/mm/yyyy.</b> The work field is silent because it is filled. Nothing is stored and the count on the exhibition is unchanged.</li>
+<li>Fix the name to <b>Ahmed Essam</b>, the phone to <b>01203151804</b>, and the day to <b>٢٠/١٢/٢٠٢٦</b>, typed with Arabic-Indic digits. Press send.</li>
+<li>The request is accepted because the phone is normalised to eleven Latin digits before the check and the day is read digit by digit, so Arabic-Indic input is understood.</li>
+<li>The reference is <b>MRD-26-0002</b>, since one request is already stored, and the viewings page now lists both, newest first.</li>
+</ol>
+
+<h2>7 · Field rules and edge cases</h2>
+<ul>
+<li><b>Name</b>: three letters or more after trimming spaces.</li>
+<li><b>Phone</b>: exactly eleven digits starting 010, 011, 012 or 015. Arabic-Indic digits are converted first, and the stored phone is always Latin digits.</li>
+<li><b>Work</b>: one of the eight titles from the list. It opens on the work you last selected, so asking from a label never needs a second pick.</li>
+<li><b>Preferred day</b>: <b>d/m/yyyy</b> with one or two digits for the day and month and four for the year, and it must exist on the calendar, so 31/02 and 15/13 are refused.</li>
+<li><b>Note</b>: optional, no minimum length, stored with the request and printed on the viewings page.</li>
+<li>Switching language keeps the open label, the seen marks, the room filter and every stored request, because all four live in the browser rather than in the page.</li>
+<li>Clearing site data removes the marks and the requests and resets the reference counter. There is no account and no copy anywhere else.</li>
+<li>At 390 pixels the three exhibition columns stack, the labels keep their accession number on one line and their four fields on separate lines, and the plan fits the full width with all three rooms visible instead of scrolling sideways.</li>
+<li>The Arabic view is right to left throughout; the accession numbers, the reference and the phone stay in Latin letters, and every other figure including years, editions, dates and the plan numbers is written in Arabic-Indic digits.</li>
+</ul>
+<div class="pb"></div>
+<div class="ar">
+<p class="k">معرض · دليل الاستخدام الكامل · نسخة ٢٠٢٦-١٢-١٧</p>
+<h1>معرض — المعرض، كل ليبل وكل زرار</h1>
+<p>معرض معرض شتا صغير شغال في صفحة واحدة: تمن صور، وتلات قاعات، وليبل حيطة واحد لكل عمل. بتمشي على اللستة أو على المخطط، وتفتح الليبل تقرا الخامة والمقاس والطبعة، وتعلّم اللي شفته، وتطلب زيارة لأي قطعة. والمعرض بيعدّ علاماتك وبيحتفظ بطلباتك في المتصفح ده. الدليل ده بيسمّي كل زرار بالترتيب اللي هتقابله بيه، وبيطبع نص كل رسالة الصفحة ممكن توريها بالحرف، وبيشرح رقم الجرد والرقم المسلسل بيتعملوا إزاي، وبيعمل مثالين من فورم فاضي لحد رقم مطبوع بأرقام حقيقية.</p>
+<div class="box"><b>كل اللي هنا نموذج.</b> الأعمال والقاعات والطلبات سجلات تجريبية متخزنة في المتصفح ده. مفيش حاجة للبيع، ومفيش زيارة بتتحجز، و<b>01203151804</b> رقم تواصل مطبوع في الشريط والفوتر، مش خط بيع.</div>
+
+<h2>١ · الشاشات بالترتيب</h2>
+<h3>١.١ الشريط والهيدر</h3>
+<ul>
+<li>الشريط فيه <b>مكتب المعرض 01203151804</b> على جنب و<b>معرض الشتا</b> على الجنب التاني، وبينهم نقطة حمرا صغيرة.</li>
+<li>اسم <b>MA'RAD</b> وجنبه <b>معرض</b>، والدوس عليه بيرجّعك للمعرض.</li>
+<li>تلات لينكات: <b>المعرض</b>، <b>الزيارات</b>، <b>دليل</b>. والمفتوح منهم تحته خط أحمر.</li>
+<li>زرار اللغة مكتوب فيه <b>English</b> في العربي. بيقلب الصفحة كلها وبيفتكر الاختيار.</li>
+</ul>
+<h3>١.٢ بلوك المقدمة</h3>
+<ul>
+<li>سطر صغير <b>معرض · تمن أعمال · تلات قاعات</b>، وبعده العنوان <b>تمن صور، تلات قاعات، شتا واحد.</b>، وبعده مقدمة عن الليبلات والمخطط والطلبات.</li>
+<li>نوتة النموذج في بوكس بحرف أحمر: <b>معرض نموذجي: الأعمال والقاعات وطلبات الزيارة سجلات تجريبية في المتصفح ده. مفيش حاجة للبيع هنا و01203151804 رقم للتواصل بس.</b></li>
+</ul>
+<h3>١.٣ بلوك المعرض</h3>
+<ul>
+<li>عنوان <b>المعرض</b>، وبعده تلات أعمدة بخط رفيع: <b>الميعاد</b> <b>١٢ ديسمبر ٢٠٢٦ لحد ٢٨ فبراير ٢٠٢٧</b>؛ <b>المواعيد</b> <b>يوميًا ١٠:٠٠ لحد ٢٠:٠٠، مقفول الاتنين</b>؛ <b>المكان</b> <b>تلات قاعات، الدور الأول</b>.</li>
+<li>على ٣٩٠ بكسل التلات أعمدة بيتحولوا لعمود واحد.</li>
+</ul>
+<h3>١.٤ تابات القاعات والعدّاد</h3>
+<ul>
+<li>أربع تابات تحت <b>الأعمال</b>: <b>كل القاعات</b>، <b>قاعة ١</b>، <b>قاعة ٢</b>، <b>قاعة ٣</b>.</li>
+<li>التاب المختار تحته خط أحمر. والقاعة بتوري ليبلاتها بس: قاعة ١ فيها تلاتة، وقاعة ٢ تلاتة، وقاعة ٣ اتنين.</li>
+<li>تحت التابات العدّاد بيقول <b>٠ من ٨ اتشاف</b> وبيزيد كل ما تعلّم عمل. والعدّاد دايمًا بيعد التمن أعمال كلهم، مش القاعة المفلترة بس.</li>
+</ul>
+<h3>١.٥ ليبل الحيط</h3>
+<ul>
+<li>كل عمل ليبل لوحده مفصول بخط رفيع. رقم الجرد على الحرف الخارجي بخط مونو، والعنوان بخط سيريف مائل، وتحته أربع سطور: <b>السنة</b>، والخامة، و<b>المقاس</b>، و<b>الطبعة</b>.</li>
+<li>الدوس على الليبل بيفتحه: بيظهر خط أحمر على الحرف الأمامي، والنوتة بكلام الفنان تحت السطور، وبيظهروا زرارين: <b>علّمه كمتشاف</b> و<b>اطلب زيارة</b>.</li>
+<li>الدوس على نفس الليبل تاني بيقفله والزرارين بيروحوا. وليبل واحد بس بيفضل مفتوح في المرة.</li>
+<li>بعد ما العمل يتعلّم، نقطة حمرا بتطبع على الليبل وبتفضل موجودة سواء الليبل مفتوح أو مقفول. والزرار بيبقى <b>متشاف</b>، والدوس عليه تاني بيشيل العلامة.</li>
+</ul>
+<h3>١.٦ المخطط</h3>
+<ul>
+<li>عنوان <b>المخطط</b>، ونوتة <b>تلات قاعات في دور واحد. دوس على رقم يفتح الليبل بتاعه.</b></li>
+<li>تلات قاعات مرسومة، وفي كل واحدة دايرة مرقّمة لكل عمل، من ١ لـ ٨ بترتيب اللستة. والدوس على رقم بيفتح الليبل بتاعه في اللستة فوق وبيوصلها لك.</li>
+<li>نقطة العمل المفتوح بتتملي أحمر. والمخطط عمره ما بيفلتر اللستة؛ التابات هي اللي بتعمل كده.</li>
+</ul>
+<h3>١.٧ فورم الزيارة</h3>
+<ul>
+<li>عنوان <b>اطلب زيارة</b>، ونوتة <b>أربع خانات. والرقم بيطلع تحتهم.</b></li>
+<li>الخانات: <b>اسمك</b>، <b>التليفون</b>، <b>العمل</b> (لستة فوقها <b>اختار…</b> وتحتها التمن عناوين)، <b>اليوم اللي يناسبك</b> (بوكس كتابة عادي والـ placeholder بتاعه <b>يوم/شهر/سنة</b>)، و<b>حاجة تحب تضيفها</b> (بوكس ملاحظة قصير).</li>
+<li>زرار <b>ابعت الطلب</b>. لو نجح، بوكس بيظهر تحت الفورم وفيه الرقم بخط مونو كبير، مثلاً <b>MRD-26-0001</b>، ونوتة <b>الرقم تحت. بيفضل في المتصفح ده مع باقي طلباتك.</b> والفورم بيفضى.</li>
+<li>كل خانة بتطبع سطر أحمر بخط مونو تحتها لو فشلت، ومفيش حاجة بتتحفظ قبل ما الاسم والتليفون والعمل واليوم يعدّوا كلهم. والملاحظة اختيارية.</li>
+</ul>
+<h3>١.٨ صفحة الزيارات</h3>
+<ul>
+<li>بتتفتح من <b>الزيارات</b>. عنوان <b>زياراتك</b>، ونوتة <b>كل طلب سجلته في المتصفح ده، الأحدث الأول.</b></li>
+<li>كل مدخل بيطبع الرقم بالعريض، وتحته عنوان العمل، وبعده سطر واحد: الاسم والتليفون واليوم، والملاحظة لو كتبتها.</li>
+<li>من غير أي طلب الصفحة بتطبع <b>مفيش طلبات لسه. افتح عمل واطلب زيارة.</b></li>
+</ul>
+<h3>١.٩ الفوتر</h3>
+<ul>
+<li><b>احمد عصام محمد توفيق حسن</b>، و<b>01203151804</b>، ولينك <b>WhatsApp</b> على <code>wa.me/201203151804</code>، وكلهم تحتهم خط.</li>
+<li>نوتة النموذج تاني، ولينك <b>طريقة استخدام معرض (PDF)</b> على الملف ده.</li>
+</ul>
+
+<h2>٢ · الأرقام بتتعمل إزاي</h2>
+<p><b>رقم الجرد</b> شكله MRD.2026.NN زي MRD.2026.04، وثابت في سجل المعرض وعمره ما بيتغير. و<b>القاعة</b> من ١ لـ ٣ وثابتة لكل عمل. و<b>الطبعة</b> رقم الطبعة من الإصدار زي 3/12، وثابتة لكل عمل. و<b>الرقم المسلسل</b> شكله MRD-YY-NNNN زي MRD-26-0001، بيتعمل من السنة وبعدها عدد الطلبات المتخزنة في المتصفح ده.</p>
+<p>رقم الجرد بنقط لأنه بتاع المجموعة، والرقم المسلسل بشرطات لأنه بتاع المكتب. أول طلب في ٢٠٢٦ هو <b>MRD-26-0001</b> والتاني <b>MRD-26-0002</b>. ومسح بيانات الموقع بيرجّع العدّاد لـ٠٠٠١، لأن العدّاد ببساطة هو عدد الطلبات اللي المتصفح شايلها.</p>
+
+<h2>٣ · الأعمال المعروضة</h2>
+<p>تمن أعمال موزعة على تلات قاعات: قاعة ١ فيها <b>ملح على الشباك</b> (٢٠٢٤، ٢٤ × ٣٠ سم، طبعة ٣/١٢) و<b>تلات كراسي، حوش فاضي</b> (٢٠٢٣، ٤٠ × ٥٠ سم، ١/٨) و<b>سوق السمك، ٦ الصبح</b> (٢٠٢٥، ٣٠ × ٤٠ سم، ٢/١٠). وقاعة ٢ فيها <b>إسكندرية، حيطة واحدة</b> (٢٠٢٢، ٥٠ × ٦٠ سم، ١/٦) و<b>حبل غسيل، هوا</b> (٢٠٢٤، ٢٤ × ٣٠ سم، ٤/١٢) و<b>شباك أتوبيس، مطر</b> (٢٠٢٥، ٣٠ × ٤٥ سم، ٥/٨). وقاعة ٣ فيها <b>الكورنيش، ٤ العصر</b> (٢٠٢٣، ٤٠ × ٥٠ سم، ٢/١٢) و<b>باب، متدهّن مرتين</b> (٢٠٢١، ٥٠ × ٦٠ سم، ١/٥).</p>
+<p>أربع طبعات فضية جيلاتين وأربع صبغة أرشيفية. وكل عمل ليه نوتة واحدة بكلام الفنان، وبتظهر بس لما الليبل بتاعه يتفتح.</p>
+
+<h2>٤ · كل رسالة الصفحة ممكن توريها</h2>
+<p>العدّاد: <b>٠ من ٨ اتشاف</b>. ولو الاسم فشل: <b>اكتب اسمك، ٣ حروف على الأقل.</b> ولو التليفون: <b>اكتب ١١ رقم يبدأوا بـ 01.</b> ولو العمل: <b>اختار عمل.</b> ولو اليوم: <b>اكتب اليوم كده: يوم/شهر/سنة.</b> ولما الطلب يتسجل: <b>MRD-26-0001</b>. ومن غير طلبات: <b>مفيش طلبات لسه. افتح عمل واطلب زيارة.</b></p>
+<p>الفورم شايل <code>novalidate</code> وخانة اليوم بوكس كتابة عادي، فالمتصفح عمره ما بيطلع فقاعته الخاصة في أي لغة؛ وكل رفض من اللي فوق سطر الصفحة نفسها بلغة الصفحة نفسها.</p>
+
+<h2>٥ · مثال شغّال أ: عملين متشافين وطلب واحد</h2>
+<ol>
+<li>افتح المعرض. العدّاد بيقول <b>٠ من ٨ اتشاف</b>.</li>
+<li>دوس على ليبل <b>إسكندرية، حيطة واحدة</b>، MRD.2026.04. النوتة بتظهر والزرارين بيظهروا.</li>
+<li>دوس <b>علّمه كمتشاف</b>. النقطة بتطبع على الليبل، والزرار بيبقى <b>متشاف</b>، والعدّاد بيبقى <b>١ من ٨ اتشاف</b>.</li>
+<li>دوس <b>قاعة ٣</b>. اللستة بتتقص على الاتنين اللي في القاعة، والعدّاد بيفضل <b>١ من ٨ اتشاف</b>، لأنه بيعد المعرض كله.</li>
+<li>دوس <b>الكورنيش، ٤ العصر</b>، MRD.2026.07، وبعدها <b>اطلب زيارة</b>. الصفحة بتنط للفورم والعمل مختار خلاص في خانة <b>العمل</b>.</li>
+<li>اكتب الاسم والتليفون <b>01203151804</b> واليوم <b>20/12/2026</b>. دوس <b>ابعت الطلب</b>. البوكس اللي تحت الفورم بيطبع <b>MRD-26-0001</b>.</li>
+<li>افتح <b>الزيارات</b>. مدخل واحد: <b>MRD-26-0001</b>، و<b>الكورنيش، ٤ العصر</b>، وبعده <b>احمد عصام · 01203151804 · ٢٠/١٢/٢٠٢٦</b>.</li>
+</ol>
+
+<h2>٦ · مثال شغّال ب: تلات غلطات وبعدها طلب سليم</h2>
+<ol>
+<li>دوس <b>اطلب زيارة</b> على <b>ملح على الشباك</b>. الفورم بيفتح والعمل مختار.</li>
+<li>سيب الاسم حرفين، والتليفون <b>0120315</b>، واليوم <b>٣١/٠٢/٢٠٢٦</b>. دوس <b>ابعت الطلب</b>.</li>
+<li>تلات سطور بتظهر مرة واحدة: <b>اكتب اسمك، ٣ حروف على الأقل.</b> و<b>اكتب ١١ رقم يبدأوا بـ 01.</b> و<b>اكتب اليوم كده: يوم/شهر/سنة.</b> وخانة العمل ساكتة لأنها مليانة. ومفيش حاجة بتتحفظ والعدّاد في المعرض زي ما هو.</li>
+<li>صلّح الاسم لـ<b>احمد عصام</b>، والتليفون لـ<b>01203151804</b>، واليوم لـ<b>٢٠/١٢/٢٠٢٦</b> بأرقام عربي. دوس ابعت.</li>
+<li>الطلب بيتقبل لأن التليفون بيتحول لأحداشر رقم لاتيني قبل الفحص، واليوم بيتقرا رقم رقم، فالكتابة بالأرقام العربي مفهومة.</li>
+<li>الرقم بيبقى <b>MRD-26-0002</b>، لأن فيه طلب واحد متخزن خلاص، وصفحة الزيارات بقت فيها الاتنين، الأحدث الأول.</li>
+</ol>
+
+<h2>٧ · قواعد الخانات والحالات الطرفية</h2>
+<ul>
+<li><b>الاسم</b>: تلات حروف أو أكتر بعد شيل المسافات.</li>
+<li><b>التليفون</b>: أحداشر رقم بالظبط يبدأوا 010 أو 011 أو 012 أو 015. والأرقام العربي بتتحول الأول، والتليفون المتخزن دايمًا أرقام لاتيني.</li>
+<li><b>العمل</b>: واحد من التمن عناوين من اللستة. واللستة بتفتح على العمل اللي اخترته آخر مرة، فالطلب من ليبل مش محتاج اختيار تاني.</li>
+<li><b>اليوم اللي يناسبك</b>: <b>يوم/شهر/سنة</b> برقم أو رقمين لليوم والشهر وأربعة للسنة، ولازم يكون موجود في التقويم، فـ٣١/٠٢ و١٥/١٣ بيترفضوا.</li>
+<li><b>الملاحظة</b>: اختيارية، مفيش حد أدنى للطول، بتتحفظ مع الطلب وبتطبع في صفحة الزيارات.</li>
+<li>تغيير اللغة بيحتفظ بالليبل المفتوح والعلامات وفلتر القاعة وكل الطلبات، لأن الأربعة عايشين في المتصفح مش في الصفحة.</li>
+<li>مسح بيانات الموقع بيشيل العلامات والطلبات ويرجّع عدّاد الأرقام. مفيش حساب ومفيش نسخة في أي حتة تانية.</li>
+<li>على ٣٩٠ بكسل التلات أعمدة بتتراكب، والليبلات بتحتفظ برقم الجرد في سطر لوحده وبالأربع سطور على سطور منفصلة، والمخطط بيدخل بعرض الصفحة كله والتلات قاعات باينة بدل ما يتزحلق جانب.</li>
+<li>العرض العربي من اليمين للشمال في الصفحة كلها؛ وأرقام الجرد والرقم المسلسل والتليفون بيفضلوا حروف لاتيني، وكل رقم تاني، السنوات والطبعات والتواريخ وأرقام المخطط، بيتكتب بالأرقام العربي.</li>
+</ul>
+</div>
+<footer>MA'RAD · معرض · احمد عصام محمد توفيق حسن · 01203151804 · built 2026-12-17 · static HTML, CSS and JavaScript, no build step, no network calls.</footer>
+</body></html>
