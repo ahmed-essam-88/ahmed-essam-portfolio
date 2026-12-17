@@ -27,7 +27,7 @@ const UI = {
   reqP:["Every trial you asked for in this browser, newest first.","كل حصة طلبتها في المتصفح ده، الأحدث الأول."],
   none:["No requests yet.","مفيش طلبات لسه."],
   perMonth:["a month","في الشهر"],
-  lessons:["lessons","حصص"],
+  lessons:["lessons","حصة"],
   mins:["minutes","دقيقة"],
   footguide:["How to use MAQAM (PDF)","طريقة استخدام مدرسة مقام (PDF)"],
   fnote:["Sample school: the courses, the times and the trial requests are demo records kept in this browser. Nothing is booked and 01203151804 is a contact number only.",
