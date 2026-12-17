@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>BANZIN · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Helvetica Neue",Arial,sans-serif;color:#26303A;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #D3DBE0;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt}
+th,td{border:1px solid #D3DBE0;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#E9EEF2}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#E9EEF2;padding:0 .6mm}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #F2A33C;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#6F7C86;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>BANZIN · بنزين</h1><p class="k">Fuel cost · حساب بنزين · 01203151804</p></div>
+
+<h1>How to use BANZIN</h1>
+<p>BANZIN works out what a trip costs in fuel. You give the car's consumption, the distance and the price of a litre, and the page gives the litres, the money and the cost of a kilometre. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample car. The cars, the trips and the tickets are demo records kept in this browser. No fuel is bought and nothing is charged. 01203151804 is a contact number only, not a number to transfer to.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Trip</td><td>The gauge, the three car chips, the three fields and the three figures. This is where a trip is worked out.</td></tr>
+<tr><td>Tickets</td><td>Every ticket saved in this browser, newest first, with the reference, the car, the distance, the litres, the price a litre, the cost, the cost a kilometre and the day. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The gauge</h2>
+<p>The pane draws a fuel gauge: a half round dial with nine tick marks, an amber band from the empty end to where the needle sits, and a needle. The needle stands for the litres the trip needs, measured against a fifty litre tank, so a trip that burns nine litres moves it about a fifth of the way round and a trip that burns forty five moves it almost to the far end. The band is the fuel the trip takes; the grey ring behind it is the tank it has to come out of. The line under the gauge names the car, its consumption and the distance.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Car chips</td><td>Small car at 6.2 litres for every hundred kilometres, mid car at 7.4, big car at 9.1. A chip that is on is amber. A chip also fills the consumption field with its own figure.</td><td>None. One car is always chosen.</td></tr>
+<tr><td>Consumption</td><td>A number from 4 to 20, and it may carry one decimal, so 7.4 is fine and so is 9.</td><td>Enter a consumption from 4 to 20 litres for every hundred kilometres.</td></tr>
+<tr><td>Trip (km)</td><td>A whole number of kilometres from 1 to 999.</td><td>Enter a distance in whole kilometres, from 1 to 999.</td></tr>
+<tr><td>Price a litre</td><td>A whole number of EGP from 10 to 30.</td><td>Enter a price a litre in whole EGP, from 10 to 30.</td></tr>
+</table>
+<p>The figures follow as you type, and an invalid field leaves the last valid figures standing. The errors appear under their own fields when you press the button.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Litres</td><td>The distance times the consumption, over a hundred, rounded up to the next tenth of a litre. A trip that needs 7.44 litres is written 7.5.</td></tr>
+<tr><td>Cost (EGP)</td><td>The litres times the price of a litre, rounded up to the next whole pound.</td></tr>
+<tr><td>Cost a km (EGP)</td><td>The cost divided by the distance, to two decimals.</td></tr>
+</table>
+<p>Both roundings go up, and that is deliberate: a litre is bought, not measured out, and a pound of fuel is paid, not split. So the page never shows 0.0 litres for a trip you actually took, and never shows a cost of nothing.</p>
+
+<h2>5. Work out the trip and save a ticket</h2>
+<p>The button checks the three fields. If they pass it saves a ticket and shows <b>Ticket saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
+<p>A ticket keeps its reference, the car, the distance, the litres, the price a litre, the cost, the cost a kilometre and the day. The reference is <code>BNZ-26-0001</code>, then <code>BNZ-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Car</th><th>Trip</th><th>Price a litre</th><th>Litres</th><th>Cost</th><th>Cost a km</th></tr>
+<tr><td>Mid, 7.4</td><td>120 km</td><td>14 EGP</td><td>7.5</td><td>105 EGP</td><td>0.88 EGP</td></tr>
+<tr><td>Mid, 7.4</td><td>350 km</td><td>15 EGP</td><td>25.9</td><td>389 EGP</td><td>1.11 EGP</td></tr>
+<tr><td>Big, 9.1</td><td>120 km</td><td>14 EGP</td><td>11.0</td><td>154 EGP</td><td>1.28 EGP</td></tr>
+<tr><td>Big, 9.1</td><td>999 km</td><td>30 EGP</td><td>91.0</td><td>2730 EGP</td><td>2.73 EGP</td></tr>
+<tr><td>Small, 6.2</td><td>5 km</td><td>14 EGP</td><td>0.4</td><td>6 EGP</td><td>1.20 EGP</td></tr>
+<tr><td>Small, 6.2</td><td>1 km</td><td>10 EGP</td><td>0.1</td><td>1 EGP</td><td>1.00 EGP</td></tr>
+</table>
+<p>Check the first row by hand: a hundred and twenty kilometres at seven point four for every hundred is a hundred and twenty times seven point four, over a hundred, which is eight point eight eight litres; rounded up to the next tenth that is 7.5. At fourteen pounds a litre that is a hundred and five pounds exactly, and a hundred and five over a hundred and twenty kilometres is nought point eight eight a kilometre. The last row is the shortest trip the page allows: one kilometre at six point two is nought point nought six two of a litre, which rounds up to 0.1, and a tenth of a litre at ten pounds is one pound.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>3 or 21 on the consumption:</b> rejected with the consumption error, and nothing is saved.</li>
+<li><b>0 or 1000 on the trip:</b> rejected with the distance error. The page takes whole kilometres only, from 1 to 999.</li>
+<li><b>9 or 31 on the price:</b> rejected with the price error.</li>
+<li><b>7.45 on the consumption:</b> accepted as far as the field goes but the figure is kept to one decimal, so it works out as 7.5 for the trip. Type 7.4 or 7.5 to be exact.</li>
+<li><b>A chip after typing:</b> pressing a car chip replaces the consumption field with that car's own figure, and the figures follow.</li>
+<li><b>A tiny trip:</b> one kilometre at the smallest consumption is 0.1 litres and one pound, never 0.0 litres and never nothing.</li>
+<li><b>A long trip:</b> nine hundred and ninety nine kilometres at the biggest consumption is ninety one litres and 2730 pounds. No figure carries a thousands separator, so a decimal never sits beside a thousands figure.</li>
+<li><b>Tickets with none saved:</b> shows <b>No tickets yet. Work out a trip and it lands here.</b></li>
+<li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Tickets tab. There is no undo.</li>
+<li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, and every figure is written in Arabic-Indic digits with the raised Arabic decimal separator (٨٫٩ not 8.9). The three fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. References such as <code>BNZ-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, اللترات and التكلفة (جنيه) and تكلفة الكيلومتر (جنيه), so each figure stays a clean number, and the currency is EGP in English and جنيه in Arabic.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام بنزين</h1>
+<p>بنزين بيحسب المشوار بيتكلف كام بنزين. بتدي استهلاك العربية والمسافة وسعر اللتر، والصفحة بتطلع اللترات والفلوس وتكلفة الكيلومتر. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده عربية تجريبية. العربيات والمشاوير والتذاكر سجلات تجريبية محفوظة في المتصفح ده. مفيش بنزين بيتشتري ولا فلوس بتتحصل. 01203151804 رقم للتواصل بس، مش رقم للتحويل.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>المشوار</td><td>العداد وتلات شيبس للعربيات وتلات خانات وتلات أرقام. هنا المشوار بيتحسب.</td></tr>
+<tr><td>التذاكر</td><td>كل تذكرة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والعربية والمسافة واللترات وسعر اللتر والتكلفة وتكلفة الكيلومتر واليوم. كل واحدة ينفع تتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. العداد</h2>
+<p>البانة بترسم عداد بنزين: قرص نص دايرة بتسع شرطات، وشريط نحاسي من ناحية الفاضي لحد مكان الإبرة، وإبرة. الإبرة بتقف على اللترات اللي المشوار محتاجها مقاسة على تانك خمسين لتر، فمشوار بيحرق تسع لترات بيحرّكها حوالي الخمس ومشوار بيحرق خمسة وأربعين بيوصلها لآخر القرص تقريبًا. والشريط هو البنزين اللي المشوار بياخده؛ والحلقة الرمادي اللي وراه هو التانك اللي لازم يطلع منه. والسطر تحت العداد بيسموا العربية واستهلاكها والمسافة.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>شيبس العربيات</td><td>عربية صغيرة ٦٫٢ لتر لكل مية كيلومتر، وعربية وسط ٧٫٤، وعربية كبيرة ٩٫١. والشيبس اللي شغال لونه نحاسي. والشيبس بيملا خانة الاستهلاك برقمه.</td><td>مفيش. فيه عربية مختارة دايمًا.</td></tr>
+<tr><td>الاستهلاك</td><td>رقم من ٤ لـ ٢٠، وينفع فيه رقم عشري واحد، فـ ٧٫٤ مقبول و٩ مقبول.</td><td>اكتب استهلاك من ٤ لـ ٢٠ لتر لكل مية كيلومتر.</td></tr>
+<tr><td>المشوار (كم)</td><td>رقم صحيح بالكيلومتر من ١ لـ ٩٩٩.</td><td>اكتب مسافة بالكيلومتر الصحيح، من ١ لـ ٩٩٩.</td></tr>
+<tr><td>سعر اللتر</td><td>رقم صحيح بالجنيه من ١٠ لـ ٣٠.</td><td>اكتب سعر لتر بالجنيه الصحيح، من ١٠ لـ ٣٠.</td></tr>
+</table>
+<p>الأرقام بتتحرك وانت بتكتب، والخانة الغلط بتسيب آخر أرقام صحيحة زي ما هي. والخطأ بيظهر تحت خانته لما تدوس على الزرار.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>اللترات</td><td>المسافة في الاستهلاك على مية، مرفوعة لعُشر اللتر اللي بعده. فمشوار محتاج ٧٫٤٤ لتر بيتكتب ٧٫٥.</td></tr>
+<tr><td>التكلفة (جنيه)</td><td>اللترات في سعر اللتر، مرفوعة للجنيه الصحيح اللي بعده.</td></tr>
+<tr><td>تكلفة الكيلومتر (جنيه)</td><td>التكلفة على المسافة، برقمين عشريين.</td></tr>
+</table>
+<p>التقريبين لفوق، وده مقصود: اللتر بيتشتري مش بيتقاس، والجنيه بيتدفع مش بيتقسم. فالصفحة عمرها ما بتكتب ٠٫٠ لتر لمشوار عملته فعلًا، ولا تكلفة صفر.</p>
+
+<h2>٥. احسب المشوار واحفظ تذكرة</h2>
+<p>الزرار بيتأكد من التلات خانات. لو عدّوا بيحفظ تذكرة وبيكتب <b>التذكرة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة اللي وقعت.</p>
+<p>التذكرة بتحفظ رقمها والعربية والمسافة واللترات وسعر اللتر والتكلفة وتكلفة الكيلومتر واليوم. والرقم بيبقى <code>BNZ-26-0001</code> وبعده <code>BNZ-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>العربية</th><th>المشوار</th><th>سعر اللتر</th><th>اللترات</th><th>التكلفة</th><th>تكلفة الكيلومتر</th></tr>
+<tr><td>وسط، ٧٫٤</td><td>١٢٠ كم</td><td>١٤ جنيه</td><td>٧٫٥</td><td>١٠٥ جنيه</td><td>٠٫٨٨ جنيه</td></tr>
+<tr><td>وسط، ٧٫٤</td><td>٣٥٠ كم</td><td>١٥ جنيه</td><td>٢٥٫٩</td><td>٣٨٩ جنيه</td><td>١٫١١ جنيه</td></tr>
+<tr><td>كبيرة، ٩٫١</td><td>١٢٠ كم</td><td>١٤ جنيه</td><td>١١٫٠</td><td>١٥٤ جنيه</td><td>١٫٢٨ جنيه</td></tr>
+<tr><td>كبيرة، ٩٫١</td><td>٩٩٩ كم</td><td>٣٠ جنيه</td><td>٩١٫٠</td><td>٢٧٣٠ جنيه</td><td>٢٫٧٣ جنيه</td></tr>
+<tr><td>صغيرة، ٦٫٢</td><td>٥ كم</td><td>١٤ جنيه</td><td>٠٫٤</td><td>٦ جنيه</td><td>١٫٢٠ جنيه</td></tr>
+<tr><td>صغيرة، ٦٫٢</td><td>١ كم</td><td>١٠ جنيه</td><td>٠٫١</td><td>١ جنيه</td><td>١٫٠٠ جنيه</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: مية وعشرين كيلومتر على استهلاك سبعة فاصلة أربعة لكل مية = مية وعشرين في سبعة فاصلة أربعة على مية = تمانية فاصلة تمانية وتمانين لتر؛ مرفوعة لعُشر اللتر اللي بعده = ٧٫٥. وعلى أربعتاشر جنيه للتر = مية وخمسة جنيه بالظبط، ومية وخمسة على مية وعشرين كيلومتر = ٠٫٨٨ للكيلومتر. وآخر صف أقصر مشوار بتقبله الصفحة: كيلومتر واحد على ٦٫٢ = ٠٫٠٦٢ لتر، بيتقرّب لـ ٠٫١، وعُشر لتر على عشرة جنيه = جنيه واحد.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>٣ أو ٢١ في الاستهلاك:</b> مرفوض بخطأ الاستهلاك، ومفيش حاجة بتتحفظ.</li>
+<li><b>٠ أو ١٠٠٠ في المشوار:</b> مرفوض بخطأ المسافة. الصفحة بتاخد كيلومترات صحيحة بس، من ١ لـ ٩٩٩.</li>
+<li><b>٩ أو ٣١ في السعر:</b> مرفوض بخطأ السعر.</li>
+<li><b>٧٫٤٥ في الاستهلاك:</b> الخانة بتقبلها بس الحساب بيتحفظ بعُشر واحد، فالمشوار بيتحسب على ٧٫٥. اكتب ٧٫٤ أو ٧٫٥ لو عايز بالظبط.</li>
+<li><b>شيبس بعد ما كتبت:</b> دوس العربية بتحط رقم استهلاكها في الخانة، والأرقام بتتبع.</li>
+<li><b>مشوار صغير جدًا:</b> كيلومتر واحد على أصغر استهلاك = ٠٫١ لتر وجنيه واحد، مش ٠٫٠ لتر ومش صفر.</li>
+<li><b>مشوار طويل:</b> تسعمية وتسعة وتسعين كيلومتر على أكبر استهلاك = ٩١ لتر و٢٧٣٠ جنيه. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف.</li>
+<li><b>التذاكر من غير حاجة:</b> بيكتب <b>مفيش تذاكر لسه. احسب مشوار وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> التذكرة بتروح على طول و<b>التذكرة اتحذفت.</b> بيظهر فوق تبويب التذاكر. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التذاكر بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، وكل رقم بيتكتب أرقام لاتينية بنقطة عشرية على السطر (8.9 مش ٨٫٩). والخانات التلاتة بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. والأرقام المرجعية زي <code>BNZ-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Litres و Cost (EGP) و Cost a km (EGP)، فكل رقم بيفضل رقم نضيف، والعملة في الإنجليزي EGP دايمًا.</p>
+</div>
+</body>
+</html>

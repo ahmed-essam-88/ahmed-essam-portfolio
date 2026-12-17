@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BANZIN · بنزين</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="strip"><span id="stripcontact"></span><span id="stripseason"></span></div>
+  <header class="top">
+    <a class="brand" href="#/"><b id="brandname">BANZIN</b><span id="brandsub">fuel cost</span></a>
+    <nav>
+      <a href="#/" id="navtrip">Trip</a>
+      <a href="#/tickets" id="navtickets">Tickets</a>
+      <a href="guide.html" id="navguide">Guide</a>
+      <button type="button" id="lang">العربية</button>
+    </nav>
+  </header>
+
+  <section id="trip">
+    <p class="kick" id="kicker"></p>
+    <h1 id="h1"></h1>
+    <p class="lead" id="lead"></p>
+    <p class="sample" id="sample"></p>
+
+    <div class="pane">
+      <svg id="gauge" viewBox="0 0 300 150" role="img" aria-labelledby="gaugelbl">
+        <title id="gaugelbl">Fuel gauge</title>
+        <g id="gaugeg"></g>
+      </svg>
+      <p class="chip" id="chipline"></p>
+    </div>
+
+    <div class="card">
+      <p class="flab" id="lcar"></p>
+      <div class="chips" id="cars"></div>
+
+      <label class="flab" for="cons" id="lcons"></label>
+      <input type="text" inputmode="decimal" id="cons" value="7.4">
+      <p class="err" id="econs" hidden></p>
+
+      <label class="flab" for="dist" id="ldist"></label>
+      <input type="text" inputmode="numeric" id="dist" value="120">
+      <p class="err" id="edist" hidden></p>
+
+      <label class="flab" for="price" id="lprice"></label>
+      <input type="text" inputmode="numeric" id="price" value="14">
+      <p class="err" id="eprice" hidden></p>
+
+      <button type="button" class="go" id="go">Work out the trip and save a ticket</button>
+      <p class="ok" id="msg" hidden></p>
+    </div>
+
+    <div class="figs">
+      <div class="fig"><p class="flab" id="flitres"></p><b id="vlitres">0</b></div>
+      <div class="fig"><p class="flab" id="fcost"></p><b id="vcost">0</b></div>
+      <div class="fig"><p class="flab" id="fkm"></p><b id="vkm">0</b></div>
+    </div>
+  </section>
+
+  <section id="tickets" hidden>
+    <h2 id="th2"></h2>
+    <p class="empty" id="tempty"></p>
+    <table id="ttable" hidden>
+      <thead><tr>
+        <th id="hRef"></th><th id="hCar"></th><th id="hDist"></th><th id="hLitres"></th>
+        <th id="hPrice"></th><th id="hCost"></th><th id="hKm"></th><th id="hDay"></th><th></th>
+      </tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p><span id="fname">احمد عصام محمد توفيق حسن</span> · 01203151804 · <a href="https://wa.me/201203151804" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p id="fnote"></p>
+    <p><a href="guide.html" id="fguide"></a></p>
+  </footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
