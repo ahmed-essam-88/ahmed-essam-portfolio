@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>WARD · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:Georgia,"Times New Roman",serif;color:#2E2A28;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #E6DAD0;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt;font-family:"Trebuchet MS",Arial,sans-serif}
+th,td{border:1px solid #E6DAD0;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#F6EBE4}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#F6EBE4;padding:0 .6mm}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #C2445A;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#8A7C74;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>WARD · ورد</h1><p class="k">Flower bench · ترابيزة ورد · 01203151804</p></div>
+
+<h1>How to use WARD</h1>
+<p>WARD is a florist's bench. You pick the flower, the number of stems, the wrap and the ribbon, and the page gives the money for the flowers, the money for the wrap and ribbon, and the total. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample shop. The flowers, the wraps and the tickets are demo records kept in this browser. Nothing is sold and nothing is charged. 01203151804 is a contact number only, not a number to transfer to.</p>
+
+<h2>1. The two tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Bench</td><td>The bouquet, the flower chips, the stem count, the wrap and the ribbon. This is where a bouquet is wrapped.</td></tr>
+<tr><td>Tickets</td><td>Every ticket saved in this browser, newest first, with the reference, the flower, the stems, the wrap, the ribbon, the flowers money, the wrap money and the total. Each one can be deleted.</td></tr>
+</table>
+<p>Guide opens this document. The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The bouquet</h2>
+<p>The pane draws the bouquet from the front: one stem for every stem you count, a bloom on the end of each in the colour of the flower you picked, a paper cone wrapped round the base and a band where the ribbon ties. The stems fan wider as the count grows, so three stems is a small posy and twenty four fills the pane. The line under the pane names the flower, the stems, the wrap and the ribbon.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Flower</td><td>Rose at 25 EGP a stem, Tulip at 18, Lily at 30.</td><td>None. One is always chosen.</td></tr>
+<tr><td>Stems</td><td>A whole number of stems from 3 to 24.</td><td>Enter a stem count in whole stems, from 3 to 24.</td></tr>
+<tr><td>Wrap</td><td>Paper at 15 EGP, Cloth at 35, Box at 60.</td><td>None. One is always chosen.</td></tr>
+<tr><td>Ribbon</td><td>None at nothing, Jute at 8 EGP, Satin at 12.</td><td>None. One is always chosen.</td></tr>
+</table>
+<p>The stem count follows as you type, and an invalid one leaves the last valid figures standing. The error appears under the stems when you press the button.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Flowers (EGP)</td><td>The stems times the flower's price for one stem.</td></tr>
+<tr><td>Wrap and ribbon (EGP)</td><td>The wrap's price plus the ribbon's price, counted once each however many stems there are.</td></tr>
+<tr><td>Total (EGP)</td><td>The two added.</td></tr>
+</table>
+<p>Because the wrap is counted once, a bigger bouquet is better value per stem: twelve roses in cloth is 347, and twenty four roses in the same cloth is 647, not twice 347.</p>
+
+<h2>5. Wrap it and save a ticket</h2>
+<p>The button checks the stem count. If it passes it saves a ticket and shows <b>Ticket saved.</b>; if not, nothing is saved and the error appears under the stems.</p>
+<p>A ticket keeps its reference, the flower, the stems, the wrap, the ribbon, the flowers money, the wrap and ribbon money, the total and the day. The reference is <code>WRD-26-0001</code>, then <code>WRD-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Flower</th><th>Stems</th><th>Wrap</th><th>Ribbon</th><th>Flowers</th><th>Wrap and ribbon</th><th>Total</th></tr>
+<tr><td>Rose</td><td>12</td><td>Cloth</td><td>Satin</td><td>300</td><td>47</td><td>347 EGP</td></tr>
+<tr><td>Tulip</td><td>3</td><td>Paper</td><td>None</td><td>54</td><td>15</td><td>69 EGP</td></tr>
+<tr><td>Lily</td><td>24</td><td>Box</td><td>Satin</td><td>720</td><td>72</td><td>792 EGP</td></tr>
+<tr><td>Rose</td><td>6</td><td>Box</td><td>Jute</td><td>150</td><td>68</td><td>218 EGP</td></tr>
+<tr><td>Rose</td><td>24</td><td>Paper</td><td>None</td><td>600</td><td>15</td><td>615 EGP</td></tr>
+<tr><td>Lily</td><td>3</td><td>Cloth</td><td>Satin</td><td>90</td><td>47</td><td>137 EGP</td></tr>
+</table>
+<p>Check the first row by hand: twelve roses at 25 is 300, cloth at 35 and satin at 12 is 47, so the total is 347. The second row is the smallest bouquet the page allows: three tulips at 18 is 54, paper at 15 and no ribbon is 15, so 69. The third row is the largest: twenty four lilies at 30 is 720, the box at 60 and satin at 12 is 72, so 792.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>2 or 25 in the stems:</b> the error appears and nothing is saved.</li>
+<li><b>12.5 in the stems:</b> rejected, because stems are whole.</li>
+<li><b>No ribbon:</b> the ribbon money is nothing and the wrap line is just the wrap, so twelve roses in paper with no ribbon is 315.</li>
+<li><b>The wrap is counted once:</b> twenty four roses in cloth with jute is 600 plus 43, which is 643, not 43 for every stem.</li>
+<li><b>Big numbers:</b> the largest total the page can print is 792, so no figure here passes three digits and none needs a thousands separator.</li>
+<li><b>Tickets with none saved:</b> shows <b>No tickets yet. Wrap a bouquet on the bench and it lands here.</b></li>
+<li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Tickets tab. There is no undo.</li>
+<li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, and every figure is written in Arabic-Indic digits (٣٤٧ not 347). References such as <code>WRD-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, and no figure here passes three digits, so nothing sits beside a decimal. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, الورد (جنيه) والغلاف والشريطة (جنيه) والإجمالي (جنيه), so each figure stays a clean number.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام ورد</h1>
+<p>ورد ترابيزة ورد. بتختار الورد وعدد الفروع والغلاف والشريطة، والصفحة بتطلع فلوس الورد وفلوس الغلاف والشريطة والإجمالي. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده محل تجريبي. الورد والأغلفة والتذاكر سجلات تجريبية محفوظة في المتصفح ده. مفيش ورد بيتباع ولا فلوس بتتحصل. 01203151804 رقم للتواصل بس، مش رقم للتحويل.</p>
+
+<h2>١. التبويبين</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الترابيزة</td><td>البوكيه وشيبس الورد وعدد الفروع والغلاف والشريطة. هنا البوكيه بيتغلف.</td></tr>
+<tr><td>التذاكر</td><td>كل تذكرة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والورد والفروع والغلاف والشريطة وفلوس الورد وفلوس الغلاف والإجمالي. كل واحدة ينفع تتحذف.</td></tr>
+</table>
+<p>الدليل بيفتح المستند ده. وآخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. البوكيه</h2>
+<p>البانة بترسم البوكيه من قدام: فرع لكل فرع بتعدّه، وعلى آخر كل فرع زهرة بلون الورد اللي اخترته، وقمع ورقي ملفوف على القاعدة، وشريط عند الربطة. والفروع بتتفتح أوسع كل ما العدد يكبر، فتلات فروع بوكيه صغير وأربعة وعشرين بيملا البانة. والسطر تحت البانة بيسموا الورد والفروع والغلاف والشريطة.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>الورد</td><td>ورد بـ ٢٥ جنيه للفرع، وتوليب بـ ١٨، وزنبق بـ ٣٠.</td><td>مفيش. فيه واحد مختار دايمًا.</td></tr>
+<tr><td>عدد الفروع</td><td>رقم صحيح من ٣ لـ ٢٤ فرع.</td><td>اكتب عدد فروع صحيح، من ٣ لـ ٢٤.</td></tr>
+<tr><td>الغلاف</td><td>ورقي بـ ١٥ جنيه، وقماش بـ ٣٥، وعلبة بـ ٦٠.</td><td>مفيش. فيه واحد مختار دايمًا.</td></tr>
+<tr><td>الشريطة</td><td>بدون بـ بلاش، وخيش بـ ٨ جنيه، وساتان بـ ١٢.</td><td>مفيش. فيه واحد مختار دايمًا.</td></tr>
+</table>
+<p>عدد الفروع بيتحرك وانت بتكتب، والرقم الغلط بيسيب آخر أرقام صحيحة زي ما هي. والخطأ بيظهر تحت عدد الفروع لما تدوس على الزرار.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>الورد (جنيه)</td><td>عدد الفروع في سعر الفرع الواحد.</td></tr>
+<tr><td>الغلاف والشريطة (جنيه)</td><td>سعر الغلاف زائد سعر الشريطة، مرة واحدة لكل واحد مهما كان عدد الفروع.</td></tr>
+<tr><td>الإجمالي (جنيه)</td><td>الاتنين مجموعين.</td></tr>
+</table>
+<p>وعشان الغلاف بيتحسب مرة واحدة، البوكيه الأكبر أرخص للفرع: اتناشر وردة في القماش = ٣٤٧، وأربعة وعشرين وردة في نفس القماش = ٦٤٧، مش ضعف ٣٤٧.</p>
+
+<h2>٥. غلّف واحفظ التذكرة</h2>
+<p>الزرار بيتأكد من عدد الفروع. لو عدّى بيحفظ تذكرة وبيكتب <b>التذكرة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت عدد الفروع.</p>
+<p>التذكرة بتحفظ رقمها والورد والفروع والغلاف والشريطة وفلوس الورد وفلوس الغلاف والإجمالي واليوم. والرقم بيبقى <code>WRD-26-0001</code> وبعده <code>WRD-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>الورد</th><th>الفروع</th><th>الغلاف</th><th>الشريطة</th><th>الورد</th><th>الغلاف والشريطة</th><th>الإجمالي</th></tr>
+<tr><td>ورد</td><td>١٢</td><td>قماش</td><td>ساتان</td><td>٣٠٠</td><td>٤٧</td><td>٣٤٧ جنيه</td></tr>
+<tr><td>توليب</td><td>٣</td><td>ورقي</td><td>بدون</td><td>٥٤</td><td>١٥</td><td>٦٩ جنيه</td></tr>
+<tr><td>زنبق</td><td>٢٤</td><td>علبة</td><td>ساتان</td><td>٧٢٠</td><td>٧٢</td><td>٧٩٢ جنيه</td></tr>
+<tr><td>ورد</td><td>٦</td><td>علبة</td><td>خيش</td><td>١٥٠</td><td>٦٨</td><td>٢١٨ جنيه</td></tr>
+<tr><td>ورد</td><td>٢٤</td><td>ورقي</td><td>بدون</td><td>٦٠٠</td><td>١٥</td><td>٦١٥ جنيه</td></tr>
+<tr><td>زنبق</td><td>٣</td><td>قماش</td><td>ساتان</td><td>٩٠</td><td>٤٧</td><td>١٣٧ جنيه</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: اتناشر وردة على ٢٥ = ٣٠٠، والقماش ٣٥ والساتان ١٢ = ٤٧، يبقى الإجمالي ٣٤٧. والصف التاني أصغر بوكيه بتقبله الصفحة: تلات توليب على ١٨ = ٥٤، والورقي ١٥ وبدون شريطة = ١٥، يبقى ٦٩. والصف التالت أكبر واحد: أربعة وعشرين زنبق على ٣٠ = ٧٢٠، والعلبة ٦٠ والساتان ١٢ = ٧٢، يبقى ٧٩٢.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>٢ أو ٢٥ في الفروع:</b> الخطأ بيظهر ومفيش حاجة بتتحفظ.</li>
+<li><b>١٢٫٥ في الفروع:</b> مرفوض، لأن الفروع صحيحة.</li>
+<li><b>بدون شريطة:</b> فلوس الشريطة بلاش، وسطر الغلاف بيبقى الغلاف بس، فاتناشر وردة في الورقي بدون شريطة = ٣١٥.</li>
+<li><b>الغلاف مرة واحدة:</b> أربعة وعشرين وردة في القماش مع الخيش = ٦٠٠ زائد ٤٣، يعني ٦٤٣، مش ٤٣ لكل فرع.</li>
+<li><b>أرقام كبيرة:</b> أكبر إجمالي الصفحة بتكتبه ٧٩٢، فمفيش رقم هنا بيعدي تلات أرقام ومحتاج فاصل آلاف.</li>
+<li><b>التذاكر من غير حاجة:</b> بيكتب <b>مفيش تذاكر لسه. غلّف بوكيه من الترابيزة وهتلاقيه هنا.</b></li>
+<li><b>الحذف:</b> التذكرة بتروح على طول و<b>التذكرة اتحذفت.</b> بيظهر فوق تبويب التذاكر. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التذاكر بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، وكل رقم بيتكتب أرقام لاتينية (347 مش ٣٤٧). والأرقام المرجعية زي <code>WRD-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، ومفيش رقم هنا بيعدي تلات أرقام، فمفيش حاجة بتقف جنب رقم عشري. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، الورد (جنيه) والغلاف والشريطة (جنيه) والإجمالي (جنيه)، فالرقم نفسه بيفضل نضيف. والعملة في الإنجليزي EGP دايمًا.</p>
+</div>
+</body>
+</html>
