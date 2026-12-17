@@ -17,8 +17,8 @@ const MENU = [
   { id:"datecake", cat:"sweet", name:{en:"Date cake",ar:"كيكة بلح"}, price:40, desc:{en:"Slice with whole dates, no added sugar",ar:"شريحة ببلح كامل، من غير سكر مضاف"}, tags:["vegan"] }
 ];
 /* the special of the day is derived from the weekday, not typed twice */
-const SPECIALS = { 0:"datecake", 1:"flat", 2:"karkade", 3:"basbony", 4:"iced", 5:"lemon", 6:"basbousa" };
+const SPECIALS = { 0:"datecake", 1:"flat", 2:"karkade", 3:"basbousa", 4:"iced", 5:"lemon", 6:"cookie" };
 const WEEK = [
   { en:"Sunday", ar:"الأحد" }, { en:"Monday", ar:"الاتنين" }, { en:"Tuesday", ar:"التلات" },
-  { en:"Wednesday", ar:"الأربع", ar:"الأربع" }, { en:"Thursday", ar:"الخميس" }, { en:"Friday", ar:"الجمعة" }, { en:"Saturday", ar:"السبت" }
+  { en:"Wednesday", ar:"الأربع" }, { en:"Thursday", ar:"الخميس" }, { en:"Friday", ar:"الجمعة" }, { en:"Saturday", ar:"السبت" }
 ];
