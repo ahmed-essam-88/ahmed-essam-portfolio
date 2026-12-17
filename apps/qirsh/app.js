@@ -35,6 +35,14 @@ const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "
 const toLatin = (v) => String(v).replace(/[٠-٩]/g, (d) => String("٠١٢٣٤٥٦٧٨٩".indexOf(d))).replace(/\u066B/g, ".").replace(/\u066C/g, "");
 const money = (n) => FMT.num(Math.round(n * 100) / 100, lang, { minimumFractionDigits: 2, maximumFractionDigits: 2 });
 const round25 = (n) => Math.round(n / COUNTER.step) * COUNTER.step;
+/* Money drawn as a whole part and a raised fraction, so the mark is visible at a glance. */
+const frac = (n) => {
+  const v = Math.round(Number(n) * 100) / 100;
+  const whole = Math.floor(v);
+  const part = String(Math.round((v - whole) * 100)).padStart(2, "0");
+  const sep = lang === "ar" ? "٫" : ".";
+  return `<span class="pp">${FMT.int(whole, lang)}</span><span class="sep">${sep}</span><span class="fr">${FMT.digits(part, lang)}</span>`;
+};
 const receipts = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } };
 function breakdown(change) {
   let left = Math.round(change * 100);
@@ -57,15 +65,15 @@ function changePage() {
   <div class="leds">
     <label class="field"><span>${t("totalH")}</span><input id="total" type="text" inputmode="decimal" autocomplete="off" value="${lang === "ar" ? FMT.digits(String(total), "ar") : total}"></label>
     <label class="field"><span>${t("cashH")}</span><input id="cash" type="text" inputmode="decimal" autocomplete="off" value="${lang === "ar" ? FMT.digits(String(cash), "ar") : cash}"></label>
-    <div class="readout"><span>${t("roundedH")}</span><b>${money(r)}</b></div>
-    <div class="readout big"><span>${t("changeH")}</span><b>${money(change)}</b></div>
+    <div class="readout"><span>${t("roundedH")}</span><b>${frac(r)}</b></div>
+    <div class="readout big"><span>${t("changeH")}</span><b>${frac(change)}</b></div>
   </div>
   <div class="err" id="e_form"></div>
   <h2>${t("changeH")}</h2>
   <div class="coins">${rows.length ? rows.map((x) => `<div class="coin"><span class="dn">${esc(L(x.d))}</span><span class="ct">${FMT.int(x.n, lang)}</span></div>`).join("") : `<div class="coin"><span class="dn">—</span><span class="ct">—</span></div>`}</div>
   <div class="act"><button class="btn" id="print" type="button">${t("receipt")}</button></div>
   <div class="out-block">
-    ${last ? `<div class="out"><div class="ref">${esc(last.ref)}</div><p class="hint">${t("thtotal")} ${money(last.total)} · ${t("thcash")} ${money(last.cash)} · ${t("thchange")} ${money(last.change)}</p></div>` : `<p class="hint">${t("none")}</p>`}
+    ${last ? `<div class="out"><div class="ref">${esc(last.ref)}</div><p class="hint">${t("thtotal")} ${frac(last.total)} · ${t("thcash")} ${frac(last.cash)} · ${t("thchange")} ${frac(last.change)}</p></div>` : `<p class="hint">${t("none")}</p>`}
   </div>`;
 }
 function receiptsPage() {
@@ -97,7 +105,7 @@ function bind() {
     if (Number.isFinite(b) && b > 0) { cash = b; localStorage.setItem("qirsh.cash", String(cash)); }
     const r = round25(total), ch = Math.max(0, cash - r);
     const b1 = document.querySelectorAll(".readout b");
-    if (b1.length === 2) { b1[0].textContent = money(r); b1[1].textContent = money(ch); }
+    if (b1.length === 2) { b1[0].innerHTML = frac(r); b1[1].innerHTML = frac(ch); }
     const rows = breakdown(ch), box = document.querySelector(".coins");
     if (box) box.innerHTML = rows.length ? rows.map((x) => `<div class="coin"><span class="dn">${esc(L(x.d))}</span><span class="ct">${FMT.int(x.n, lang)}</span></div>`).join("") : `<div class="coin"><span class="dn">—</span><span class="ct">—</span></div>`;
   };
