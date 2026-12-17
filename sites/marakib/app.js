@@ -67,31 +67,35 @@
   var form = { L: 12, B: 4, job: "antifoul" };
   var toast = "";
 
-  /* Hull elevation to scale: the waterline is fixed, so a longer hull draws longer and a wider
-     one draws deeper. The antifoul band is the part of the hull under the waterline. */
+  /* Hull side elevation, to scale. A boat is not symmetric: the sheer rises toward a raked stem
+     at the bow, the stem leans forward as it comes down, and the transom at the stern is close to
+     vertical. The dashed line is the waterline, the cream above it is freeboard and the copper
+     below it is the antifoul band the job covers. */
   function hullSvg(L, B, jobId) {
     var W = 520, H = 260;
-    var span = 120 + (L / SHOP.maxL) * 300;
+    var span = 130 + (L / SHOP.maxL) * 290;
     var yWater = 150;
-    var freeboard = 16 + B * 2;
-    var yDeck = yWater - freeboard;
-    var yKeel = yWater + 8 + B * 6;
+    var depth = 12 + B * 6;
+    var yKeel = yWater + depth;
     var x0 = (W - span) / 2, x1 = x0 + span;
-    /* sheer line on top, a raked stem at the bow, a long flat bottom and a near-vertical transom */
-    var hull = "M" + x0 + " " + yDeck + " L" + x1 + " " + yDeck +
-      " Q" + (x1 - 2) + " " + (yDeck + (yKeel - yDeck) * 0.55) + " " + (x1 - 16) + " " + yKeel +
-      " L" + (x0 + 16) + " " + yKeel +
-      " Q" + (x0 + 2) + " " + (yDeck + (yKeel - yDeck) * 0.55) + " " + x0 + " " + yDeck + " Z";
+    var yStern = yWater - (14 + B * 2);
+    var yBow = yStern - 15;
+    var d = "M" + x0 + " " + yStern +
+      " Q" + ((x0 + x1) / 2) + " " + (yBow - 4) + " " + x1 + " " + yBow +
+      " L" + (x1 - 4) + " " + (yWater + 2) +
+      " L" + (x1 - 36) + " " + yKeel +
+      " L" + (x0 + 7) + " " + yKeel +
+      " L" + (x0 + 2) + " " + (yWater + 2) + " Z";
     var s = [];
     s.push('<svg viewBox="0 0 ' + W + ' ' + H + '" role="img" aria-label="' + t("hull") + '">');
     s.push('<rect x="0" y="0" width="' + W + '" height="' + H + '" fill="#fff"/>');
     s.push('<rect x="0" y="' + yWater + '" width="' + W + '" height="' + (H - yWater) + '" fill="#E8F0F4"/>');
-    s.push('<defs><clipPath id="hl"><path d="' + hull + '"/></clipPath></defs>');
-    s.push('<path d="' + hull + '" fill="#F3EFE6" stroke="#12303F" stroke-width="2"/>');
+    s.push('<defs><clipPath id="hl"><path d="' + d + '"/></clipPath></defs>');
+    s.push('<path d="' + d + '" fill="#F3EFE6" stroke="#12303F" stroke-width="2"/>');
     s.push('<g clip-path="url(#hl)"><rect x="0" y="' + yWater + '" width="' + W + '" height="' + (H - yWater) + '" fill="#C0603A" fill-opacity=".85"/></g>');
-    s.push('<path d="' + hull + '" fill="none" stroke="#12303F" stroke-width="2"/>');
+    s.push('<path d="' + d + '" fill="none" stroke="#12303F" stroke-width="2"/>');
     s.push('<line x1="0" y1="' + yWater + '" x2="' + W + '" y2="' + yWater + '" stroke="#12303F" stroke-width="1.5" stroke-dasharray="7 5"/>');
-    s.push('<text x="' + (W / 2) + '" y="' + (yDeck - 12) + '" text-anchor="middle" font-size="13" fill="#12303F">' + N(L) + " " + (lang === "ar" ? "م" : "m") + " · " + jobOf(jobId)[lang] + "</text>");
+    s.push('<text x="' + (W / 2) + '" y="' + (yBow - 16) + '" text-anchor="middle" font-size="13" fill="#12303F">' + N(L) + " " + (lang === "ar" ? "م" : "m") + " · " + jobOf(jobId)[lang] + "</text>");
     s.push("</svg>");
     return s.join("");
   }
@@ -126,11 +130,8 @@
       "</div></div>" +
       '<div class="jobs" id="jobs">' + jobList(form.L, form.job) + "</div>" +
       '<div class="figs">' +
-        fig(t("hours"), N(hrs)) +
-        fig(t("days"), N(dys)) +
         fig(t("launch"), dateOut(dys)) +
         fig(t("price"), N(price), "price") +
-        fig(t("rate"), N(j.rate)) +
       "</div>";
   }
 
@@ -198,13 +199,10 @@
       var jl = document.getElementById("jobs");
       if (jl) jl.innerHTML = jobList(form.L, form.job);
       var figs = document.querySelectorAll(".figs .fig .v");
-      if (figs.length === 5) {
-        var j = jobOf(form.job), hrs = hours(form.L, form.job), dys = days(form.L, form.job);
-        figs[0].textContent = N(hrs);
-        figs[1].textContent = N(dys);
-        figs[2].textContent = dateOut(dys);
-        figs[3].textContent = N(form.L * j.rate);
-        figs[4].textContent = N(j.rate);
+      if (figs.length === 2) {
+        var j = jobOf(form.job), dys = days(form.L, form.job);
+        figs[0].textContent = dateOut(dys);
+        figs[1].textContent = N(form.L * j.rate);
       }
       return !el && !eb;
     }
