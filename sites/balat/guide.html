@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>BALAT · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Trebuchet MS",Arial,sans-serif;color:#26303A;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #D3DBE0;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt}
+th,td{border:1px solid #D3DBE0;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#E9EEF2}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#E9EEF2;padding:0 .6mm}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #5B7C99;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#6F7C86;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>BALAT · بلاط</h1><p class="k">Tiling bench · ترابيزة بلاط · 01203151804</p></div>
+
+<h1>How to use BALAT</h1>
+<p>BALAT works out how many tiles and how many boxes a floor needs, and what the boxes cost. You give the room and the tile, and the page gives the tiles, the boxes and the price. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample workshop. The tiles, the boxes and the tickets are demo records kept in this browser. Nothing is laid and nothing is charged. 01203151804 is a contact number only, not a number to transfer to.</p>
+
+<h2>1. The two tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Floor</td><td>The floor drawing, the tile chips, the two room sides and the three figures. This is where a floor is worked out.</td></tr>
+<tr><td>Tickets</td><td>Every ticket saved in this browser, newest first, with the reference, the room, the tile, the tiles, the boxes, the price and the day. Each one can be deleted.</td></tr>
+</table>
+<p>Guide opens this document. The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The floor</h2>
+<p>The pane draws the room from above and lays the tiles inside it to scale, so a thirty centimetre tile makes a fine grid and a sixty by a hundred and twenty makes a coarse one. The last column and the last row are drawn paler, because those are the ones that get cut, and the ten per cent waste on the ticket is what pays for those cuts. The line under the floor names the tile, the room, the tiles in a box and the waste.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Tile</td><td>30×30 cm at 180 EGP a box of four, 40×40 at 240 a box of four, 60×60 at 390 a box of three, 60×120 at 620 a box of two.</td><td>None. One is always chosen.</td></tr>
+<tr><td>Room width (m)</td><td>A whole number of metres from 1 to 10.</td><td>Enter a room width in whole metres, from 1 to 10.</td></tr>
+<tr><td>Room length (m)</td><td>A whole number of metres from 1 to 10.</td><td>Enter a room length in whole metres, from 1 to 10.</td></tr>
+</table>
+<p>Both sides follow as you type, and an invalid one leaves the last valid figures standing. The errors appear under their own fields when you press the button.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Tiles</td><td>The room area over one tile's area, times one point one for the ten per cent waste, rounded up to whole tiles.</td></tr>
+<tr><td>Boxes</td><td>The tiles over the tiles in a box, rounded up again to whole boxes.</td></tr>
+<tr><td>Price (EGP)</td><td>The boxes times the price of a box.</td></tr>
+</table>
+<p>The rounding happens twice, and that is the whole point of the page: a floor that needs a hundred and forty seven tiles does not need a hundred and forty seven tiles, it needs thirty seven boxes of four, and the last box is mostly spare.</p>
+
+<h2>5. Lay it and save a ticket</h2>
+<p>The button checks the two room sides. If they pass it saves a ticket and shows <b>Ticket saved.</b>; if not, nothing is saved and the error appears under the field.</p>
+<p>A ticket keeps its reference, the tile, the room, the tiles, the boxes, the price and the day. The reference is <code>BLT-26-0001</code>, then <code>BLT-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Room</th><th>Tile</th><th>Tiles</th><th>Boxes</th><th>Price</th></tr>
+<tr><td>4 × 3 m</td><td>30×30 cm</td><td>147</td><td>37</td><td>6660 EGP</td></tr>
+<tr><td>5 × 4 m</td><td>60×60 cm</td><td>62</td><td>21</td><td>8190 EGP</td></tr>
+<tr><td>3 × 3 m</td><td>40×40 cm</td><td>62</td><td>16</td><td>3840 EGP</td></tr>
+<tr><td>10 × 10 m</td><td>60×120 cm</td><td>153</td><td>77</td><td>47740 EGP</td></tr>
+<tr><td>1 × 1 m</td><td>60×120 cm</td><td>2</td><td>1</td><td>620 EGP</td></tr>
+</table>
+<p>Check the first row by hand: four by three is twelve square metres, one tile is nought point nought nine, so a hundred and thirty three and a third tiles, times one point one is a hundred and forty six point six, which rounds up to a hundred and forty seven. Boxes of four is thirty six and three quarters, so thirty seven boxes, and at 180 each that is 6660. The last row is the smallest floor the page allows: one metre by one in the largest tile is one point three nine tiles, so two, which is one box, 620.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>0 or 11 on either side:</b> the error appears under that field and nothing is saved.</li>
+<li><b>4.5 on either side:</b> rejected, because both sides are whole metres.</li>
+<li><b>A small room in a big tile:</b> one metre by one in a 60×120 tile is two tiles, one box, 620, even though a single tile would almost cover the floor, because the waste and the cut are counted.</li>
+<li><b>Same room, different tile:</b> five by four is twenty square metres. In 60×60 it is sixty two tiles, twenty one boxes, 8190; in 30×30 it is two hundred and forty five tiles, sixty two boxes, 11160.</li>
+<li><b>Big numbers:</b> ten by ten in the largest tile is a hundred and fifty three tiles and seventy seven boxes, 47740. The page writes 47740 with no thousands separator, so no figure ever sits beside a decimal.</li>
+<li><b>Tickets with none saved:</b> shows <b>No tickets yet. Lay a floor at the bench and it lands here.</b></li>
+<li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Tickets tab. There is no undo.</li>
+<li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, and every figure is written in Arabic-Indic digits (١٤٧ not 147). References such as <code>BLT-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. A tile size is written as one run, ٣٠×٣٠ سم, so the two numbers cannot swap around the sign, and the room is kept as an isolated left-to-right run in the ticket table. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, الكراتين والسعر (جنيه), so each figure stays a clean number, and the currency is EGP in English and جنيه in Arabic.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام بلاط</h1>
+<p>بلاط بيحسب الأرضية محتاجة كام بلاطة وكام كرتونة، والكراتين بتتكلف كام. بتدي الأوضة والبلاطة، والصفحة بتطلع البلاط والكراتين والسعر. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده ورشة تجريبية. البلاط والكراتين والتذاكر سجلات تجريبية محفوظة في المتصفح ده. مفيش أرضية بتتفرش ولا فلوس بتتحصل. 01203151804 رقم للتواصل بس، مش رقم للتحويل.</p>
+
+<h2>١. التبويبين</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الأرضية</td><td>رسم الأرضية وشيبس البلاط وضلعين الأوضة والتلات أرقام. هنا الأرضية بتتحسب.</td></tr>
+<tr><td>التذاكر</td><td>كل تذكرة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والأوضة والبلاطة والبلاط والكراتين والسعر واليوم. كل واحدة ينفع تتحذف.</td></tr>
+</table>
+<p>الدليل بيفتح المستند ده. وآخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الأرضية</h2>
+<p>البانة بترسم الأوضة من فوق وبتفرش البلاط جواها بمقياس، فبلاطة تلاتين سنتيمتر بتعمل شبكة ناعمة وستين في مية وعشرين بتعمل شبكة واسعة. وآخر عمود وآخر صف بيتفرشوا بلون أفتح، لأنهم هما اللي بيتقصّوا، والهدر عشرة في المية اللي على التذكرة هو اللي بيدفع القص ده. والسطر تحت الأرضية بيسموا البلاطة والأوضة والبلاط في الكرتونة والهدر.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>البلاطة</td><td>٣٠×٣٠ سم على ١٨٠ جنيه كرتونة أربعة، و٤٠×٤٠ على ٢٤٠ كرتونة أربعة، و٦٠×٦٠ على ٣٩٠ كرتونة تلاتة، و٦٠×١٢٠ على ٦٢٠ كرتونة اتنين.</td><td>مفيش. فيه واحدة مختارة دايمًا.</td></tr>
+<tr><td>عرض الأوضة (م)</td><td>رقم صحيح بالمتر من ١ لـ ١٠.</td><td>اكتب عرض أوضة بالمتر الصحيح، من ١ لـ ١٠.</td></tr>
+<tr><td>طول الأوضة (م)</td><td>رقم صحيح بالمتر من ١ لـ ١٠.</td><td>اكتب طول أوضة بالمتر الصحيح، من ١ لـ ١٠.</td></tr>
+</table>
+<p>الضلعين بيتحركوا وانت بتكتب، والرقم الغلط بيسيب آخر أرقام صحيحة زي ما هي. والخطأين بيظهروا تحت حقولهم لما تدوس على الزرار.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>عدد البلاط</td><td>مساحة الأوضة على مساحة البلاطة الواحدة، في واحد فاصلة واحد للهدر عشرة في المية، مرفوع للبلاطة الكاملة.</td></tr>
+<tr><td>الكراتين</td><td>البلاط على البلاط اللي في الكرتونة، مرفوع تاني لكراتين كاملة.</td></tr>
+<tr><td>السعر (جنيه)</td><td>الكراتين في سعر الكرتونة.</td></tr>
+</table>
+<p>التقريب بيحصل مرتين، وده كل فكرة الصفحة: أرضية محتاجة مية وسبعة وأربعين بلاطة مش معناها مية وسبعة وأربعين بلاطة، معناها سبعة وتلاتين كرتونة أربعة، وآخر كرتونة معظمها فاضي.</p>
+
+<h2>٥. افرش واحفظ التذكرة</h2>
+<p>الزرار بيتأكد من ضلعين الأوضة. لو عدّوا بيحفظ تذكرة وبيكتب <b>التذكرة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة.</p>
+<p>التذكرة بتحفظ رقمها والبلاطة والأوضة والبلاط والكراتين والسعر واليوم. والرقم بيبقى <code>BLT-26-0001</code> وبعده <code>BLT-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>الأوضة</th><th>البلاطة</th><th>البلاط</th><th>الكراتين</th><th>السعر</th></tr>
+<tr><td>٤ × ٣ م</td><td>٣٠×٣٠ سم</td><td>١٤٧</td><td>٣٧</td><td>٦٦٦٠ جنيه</td></tr>
+<tr><td>٥ × ٤ م</td><td>٦٠×٦٠ سم</td><td>٦٢</td><td>٢١</td><td>٨١٩٠ جنيه</td></tr>
+<tr><td>٣ × ٣ م</td><td>٤٠×٤٠ سم</td><td>٦٢</td><td>١٦</td><td>٣٨٤٠ جنيه</td></tr>
+<tr><td>١٠ × ١٠ م</td><td>٦٠×١٢٠ سم</td><td>١٥٣</td><td>٧٧</td><td>٤٧٧٤٠ جنيه</td></tr>
+<tr><td>١ × ١ م</td><td>٦٠×١٢٠ سم</td><td>٢</td><td>١</td><td>٦٢٠ جنيه</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: أربعة في تلاتة = اتناشر متر مربع، والبلاطة الواحدة تسعة من مية متر، يعني مية وتلاتة وتلاتين وثلث بلاطة، في واحد فاصلة واحد = مية وستة وأربعين فاصلة ستة، بتقرّب لـ مية وسبعة وأربعين. والكراتين أربعة = ستة وتلاتين وتلاتة أرباع، يعني سبعة وتلاتين كرتونة، وعلى ١٨٠ = ٦٦٦٠. والصف الأخير أصغر أرضية بتقبلها الصفحة: متر في متر بأكبر بلاطة = واحد فاصلة تسعة وتلاتين بلاطة، يعني اتنين، يعني كرتونة واحدة، ٦٢٠.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>٠ أو ١١ في أي ضلع:</b> الخطأ بيظهر تحت الخانة ومفيش حاجة بتتحفظ.</li>
+<li><b>٤٫٥ في أي ضلع:</b> مرفوض، لأن الضلعين متر صحيح.</li>
+<li><b>أوضة صغيرة ببلاطة كبيرة:</b> متر في متر ببلاطة ٦٠×١٢٠ = بلاطتين، كرتونة واحدة، ٦٢٠، مع إن بلاطة واحدة كانت هتغطي الأرضية تقريبًا، لأن الهدر والقص بيتحسبوا.</li>
+<li><b>نفس الأوضة ببلاط مختلف:</b> خمسة في أربعة = عشرين متر مربع. بـ ٦٠×٦٠ = ستة وخمسين بلاطة وتسعتاشر كرتونة و٧٤١٠؛ وبـ ٣٠×٣٠ = ميتين وخمسة وأربعين بلاطة واتنين وستين كرتونة و١١١٦٠.</li>
+<li><b>أرقام كبيرة:</b> عشرة في عشرة بأكبر بلاطة = مية وتلاتة وخمسين بلاطة وسبعة وسبعين كرتونة، ٤٧٧٤٠. والصفحة بتكتب ٤٧٧٤٠ من غير فاصل آلاف، فمفيش رقم بيقف جنب رقم عشري.</li>
+<li><b>التذاكر من غير حاجة:</b> بيكتب <b>مفيش تذاكر لسه. افرش أرضية من الترابيزة وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> التذكرة بتروح على طول و<b>التذكرة اتحذفت.</b> بيظهر فوق تبويب التذاكر. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التذاكر بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، وكل رقم بيتكتب أرقام لاتينية (147 مش ١٤٧). والأرقام المرجعية زي <code>BLT-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومقاس البلاطة بيتكتب كوحدة واحدة، 30×30 cm، عشان الرقمين ميتقلبوش حوالين العلامة، والأوضة بتتحفظ كوحدة معزولة من الشمال لليمين في جدول التذاكر. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). والعملة في الإنجليزي EGP دايمًا.</p>
+</div>
+</body>
+</html>

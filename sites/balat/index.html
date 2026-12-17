@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BALAT · بلاط</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="strip"><span id="stripcontact"></span><span id="stripseason"></span></div>
+  <header class="top">
+    <a class="brand" href="#/"><b id="brandname">BALAT</b><span id="brandsub">tiling bench</span></a>
+    <nav>
+      <a href="#/" id="navbench">Floor</a>
+      <a href="#/tickets" id="navtickets">Tickets</a>
+      <a href="guide.html" id="navguide">Guide</a>
+      <button type="button" id="lang">العربية</button>
+    </nav>
+  </header>
+
+  <section id="bench">
+    <p class="kick" id="kicker"></p>
+    <h1 id="h1"></h1>
+    <p class="lead" id="lead"></p>
+    <p class="sample" id="sample"></p>
+
+    <div class="pane">
+      <svg id="draw" viewBox="0 0 320 190" role="img" aria-labelledby="drawlbl">
+        <title id="drawlbl">Floor</title>
+        <g id="floorg"></g>
+      </svg>
+      <p class="chip" id="chipline"></p>
+    </div>
+
+    <div class="card">
+      <p class="flab" id="ltile"></p>
+      <div class="chips" id="tiles"></div>
+
+      <label class="flab" for="rw" id="lrw"></label>
+      <input type="text" inputmode="numeric" id="rw" value="4">
+      <p class="err" id="erw" hidden></p>
+
+      <label class="flab" for="rl" id="lrl"></label>
+      <input type="text" inputmode="numeric" id="rl" value="3">
+      <p class="err" id="erl" hidden></p>
+
+      <button type="button" class="go" id="go">Lay it and save a ticket</button>
+      <p class="ok" id="msg" hidden></p>
+    </div>
+
+    <div class="figs">
+      <div class="fig"><p class="flab" id="ftiles"></p><b id="vtiles">0</b></div>
+      <div class="fig"><p class="flab" id="fboxes"></p><b id="vboxes">0</b></div>
+      <div class="fig"><p class="flab" id="fprice"></p><b id="vprice">0</b></div>
+    </div>
+  </section>
+
+  <section id="tickets" hidden>
+    <h2 id="th2"></h2>
+    <p class="empty" id="tempty"></p>
+    <table id="ttable" hidden>
+      <thead><tr>
+        <th id="hRef"></th><th id="hRoom"></th><th id="hTile"></th><th id="hTiles"></th>
+        <th id="hBoxes"></th><th id="hPrice"></th><th id="hDay"></th><th></th>
+      </tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p><span id="fname">احمد عصام محمد توفيق حسن</span> · 01203151804 · <a href="https://wa.me/201203151804" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p id="fnote"></p>
+    <p><a href="guide.html" id="fguide"></a></p>
+  </footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
