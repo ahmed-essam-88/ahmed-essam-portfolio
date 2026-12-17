@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QATRA · قطرة</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="strip"><span id="stripcontact"></span><span id="stripseason"></span></div>
+  <header class="top">
+    <a class="brand" href="#/"><b id="brandname">QATRA</b><span id="brandsub">drip rate</span></a>
+    <nav>
+      <a href="#/" id="navroute">Rate</a>
+      <a href="#/tickets" id="navtickets">Rates</a>
+      <a href="guide.html" id="navguide">Guide</a>
+      <button type="button" id="lang">العربية</button>
+    </nav>
+  </header>
+
+  <section id="routeview">
+    <p class="kick" id="kicker"></p>
+    <h1 id="h1"></h1>
+    <p class="lead" id="lead"></p>
+    <p class="sample" id="sample"></p>
+
+    <div class="pane">
+      <svg id="chamber" viewBox="0 0 320 180" role="img" aria-labelledby="chamberlbl">
+        <title id="chamberlbl">Drip chamber</title>
+        <g id="chamberg"></g>
+      </svg>
+      <p class="who" id="wholine"></p>
+      <p class="chip" id="chipline"></p>
+    </div>
+
+    <div class="card">
+      <label class="flab" for="vol" id="lvol"></label>
+      <input type="text" inputmode="numeric" id="vol" value="500">
+      <p class="err" id="evol" hidden></p>
+
+      <label class="flab" for="hours" id="lhours"></label>
+      <input type="text" inputmode="numeric" id="hours" value="4">
+      <p class="err" id="ehours" hidden></p>
+
+      <label class="flab" for="factor" id="lfactor"></label>
+      <input type="text" inputmode="numeric" id="factor" value="20">
+      <p class="err" id="efactor" hidden></p>
+
+      <button type="button" class="go" id="go">Work out the rate and save it</button>
+      <p class="ok" id="msg" hidden></p>
+    </div>
+
+    <div class="figs">
+      <div class="fig"><p class="flab" id="fper"></p><b id="vper">0</b></div>
+      <div class="fig"><p class="flab" id="fsec"></p><b id="vsec">0</b></div>
+      <div class="fig"><p class="flab" id="ftotal"></p><b id="vtotal">0</b></div>
+    </div>
+  </section>
+
+  <section id="tickets" hidden>
+    <h2 id="th2"></h2>
+    <p class="empty" id="tempty"></p>
+    <table id="ttable" hidden>
+      <thead><tr>
+        <th id="hRef"></th><th id="hVol"></th><th id="hHours"></th><th id="hFactor"></th>
+        <th id="hPer"></th><th id="hSec"></th><th id="hTotal"></th><th id="hDay"></th><th></th>
+      </tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p><span id="fname">احمد عصام محمد توفيق حسن</span> · 01203151804 · <a href="https://wa.me/201203151804" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p id="fnote"></p>
+    <p><a href="guide.html" id="fguide"></a></p>
+  </footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>

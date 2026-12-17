@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>QATRA · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Courier New",monospace;color:#12212F;font-size:9.8pt;line-height:1.55;margin:0}
+h1{font-size:17pt;margin:0 0 2mm;letter-spacing:.04em}
+h2{font-size:11pt;margin:6mm 0 2mm;border-bottom:1px solid #12212F;padding-bottom:1mm;letter-spacing:.06em;text-transform:uppercase}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:8.8pt}
+th,td{border:1px solid #12212F;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#E4EDF3}
+code{font-family:"Courier New",monospace;font-size:8.8pt;background:#E4EDF3;padding:0 .6mm;white-space:nowrap}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.ar h1,.ar h2{font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-weight:800}
+.hd{border-bottom:3px solid #12212F;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#4E6373;font-size:8.5pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>QATRA · قطرة</h1><p class="k">Drip rate · حساب التنقيط · 01203151804</p></div>
+
+<h1>How to use QATRA</h1>
+<p>QATRA works out a drip rate. You give the volume in millilitres, the hours it runs over and the drop factor printed on the giving set, and it works out the drops a minute, the seconds between one drop and the next, and the drops in all. The chamber drawing fills to the volume and the drops hang closer together as the rate rises. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample run. The saved rates are demo records kept in this browser only. Nothing is sent. 01203151804 is a contact number only, not a number to call about a patient.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Rate</td><td>The chamber drawing, the three fields and the three figures. This is where a rate is worked out.</td></tr>
+<tr><td>Rates</td><td>Every rate saved in this browser, newest first, with the reference, the volume, the hours, the drop factor, the drops a minute, the seconds a drop, the drops in all and the day. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The chamber</h2>
+<p>The drawing is a drip chamber seen from the side: the spike at the top, the clear body, the liquid sitting at the bottom with a bright line at its surface, and three drops hanging in the air above it. The liquid rises as the volume rises, so 500 mL sits low in the chamber and 5000 mL nearly fills it.</p>
+<p>The gap between the drops is the seconds between drops: a slow rate hangs them far apart, a fast rate crowds them together. The gap is held between a floor and a ceiling so that a very fast rate and a very slow rate both still draw something you can read; the figures below the drawing always carry the exact numbers. The ticks down the side are a scale, and in Arabic the drawing mirrors so the scale sits on the other side.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Volume (mL)</td><td>A whole number of millilitres from 50 to 5000.</td><td>Enter a volume from 50 to 5000 mL.</td></tr>
+<tr><td>Hours</td><td>A whole number of hours from 1 to 24.</td><td>Enter hours from 1 to 24.</td></tr>
+<tr><td>Drop factor (drops a mL)</td><td>10, 15, 20 or 60. Those are the four factors giving sets come in; the number is printed on the set's box.</td><td>Enter a drop factor of 10, 15, 20 or 60.</td></tr>
+</table>
+<p>The drawing and the figures follow as you type, and a field that is out of range leaves the last valid rate standing. The errors appear under their own fields when you press the button, one at a time, in the order volume, hours, drop factor.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Drops a minute</td><td>The volume times the drop factor gives the drops in all; that divided by the hours times sixty gives the drops a minute, rounded to the nearest whole drop. A rate under one drop a minute is kept to one decimal instead, so a very slow run reads 0.3 rather than 0.</td></tr>
+<tr><td>One drop every (s)</td><td>The hours times 3600 seconds, divided by the drops in all, to two decimals. This is the figure you set a manual roller clamp by counting against a clock.</td></tr>
+<tr><td>Drops in all</td><td>The volume times the drop factor. Nothing is rounded here; it is the exact count the bag will deliver.</td></tr>
+</table>
+<p>The line under the drawing repeats the rate in words, and the line under that gives the volume, the hours, the drop factor and the drops in all.</p>
+
+<h2>5. Work out the rate and save it</h2>
+<p>The button checks the three fields. If they pass it saves the rate and shows <b>Rate saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
+<p>A saved rate keeps its reference, the volume, the hours, the drop factor, the drops a minute, the seconds a drop, the drops in all and the day. The reference is <code>DRP-26-0001</code>, then <code>DRP-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Volume</th><th>Hours</th><th>Factor</th><th>Drops in all</th><th>Drops a min</th><th>Seconds a drop</th></tr>
+<tr><td>500</td><td>4</td><td>20</td><td>10000</td><td>42</td><td>1.44</td></tr>
+<tr><td>1000</td><td>8</td><td>15</td><td>15000</td><td>31</td><td>1.92</td></tr>
+<tr><td>250</td><td>2</td><td>60</td><td>15000</td><td>125</td><td>0.48</td></tr>
+<tr><td>100</td><td>1</td><td>10</td><td>1000</td><td>17</td><td>3.6</td></tr>
+<tr><td>5000</td><td>24</td><td>20</td><td>100000</td><td>69</td><td>0.86</td></tr>
+<tr><td>50</td><td>24</td><td>10</td><td>500</td><td>0.3</td><td>172.8</td></tr>
+</table>
+<p>Check the first row by hand: 500 mL at 20 drops a millilitre is 10000 drops, over 4 hours is 240 minutes, and 10000 over 240 is 41.67, which rounds to 42 drops a minute. The seconds figure is 14400 seconds over 10000 drops, 1.44. The fourth row is the one people get wrong: 100 mL at 10 drops a millilitre is 1000 drops over 60 minutes, 16.67, which rounds up to 17, and 3600 over 1000 is 3.6 seconds a drop. The last row is the slow edge: 500 drops over 24 hours is a third of a drop a minute, so the drops figure reads 0.3 and the seconds figure, 172.8, is the one to work from.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>Under half a drop a minute:</b> kept to one decimal rather than rounded to zero, and the seconds figure carries the real interval.</li>
+<li><b>A rate that lands on a whole number:</b> the seconds figure drops its trailing zeros, so 2 reads 2 and not 2.00.</li>
+<li><b>Exactly halfway:</b> 0.5 rounds up to 1 drop, the way the page rounds every other half.</li>
+<li><b>5000 mL over 24 hours at 60 drops a millilitre:</b> 300000 drops, 208 drops a minute, 0.29 seconds a drop. The drawing holds its floor on the gap; the figures stay exact.</li>
+<li><b>50 mL over 24 hours:</b> allowed, and the smallest run the page takes.</li>
+<li><b>A drop factor off the list:</b> refused, because a factor of 12 or 25 is not a set that exists and a rate worked from it would be wrong.</li>
+<li><b>Rates with none saved:</b> shows <b>No rates yet. Work one out and it lands here.</b></li>
+<li><b>Delete:</b> the rate goes at once and <b>Rate deleted.</b> appears at the top of the Rates tab. There is no undo.</li>
+<li><b>Reloading:</b> the saved rates stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, the chamber mirrors so its scale sits on the other side, and every figure is written in Arabic-Indic digits (٩ not 9). A decimal point becomes the raised Arabic separator, so 1.44 reads ١٫٤٤ and 0.3 reads ٠٫٣. The three fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. Two hours is written ساعتين rather than ٢ ساعات. References such as <code>DRP-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal never sits beside a thousands figure and the drops in all read ١٠٠٠٠ without one. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, قطرة في الدقيقة and القطرات كلها, so each figure stays clean.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام قطرة</h1>
+<p>قطرة بيحسب سرعة التنقيط. بتدي الحجم بالمللي وعدد الساعات اللي بيشتغل فيها ومعامل التنقيط المكتوب على طقم المحلول، وهو بيحسب القطرات في الدقيقة والثواني بين كل قطرة والتانية والقطرات كلها. ورسم الغرفة بيتعبّى على قد الحجم، والقطرات بتقرب من بعضها كل ما السرعة تزيد. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>دي تشغيلة تجريبية. المحفوظات سجلات تجريبية محفوظة في المتصفح ده بس. مفيش حاجة بتتبعت. 01203151804 رقم للتواصل بس، مش رقم تتصل بيه بخصوص مريض.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الحساب</td><td>رسم الغرفة والتلات خانات والتلات أرقام. هنا السرعة بتتحسب.</td></tr>
+<tr><td>المحفوظ</td><td>كل سرعة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والحجم والساعات ومعامل التنقيط والقطرات في الدقيقة والثواني للقطرة والقطرات كلها واليوم. كل واحدة ينفع تتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الغرفة</h2>
+<p>الرسم غرفة تنقيط من الجنب: السنّارة فوق، والجسم الشفاف، والسايل قاعد تحت بخط فاتح على سطحه، وتلات قطرات معلّقة في الهوا فوقه. والسايل بيعلى كل ما الحجم يعلى، فـ ٥٠٠ مل بتقعد واطي في الغرفة و٥٠٠٠ مل بتقرب تملّيها.</p>
+<p>والمسافة بين القطرات هي الثواني بين كل قطرة والتانية: السرعة البطيئة بتعلّقهم بعيد عن بعض، والسرعة الكبيرة بتزوّمهم. والمسافة محبوسة بين حد أدنى وحد أقصى عشان السرعة الكبيرة جدًا والبطيئة جدًا الاتنين يترسموا حاجة تتقري؛ والأرقام اللي تحت الرسم دايمًا فيها الأرقام المظبوطة. والشرطات على الجنب مقياس، وفي الإنجليزي الرسم بيتقلب فالمقياس يقعد على الناحية التانية.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>الحجم (مل)</td><td>رقم صحيح بالمللي من ٥٠ لـ ٥٠٠٠.</td><td>اكتب حجم من ٥٠ لـ ٥٠٠٠ مل.</td></tr>
+<tr><td>عدد الساعات</td><td>رقم صحيح بالساعات من ١ لـ ٢٤.</td><td>اكتب ساعات من ١ لـ ٢٤.</td></tr>
+<tr><td>معامل التنقيط (قطرة لكل مل)</td><td>١٠ أو ١٥ أو ٢٠ أو ٦٠. دول الأربع معاملات اللي الأطقم بتيجي بيهم؛ والرقم مطبوع على علبة الطقم.</td><td>اكتب معامل تنقيط ١٠ أو ١٥ أو ٢٠ أو ٦٠.</td></tr>
+</table>
+<p>الرسم والأرقام بيتحركوا وانت بتكتب، والخانة اللي برة المدى بتسيب آخر سرعة صحيحة زي ما هي. والخطأ بيظهر تحت خانته لما تدوس على الزرار، واحد كل مرة، بترتيب الحجم، الساعات، معامل التنقيط.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>قطرة في الدقيقة</td><td>الحجم في معامل التنقيط بيدي القطرات كلها؛ وده على الساعات في ستين بيدي القطرات في الدقيقة، مقرّبة لأقرب قطرة صحيحة. والسرعة اللي أقل من قطرة في الدقيقة بتفضل بعلامة عشرية واحدة، فالسرعة البطيئة جدًا بتقرا ٠٫٣ مش ٠.</td></tr>
+<tr><td>قطرة كل (ثانية)</td><td>الساعات في ٣٦٠٠ ثانية، على القطرات كلها، بعلامتين عشريتين. ده الرقم اللي بتظبط بيه الكلامب اليدوي وانت بتعد على ساعة.</td></tr>
+<tr><td>القطرات كلها</td><td>الحجم في معامل التنقيط. مفيش تقريب هنا؛ ده العدد المظبوط اللي الكيس هيديه.</td></tr>
+</table>
+<p>والسطر اللي تحت الرسم بيعيد السرعة بالكلام، والسطر اللي تحته بيدي الحجم والساعات ومعامل التنقيط والقطرات كلها.</p>
+
+<h2>٥. احسب السرعة واحفظها</h2>
+<p>الزرار بيتأكد من التلات خانات. لو عدّوا بيحفظ السرعة وبيكتب <b>السرعة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة اللي وقعت.</p>
+<p>والسرعة المحفوظة بتحفظ رقمها والحجم والساعات ومعامل التنقيط والقطرات في الدقيقة والثواني للقطرة والقطرات كلها واليوم. والرقم بيبقى <code>DRP-26-0001</code> وبعده <code>DRP-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>الحجم</th><th>الساعات</th><th>المعامل</th><th>القطرات كلها</th><th>قطرة/دقيقة</th><th>ثانية للقطرة</th></tr>
+<tr><td>٥٠٠</td><td>٤</td><td>٢٠</td><td>١٠٠٠٠</td><td>٤٢</td><td>١٫٤٤</td></tr>
+<tr><td>١٠٠٠</td><td>٨</td><td>١٥</td><td>١٥٠٠٠</td><td>٣١</td><td>١٫٩٢</td></tr>
+<tr><td>٢٥٠</td><td>٢</td><td>٦٠</td><td>١٥٠٠٠</td><td>١٢٥</td><td>٠٫٤٨</td></tr>
+<tr><td>١٠٠</td><td>١</td><td>١٠</td><td>١٠٠٠</td><td>١٧</td><td>٣٫٦</td></tr>
+<tr><td>٥٠٠٠</td><td>٢٤</td><td>٢٠</td><td>١٠٠٠٠٠</td><td>٦٩</td><td>٠٫٨٦</td></tr>
+<tr><td>٥٠</td><td>٢٤</td><td>١٠</td><td>٥٠٠</td><td>٠٫٣</td><td>١٧٢٫٨</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: ٥٠٠ مل بمعامل ٢٠ يعني ١٠٠٠٠ قطرة، على ٤ ساعات يعني ٢٤٠ دقيقة، و١٠٠٠٠ على ٢٤٠ يعني ٤١٫٦٧، وبتتقرّب ٤٢ قطرة في الدقيقة. والثواني ١٤٤٠٠ ثانية على ١٠٠٠٠ قطرة، ١٫٤٤. والصف الرابع هو اللي الناس بتغلط فيه: ١٠٠ مل بمعامل ١٠ يعني ١٠٠٠ قطرة على ٦٠ دقيقة، ١٦٫٦٧، وبتتقرّب لفوق ١٧، و٣٦٠٠ على ١٠٠٠ يعني ٣٫٦ ثانية للقطرة. وآخر صف هو الحد البطيء: ٥٠٠ قطرة على ٢٤ ساعة يعني تلث قطرة في الدقيقة، فالقطرات بتقرا ٠٫٣ والثواني ١٧٢٫٨ هي اللي تشتغل عليها.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>أقل من نص قطرة في الدقيقة:</b> بتفضل بعلامة عشرية واحدة بدل ما تتقرّب لصفر، والثواني بتحمل الفاصل الحقيقي.</li>
+<li><b>سرعة بتطلع رقم صحيح:</b> الثواني بتشيل الأصفار الزايدة، فـ ٢ بتتكتب ٢ مش ٢٫٠٠.</li>
+<li><b>النص بالظبط:</b> ٠٫٥ بتتقرّب لفوق لقطرة واحدة، زي أي نص تاني في الصفحة.</li>
+<li><b>٥٠٠٠ مل على ٢٤ ساعة بمعامل ٦٠:</b> ٣٠٠٠٠٠ قطرة، و٢٠٨ قطرة في الدقيقة، و٠٫٢٩ ثانية للقطرة. والرسم بيمسك حده الأدنى في المسافة؛ والأرقام بتفضل مظبوطة.</li>
+<li><b>٥٠ مل على ٢٤ ساعة:</b> مقبول، وأصغر تشغيلة الصفحة بتاخدها.</li>
+<li><b>معامل تنقيط مش في القايمة:</b> مرفوض، لأن معامل ١٢ أو ٢٥ مش طقم موجود وسرعة محسوبة بيه هتبقى غلط.</li>
+<li><b>المحفوظات من غير حاجة:</b> بيكتب <b>مفيش حاجة محفوظة لسه. احسب سرعة وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> السرعة بتروح على طول و<b>السرعة اتحذفت.</b> بيظهر فوق تبويب المحفوظ. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> المحفوظات بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، والغرفة بتتقلب فمقياسها يقعد على الناحية التانية، وكل رقم بيتكتب أرقام لاتينية (9 مش ٩). والعلامة العشرية بتبقى نقطة على السطر، فـ ١٫٤٤ بتتكتب 1.44 و٠٫٣ بتتكتب 0.3. والتلات خانات بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. وساعتين بتتكتب 2 hours. والأرقام المرجعية زي <code>DRP-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فالقطرات كلها بتتكتب 10000 من غير فاصل، ومستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Drops a minute و Drops in all، فكل رقم بيفضل رقم نضيف.</p>
+</div>
+</body>
+</html>
