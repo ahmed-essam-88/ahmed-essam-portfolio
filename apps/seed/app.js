@@ -55,7 +55,7 @@ function applyLang() {
   ["stripcontact","brandsub","brandname","navpackets","navbed","navguide","fnote","footguide"].forEach((id) => { const el = document.getElementById(id); if (el) el.textContent = t(id); });
 }
 function monthStrip(p) {
-  return `<span class="mo">${MONTHS.map((m, i) => `<i class="${p.sow.includes(i) ? "on" : ""}">${esc(m[lang === "ar" ? "ar" : "en"].slice(0, 2))}</i>`).join("")}</span>`;
+  return `<span class="mo">${MONTHS.map((m, i) => `<i class="${p.sow.includes(i) ? "on" : ""}">${num(i + 1)}</i>`).join("")}</span>`;
 }
 function packetsPage() {
   const now = monthNow();
@@ -87,7 +87,7 @@ function bedPage() {
     <div class="err" id="e_bed"></div>
     ${lastRef ? `<div class="out"><div class="ref">${esc(lastRef)}</div><p class="note" style="margin:7px 0 0">${t("savedP")}</p></div>` : ""}
     <h2>${t("plansH")}</h2>
-    ${l.length ? `<ul class="bedlist">${l.slice().reverse().map((p) => `<li><span><b>${esc(p.ref)}</b> · ${esc(p.items.join("، "))}</span><span class="note"><bdi>${num(p.used)} ${esc(cm())}</bdi></span></li>`).join("")}</ul>` : `<div class="sample">${t("nonePlan")}</div>`}`;
+    ${l.length ? `<ul class="bedlist">${l.slice().reverse().map((p) => `<li><span><b>${esc(p.ref)}</b> · ${esc(p.items.join(lang === "ar" ? "، " : ", "))}</span><span class="note"><bdi>${num(p.used)} ${esc(cm())}</bdi></span></li>`).join("")}</ul>` : `<div class="sample">${t("nonePlan")}</div>`}`;
 }
 function render() {
   applyLang();

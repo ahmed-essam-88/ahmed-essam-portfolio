@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SEED — how to use it</title>
+<style>
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
+:root{--ink:#1F2A1E;--line:#D9D3C2;--soft:#6E6552;--green:#3F6B4A;--paper:#FBF8EF}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"ar-digits",Georgia,"Times New Roman",serif;line-height:1.6}
+.wrap{max-width:820px;margin:0 auto;padding:34px 26px 60px}
+header{border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:22px}
+h1{font-size:30px;margin:0 0 4px}
+.sub{color:var(--soft);font-size:14px;margin:0}
+h2{font-size:19px;margin:30px 0 8px;border-bottom:1px solid var(--line);padding-bottom:6px}
+h3{font-size:15px;margin:18px 0 6px}
+p,li{font-size:14px}
+table{width:100%;border-collapse:collapse;margin:10px 0 4px;font-size:13px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:start;vertical-align:top}
+th{background:#F1ECDC;font-weight:600}
+code,.ref{font-family:"ar-digits",ui-monospace,Consolas,monospace;font-size:12.5px;background:#F1ECDC;padding:1px 5px;border-radius:3px}
+.ar{direction:rtl;text-align:right;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.ar table{font-size:13px}
+.note{background:#F4EFDF;border-inline-start:3px solid var(--green);padding:10px 14px;font-size:13px;margin:12px 0}
+.split{border:0;border-top:2px solid var(--ink);margin:44px 0 26px}
+footer{margin-top:36px;border-top:1px solid var(--line);padding-top:12px;font-size:12px;color:var(--soft)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>SEED — how to use it</h1>
+<p class="sub">Sowing calendar · eight packets, twelve months, one bed · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804</p>
+</header>
+
+<h2>1. What this page is</h2>
+<p>SEED is one page with two views and one guide. The first view is the packets: eight seed packets, each one saying which months it goes in, how many days it takes from sowing to harvest, and how much bed width one plant wants. The second view is your bed: the packets you marked, the width they use, the width left, and a saved plan with a reference you can quote.</p>
+<p>Everything is demo data. The eight packets, the months and the bed are sample records kept in this browser. Nothing is ordered, nothing is paid, and 01203151804 is a contact number only.</p>
+<div class="note">Nothing leaves this browser. There is no account, no server call and no email. If you clear the browser's site data, the bed and the saved plans go with it.</div>
+
+<h2>2. The controls, in the order you meet them</h2>
+<table>
+<tr><th>Control</th><th>Exact label</th><th>What it does</th></tr>
+<tr><td>Language button</td><td><code>العربية</code> / <code>English</code></td><td>Switches the whole page between English and Arabic. In Arabic the page turns right to left and the button reads <code>English</code>.</td></tr>
+<tr><td>Packets tab</td><td><code>Packets</code></td><td>Shows the sowing view: the current month's list, the year strip and the eight packets.</td></tr>
+<tr><td>My bed tab</td><td><code>My bed</code></td><td>Shows the bed view: width used, width left, the packets in the bed, the save button and the saved plans.</td></tr>
+<tr><td>Guide tab</td><td><code>Guide</code></td><td>Opens this document.</td></tr>
+<tr><td>Add button, on a packet</td><td><code>Add to the bed</code></td><td>Puts that packet in the bed. The button changes to <code>In the bed</code> and the packet's width is counted.</td></tr>
+<tr><td>The same button again</td><td><code>In the bed</code></td><td>Takes the packet back out and gives the width back. It is a toggle, not a counter: a packet is in the bed once or not at all.</td></tr>
+<tr><td>Save button</td><td><code>Save the bed</code></td><td>Stores the current bed as a plan and prints its reference above the saved plans.</td></tr>
+<tr><td>Guide link in the footer</td><td><code>How to use SEED (PDF)</code></td><td>Opens this document again.</td></tr>
+<tr><td>WhatsApp link in the footer</td><td><code>WhatsApp</code></td><td>Opens a chat with 01203151804 in a new tab.</td></tr>
+</table>
+
+<h2>3. What the packet card tells you</h2>
+<p>Each card carries four things, in this order: the name, the Latin botanical name, a line of two numbers, and a strip of twelve month cells.</p>
+<ul>
+<li>The number line reads <code>75 days to harvest · 50 cm apart</code>. The first is the days from sowing to picking. The second is the width one plant wants in the bed.</li>
+<li>The twelve cells are January to December. A filled cell is a month the packet can be sown in; an empty one is a month it cannot. The cell carries the month's number, so the fourth filled cell from the right is April.</li>
+<li>The current month is marked in the year strip further up, and the list headed <code>Sow this month</code> shows only the packets whose strip has that month filled.</li>
+</ul>
+
+<h3>Every packet, with its numbers</h3>
+<table>
+<tr><th>Packet</th><th>Latin name</th><th>Days to harvest</th><th>Width per plant</th><th>Sow in</th></tr>
+<tr><td>Tomato</td><td>Solanum lycopersicum</td><td>75</td><td>50 cm</td><td>Feb, Mar, Sep, Oct</td></tr>
+<tr><td>Cucumber</td><td>Cucumis sativus</td><td>55</td><td>40 cm</td><td>Mar, Apr, May</td></tr>
+<tr><td>Lettuce</td><td>Lactuca sativa</td><td>45</td><td>25 cm</td><td>Sep, Oct, Nov, Feb, Mar</td></tr>
+<tr><td>Radish</td><td>Raphanus sativus</td><td>25</td><td>10 cm</td><td>Oct, Nov, Dec, Feb, Mar, Apr</td></tr>
+<tr><td>Fava beans</td><td>Vicia faba</td><td>120</td><td>20 cm</td><td>Oct, Nov, Dec</td></tr>
+<tr><td>Onion sets</td><td>Allium cepa</td><td>150</td><td>12 cm</td><td>Nov, Dec, Jan</td></tr>
+<tr><td>Coriander</td><td>Coriandrum sativum</td><td>40</td><td>15 cm</td><td>Mar, Apr, Oct, Nov</td></tr>
+<tr><td>Basil</td><td>Ocimum basilicum</td><td>60</td><td>20 cm</td><td>Apr, May, Jun</td></tr>
+</table>
+
+<h2>4. The bed arithmetic</h2>
+<p>The bed is 120 cm wide. Two numbers follow from that:</p>
+<ul>
+<li><b>Used</b> is the sum of the width of every packet in the bed.</li>
+<li><b>Left</b> is 120 minus that sum.</li>
+</ul>
+<p>They are printed as one line at the top of the bed view: <code>Bed width: 120 cm · Used 85 cm · Left 35 cm</code>. Each packet in the list below it repeats its own width, so you can add them up yourself and get the same number.</p>
+<div class="note">The page does not stop you going over. If you add tomato, fava beans and onion sets, that is 50 + 20 + 12 = 82 cm and the line reads <code>Left 38 cm</code>; add onion sets twice over and the line will read a negative number rather than a warning. It is a demo arithmetic, not a planner with rules. The honest reading is that the bed holds 120 cm and the page shows you how far past it you are.</div>
+
+<h2>5. Worked example, from an empty bed to a reference</h2>
+<ol>
+<li>Open the page. The bed is empty and the bed view says <code>Nothing in the bed yet.</code></li>
+<li>On the packets view press <code>Add to the bed</code> on Tomato. Its button becomes <code>In the bed</code>.</li>
+<li>Press <code>Add to the bed</code> on Lettuce, then on Radish.</li>
+<li>Open <code>My bed</code>. The line reads <code>Bed width: 120 cm · Used 85 cm · Left 35 cm</code>, because 50 + 25 + 10 = 85 and 120 − 85 = 35. The list under it shows Tomato 50 cm, Lettuce 25 cm and Radish 10 cm.</li>
+<li>Press <code>Save the bed</code>. A reference appears above the saved plans: <code>SDP-26-0001</code>. The saved list gains a line reading <code>SDP-26-0001 · طماطم، خس، فجل</code> with 85 cm against it.</li>
+<li>Press <code>Save the bed</code> again with the same bed and you get <code>SDP-26-0002</code>: every save is a new plan, even when nothing changed.</li>
+</ol>
+<p>The reference is built from the year and the count of saved plans: <code>SDP</code>, the last two digits of the year, then a four-digit counter starting at <code>0001</code>. It is an identifier, so it stays in Latin letters and Latin digits in both languages.</p>
+
+<h3>The one error the page can show</h3>
+<table>
+<tr><th>When</th><th>Message, English</th><th>Message, Arabic</th></tr>
+<tr><td><code>Save the bed</code> pressed with nothing in the bed</td><td>Add something to the bed first.</td><td>ضيف حاجة للحوض الأول.</td></tr>
+</table>
+<p>There are no other errors, because there are no fields to fill. The empty states are messages rather than errors: <code>Nothing in the bed yet.</code> in the bed list, <code>No saved plans yet.</code> under the saved plans, and <code>No packet is sown in this month.</code> when the current month has no packet.</p>
+
+<h2>6. Edge cases worth knowing</h2>
+<ul>
+<li><b>A packet twice.</b> Pressing <code>In the bed</code> removes it. You cannot count a packet twice by pressing again; the width goes back down.</li>
+<li><b>Reloading.</b> The bed is kept in this browser, so a reload brings it back. The plans are kept the same way.</li>
+<li><b>Switching language.</b> The bed and the plans survive the switch; only the words change. The reference stays Latin.</li>
+<li><b>Clearing site data.</b> Everything goes: the bed, the plans and the language choice.</li>
+<li><b>Months with nothing in them.</b> In July and August almost nothing can be sown, so the list says <code>No packet is sown in this month.</code> That is correct, not a fault.</li>
+</ul>
+
+<hr class="split">
+
+<div class="ar">
+<h2>١. الصفحة دي إيه</h2>
+<p>تقويم البذر صفحة واحدة فيها شاشتين ودليل. الشاشة الأولى هي الباكتات: تمن باكتات بذر، كل واحد بيقول بينزل في أنهي شهور، وكام يوم ياخد من الزرع لحد الحصاد، وقد إيه عرض في الحوض الواحدة عايزة. الشاشة التانية هي حوضك: الباكتات اللي علّمتها، والعرض اللي اتاخد، والعرض اللي فاضي، وخطة محفوظة برقم تقدر تقوله لحد.</p>
+<p>كل حاجة بيانات تجريبية. التمن باكتات والشهور والحوض سجلات نموذجية بتتحفظ في المتصفح ده. مفيش حاجة بتتطلب، ومفيش حاجة بتتدفع، و01203151804 رقم للتواصل بس.</p>
+<div class="note">مفيش حاجة بتخرج من المتصفح ده. مفيش حساب، ومفيش اتصال بسيرفر، ومفيش إيميل. لو مسحت بيانات الموقع من المتصفح، الحوض والخطط المحفوظة بيروحوا معاها.</div>
+
+<h2>٢. الأزرار بالترتيب اللي هتقابله بيه</h2>
+<table>
+<tr><th>الزرار</th><th>مكتوب عليه</th><th>بيعمل إيه</th></tr>
+<tr><td>زرار اللغة</td><td><code>العربية</code> / <code>English</code></td><td>بيقلب الصفحة كلها بين الإنجليزي والعربي. في العربي الصفحة بتتقلب من اليمين للشمال والزرار بيبقى مكتوب عليه <code>English</code>.</td></tr>
+<tr><td>تبويب الباكتات</td><td><code>الباكتات</code></td><td>بيفتح شاشة البذر: لستة الشهر الحالي، وشريط السنة، والتمن باكتات.</td></tr>
+<tr><td>تبويب حوضي</td><td><code>حوضي</code></td><td>بيفتح شاشة الحوض: العرض المتاخد، والعرض الفاضي، والباكتات اللي في الحوض، وزرار الحفظ، والخطط المحفوظة.</td></tr>
+<tr><td>تبويب الدليل</td><td><code>دليل</code></td><td>بيفتح الورقة دي.</td></tr>
+<tr><td>زرار الإضافة على الباكت</td><td><code>ضيف للحوض</code></td><td>بيحط الباكت في الحوض. الزرار بيبقى مكتوب عليه <code>في الحوض</code> وعرضه بيتحسب.</td></tr>
+<tr><td>نفس الزرار تاني</td><td><code>في الحوض</code></td><td>بيشيل الباكت من الحوض ويرجّع عرضه. هو زرار بيقلب، مش عدّاد: الباكت يا في الحوض يا مش فيه.</td></tr>
+<tr><td>زرار الحفظ</td><td><code>احفظ الحوض</code></td><td>بيحفظ الحوض اللي قدامك كخطة، وبيطبع رقمها فوق الخطط المحفوظة.</td></tr>
+<tr><td>لينك الدليل في الفوتر</td><td><code>طريقة استخدام تقويم البذر (PDF)</code></td><td>بيفتح الورقة دي تاني.</td></tr>
+<tr><td>لينك واتساب في الفوتر</td><td><code>WhatsApp</code></td><td>بيفتح شات مع 01203151804 في تاب جديد.</td></tr>
+</table>
+
+<h2>٣. كارت الباكت بيقول إيه</h2>
+<p>كل كارت فيه أربع حاجات بالترتيب: الاسم، والاسم العلمي بالحروف اللاتينية، وسطر فيه رقمين، وشريط فيه اتناشر خانة للشهور.</p>
+<ul>
+<li>سطر الأرقام مكتوب كده: <code>٧٥ يوم للحصاد · ٥٠ سم بين كل واحدة</code>. الأول هو الأيام من الزرع لحد القطف. التاني هو العرض اللي الواحدة عايزاه في الحوض.</li>
+<li>الاتناشر خانة هما يناير لحد ديسمبر. الخانة الملوّنة شهر الباكت بينزل فيه، والفاضية شهر مش بينزل فيه. الخانة شايلة رقم الشهر، فالخانة الرابعة الملوّنة من اليمين هي أبريل.</li>
+<li>الشهر الحالي متعلّم في شريط السنة اللي فوق، ولستة <code>ازرع الشهر ده</code> بتوري الباكتات اللي شريطها فيه الشهر ده ملوّن بس.</li>
+</ul>
+
+<h3>كل باكت وأرقامه</h3>
+<table>
+<tr><th>الباكت</th><th>الاسم العلمي</th><th>يوم للحصاد</th><th>عرض الواحدة</th><th>بينزل في</th></tr>
+<tr><td>طماطم</td><td>Solanum lycopersicum</td><td>٧٥</td><td>٥٠ سم</td><td>فبراير، مارس، سبتمبر، أكتوبر</td></tr>
+<tr><td>خيار</td><td>Cucumis sativus</td><td>٥٥</td><td>٤٠ سم</td><td>مارس، أبريل، مايو</td></tr>
+<tr><td>خس</td><td>Lactuca sativa</td><td>٤٥</td><td>٢٥ سم</td><td>سبتمبر، أكتوبر، نوفمبر، فبراير، مارس</td></tr>
+<tr><td>فجل</td><td>Raphanus sativus</td><td>٢٥</td><td>١٠ سم</td><td>أكتوبر، نوفمبر، ديسمبر، فبراير، مارس، أبريل</td></tr>
+<tr><td>فول</td><td>Vicia faba</td><td>١٢٠</td><td>٢٠ سم</td><td>أكتوبر، نوفمبر، ديسمبر</td></tr>
+<tr><td>بصل</td><td>Allium cepa</td><td>١٥٠</td><td>١٢ سم</td><td>نوفمبر، ديسمبر، يناير</td></tr>
+<tr><td>كزبرة</td><td>Coriandrum sativum</td><td>٤٠</td><td>١٥ سم</td><td>مارس، أبريل، أكتوبر، نوفمبر</td></tr>
+<tr><td>ريحان</td><td>Ocimum basilicum</td><td>٦٠</td><td>٢٠ سم</td><td>أبريل، مايو، يونيو</td></tr>
+</table>
+
+<h2>٤. حساب الحوض</h2>
+<p>عرض الحوض ١٢٠ سم. ومن الرقم ده بيطلع رقمين:</p>
+<ul>
+<li><b>متاخد</b> هو مجموع عرض كل باكت في الحوض.</li>
+<li><b>فاضي</b> هو ١٢٠ ناقص المجموع ده.</li>
+</ul>
+<p>الاتنين بيطبعوا في سطر واحد فوق في شاشة الحوض: <code>عرض الحوض: ١٢٠ سم · متاخد ٨٥ سم · فاضي ٣٥ سم</code>. وكل باكت في اللستة تحت بيكرر عرضه، فتقدر تجمعهم بنفسك وتطلع نفس الرقم.</p>
+<div class="note">الصفحة مش بتمنعك إنك تعدّي. لو ضفت طماطم وفول وبصل، يبقى ٥٠ + ٢٠ + ١٢ = ٨٢ سم والسطر بيقول <code>فاضي ٣٨ سم</code>؛ ولو زوّدت بصل تاني السطر هيوري رقم بالسالب مش تحذير. ده حساب تجريبي، مش مخطط بقواعد. القراية الأمينة إن الحوض بياخد ١٢٠ سم والصفحة بتوريك عدّيت بكام.</div>
+
+<h2>٥. مثال كامل، من حوض فاضي لحد رقم</h2>
+<ol>
+<li>افتح الصفحة. الحوض فاضي وشاشة الحوض بتقول <code>مفيش حاجة في الحوض لسه.</code></li>
+<li>في شاشة الباكتات دوس <code>ضيف للحوض</code> على طماطم. الزرار بيبقى <code>في الحوض</code>.</li>
+<li>دوس <code>ضيف للحوض</code> على خس، وبعدها على فجل.</li>
+<li>افتح <code>حوضي</code>. السطر بيقول <code>عرض الحوض: ١٢٠ سم · متاخد ٨٥ سم · فاضي ٣٥ سم</code>، لأن ٥٠ + ٢٥ + ١٠ = ٨٥ و١٢٠ − ٨٥ = ٣٥. واللستة تحته بتوري طماطم ٥٠ سم، وخس ٢٥ سم، وفجل ١٠ سم.</li>
+<li>دوس <code>احفظ الحوض</code>. بيطلع رقم فوق الخطط المحفوظة: <code>SDP-26-0001</code>. ولستة الخطط بيزيد فيها سطر مكتوب عليه <code>SDP-26-0001 · طماطم، خس، فجل</code> وجنبه ٨٥ سم.</li>
+<li>دوس <code>احفظ الحوض</code> تاني على نفس الحوض، وهتاخد <code>SDP-26-0002</code>: كل حفظة خطة جديدة، حتى لو مفيش حاجة اتغيرت.</li>
+</ol>
+<p>الرقم بيتبني من السنة وعدد الخطط المحفوظة: <code>SDP</code>، وبعدها آخر رقمين من السنة، وبعدها عدّاد أربع خانات بيبدأ من <code>0001</code>. ده مُعرّف، فبيفضل بحروف وأرقام لاتينية في اللغتين.</p>
+
+<h3>الغلطة الوحيدة اللي الصفحة بتوريها</h3>
+<table>
+<tr><th>إمتى</th><th>الرسالة بالإنجليزي</th><th>الرسالة بالعربي</th></tr>
+<tr><td>دوست <code>احفظ الحوض</code> ومفيش حاجة في الحوض</td><td>Add something to the bed first.</td><td>ضيف حاجة للحوض الأول.</td></tr>
+</table>
+<p>مفيش غلطات تانية، لأن مفيش خانات تتكتب. والحالات الفاضية رسايل مش غلطات: <code>مفيش حاجة في الحوض لسه.</code> في لستة الحوض، و<code>مفيش خطط محفوظة لسه.</code> تحت الخطط، و<code>مفيش باكت بينزل الشهر ده.</code> لما الشهر الحالي مفيهوش باكت.</p>
+
+<h2>٦. حاجات تستاهل تعرفها</h2>
+<ul>
+<li><b>باكت مرتين.</b> دوس <code>في الحوض</code> بيشيله. مش ممكن تعدّ الباكت مرتين بالدوس تاني؛ العرض بيرجع ينقص.</li>
+<li><b>لو عملت ريفريش.</b> الحوض محفوظ في المتصفح ده، فالريفريش بيرجّعه. والخطط محفوظة بنفس الطريقة.</li>
+<li><b>لو غيّرت اللغة.</b> الحوض والخطط بيفضلوا زي ما هما، الكلام بس اللي بيتغير. والرقم بيفضل لاتيني.</li>
+<li><b>لو مسحت بيانات الموقع.</b> كل حاجة بتروح: الحوض والخطط واختيار اللغة.</li>
+<li><b>شهور مفيهاش حاجة.</b> في يوليو وأغسطس تقريباً مفيش حاجة تنزل، فاللستة بتقول <code>مفيش باكت بينزل الشهر ده.</code> ده صح، مش عيب.</li>
+</ul>
+</div>
+
+<footer>
+<p>SEED · sowing calendar · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804 · sample records only, kept in this browser.</p>
+</footer>
+</div>
+</body>
+</html>
