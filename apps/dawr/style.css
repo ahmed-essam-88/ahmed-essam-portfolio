@@ -27,9 +27,10 @@ input{width:100%;font:inherit;font-family:"Courier New",monospace;font-size:16px
 .go{width:100%;font:inherit;font-size:15px;font-weight:800;background:var(--lime);color:#1C1F26;border:0;border-radius:10px;padding:12px;cursor:pointer;margin-top:16px}
 .err{color:#FFA48F;font-size:13px;margin:6px 0 0}
 .ok{color:#BFE07A;font-size:13px;margin:8px 0 0;font-weight:800}
-.figs{display:flex;flex-wrap:wrap;justify-content:space-between;gap:18px;margin:16px 0 0;border-top:1px dashed var(--line);padding-top:14px}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:16px 0 0;border-top:1px dashed var(--line);padding-top:14px}
 .fig{min-width:0}
-.fig b{display:block;font-family:"Courier New",monospace;font-size:26px;font-weight:700}
+.fig .flab{font-size:9.5px;line-height:1.3;margin:0 0 4px}
+.fig b{display:block;font-family:"Courier New",monospace;font-size:24px;font-weight:700}
 .fig:first-child b{color:var(--lime)}
 .fig:last-child b{color:var(--violet)}
 table{width:100%;border-collapse:collapse;font-size:13px;background:var(--panel)}
@@ -41,6 +42,7 @@ td button{font:inherit;font-size:12px;border:1px solid var(--line);background:#1
 footer{padding:20px 18px 0;margin-top:24px;border-top:1px solid var(--line);color:var(--mute);font-size:13px}
 footer p{margin:0 0 6px}
 a{color:var(--ink)}
+footer a{text-decoration:none;border-bottom:1px solid var(--mute)}
 html[dir="rtl"] body{font-family:"Segoe UI",Tahoma,Arial,sans-serif}
 html[dir="rtl"] .kick,html[dir="rtl"] .flab,html[dir="rtl"] .strip,html[dir="rtl"] th{font-family:"Segoe UI",Tahoma,Arial,sans-serif;letter-spacing:0}
 html[dir="rtl"] .chip,html[dir="rtl"] .fig b,html[dir="rtl"] td.num,html[dir="rtl"] input,html[dir="rtl"] .brand b,html[dir="rtl"] .brand span{font-family:"Segoe UI",Tahoma,Arial,sans-serif;letter-spacing:0}

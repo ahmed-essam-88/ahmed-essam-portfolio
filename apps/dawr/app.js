@@ -103,10 +103,12 @@
       var p3 = [cx + rIn * Math.cos(a1), cy - rIn * Math.sin(a1)];
       var p4 = [cx + rIn * Math.cos(a0), cy - rIn * Math.sin(a0)];
       var large = (Math.abs(a1 - a0) > Math.PI) ? 1 : 0;
+      var sweepOut = (a1 < a0) ? 1 : 0;
+      var sweepIn = 1 - sweepOut;
       var d = 'M ' + p1[0].toFixed(1) + ' ' + p1[1].toFixed(1) +
-        ' A ' + rOut + ' ' + rOut + ' 0 ' + large + ' 0 ' + p2[0].toFixed(1) + ' ' + p2[1].toFixed(1) +
+        ' A ' + rOut + ' ' + rOut + ' 0 ' + large + ' ' + sweepOut + ' ' + p2[0].toFixed(1) + ' ' + p2[1].toFixed(1) +
         ' L ' + p3[0].toFixed(1) + ' ' + p3[1].toFixed(1) +
-        ' A ' + rIn + ' ' + rIn + ' 0 ' + large + ' 1 ' + p4[0].toFixed(1) + ' ' + p4[1].toFixed(1) + ' Z';
+        ' A ' + rIn + ' ' + rIn + ' 0 ' + large + ' ' + sweepIn + ' ' + p4[0].toFixed(1) + ' ' + p4[1].toFixed(1) + ' Z';
       var fill = '#232833', stroke = '#3A4150', sw = 1.5;
       if (i === c.pos) { fill = '#A3C644'; stroke = '#A3C644'; }
       else if (i === c.nextPos) { fill = '#232833'; stroke = '#7B6CF6'; sw = 2.5; }
