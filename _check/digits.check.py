@@ -9,7 +9,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from cdp import WS
 PORT = 9522
 BASE = "http://127.0.0.1:3999"
-SITES = "warsha karim salama najjar mahatta nomra dokkan siyana qitaa shagara marad maqha arshif maqam matbaa khiyata furn nazzar masbagha tajleed zugag tali sabgha tibaa makhzan thallaja".split()
+SITES = "warsha karim salama najjar mahatta nomra dokkan siyana qitaa shagara marad maqha arshif maqam matbaa khiyata furn nazzar masbagha tajleed zugag tali sabgha tibaa makhzan thallaja misaha mizan dabbagh marakib hamam makharta mashgha kahroba samak shabaka mabraz ward balat hallaq".split()
 APPS = "daman safqa taqseem miqdar nawm saqaf lamba jura sandoq moun loom tadhkira till seed zahma qirsh miftah saboora sharit".split()
 ITEMS = [(s, "sites") for s in SITES] + [(a, "apps") for a in APPS]
 

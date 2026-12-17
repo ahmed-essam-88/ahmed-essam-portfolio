@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>HALLAQ · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Trebuchet MS",Arial,sans-serif;color:#26303A;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #D3DBE0;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt}
+th,td{border:1px solid #D3DBE0;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#E9EEF2}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#E9EEF2;padding:0 .6mm}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #C0392B;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#6F7C86;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>HALLAQ · حلاق</h1><p class="k">Barber queue · طابور حلاق · 01203151804</p></div>
+
+<h1>How to use HALLAQ</h1>
+<p>HALLAQ works out when the barber will get to you and what the visit costs. You pick the services, say how many people are waiting in front of you and the hour you sit down; the page gives the minutes, the clock you are out and the price. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample shop. The services, the queue and the tickets are demo records kept in this browser. Nobody is cut and nothing is charged. 01203151804 is a contact number only, not a number to transfer to.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Chair</td><td>The row of chairs, the three service chips, the two fields and the three figures. This is where a visit is worked out.</td></tr>
+<tr><td>Tickets</td><td>Every ticket saved in this browser, newest first, with the reference, the services, the people ahead, the minutes, the clock, the price and the day. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The chairs</h2>
+<p>The pane draws six chairs from the front, on a line of floor. The chairs at the head of the queue are drawn in barber red and the empty ones in grey, so the red chairs are the people in front of you. The queue runs left to right in English and right to left in Arabic, because that is the way each language reads. The line under the chairs names the services you picked and how many people are ahead.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Service chips</td><td>Haircut, thirty minutes, 60 EGP. Beard, fifteen minutes, 40. Facial, twenty five minutes, 80. Any combination, and a chip that is on is brass coloured.</td><td>Pick at least one service.</td></tr>
+<tr><td>People ahead</td><td>A whole number of people from 0 to 6. Each one takes a quarter of an hour.</td><td>Enter people ahead in whole people, from 0 to 6.</td></tr>
+<tr><td>Sit down at</td><td>A whole hour from 9 to 20, on the twenty four hour clock. The hour is when you take the chair, not when you arrive.</td><td>Enter an hour from 9 to 20. If the visit would run past nine at night: That lands past nine at night, and the shop is shut by then.</td></tr>
+</table>
+<p>The figures follow as you type and as you tap the chips, and an invalid field leaves the last valid figures standing. The errors appear under their own fields when you press the button.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Minutes</td><td>The minutes of every service you picked, added together, plus a quarter of an hour for each person ahead of you.</td></tr>
+<tr><td>Out at</td><td>The hour you sit down plus those minutes, written as a clock time. If that reaches nine at night the shop is shut and the figure prints a dash instead of a time.</td></tr>
+<tr><td>Price (EGP)</td><td>The prices of the services you picked, added together. The queue costs nothing; only the services do.</td></tr>
+</table>
+<p>The queue is the clock here. A haircut and a beard is forty five minutes of chair, but with two people in front of you it is seventy five minutes from the moment you sit down.</p>
+
+<h2>5. Take the chair and save a ticket</h2>
+<p>The button checks the three things above. If they pass it saves a ticket and shows <b>Ticket saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
+<p>A ticket keeps its reference, the services, the people ahead, the minutes, the clock you are out and the price, and the day it was saved. The reference is <code>HLQ-26-0001</code>, then <code>HLQ-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Services</th><th>Ahead</th><th>Sit down</th><th>Minutes</th><th>Out at</th><th>Price</th></tr>
+<tr><td>Haircut + beard</td><td>2</td><td>10</td><td>75</td><td>11:15</td><td>100 EGP</td></tr>
+<tr><td>Facial</td><td>0</td><td>12</td><td>25</td><td>12:25</td><td>80 EGP</td></tr>
+<tr><td>Haircut + beard + facial</td><td>6</td><td>9</td><td>160</td><td>11:40</td><td>180 EGP</td></tr>
+<tr><td>Beard</td><td>6</td><td>18</td><td>105</td><td>19:45</td><td>40 EGP</td></tr>
+<tr><td>Haircut + beard + facial</td><td>6</td><td>20</td><td>160</td><td>a dash, the shop is shut</td><td>180 EGP</td></tr>
+</table>
+<p>Check the first row by hand: a haircut is thirty and a beard fifteen, so forty five minutes of chair; two people ahead add thirty more, so seventy five. Sitting down at ten o'clock, seventy five minutes later is a quarter past eleven, and the price is sixty and forty, a hundred. The third row is the longest visit the page allows: thirty and fifteen and twenty five is seventy minutes, six people ahead add ninety, so an hour and forty minutes, and from nine o'clock that is twenty to twelve. The last row is the same visit from eight in the evening: an hour and forty from eight is twenty to eleven at night, the shop shuts at nine, so the page prints a dash for the clock and refuses to save.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>7 ahead:</b> rejected with the error under the field, and nothing is saved. Six is the most the page takes, because the drawing has six chairs.</li>
+<li><b>0 ahead:</b> allowed. You are next, so the minutes are just the services.</li>
+<li><b>No service picked:</b> rejected with <b>Pick at least one service.</b> The price would be zero and there would be nothing to book.</li>
+<li><b>8 or 21 on the hour:</b> rejected with the hour error. The shop opens at nine and the page takes hours up to eight in the evening.</li>
+<li><b>A visit that runs past nine at night:</b> refused, with its own sentence, and the clock figure prints a dash. Nothing is saved, and the dash is the page saying it cannot promise a time it does not have.</li>
+<li><b>Same visit, later hour:</b> a beard with six ahead is an hour and forty five; from six in the evening that is a quarter to eight, still inside the day, and it saves.</li>
+<li><b>Tickets with none saved:</b> shows <b>No tickets yet. Take the chair and it lands here.</b></li>
+<li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Tickets tab. There is no undo.</li>
+<li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, the chairs run from the right, and every figure is written in Arabic-Indic digits (٧٥ not 75). The two fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. References such as <code>HLQ-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, الدقايق and السعر (جنيه), so each figure stays a clean number, and the currency is EGP in English and جنيه in Arabic.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام حلاق</h1>
+<p>حلاق بيحسب امتى الحلاق هيوصلك والحلقة هتتكلف كام. بتختار الخدمات، وبتقول كام واحد قدامك والساعة اللي بتقعد فيها؛ والصفحة بتطلع الدقايق والساعة اللي بتخرج فيها والسعر. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده محل تجريبي. الخدمات والطابور والتذاكر سجلات تجريبية محفوظة في المتصفح ده. مفيش حد بيتحلق ولا فلوس بتتحصل. 01203151804 رقم للتواصل بس، مش رقم للتحويل.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الكرسي</td><td>صف الكراسي وتلات شيبس للخدمات والخانتين والتلات أرقام. هنا الحلقة بتتحسب.</td></tr>
+<tr><td>التذاكر</td><td>كل تذكرة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والخدمات واللي قدامك والدقايق والساعة والسعر واليوم. كل واحدة ينفع تتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الكراسي</h2>
+<p>البانة بترسم ست كراسي من قدام على خط أرضية. الكراسي اللي في أول الطابور بتترسم أحمر حلاق والباقي رمادي، فالكراسي الحمرا هما اللي قدامك. والطابور ماشي من الشمال لليمين في الإنجليزي ومن اليمين للشمال في العربي، لأن ده اتجاه القراية في كل لغة. والسطر تحت الكراسي بيسموا الخدمات اللي اخترتها وكام واحد قدامك.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>شيبس الخدمات</td><td>قص شعر، تلاتين دقيقة، ٦٠ جنيه. دقن، خمستاشر دقيقة، ٤٠. تنظيف بشرة، خمسة وعشرين دقيقة، ٨٠. أي تشكيلة، والشيبس اللي شغال لونه نحاسي.</td><td>اختار خدمة واحدة على الأقل.</td></tr>
+<tr><td>اللي قدامك</td><td>رقم صحيح من ٠ لـ ٦. كل واحد بياخد ربع ساعة.</td><td>اكتب عدد اللي قدامك بالأرقام الصحيحة، من ٠ لـ ٦.</td></tr>
+<tr><td>بتقعد الساعة</td><td>ساعة صحيحة من ٩ لـ ٢٠ على نظام الأربعة وعشرين ساعة. الساعة دي وقت ما تقعد على الكرسي، مش وقت ما توصل.</td><td>اكتب ساعة من ٩ لـ ٢٠. ولو الحلقة هتعدي تسعة بالليل: الوقت ده بيعدي تسعة بالليل، والمحل بيقفل قبلها.</td></tr>
+</table>
+<p>الأرقام بتتحرك وانت بتكتب وانت بتدوس على الشيبس، والخانة الغلط بتسيب آخر أرقام صحيحة زي ما هي. والخطأ بيظهر تحت خانته لما تدوس على الزرار.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>الدقايق</td><td>دقايق كل خدمة اخترتها، مجموعين، زائد ربع ساعة لكل واحد قدامك.</td></tr>
+<tr><td>الخروج</td><td>الساعة اللي بتقعد فيها زائد الدقايق، مكتوبة كساعة. ولو وصلت تسعة بالليل المحل بيقفل والرقم بيطبع شرطة بدل الساعة.</td></tr>
+<tr><td>السعر (جنيه)</td><td>أسعار الخدمات اللي اخترتها، مجموعين. الطابور مجاني؛ الخدمات بس هي اللي بفلوس.</td></tr>
+</table>
+<p>الطابور هو الساعة هنا. قص الشعر والدقن خمسة وأربعين دقيقة على الكرسي، بس مع اتنين قدامك بيبقوا خمسة وسبعين دقيقة من لحظة ما تقعد.</p>
+
+<h2>٥. اقعد واحفظ التذكرة</h2>
+<p>الزرار بيتأكد من التلاتة اللي فوق. لو عدّوا بيحفظ تذكرة وبيكتب <b>التذكرة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة اللي وقعت.</p>
+<p>التذكرة بتحفظ رقمها والخدمات واللي قدامك والدقايق والساعة اللي بتخرج فيها والسعر، واليوم اللي اتحفظت فيه. والرقم بيبقى <code>HLQ-26-0001</code> وبعده <code>HLQ-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>الخدمات</th><th>قدامك</th><th>بتقعد</th><th>الدقايق</th><th>الخروج</th><th>السعر</th></tr>
+<tr><td>قص شعر + دقن</td><td>٢</td><td>١٠</td><td>٧٥</td><td>١١:١٥</td><td>١٠٠ جنيه</td></tr>
+<tr><td>تنظيف بشرة</td><td>٠</td><td>١٢</td><td>٢٥</td><td>١٢:٢٥</td><td>٨٠ جنيه</td></tr>
+<tr><td>قص شعر + دقن + تنظيف بشرة</td><td>٦</td><td>٩</td><td>١٦٠</td><td>١١:٤٠</td><td>١٨٠ جنيه</td></tr>
+<tr><td>دقن</td><td>٦</td><td>١٨</td><td>١٠٥</td><td>١٩:٤٥</td><td>٤٠ جنيه</td></tr>
+<tr><td>قص شعر + دقن + تنظيف بشرة</td><td>٦</td><td>٢٠</td><td>١٦٠</td><td>شرطة، المحل مقفول</td><td>١٨٠ جنيه</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: قص الشعر تلاتين والدقن خمستاشر، يعني خمسة وأربعين دقيقة على الكرسي؛ واتنين قدامك بيزوّدوا تلاتين كمان، يعني خمسة وسبعين. ولو قعدت الساعة عشرة، خمسة وسبعين دقيقة بعدها = الواحدة وربع، والسعر ستين وأربعين = مية. والصف التالت أطول حلقة بتقبلها الصفحة: تلاتين وخمستاشر وخمسة وعشرين = سبعين دقيقة، وستة قدامك بيزوّدوا تسعين، يعني ساعة وأربعين، ومن تسعة الصبح يبقى تلتة إلا تلت. وآخر صف نفس الحلقة من تمانية بالليل: ساعة وأربعين من تمانية = تلتة إلا ربع بالليل، والمحل بيقفل تسعة، فالصفحة بتطبع شرطة بدل الساعة وبترفض تحفظ.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>٧ قدامك:</b> مرفوض والخطأ بيظهر تحت الخانة، ومفيش حاجة بتتحفظ. أقصى عدد الصفحة بتقبله ستة، لأن الرسم فيه ست كراسي.</li>
+<li><b>٠ قدامك:</b> مقبول. انت اللي جاي، فالدقايق هي دقايق الخدمات بس.</li>
+<li><b>من غير خدمة:</b> مرفوض بـ <b>اختار خدمة واحدة على الأقل.</b> السعر هيبقى صفر ومفيش حاجة تتحجز.</li>
+<li><b>٨ أو ٢١ في الساعة:</b> مرفوض بخطأ الساعة. المحل بيفتح تسعة والصفحة بتقبل ساعات لحد تمانية بالليل.</li>
+<li><b>حلقة بتعدي تسعة بالليل:</b> مرفوضة بجملتها، ورقم الخروج بيطبع شرطة. مفيش حاجة بتتحفظ، والشرطة هي الصفحة وهي بتقول إنها مش قادرة توعد بوقت مش موجود.</li>
+<li><b>نفس الحلقة بساعة متأخرة:</b> دقن مع ستة قدامك = ساعة وخمسة وأربعين؛ من ستة بالليل يبقى تلتة إلا ربع، لسه جوه اليوم، وبتتحفظ.</li>
+<li><b>التذاكر من غير حاجة:</b> بيكتب <b>مفيش تذاكر لسه. اقعد على الكرسي وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> التذكرة بتروح على طول و<b>التذكرة اتحذفت.</b> بيظهر فوق تبويب التذاكر. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التذاكر بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، والكراسي بتبدأ من الشمال، وكل رقم بيتكتب أرقام لاتينية (75 مش ٧٥). والخانتين بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. والأرقام المرجعية زي <code>HLQ-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Minutes و Price (EGP)، فكل رقم بيفضل رقم نضيف، والعملة في الإنجليزي EGP دايمًا.</p>
+</div>
+</body>
+</html>
