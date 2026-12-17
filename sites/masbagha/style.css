@@ -39,6 +39,7 @@ html[dir="rtl"] .wire .hd{letter-spacing:0;text-transform:none;font-size:13px}
 .tag input{width:100%;font:inherit;font-size:15px;text-align:center;padding:7px 6px;border:1px solid var(--rule);border-radius:2px;background:#fff;color:var(--ink)}
 .tag .ln{font-family:"ar-digits",ui-monospace,monospace;font-size:16px;color:var(--stitch);text-align:end}
 .tag.foot{background:#EDF3F6;border-top:2px solid var(--ink)}
+.tag.foot::before{display:none}
 .tag.foot .nm{font-family:"ar-digits",ui-monospace,monospace;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);padding-inline-start:0}
 html[dir="rtl"] .tag.foot .nm{letter-spacing:0;text-transform:none;font-size:14px}
 .tag.foot .pc{font-size:13px;color:var(--mute);text-align:center}
