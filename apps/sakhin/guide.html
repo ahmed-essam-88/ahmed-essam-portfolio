@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>SAKHIN · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:Georgia,"Times New Roman",serif;color:#1F3B32;font-size:10.2pt;line-height:1.55;margin:0}
+h1{font-family:"Trebuchet MS",Verdana,sans-serif;font-size:17pt;margin:0 0 2mm}
+h2{font-family:"Trebuchet MS",Verdana,sans-serif;font-size:11pt;margin:6mm 0 2mm;border-bottom:1px solid #1F3B32;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.2pt}
+th,td{border:1px solid #1F3B32;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#F8E8DC}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#F8E8DC;padding:0 .6mm;white-space:nowrap}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.ar h1,.ar h2{font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-weight:800}
+.hd{border-bottom:3px solid #D8622E;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#7B4B6E;font-size:8.8pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>SAKHIN · سخّن</h1><p class="k">Heat time · وقت التسخين · 01203151804</p></div>
+
+<h1>How to use SAKHIN</h1>
+<p>SAKHIN works out how long a tank of water takes to heat. You give the litres, the rise in temperature and the element in kilowatts, and it works out the energy the water needs, the time in minutes and the time in hours. The tank is drawn with its element and a bar for the rise. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample tank. The saved tanks are demo records kept in this browser only. Nothing is sent. 01203151804 is a contact number only, not a number to call a plumber on.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Heat</td><td>The tank, the three fields and the three figures. This is where a heat time is worked out.</td></tr>
+<tr><td>Tanks</td><td>Every tank saved in this browser, newest first, with the reference, the litres, the rise, the element, the energy, the minutes and the hours. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The drawing</h2>
+<p>The drawing is the tank from the front: the case, the water standing in it, the element as a zigzag along the bottom, and a bar beside it that fills to the rise you typed. The bar is full at 70 kelvin, the largest rise the page takes, so a 40 kelvin rise fills a little over half of it. In Arabic the bar moves to the other side and the element mirrors with it.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Tank (litres)</td><td>A whole number of litres from 30 to 500.</td><td>Enter a tank from 30 to 500 litres.</td></tr>
+<tr><td>Heat rise (kelvin)</td><td>A whole number from 10 to 70. A kelvin of rise is the same step as a degree of Celsius, so a tank going from 15 to 55 has a rise of 40.</td><td>Enter a rise from 10 to 70 kelvin.</td></tr>
+<tr><td>Element (kW)</td><td>A number from 1 to 9, whole or with one decimal: 1.5, 2, 2.5, 3.</td><td>Enter an element from 1 to 9 kW.</td></tr>
+</table>
+<p>The drawing and the figures follow as you type, and a field that is out of range leaves the last valid tank standing. The errors appear under their own fields when you press the button, one at a time, in the order litres, rise, element.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Energy (kWh)</td><td>The litres times 4186 joules per kilogram per kelvin times the rise, turned into kilowatt hours, to one decimal. That 4186 is the specific heat of water: the energy one kilogram takes to rise one kelvin.</td></tr>
+<tr><td>Time (minutes)</td><td>The energy in joules divided by the element in watts, which is seconds, then into minutes and rounded to the whole minute.</td></tr>
+<tr><td>Time (hours)</td><td>The same time to one decimal hour.</td></tr>
+</table>
+<p>The line under the drawing gives the litres, the rise and the element, and the line under that repeats them with the minutes. The page assumes no heat lost to the room and no cold water running in while it heats, so the real tank takes a little longer.</p>
+
+<h2>5. Work out the heat time and save it</h2>
+<p>The button checks the three fields. If they pass it saves the tank and shows <b>Tank saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
+<p>A saved tank keeps its reference, the litres, the rise, the element, the energy, the minutes and the hours. The reference is <code>SKH-26-0001</code>, then <code>SKH-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Litres</th><th>Rise</th><th>Element</th><th>Energy</th><th>Minutes</th><th>Hours</th></tr>
+<tr><td>100</td><td>40</td><td>2</td><td>4.7</td><td>140</td><td>2.3</td></tr>
+<tr><td>200</td><td>50</td><td>3</td><td>11.6</td><td>233</td><td>3.9</td></tr>
+<tr><td>30</td><td>30</td><td>9</td><td>1</td><td>7</td><td>0.1</td></tr>
+<tr><td>500</td><td>70</td><td>1</td><td>40.7</td><td>2442</td><td>40.7</td></tr>
+<tr><td>80</td><td>25</td><td>1.5</td><td>2.3</td><td>93</td><td>1.6</td></tr>
+<tr><td>150</td><td>45</td><td>4</td><td>7.8</td><td>118</td><td>2</td></tr>
+</table>
+<p>Check the first row by hand: 100 litres at 4186 joules per kelvin is 418600 joules for each kelvin, and forty kelvin is 16744000 joules, which is 4.65 kilowatt hours, written 4.7. A 2 kW element puts in 2000 joules a second, so the same heat takes 8372 seconds, which is 139.5 minutes, written 140, and 2.3 hours. The third row is the fast case: 30 litres rising 30 kelvin on a 9 kW element is 3767400 joules, 418.6 seconds, seven minutes. The fourth row is the slow case: 500 litres rising 70 kelvin on a 1 kW element is 146510000 joules, 2442 minutes, which is over forty hours.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>A whole number of kilowatt hours:</b> written without a decimal, 1 not 1.0.</li>
+<li><b>A whole number of hours:</b> written without a decimal, 2 not 2.0.</li>
+<li><b>A decimal element:</b> 1.5 and 2.5 are allowed and the time follows the real power.</li>
+<li><b>The smallest tank:</b> 30 litres rising 10 kelvin on a 9 kW element is under a minute of element time, and the minutes figure rounds to 1.</li>
+<li><b>The largest tank:</b> 500 litres rising 70 kelvin on a 1 kW element runs past forty hours.</li>
+<li><b>Heat lost:</b> the page does not count it, so treat every time here as the shortest the tank can take.</li>
+<li><b>Tanks with none saved:</b> shows <b>No tanks yet. Work one out and it lands here.</b></li>
+<li><b>Delete:</b> the tank goes at once and <b>Tank deleted.</b> appears at the top of the Tanks tab. There is no undo.</li>
+<li><b>Reloading:</b> the saved tanks stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, the tank mirrors so its bar sits on the other side, and every figure is written in Arabic-Indic digits (٩ not 9). A decimal point becomes the raised Arabic separator, so 4.7 reads ٤٫٧ and 1.5 reads ١٫٥. The three fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. The litres follow the Arabic number rules: one is لتر واحد, two is لترين, three to ten is لتر and eleven and up takes the singular too, ١٠٠ لتر. References such as <code>SKH-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal never sits beside a thousands figure and 2442 minutes reads ٢٤٤٢ without one. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, الطاقة (كيلووات ساعة) and الوقت (دقيقة), so each figure stays clean.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام سخّن</h1>
+<p>سخّن بيحسب تانك المية بياخد وقت قد إيه عشان يسخّن. بتدي اللترات، وفرق الحرارة، وقدرة السخّان بالكيلووات، وهو بيحسب الطاقة اللي المية محتاجاها، والوقت بالدقايق والوقت بالساعات. والتانك بيترسم بسخّانه وشريط لفرق الحرارة. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده تانك تجريبي. التانكات المحفوظة سجلات تجريبية محفوظة في المتصفح ده بس. مفيش حاجة بتتبعت. 01203151804 رقم للتواصل بس، مش رقم تتصل بيه على سبّاك.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>التسخين</td><td>التانك والتلات خانات والتلات أرقام. هنا وقت التسخين بيتحسب.</td></tr>
+<tr><td>المحفوظ</td><td>كل تانك محفوظ في المتصفح ده، الأحدث الأول، بالرقم واللترات والفرق والسخّان والطاقة والدقايق والساعات. كل واحد ينفع يتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الرسم</h2>
+<p>الرسم التانك من قدام: الجسم، والمية واقفة فيه، والسخّان خط متعرج على القاعدة، وشريط على الجنب بيتملي على قد الفرق اللي كتبته. والشريط بيكمل عند ٧٠ كلفن، أكبر فرق الصفحة بتاخده، ففرق ٤٠ كلفن بيملأ شوية أكتر من نصه. وفي الإنجليزي الشريط بيروح للناحية التانية والسخّان بيتقلب معاه.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>التانك (لتر)</td><td>رقم صحيح باللتر من ٣٠ لـ ٥٠٠.</td><td>اكتب تانك من ٣٠ لـ ٥٠٠ لتر.</td></tr>
+<tr><td>فرق الحرارة (كلفن)</td><td>رقم صحيح من ١٠ لـ ٧٠. والكلفن الواحد زي الدرجة المئوية، فالتانك اللي بيروح من ١٥ لـ ٥٥ فرقه ٤٠.</td><td>اكتب فرق حرارة من ١٠ لـ ٧٠ كلفن.</td></tr>
+<tr><td>السخّان (كيلووات)</td><td>رقم من ١ لـ ٩، صحيح أو بعلامة عشرية واحدة: ١٫٥، ٢، ٢٫٥، ٣.</td><td>اكتب سخّان من ١ لـ ٩ كيلووات.</td></tr>
+</table>
+<p>الرسم والأرقام بيتحركوا وانت بتكتب، والخانة اللي برة المدى بتسيب آخر تانك صحيح زي ما هو. والخطأ بيظهر تحت خانته لما تدوس على الزرار، واحد كل مرة، بترتيب اللترات، الفرق، السخّان.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>الطاقة (كيلووات ساعة)</td><td>اللترات في ٤١٨٦ جول لكل كيلو لكل كلفن في الفرق، متحوّلة لكيلووات ساعة، بعلامة عشرية واحدة. والـ ٤١٨٦ دي الحرارة النوعية للمية: الطاقة اللي الكيلو ياخدها عشان يعلى كلفن واحد.</td></tr>
+<tr><td>الوقت (دقيقة)</td><td>الطاقة بالجول على السخّان بالوات، وده ثواني، وبعدها دقايق مقرّبة للدقيقة الصحيحة.</td></tr>
+<tr><td>الوقت (ساعة)</td><td>نفس الوقت بعلامة عشرية واحدة بالساعات.</td></tr>
+</table>
+<p>والسطر اللي تحت الرسم بيدي اللترات والفرق والسخّان، والسطر اللي تحته بيعيدهم مع الدقايق. والصفحة بتفترض مفيش حرارة بتضيع للاوضة ومفيش مية باردة داخلة وهو بيسخّن، فالتانك الحقيقي بياخد وقت أطول شوية.</p>
+
+<h2>٥. احسب وقت التسخين واحفظه</h2>
+<p>الزرار بيتأكد من التلات خانات. لو عدّوا بيحفظ التانك وبيكتب <b>التانك اتحفظ.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة اللي وقعت.</p>
+<p>والتانك المحفوظ بيحفظ رقمه واللترات والفرق والسخّان والطاقة والدقايق والساعات. والرقم بيبقى <code>SKH-26-0001</code> وبعده <code>SKH-26-0002</code> بترتيب الحفظ؛ وحذف واحد مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>لتر</th><th>الفرق</th><th>السخّان</th><th>الطاقة</th><th>دقايق</th><th>ساعات</th></tr>
+<tr><td>١٠٠</td><td>٤٠</td><td>٢</td><td>٤٫٧</td><td>١٤٠</td><td>٢٫٣</td></tr>
+<tr><td>٢٠٠</td><td>٥٠</td><td>٣</td><td>١١٫٦</td><td>٢٣٣</td><td>٣٫٩</td></tr>
+<tr><td>٣٠</td><td>٣٠</td><td>٩</td><td>١</td><td>٧</td><td>٠٫١</td></tr>
+<tr><td>٥٠٠</td><td>٧٠</td><td>١</td><td>٤٠٫٧</td><td>٢٤٤٢</td><td>٤٠٫٧</td></tr>
+<tr><td>٨٠</td><td>٢٥</td><td>١٫٥</td><td>٢٫٣</td><td>٩٣</td><td>١٫٦</td></tr>
+<tr><td>١٥٠</td><td>٤٥</td><td>٤</td><td>٧٫٨</td><td>١١٨</td><td>٢</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: ١٠٠ لتر على ٤١٨٦ جول لكل كلفن يعني ٤١٨٦٠٠ جول لكل كلفن، وأربعين كلفن يعني ١٦٧٤٤٠٠٠ جول، وده ٤٫٦٥ كيلووات ساعة، بتتكتب ٤٫٧. والسخّان ٢ كيلووات بيحط ٢٠٠٠ جول في الثانية، فنفس الحرارة بتاخد ٨٣٧٢ ثانية، يعني ١٣٩٫٥ دقيقة، بتتكتب ١٤٠، و٢٫٣ ساعة. والصف التالت هو الحالة السريعة: ٣٠ لتر بفرق ٣٠ كلفن على سخّان ٩ كيلووات يعني ٣٧٦٧٤٠٠ جول، ٤١٨٫٦ ثانية، سبع دقايق. والصف الرابع هو الحالة البطيئة: ٥٠٠ لتر بفرق ٧٠ كلفن على سخّان ١ كيلووات يعني ١٤٦٥١٠٠٠٠ جول، ٢٤٤٢ دقيقة، وده أكتر من أربعين ساعة.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>عدد صحيح من الكيلووات ساعة:</b> بيتكتب من غير علامة عشرية، ١ مش ١٫٠.</li>
+<li><b>عدد صحيح من الساعات:</b> بيتكتب من غير علامة عشرية، ٢ مش ٢٫٠.</li>
+<li><b>سخّان بعلامة عشرية:</b> ١٫٥ و٢٫٥ مقبولين والوقت بيمشي على القدرة الحقيقية.</li>
+<li><b>أصغر تانك:</b> ٣٠ لتر بفرق ١٠ كلفن على سخّان ٩ كيلووات أقل من دقيقة، والدقايق بتتقرّب لـ ١.</li>
+<li><b>أكبر تانك:</b> ٥٠٠ لتر بفرق ٧٠ كلفن على سخّان ١ كيلووات بيعدي أربعين ساعة.</li>
+<li><b>الحرارة الضايعة:</b> الصفحة مبتحسبهاش، فخد كل وقت هنا على إنه أقصر وقت ممكن.</li>
+<li><b>التانكات من غير حاجة:</b> بيكتب <b>مفيش تانكات لسه. احسب واحد وهتلاقيه هنا.</b></li>
+<li><b>الحذف:</b> التانك بيروح على طول و<b>التانك اتحذف.</b> بيظهر فوق تبويب المحفوظ. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التانكات بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، والتانك بيتقلب فشريطه يقعد على الناحية التانية، وكل رقم بيتكتب أرقام لاتينية (9 مش ٩). والعلامة العشرية بتبقى نقطة على السطر، فـ ٤٫٧ بتتكتب 4.7 و١٫٥ بتتكتب 1.5. والتلات خانات بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. واللترات بتتكتب 1 litre و100 litres. والأرقام المرجعية زي <code>SKH-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فـ ٢٤٤٢ دقيقة بتتكتب 2442 من غير فاصل، ومستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Energy (kWh) و Time (minutes)، فكل رقم بيفضل رقم نضيف.</p>
+</div>
+</body>
+</html>
