@@ -55,9 +55,9 @@ code{font-family:"Courier New",monospace;font-size:9pt;background:#F3F2EC;paddin
 <tr><th>Figure</th><th>How it is worked out</th></tr>
 <tr><td>Area</td><td>width × depth, in m².</td></tr>
 <tr><td>Perimeter</td><td>2 × (width + depth), in m.</td></tr>
-<tr><td>Diagonal</td><td>The square root of width² + depth², to one decimal place, in m. The decimal is set smaller and raised so the whole metres read first.</td></tr>
+<tr><td>Diagonal</td><td>The square root of width² + depth², to one decimal place, in m. In English the decimal point sits on the baseline at the size of the digits, so 47.2 reads as 47 point 2. In Arabic the Arabic decimal separator is raised with the fraction, as that character is drawn by design, and reads ٤٧٫٢.</td></tr>
 <tr><td>Price (EGP)</td><td>area × the rate of the chosen package, in whole pounds.</td></tr>
-<tr><td>Rate (EGP/m²)</td><td>The rate of the chosen package, repeated beside the price so the figure is never a bare number.</td></tr>
+<tr><td>Rate (EGP/m²)</td><td>The rate of the chosen package as a clean number: the unit is in the label, not on the figure.</td></tr>
 </table>
 <p>The price is the area times the rate, so changing the package changes only the price and the rate, never the geometry.</p>
 
@@ -120,9 +120,9 @@ code{font-family:"Courier New",monospace;font-size:9pt;background:#F3F2EC;paddin
 <tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
 <tr><td>المساحة</td><td>العرض × العمق، بالمتر المربع.</td></tr>
 <tr><td>المحيط</td><td>٢ × (العرض + العمق)، بالمتر.</td></tr>
-<tr><td>الوتر</td><td>جذر (العرض² + العمق²)، لرقم واحد بعد الفاصلة، بالمتر. الكسر مكتوب أصغر ومرفوع فوق، فيبقى المتر الصحيح هو اللي بيتقري الأول.</td></tr>
+<tr><td>الوتر</td><td>جذر (العرض² + العمق²)، لرقم واحد بعد الفاصلة، بالمتر. في العربي فاصلة العشرية العربية مرفوعة مع الكسر زي ما الحرف نفسه مرسوم، وبتتقري ٤٧٫٢. وفي الإنجليزي النقطة قاعدة على السطر بحجم الأرقام، فبتتقري ٤٧٫٢٬ أي ٤٧ فاصلة ٢.</td></tr>
 <tr><td>السعر (جنيه)</td><td>المساحة × فئة الباقة المختارة، بالجنيه الصحيح.</td></tr>
-<tr><td>الفئة (جنيه/م²)</td><td>فئة الباقة المختارة، مكرّرة جانب السعر عشان الرقم ميبقاش رقم سايح لوحده.</td></tr>
+<tr><td>الفئة (جنيه/م²)</td><td>فئة الباقة المختارة كرقم نضيف: الوحدة في اللافتة، مش على الرقم.</td></tr>
 </table>
 <p>السعر هو المساحة في الفئة، فتغيير الباقة بيغيّر السعر والفئة بس، ومش بيغيّر الرسم ولا المساحة ولا المحيط ولا الوتر.</p>
 

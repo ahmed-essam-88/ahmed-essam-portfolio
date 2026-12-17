@@ -51,8 +51,13 @@
   function D(n) { return FMT.dec(n, lang, 1); }
   function split(n) {
     var s = Number(n).toFixed(1).split(".");
-    var d = (lang === "ar" ? "\u066b" : ".") + (lang === "ar" ? FMT.digits(s[1], lang) : s[1]);
-    return { whole: FMT.int(s[0], lang), frac: d };
+    return { whole: FMT.int(s[0], lang), frac: lang === "ar" ? "\u066b" + FMT.digits(s[1], lang) : s[1] };
+  }
+  /* Arabic raises the decimal separator and the fraction (\u066b is that shape by design).
+     English keeps the period on the baseline at digit size, so 47.2 never reads as 47 squared. */
+  function diagHtml(n) {
+    var d = split(n);
+    return lang === "ar" ? d.whole + '<span class="frac">' + d.frac + "</span>" : d.whole + "." + d.frac;
   }
   function load() { try { return JSON.parse(localStorage.getItem(KEY) || "[]"); } catch (e) { return []; } }
   function save() { localStorage.setItem(KEY, JSON.stringify(store)); }
@@ -98,7 +103,6 @@
 
   function viewPlan() {
     var c = calc(form.w, form.d);
-    var dsp = split(c.diag);
     var opts = PACKAGES.map(function (p) {
       return '<option value="' + p.id + '"' + (p.id === form.pkg ? " selected" : "") + ">" + p[lang] + " · " + N(p.rate) + (lang === "ar" ? " جنيه/م²" : " EGP/m²") + "</option>";
     }).join("");
@@ -119,9 +123,9 @@
       '<div class="figs">' +
         fig(t("area"), N(c.area) + (lang === "ar" ? " م²" : " m²")) +
         fig(t("perimeter"), N(c.per) + (lang === "ar" ? " م" : " m")) +
-        fig(t("diagonal"), dsp.whole + '<span class="frac">' + dsp.frac + "</span>" + (lang === "ar" ? " م" : " m")) +
+        fig(t("diagonal"), diagHtml(c.diag) + (lang === "ar" ? " م" : " m")) +
         fig(t("price"), N(c.price), "price") +
-        fig(t("rate"), N(pkg().rate) + (lang === "ar" ? " جنيه/م²" : " EGP/m²")) +
+        fig(t("rate"), N(pkg().rate)) +
       "</div>";
   }
 
@@ -186,14 +190,14 @@
       form.pkg = p.value;
       var pane = document.getElementById("planpane");
       if (pane && !ew && !ed) pane.innerHTML = svgPlan(form.w, form.d, form.bearing);
-      var c = calc(form.w, form.d), dsp = split(c.diag);
+      var c = calc(form.w, form.d);
       var figs = document.querySelectorAll(".figs .fig .v");
       if (figs.length === 5) {
         figs[0].textContent = N(c.area) + (lang === "ar" ? " م²" : " m²");
         figs[1].textContent = N(c.per) + (lang === "ar" ? " م" : " m");
-        figs[2].innerHTML = dsp.whole + '<span class="frac">' + dsp.frac + "</span>" + (lang === "ar" ? " م" : " m");
+        figs[2].innerHTML = diagHtml(c.diag) + (lang === "ar" ? " م" : " m");
         figs[3].textContent = N(c.price);
-        figs[4].textContent = N(pkg().rate) + (lang === "ar" ? " جنيه/م²" : " EGP/m²");
+        figs[4].textContent = N(pkg().rate);
       }
       return !ew && !ed && !eb;
     }
