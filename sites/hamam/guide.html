@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>HAMAM · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Trebuchet MS",Arial,sans-serif;color:#22292E;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #C8D3DA;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt}
+th,td{border:1px solid #B7C4CB;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#F4F8FA}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#F4F8FA;padding:0 .6mm}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #6E7377;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#5F686E;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>HAMAM · حمام</h1><p class="k">Racing loft · برج حمام سباق · 01203151804</p></div>
+
+<h1>How to use HAMAM</h1>
+<p>HAMAM turns a race into a clock time. You give the distance in kilometres, the hour the birds are released and the wind, and the page gives the minutes in the air, the clock time the bird is expected, and the speed the wind leaves it with. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample loft. The winds, the rings and the race tickets are demo records kept in this browser. No bird is released and nothing is charged. 01203151804 is a contact number only, not a number to transfer to.</p>
+
+<h2>1. The two tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Race</td><td>The loft wall, the three inputs and the three figures. This is where a bird is basketed.</td></tr>
+<tr><td>Races</td><td>Every race saved in this browser, newest first, with the ring, the distance, the release hour, the wind, the minutes, the expected clock, the speed and the day it was booked. Each one can be deleted.</td></tr>
+</table>
+<p>Guide opens this document. The last button in the tab row switches the page between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The loft wall</h2>
+<p>The wall is twenty four nest boxes in four rows of six. The box for this bird is filled in clay red and carries its number; every other box is empty. The box is the next free one on the wall, so it moves along as races are saved and it wraps back to one after twenty four. Under the wall two chips name the distance you typed and the ring the race will be saved with.</p>
+
+<h2>3. The inputs</h2>
+<table>
+<tr><th>Field</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Distance (km)</td><td>A whole number of kilometres from 50 to 600.</td><td>Enter a distance in whole kilometres, from 50 to 600.</td></tr>
+<tr><td>Release hour</td><td>A whole hour from 5 to 12, in the morning, written as 05:00 to 12:00.</td><td>Enter a release hour from 5 to 12.</td></tr>
+<tr><td>Wind</td><td>Headwind 10%, headwind 5%, still air, tailwind 5%, tailwind 10%. The wind changes the minutes and the speed, never the distance.</td><td>Choose the wind. (One is always selected, so this cannot appear.)</td></tr>
+</table>
+<p>The error appears under its own field and clears as soon as the value is valid. While a field is invalid the figures keep the last valid race.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Flight time (min)</td><td>The distance divided by the speed the wind leaves: 240 km in still air is 240 minutes, and 240 km into a 10 percent headwind is 267 minutes.</td></tr>
+<tr><td>Expected clock</td><td>The release hour plus the flight time, on a 24 hour clock: released at 07:00 with 240 minutes in the air is expected at 11:00.</td></tr>
+<tr><td>Speed (km/h)</td><td>Sixty kilometres an hour, taken down by a headwind or up by a tailwind: 54 with a 10 percent headwind, 66 with a 10 percent tailwind.</td></tr>
+</table>
+<p>Sixty an hour is the whole model: in still air the kilometres and the minutes are the same number, which is why the distance is never printed twice on the page.</p>
+
+<h2>5. Basket the bird and save race</h2>
+<p>The button checks the two numbers. If they pass it saves a race and shows <b>Race saved.</b>; if not, nothing is saved and the error appears under the field.</p>
+<p>A race keeps its reference, the distance, the release hour, the wind, the minutes, the expected clock, the speed and the day it was booked. The reference is <code>RNG-26-0001</code>, then <code>RNG-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Distance</th><th>Release</th><th>Wind</th><th>Speed</th><th>Flight time</th><th>Expected clock</th></tr>
+<tr><td>240 km</td><td>07:00</td><td>Still air</td><td>60</td><td>240 min</td><td>11:00</td></tr>
+<tr><td>240 km</td><td>07:00</td><td>Headwind 10%</td><td>54</td><td>267 min</td><td>11:27</td></tr>
+<tr><td>100 km</td><td>06:00</td><td>Tailwind 10%</td><td>66</td><td>91 min</td><td>07:31</td></tr>
+<tr><td>600 km</td><td>05:00</td><td>Still air</td><td>60</td><td>600 min</td><td>15:00</td></tr>
+<tr><td>50 km</td><td>12:00</td><td>Headwind 5%</td><td>57</td><td>53 min</td><td>12:53</td></tr>
+</table>
+<p>Check the second row by hand: a 10 percent headwind leaves 54 kilometres an hour, 240 at 54 is 4 hours 27 minutes, so a bird released at 07:00 is expected at 11:27. The last row is the shortest race the fields allow: 50 at 57 is 53 minutes, so 12:53, still the same day.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>49 or 601 in the distance:</b> the field error appears and nothing is saved.</li>
+<li><b>4 or 13 in the hour:</b> the same, with the hour error.</li>
+<li><b>240.5 in the distance:</b> rejected, because the distance is whole kilometres.</li>
+<li><b>A race that runs past midnight:</b> cannot happen with these fields, because the longest race from the latest release is 12:00 plus 600 minutes, which is 22:00.</li>
+<li><b>Races with none saved:</b> shows <b>No races yet. Basket a bird on the Race tab and it lands here.</b></li>
+<li><b>Delete:</b> the race goes at once and <b>Race deleted.</b> appears at the top of the Races tab. There is no undo.</li>
+<li><b>Reloading:</b> the races stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, and every number is written in Arabic-Indic digits (٢٤٠ not 240). References such as <code>RNG-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. A clock time is an isolated left-to-right run so the hour and the minutes never swap places. The labels carry their units, وقت الطيران (دقيقة) and السرعة (كم/س), so each figure stays a clean number.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام حمام</h1>
+<p>حمام بيحوّل السباق لوقت ساعة. بتدي المسافة بالكيلومتر، والساعة اللي الحمام بيتنقل فيها، والريح، والصفحة بتطلع الدقايق في الجو، ووقت الساعة اللي الحمامة متوقعة فيه، والسرعة اللي الريح بتسيبها. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده برج تجريبي. الرياح والحلقات وتذاكر السباق سجلات تجريبية محفوظة في المتصفح ده. مفيش حمامة بتتنقل ولا فلوس بتتحصل. 01203151804 رقم للتواصل بس، مش رقم للتحويل.</p>
+
+<h2>١. التبويبين</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>السباق</td><td>حوش البرج والتلات مدخلات والتلات أرقام. هنا الحمامة بتتحط في القفص.</td></tr>
+<tr><td>السباقات</td><td>كل سباق محفوظ في المتصفح ده، الأحدث الأول، بالحلقة والمسافة وساعة الإطلاق والريح والدقايق والوقت المتوقع والسرعة ويوم الحجز. كل واحد ينفع يتحذف.</td></tr>
+</table>
+<p>الدليل بيفتح المستند ده. وآخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. حوش البرج</h2>
+<p>الحوش أربعة وعشرين عشة في أربع صفوف كل صف ستة. عشة الحمامة دي ملوّنة بالطيني الأحمر وعليها رقمها، والباقي فاضي. والعشة هي أول واحدة فاضية في الحوش، فبتتحرك مع كل سباق بيتحفظ وبترجع لأول واحدة بعد أربعة وعشرين. وتحت الحوش شيبستين بيسموا المسافة اللي كتبتها والحلقة اللي السباق هيتحفظ بيها.</p>
+
+<h2>٣. المدخلات</h2>
+<table>
+<tr><th>الحقل</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>المسافة (كم)</td><td>رقم صحيح بالكيلومتر من ٥٠ لـ ٦٠٠.</td><td>اكتب مسافة بالكيلومتر الصحيح، من ٥٠ لـ ٦٠٠.</td></tr>
+<tr><td>ساعة الإطلاق</td><td>ساعة صحيحة من ٥ لـ ١٢، الصبح، مكتوبة من ٠٥:٠٠ لـ ١٢:٠٠.</td><td>اكتب ساعة إطلاق من ٥ لـ ١٢.</td></tr>
+<tr><td>الريح</td><td>ريح عكسية ١٠٪، ريح عكسية ٥٪، هوا ساكن، ريح معاكسة ٥٪، ريح معاكسة ١٠٪. الريح بتغيّر الدقايق والسرعة، وعمرها ما بتغيّر المسافة.</td><td>اختر الريح. (فيه واحدة مختارة دايمًا، فالخطأ ده مش بيظهر.)</td></tr>
+</table>
+<p>الخطأ بيظهر تحت حقله وبيتشال أول ما القيمة تبقى صح. وطول ما فيه حقل غلط، الأرقام بتفضل على آخر سباق صحيح.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>وقت الطيران (دقيقة)</td><td>المسافة مقسومة على السرعة اللي الريح بتسيبها: ٢٤٠ كم في هوا ساكن = ٢٤٠ دقيقة، و٢٤٠ كم في ريح عكسية ١٠٪ = ٢٦٧ دقيقة.</td></tr>
+<tr><td>الوقت المتوقع</td><td>ساعة الإطلاق زائد وقت الطيران، على ساعة ٢٤: إطلاق ٠٧:٠٠ و٢٤٠ دقيقة في الجو = متوقع ١١:٠٠.</td></tr>
+<tr><td>السرعة (كم/س)</td><td>ستين كيلومتر في الساعة، بتنقص مع الريح العكسية وتزيد مع المعاكسة: ٥٤ مع ريح عكسية ١٠٪، و٦٦ مع ريح معاكسة ١٠٪.</td></tr>
+</table>
+<p>ستين في الساعة هي الموديل كله: في الهوا الساكن الكيلومترات والدقايق نفس الرقم، وعشان كده المسافة مش بتتكتب مرتين في الصفحة.</p>
+
+<h2>٥. حط الحمامة واحفظ السباق</h2>
+<p>الزرار بيتأكد من الرقمين. لو عدّوا بيحفظ سباق وبيكتب <b>السباق اتحفظ.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الحقل.</p>
+<p>السباق بيحفظ رقمه والمسافة وساعة الإطلاق والريح والدقايق والوقت المتوقع والسرعة ويوم الحجز. الرقم بيبقى <code>RNG-26-0001</code> وبعده <code>RNG-26-0002</code> بترتيب الحفظ؛ وحذف واحد مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>المسافة</th><th>الإطلاق</th><th>الريح</th><th>السرعة</th><th>وقت الطيران</th><th>الوقت المتوقع</th></tr>
+<tr><td>٢٤٠ كم</td><td>٠٧:٠٠</td><td>هوا ساكن</td><td>٦٠</td><td>٢٤٠ دقيقة</td><td>١١:٠٠</td></tr>
+<tr><td>٢٤٠ كم</td><td>٠٧:٠٠</td><td>ريح عكسية ١٠٪</td><td>٥٤</td><td>٢٦٧ دقيقة</td><td>١١:٢٧</td></tr>
+<tr><td>١٠٠ كم</td><td>٠٦:٠٠</td><td>ريح معاكسة ١٠٪</td><td>٦٦</td><td>٩١ دقيقة</td><td>٠٧:٣١</td></tr>
+<tr><td>٦٠٠ كم</td><td>٠٥:٠٠</td><td>هوا ساكن</td><td>٦٠</td><td>٦٠٠ دقيقة</td><td>١٥:٠٠</td></tr>
+<tr><td>٥٠ كم</td><td>١٢:٠٠</td><td>ريح عكسية ٥٪</td><td>٥٧</td><td>٥٣ دقيقة</td><td>١٢:٥٣</td></tr>
+</table>
+<p>اتأكد من الصف التاني بإيدك: ريح عكسية ١٠٪ بتسيب ٥٤ كيلومتر في الساعة، و٢٤٠ على ٥٤ = ٤ ساعات و٢٧ دقيقة، فحمامة اتطلقت ٠٧:٠٠ متوقعة ١١:٢٧. والصف الأخير هو أقصر سباق بتقبله الحقول: ٥٠ على ٥٧ = ٥٣ دقيقة، يعني ١٢:٥٣، وفي نفس اليوم.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>٤٩ أو ٦٠١ في المسافة:</b> خطأ الحقل بيظهر ومفيش حاجة بتتحفظ.</li>
+<li><b>٤ أو ١٣ في الساعة:</b> نفس الحكاية، بخطأ الساعة.</li>
+<li><b>٢٤٠٫٥ في المسافة:</b> مرفوض، لأن المسافة كيلومتر صحيح.</li>
+<li><b>سباق بيعدي نص الليل:</b> مش ممكن بالحقول دي، لأن أطول سباق من آخر إطلاق هو ١٢:٠٠ زائد ٦٠٠ دقيقة = ١٠:٠٠ بالليل.</li>
+<li><b>السباقات من غير حاجة:</b> بيكتب <b>مفيش سباقات لسه. حط حمامة من تبويب السباق وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> السباق بيروح على طول و<b>السباق اتحذف.</b> بيظهر فوق تبويب السباقات. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> السباقات بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، وكل رقم بيتكتب أرقام لاتينية (240 مش ٢٤٠). والأرقام المرجعية زي <code>RNG-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ووقت الساعة بيتكتب كوحدة معزولة من الشمال لليمين عشان الساعة والدقايق ميتقلبوش. واللافتات شايلة وحداتها، وقت الطيران (دقيقة) والسرعة (كم/س)، فالرقم نفسه بيفضل نضيف.</p>
+</div>
+</body>
+</html>
