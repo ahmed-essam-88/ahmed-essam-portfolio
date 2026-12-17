@@ -67,7 +67,7 @@ const roomName = (id) => { const r = ROOMS.find((x) => x.id === id); return r ? 
 const KEY = "sandoq.boxes.v1";
 const IT = (i) => (typeof i === "string" ? i : (lang === "ar" ? (i.ar || i.en) : (i.en || i.ar)));
 const NT = (n) => (typeof n === "string" ? n : (lang === "ar" ? (n.ar || n.en) : (n.en || n.ar)));
-const num = (n) => Number(n).toLocaleString(lang === "ar" ? "ar-EG" : "en-GB");
+const num = (n) => FMT.num(n, lang);
 function load() {
   try {
     const raw = localStorage.getItem(KEY);

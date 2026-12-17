@@ -42,8 +42,8 @@ let lang = localStorage.getItem("miqdar.lang") || "en";
 let tool = localStorage.getItem("miqdar.tool") || "paint";
 let vals = {};
 const t = (k) => (UI[k] ? UI[k][lang === "ar" ? 1 : 0] : k);
-const money = (n) => Number(n).toLocaleString("en-US", { maximumFractionDigits: 0 });
-const num = (n) => Number(n).toLocaleString("en-US", { maximumFractionDigits: 2 });
+const money = (n) => FMT.money(n, lang);
+const num = (n) => FMT.num(n, lang);
 
 function applyLang() {
   document.documentElement.lang = lang;

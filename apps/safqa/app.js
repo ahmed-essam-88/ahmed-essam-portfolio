@@ -80,7 +80,7 @@ function renderStart() {
       </div>
     </div>
     <section class="history">
-      <h3>${t("history")} · ${t("saved")}: ${saved.toLocaleString("en-US")} EGP</h3>
+      <h3>${t("history")} · ${t("saved")}: ${FMT.int(saved, lang)} ${lang === "ar" ? "جنيه" : "EGP"}</h3>
       ${list.length ? list.slice(0, 8).map((h) => `<div class="hrow"><span><b>${esc(h.name)}</b> · ${h.price} EGP</span><span class="tag ${h.verdict}">${t(h.verdict)}</span></div>`).join("") : `<p class="empty">${t("empty")}</p>`}
       ${list.length ? `<p style="margin-top:14px"><button class="btn ghost" id="clear" type="button">${t("restart")}</button></p>` : ""}
     </section>`;
@@ -132,7 +132,7 @@ function renderVerdict() {
       <div class="score">${Math.round(score)}</div>
       <span class="tag ${v}">${t(v)}</span>
       <h2>${t(v)}</h2>
-      <p>${v === "buy" ? t("buylines") : t("savedline").replace("{x}", Number(item.price).toLocaleString("en-US"))}</p>
+      <p>${v === "buy" ? t("buylines") : t("savedline").replace("{x}", FMT.int(item.price, lang))}</p>
       <div class="answers" style="grid-template-columns:1fr 1fr;margin-top:22px">
         <button class="btn" id="again" type="button">${t("again")}</button>
         <button class="btn ghost" id="back" type="button">${t("history")}</button>

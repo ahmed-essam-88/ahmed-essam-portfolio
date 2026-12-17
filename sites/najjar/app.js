@@ -48,7 +48,7 @@ const stageName = (id) => { const s = STAGES.find((x) => x[0] === id); return s 
 const finishOf = (id) => FINISH.find((f) => f[0] === id) || FINISH[0];
 const orders = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } };
 const save = (l) => localStorage.setItem(KEY, JSON.stringify(l));
-const money = (n) => Number(n).toLocaleString("en-US");
+const money = (n) => FMT.money(n, lang);
 
 function applyLang() {
   document.documentElement.lang = lang;

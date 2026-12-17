@@ -18,6 +18,9 @@ ITEMS = [(s, "sites") for s in SITES] + [(a, "apps") for a in APPS]
 
 DIR_JS = r"""(()=>{const bad=[];document.querySelectorAll('p,li,div,span,tr,dd,dt,b,strong,em,article,header,footer').forEach(e=>{
   const k=[...e.children];if(k.length<2||k.length>8)return;
+  if(k.some(c=>/^(svg|img|canvas|video|button|input|select|textarea)$/.test(c.tagName.toLowerCase())))return; // positional or interactive child
+  const tops=k.map(c=>{const b=c.getBoundingClientRect();return b.top+b.height/2;});
+  if(Math.max(...tops)-Math.min(...tops)>7)return; // not a single line: card or column, not a row
   if(!/[\u0660-\u0669]/.test(e.textContent||''))return;
   const st=getComputedStyle(e);if(st.direction!=='rtl')return;
   const a=k[0].getBoundingClientRect(),b=k[k.length-1].getBoundingClientRect();

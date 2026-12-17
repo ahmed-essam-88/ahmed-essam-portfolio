@@ -40,7 +40,7 @@ let lastRef = "";
 const t = (k) => (UI[k] ? UI[k][lang === "ar" ? 1 : 0] : k);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const L = (o) => (typeof o === "string" ? o : (lang === "ar" ? (o.ar || o.en) : (o.en || o.ar)));
-const num = (n) => Number(n).toLocaleString("en-GB");
+const num = (n) => FMT.num(n, lang);
 const pk = (id) => PACKETS.find((p) => p.id === id);
 const monthNow = () => new Date().getMonth();
 const KEY = "seed.plans.v1";

@@ -51,7 +51,7 @@ let year = 0, q = "", open = null, frame = 1, lastRef = "";
 const t = (k) => (UI[k] ? UI[k][lang === "ar" ? 1 : 0] : k);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const L = (o) => (typeof o === "string" ? o : (lang === "ar" ? (o.ar || o.en) : (o.en || o.ar)));
-const num = (n) => Number(n).toLocaleString("en-GB");
+const num = (n) => FMT.num(n, lang);
 const yr = (n) => String(n);
 const reelNo = (r) => t("reelWord") + " " + num(r.no);
 const reel = (id) => REELS.find((r) => r.id === id);

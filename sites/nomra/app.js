@@ -60,7 +60,7 @@ const tickets = () => { try { return JSON.parse(localStorage.getItem(TK)) || [];
 const save = (l) => localStorage.setItem(TK, JSON.stringify(l));
 const ymd = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
 const num = (n) => "N-" + String(n).padStart(3, "0");
-const money = (n) => Number(n || 0).toLocaleString("en-US");
+const money = (n) => FMT.int(n, lang);
 
 function applyLang() {
   document.documentElement.lang = lang;

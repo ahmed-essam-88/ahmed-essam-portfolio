@@ -97,7 +97,7 @@ function renderHome(app) {
       <span class="svc"><b>${esc(s[lang].name)}</b><span>${esc(s[lang].note)}</span></span>
       <time><em class="m">${t("coldep")}</em>${s.departs}</time>
       <time><em class="m">${t("colarr")}</em>${s.arrives}</time>
-      <span class="fare"><em class="m">${t("colfare")}</em>${s.fare.toLocaleString("en-US")}<small>${t("from")}</small></span>
+      <span class="fare"><em class="m">${t("colfare")}</em>${FMT.int(s.fare, lang)}<small>${t("from")}</small></span>
       <a class="btn ghost" href="#/book/${s.id}">${t("book")}</a>
     </div>`).join("")}`;
 }
@@ -108,7 +108,7 @@ function renderBook(app, id) {
   app.innerHTML = `
     <a class="btn ghost" href="#/">${t("back")}</a>
     <h1 style="margin-top:16px">${t("bookH")}</h1>
-    <p class="lead">${esc(s[lang].name)} · ${t("yourplat")} ${s.platform} · ${s.departs} → ${s.arrives} · ${t("from")} ${s.fare.toLocaleString("en-US")} EGP</p>
+    <p class="lead">${esc(s[lang].name)} · ${t("yourplat")} ${s.platform} · ${s.departs} → ${s.arrives} · ${t("from")} ${FMT.int(s.fare, lang)} EGP</p>
     <form id="f">
       <div class="grid">
         <label>${t("device")}<input name="device" required maxlength="60" placeholder="${t("devicePh")}"></label>

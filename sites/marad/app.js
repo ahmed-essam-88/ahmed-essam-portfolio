@@ -67,7 +67,7 @@ let room = 0, sel = null;
 const t = (k) => (UI[k] ? UI[k][lang === "ar" ? 1 : 0] : k);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const L = (o) => (typeof o === "string" ? o : (lang === "ar" ? (o.ar || o.en) : (o.en || o.ar)));
-const num = (n) => Number(n).toLocaleString(lang === "ar" ? "ar-EG" : "en-GB");
+const num = (n) => FMT.num(n, lang);
 const yr = (n) => (lang === "ar" ? String(n).replace(/[0-9]/g, (d) => "٠١٢٣٤٥٦٧٨٩"[+d]) : String(n));
 const dg = (v) => (lang === "ar" ? String(v).replace(/[0-9]/g, (d) => "٠١٢٣٤٥٦٧٨٩"[+d]) : String(v));
 const ar2en = (v) => String(v).replace(/[\u0660-\u0669]/g, (d) => String(d.charCodeAt(0) - 0x0660));

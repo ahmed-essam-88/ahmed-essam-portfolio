@@ -60,6 +60,7 @@ const KEYU = "salama.units.v1", KEYB = "salama.bookings.v1";
 let lang = localStorage.getItem("salama.lang") || "en";
 const t = (k) => (UI[k] ? UI[k][lang === "ar" ? 1 : 0] : k);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const sizeText = (s) => (lang === "ar" ? String(s ?? "").replace(/[0-9]/g, (d) => "٠١٢٣٤٥٦٧٨٩"[+d]).replace(/\bkg\b/g, "كجم") : String(s ?? ""));
 const typeName = (id) => { const x = TYPES.find((y) => y[0] === id); return x ? x[lang === "ar" ? 2 : 1] : id; };
 const zoneName = (id) => { const x = ZONES.find((y) => y[0] === id); return x ? x[lang === "ar" ? 2 : 1] : id; };
 const units = () => { try { const v = JSON.parse(localStorage.getItem(KEYU)); return Array.isArray(v) ? v : SEED.slice(); } catch (e) { return SEED.slice(); } };
@@ -119,7 +120,7 @@ function renderHome(app) {
       <h2>${t("all")}</h2>
       <div class="tw"><table><thead><tr><th>${t("code")}</th><th>${t("zone")}</th><th>${t("type")}</th><th>${t("size")}</th><th>${t("last")}</th><th>${t("next")}</th><th>${t("status")}</th><th></th></tr></thead>
       <tbody>${list.map((u) => `<tr class="${st(u) === "late" ? "overdue" : ""}">
-        <td data-label="${t("code")}"><b>${esc(u.code)}</b></td><td data-label="${t("zone")}">${zoneName(u.zone)}</td><td data-label="${t("type")}">${typeName(u.type)}</td><td data-label="${t("size")}">${esc(u.size)}</td>
+        <td data-label="${t("code")}"><b>${esc(u.code)}</b></td><td data-label="${t("zone")}">${zoneName(u.zone)}</td><td data-label="${t("type")}">${typeName(u.type)}</td><td data-label="${t("size")}">${esc(sizeText(u.size))}</td>
         <td data-label="${t("last")}">${esc(dmy(u.last))}</td><td data-label="${t("next")}">${esc(dmy(nextDue(u)))}</td>
         <td data-label="${t("status")}"><span class="light ${st(u)}"></span><span class="tag">${t(st(u))}</span></td>
         <td class="acts"><a class="btn ghost" href="#/book/${u.id}" style="padding:8px 10px;font-size:11px">${t("book")}</a></td>
@@ -130,7 +131,7 @@ function renderHome(app) {
           <label>${t("code")}<input name="code" required maxlength="20" placeholder="EX-061"></label>
           <label>${t("zone")}<select name="zone">${ZONES.map((z) => `<option value="${z[0]}">${z[lang === "ar" ? 2 : 1]}</option>`).join("")}</select></label>
           <label>${t("type")}<select name="type">${TYPES.map((x) => `<option value="${x[0]}">${x[lang === "ar" ? 2 : 1]}</option>`).join("")}</select></label>
-          <label>${t("size")}<input name="size" maxlength="12" placeholder="6 kg"></label>
+          <label>${t("size")}<input name="size" maxlength="12" placeholder="${lang === "ar" ? "٦ كجم" : "6 kg"}"></label>
           <label>${t("installed")}<input name="installed" type="text" inputmode="numeric" autocomplete="off" placeholder="${PH()}" value="${dmy(today())}" required></label>
           <label>${t("last")}<input name="last" type="text" inputmode="numeric" autocomplete="off" placeholder="${PH()}" value="${dmy(today())}" required></label>
         </div>
@@ -154,7 +155,7 @@ function renderBook(app, id) {
     <section class="sheet">
       <a class="btn ghost" href="#/" style="padding:8px 12px;font-size:11px">${t("back")}</a>
       <h2 style="margin-top:18px">${t("formTitle")}</h2>
-      <p class="lead">${esc(u.code)} · ${zoneName(u.zone)} · ${typeName(u.type)} ${esc(u.size)} · ${t("next")}: ${nextDue(u)}</p>
+      <p class="lead">${esc(u.code)} · ${zoneName(u.zone)} · ${typeName(u.type)} ${esc(sizeText(u.size))} · ${t("next")}: ${nextDue(u)}</p>
       <form id="f">
         <div class="grid">
           <label>${t("name")}<input name="name" required maxlength="50"></label>

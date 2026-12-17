@@ -31,11 +31,7 @@ const UI = {
   egp: ["EGP", "جنيه"]
 };
 const K = "saqaf.v1";
-const arNum = (s) => String(s).replace(/[0-9]/g, (d) => "٠١٢٣٤٥٦٧٨٩"[+d]);
-const money = (n) => {
-  const v = Number(n || 0).toLocaleString("en-US", { maximumFractionDigits: 0 });
-  return lang === "ar" ? arNum(v).replace(/,/g, "٬") : v;
-};
+const money = (n) => FMT.int(n, lang);
 let state = load();
 let lang = localStorage.getItem("saqaf.lang") || "en";
 const t = (k) => (UI[k] ? UI[k][lang === "ar" ? 1 : 0] : k);

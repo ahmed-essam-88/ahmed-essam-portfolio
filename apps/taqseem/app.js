@@ -35,7 +35,7 @@ const UI = {
 let lang = localStorage.getItem("taqseem.lang") || "en";
 const t = (k) => (UI[k] ? UI[k][lang === "ar" ? 1 : 0] : k);
 const defaultName = (i) => (lang === "ar" ? "شخص " + (i + 1) : "Person " + (i + 1));
-const money = (n) => Number(n).toLocaleString("en-US", { maximumFractionDigits: 2 });
+const money = (n) => FMT.money(n, lang);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 let state = { bill: 0, people: 2, tip: 10, extra: 0, mode: "even", shares: [], round: false };
 

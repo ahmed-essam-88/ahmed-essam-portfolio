@@ -35,7 +35,7 @@ let lang = localStorage.getItem("till.lang") || "en";
 let counts = {}, who = "", float = String(TILL.openFloat), lastRef = "";
 const t = (k) => (UI[k] ? UI[k][lang === "ar" ? 1 : 0] : k);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const num = (n) => Number(n).toLocaleString("en-GB");
+const num = (n) => FMT.num(n, lang);
 const money = (n) => (lang === "ar" ? num(n) + " " + TILL.currency.ar : num(n) + " " + TILL.currency.en);
 const KEY = "till.slips.v1";
 const slips = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } };

@@ -53,7 +53,7 @@ let pid = localStorage.getItem("loom.pat") || "scarf";
 const t = (k) => (UI[k] ? UI[k][lang === "ar" ? 1 : 0] : k);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
 const L = (o) => (typeof o === "string" ? o : (lang === "ar" ? (o.ar || o.en) : (o.en || o.ar)));
-const num = (n) => Number(n).toLocaleString("en-GB");
+const num = (n) => FMT.num(n, lang);
 const pat = (id) => PATTERNS.find((p) => p.id === id) || PATTERNS[0];
 const KEY = "loom.rows.v1";
 const store = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch (e) { return {}; } };

@@ -51,7 +51,7 @@ const svc = (id) => SERVICES.find((s) => s.id === id);
 const orders = () => { try { return JSON.parse(localStorage.getItem(K)) || []; } catch (e) { return []; } };
 const save = (l) => localStorage.setItem(K, JSON.stringify(l));
 const ymd = (d) => d.getFullYear() + "-" + String(d.getMonth() + 1).padStart(2, "0") + "-" + String(d.getDate()).padStart(2, "0");
-const money = (n) => Number(n || 0).toLocaleString("en-US");
+const money = (n) => FMT.int(n, lang);
 const stName = (s) => t(s === "hanging" ? "hanging" : s === "bench" ? "onbench" : "done");
 
 function applyLang() {

@@ -60,7 +60,7 @@ let justNo = "";
 let lang = localStorage.getItem("tadhkira.lang") || "en";
 const t = (k) => (UI[k] ? UI[k][lang === "ar" ? 1 : 0] : k);
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-const num = (n) => Number(n).toLocaleString("en-GB");
+const num = (n) => FMT.num(n, lang);
 const KEY = "tadhkira.tags.v1";
 const list = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } };
 const save = (l) => localStorage.setItem(KEY, JSON.stringify(l));

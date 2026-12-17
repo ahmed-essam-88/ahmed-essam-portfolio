@@ -132,7 +132,7 @@ function renderStats(list) {
     [list.length, t(list.length === 1 ? "statitems1" : "statitems")],
     [active, t("statactive")],
     [soon, t("statsoon")],
-    [paid.toLocaleString("en-US") + " EGP", t("statpaid")]
+    [FMT.int(paid, lang) + (lang === "ar" ? " جنيه" : " EGP"), t("statpaid")]
   ].map(([v, k]) => `<div class="stat"><b>${v}</b><span>${k}</span></div>`).join("");
 }
 
@@ -151,7 +151,7 @@ function renderList() {
     return `<article class="item">
       <div>
         <h3>${esc(i.name)} <span class="pill ${st}">${statusText(st)}</span></h3>
-        <p class="meta">${catName(i.cat)} · ${t("shop")}: ${esc(i.shop || "—")} · ${t("bought")}: ${esc(dmy(i.bought))}${endDate(i) ? " · " + t("ends") + ": " + dmy(endDate(i)) : ""} · ${Number(i.price || 0).toLocaleString("en-US")} EGP</p>
+        <p class="meta">${catName(i.cat)} · ${t("shop")}: ${esc(i.shop || "—")} · ${t("bought")}: ${esc(dmy(i.bought))}${endDate(i) ? " · " + t("ends") + ": " + dmy(endDate(i)) : ""} · ${FMT.int(i.price, lang)} ${lang === "ar" ? "جنيه" : "EGP"}</p>
         ${i.note ? `<p class="meta">${esc(i.note)}</p>` : ""}
         <div class="log">
           <h4>${t("service")}</h4>
