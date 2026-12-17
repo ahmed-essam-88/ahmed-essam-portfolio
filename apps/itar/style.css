@@ -1,0 +1,54 @@
+:root{--page:#232B22;--panel:#2C3529;--rule:#3F4A3A;--ink:#EDEFE6;--muted:#9AA690;--chart:#C9D96A;--clay:#C98A5B}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font-family:"Courier New",monospace;line-height:1.65}
+.wrap{max-width:780px;margin:0 auto;padding:0 0 26px}
+.strip{display:flex;justify-content:space-between;gap:10px;font-family:"Trebuchet MS",Verdana,sans-serif;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);padding:10px 18px;border-bottom:1px solid var(--rule)}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;border-bottom:3px solid var(--chart)}
+.brand{text-decoration:none;color:var(--ink);display:flex;align-items:baseline;gap:9px}
+.brand b{font-family:"Trebuchet MS",Verdana,sans-serif;font-size:26px;letter-spacing:.24em;font-weight:700;text-transform:uppercase;color:var(--chart)}
+.brand span{font-family:"Trebuchet MS",Verdana,sans-serif;font-size:9.5px;letter-spacing:.2em;text-transform:uppercase;color:var(--muted)}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+nav a,nav button{font:inherit;font-family:"Trebuchet MS",Verdana,sans-serif;font-size:11.5px;text-decoration:none;color:var(--ink);background:var(--panel);border:1px solid var(--rule);padding:6px 12px;cursor:pointer;text-transform:uppercase;letter-spacing:.08em}
+nav a.on{background:var(--chart);color:#232B22;border-color:var(--chart);font-weight:700}
+nav button{background:transparent;border-color:var(--clay);color:var(--clay);font-weight:700}
+#routeview,#tickets{padding:0 18px}
+.kick{font-family:"Trebuchet MS",Verdana,sans-serif;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--clay);margin:20px 0 8px}
+h1{font-family:"Trebuchet MS",Verdana,sans-serif;font-size:24px;line-height:1.25;margin:0 0 12px;font-weight:700;letter-spacing:-.01em}
+h2{font-family:"Trebuchet MS",Verdana,sans-serif;font-size:18px;margin:22px 0 10px;font-weight:700}
+.lead{margin:0 0 14px;font-size:14px;color:#D8DCCE}
+.sample{margin:0 0 18px;font-size:12.5px;color:var(--muted);border:1px solid var(--rule);padding:9px 12px;background:var(--panel)}
+.pane{border:1px solid var(--rule);background:#1B211A;padding:10px}
+#frame{display:block;width:100%;height:auto}
+.who{font-family:"Trebuchet MS",Verdana,sans-serif;font-size:19px;font-weight:700;margin:10px 2px 2px;color:var(--chart)}
+.chip{font-size:12px;color:var(--muted);margin:4px 2px 2px;white-space:normal;overflow-wrap:break-word}
+.card{border:1px solid var(--rule);background:var(--panel);padding:14px;margin:18px 0 0}
+.flab{font-family:"Trebuchet MS",Verdana,sans-serif;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin:14px 0 6px}
+.card .flab:first-child{margin-top:0}
+input{width:100%;font:inherit;font-size:16px;padding:9px 10px;border:1px solid var(--rule);background:#1B211A;color:var(--ink)}
+.go{width:100%;font:inherit;font-family:"Trebuchet MS",Verdana,sans-serif;font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.08em;background:var(--chart);color:#232B22;border:0;padding:13px;cursor:pointer;margin-top:18px}
+.err{color:#FFB199;font-size:12.5px;margin:6px 0 0}
+.ok{color:var(--chart);font-size:12.5px;margin:8px 0 0;font-weight:700}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:18px 0 0;border-top:1px solid var(--chart);padding-top:14px}
+.fig{min-width:0}
+.fig .flab{font-size:9px;line-height:1.35;margin:0 0 4px}
+.fig b{display:block;font-family:"Trebuchet MS",Verdana,sans-serif;font-size:25px;font-weight:700}
+.fig:first-child b{color:var(--chart)}
+.fig:last-child b{color:var(--clay)}
+table{width:100%;border-collapse:collapse;font-size:11.5px;background:var(--panel)}
+th,td{border:1px solid var(--rule);padding:7px 8px;text-align:start;vertical-align:top}
+th{background:#1B211A;font-family:"Trebuchet MS",Verdana,sans-serif;font-size:9.5px;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+td button{font:inherit;font-size:11px;border:1px solid var(--clay);background:transparent;color:var(--clay);padding:2px 8px;cursor:pointer;text-transform:uppercase;letter-spacing:.06em}
+.empty{color:var(--muted);font-size:13px}
+footer{padding:18px 18px 0;margin-top:26px;border-top:1px solid var(--rule);color:var(--muted);font-size:12.5px}
+footer p{margin:0 0 6px}
+a{color:var(--ink)}
+footer a{color:var(--chart);text-decoration:none;border-bottom:1px solid var(--rule)}
+html[dir="rtl"] body{font-family:"Segoe UI",Tahoma,Arial,sans-serif;line-height:1.75}
+html[dir="rtl"] .brand b,html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] .who,html[dir="rtl"] .fig b,html[dir="rtl"] nav a,html[dir="rtl"] nav button{font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-weight:800;letter-spacing:0}
+html[dir="rtl"] h1{font-size:22px}
+html[dir="rtl"] .who{font-size:18px}
+html[dir="rtl"] .fig b{font-size:23px}
+html[dir="rtl"] .kick,html[dir="rtl"] .flab,html[dir="rtl"] .strip,html[dir="rtl"] th{letter-spacing:0}
+html[dir="rtl"] footer p{unicode-bidi:plaintext}
+#fname{display:inline-block}
+@media(max-width:520px){.strip{font-size:9px;letter-spacing:.04em;gap:8px}nav a,nav button{font-size:11px;padding:6px 9px}h1{font-size:21px}.brand b{font-size:22px}}

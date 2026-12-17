@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>ITAR · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Courier New",monospace;color:#232B22;font-size:9.8pt;line-height:1.55;margin:0}
+h1{font-family:"Trebuchet MS",Verdana,sans-serif;font-size:18pt;margin:0 0 2mm}
+h2{font-family:"Trebuchet MS",Verdana,sans-serif;font-size:11pt;margin:6mm 0 2mm;border-bottom:1px solid #232B22;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:8.8pt}
+th,td{border:1px solid #232B22;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#E7EAE0}
+code{font-family:"Courier New",monospace;font-size:8.8pt;background:#E7EAE0;padding:0 .6mm;white-space:nowrap}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.ar h1,.ar h2{font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-weight:800}
+.hd{border-bottom:3px solid #C9D96A;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#5E6A56;font-size:8.5pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>ITAR · إطار</h1><p class="k">Frame cut · قص البرواز · 01203151804</p></div>
+
+<h1>How to use ITAR</h1>
+<p>ITAR works out a picture frame. You give the width and height of the picture and the width of the mat you want around it, and it works out the outside of the frame in both directions and how much moulding goes round it. The picture, its mat and the frame are drawn one inside the other to scale. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample picture. The saved frames are demo records kept in this browser only. Nothing is sent. 01203151804 is a contact number only, not a number to call a framer on.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Frame</td><td>The drawing, the three fields and the three figures. This is where a frame is worked out.</td></tr>
+<tr><td>Frames</td><td>Every frame saved in this browser, newest first, with the reference, the picture size, the mat, the outside in both directions and the moulding. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The drawing</h2>
+<p>The drawing is the frame from the front, one box inside another: the dark outer band is the frame itself, the cream band inside it is the mat, and the green centre is the picture. The whole thing is drawn to scale, so a 5 cm mat on a 30 cm picture shows a wide band and a 1 cm mat shows a thin one. A mat of zero closes the cream band completely and the picture meets the frame.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Picture width (cm)</td><td>A whole number of centimetres from 5 to 100.</td><td>Enter a picture width from 5 to 100 cm.</td></tr>
+<tr><td>Picture height (cm)</td><td>A whole number of centimetres from 5 to 100.</td><td>Enter a picture height from 5 to 100 cm.</td></tr>
+<tr><td>Mat around it (cm)</td><td>A whole number from 0 to 15. This is the width of the mat on each side, not the total.</td><td>Enter a mat from 0 to 15 cm.</td></tr>
+</table>
+<p>The drawing and the figures follow as you type, and a field that is out of range leaves the last valid frame standing. The errors appear under their own fields when you press the button, one at a time, in the order width, height, mat.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Frame outside (cm wide)</td><td>The picture width plus twice the mat. A 30 cm picture with a 5 cm mat gives 40 cm.</td></tr>
+<tr><td>Frame outside (cm tall)</td><td>The picture height plus twice the mat. A 40 cm picture with a 5 cm mat gives 50 cm.</td></tr>
+<tr><td>Moulding round it (cm)</td><td>The outside width plus the outside height, doubled: the length of moulding that goes all the way round. A 40 by 50 frame takes 180 cm.</td></tr>
+</table>
+<p>The line under the drawing gives the picture and the mat, and the line under that gives the outside in both directions and the moulding.</p>
+
+<h2>5. Work out the frame and save it</h2>
+<p>The button checks the three fields. If they pass it saves the frame and shows <b>Frame saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
+<p>A saved frame keeps its reference, the picture size, the mat, the outside in both directions and the moulding. The reference is <code>ITR-26-0001</code>, then <code>ITR-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Picture</th><th>Mat</th><th>Outside</th><th>Moulding</th></tr>
+<tr><td>30 by 40</td><td>5</td><td>40 by 50</td><td>180</td></tr>
+<tr><td>20 by 20</td><td>0</td><td>20 by 20</td><td>80</td></tr>
+<tr><td>100 by 60</td><td>10</td><td>120 by 80</td><td>400</td></tr>
+<tr><td>5 by 5</td><td>15</td><td>35 by 35</td><td>140</td></tr>
+<tr><td>70 by 100</td><td>8</td><td>86 by 116</td><td>404</td></tr>
+<tr><td>13 by 18</td><td>3</td><td>19 by 24</td><td>86</td></tr>
+</table>
+<p>Check the first row by hand: a 30 cm picture with a 5 cm mat on each side is 30 plus 10, 40 cm wide, and 40 plus 10, 50 cm tall; the moulding is 40 plus 50, doubled, 180 cm. The second row is the no-mat case, where the frame closes on the picture and the outside is the picture. The fourth row is the small picture with a wide mat: 5 cm plus 15 on each side is 35, and the mat is three times the picture.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>No mat:</b> allowed, and the outside is exactly the picture.</li>
+<li><b>A mat wider than the picture:</b> allowed, and the drawing shows it.</li>
+<li><b>The widest mat:</b> 15 cm each side adds 30 cm to each direction.</li>
+<li><b>The largest picture:</b> 100 by 100 with a 15 cm mat is 130 by 130, and 520 cm of moulding.</li>
+<li><b>The smallest picture:</b> 5 by 5 with no mat is 5 by 5 and 20 cm of moulding.</li>
+<li><b>Moulding is the outside, not the glass:</b> the figure is the length round the back of the frame, which is what you buy.</li>
+<li><b>Frames with none saved:</b> shows <b>No frames yet. Work one out and it lands here.</b></li>
+<li><b>Delete:</b> the frame goes at once and <b>Frame deleted.</b> appears at the top of the Frames tab. There is no undo.</li>
+<li><b>Reloading:</b> the saved frames stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, and every figure is written in Arabic-Indic digits (٩ not 9). The drawing is symmetrical, so it looks the same either way round. The three fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. References such as <code>ITR-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, البرواز من برة (سم عرض) and الخشب اللي هيلف (سم), so each figure stays clean. The two directions are written ٤٠ × ٥٠ with the multiplication sign between them, which reads the same in both languages.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام إطار</h1>
+<p>إطار بيحسب برواز صورة. بتدي عرض الصورة وارتفاعها، وعرض البرواز اللي عايزه حواليها، وهو بيحسب البرواز من برة في الاتجاهين، وقد إيه خشب هيلف حواليه. والصورة وبروازها والبرواز بيتارسموا واحد جوّه التاني بمقياسهم. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>دي صورة تجريبية. البراويز المحفوظة سجلات تجريبية محفوظة في المتصفح ده بس. مفيش حاجة بتتبعت. 01203151804 رقم للتواصل بس، مش رقم تتصل بيه على بروازي.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الإطار</td><td>الرسم والتلات خانات والتلات أرقام. هنا البرواز بيتحسب.</td></tr>
+<tr><td>المحفوظ</td><td>كل برواز محفوظ في المتصفح ده، الأحدث الأول، بالرقم ومقاس الصورة والبرواز والمقاس من برة في الاتجاهين والخشب. كل واحد ينفع يتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الرسم</h2>
+<p>الرسم البرواز من قدام، صندوق جوّه صندوق: الشريط الغامق برة هو البرواز نفسه، والشريط الكريمي اللي جوّه هو البرواز الداخلي (الپاسپارتو)، والوسط الأخضر هو الصورة. وكل حاجة بتترسم بمقياسها، فبرواز ٥ سم على صورة ٣٠ سم بيبان شريط عريض و١ سم بيبان رفيع. ولو البرواز صفر الشريط الكريمي بيقفل خالص والصورة بتلزق في البرواز.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>عرض الصورة (سم)</td><td>رقم صحيح بالسنتيمتر من ٥ لـ ١٠٠.</td><td>اكتب عرض صورة من ٥ لـ ١٠٠ سم.</td></tr>
+<tr><td>ارتفاع الصورة (سم)</td><td>رقم صحيح بالسنتيمتر من ٥ لـ ١٠٠.</td><td>اكتب ارتفاع صورة من ٥ لـ ١٠٠ سم.</td></tr>
+<tr><td>البرواز حواليها (سم)</td><td>رقم صحيح من ٠ لـ ١٥. ده عرض البرواز من كل ناحية، مش الإجمالي.</td><td>اكتب برواز من ٠ لـ ١٥ سم.</td></tr>
+</table>
+<p>الرسم والأرقام بيتحركوا وانت بتكتب، والخانة اللي برة المدى بتسيب آخر برواز صحيح زي ما هو. والخطأ بيظهر تحت خانته لما تدوس على الزرار، واحد كل مرة، بترتيب العرض، الارتفاع، البرواز.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>البرواز من برة (سم عرض)</td><td>عرض الصورة زايد مرتين البرواز. صورة ٣٠ سم ببرواز ٥ سم بتدي ٤٠ سم.</td></tr>
+<tr><td>البرواز من برة (سم طول)</td><td>ارتفاع الصورة زايد مرتين البرواز. صورة ٤٠ سم ببرواز ٥ سم بتدي ٥٠ سم.</td></tr>
+<tr><td>الخشب اللي هيلف (سم)</td><td>العرض من برة زايد الطول من برة، في اتنين: طول الخشب اللي بيلف حواليه كله. برواز ٤٠ في ٥٠ بياخد ١٨٠ سم.</td></tr>
+</table>
+<p>والسطر اللي تحت الرسم بيدي الصورة والبرواز، والسطر اللي تحته بيدي المقاس من برة في الاتجاهين والخشب.</p>
+
+<h2>٥. احسب البرواز واحفظه</h2>
+<p>الزرار بيتأكد من التلات خانات. لو عدّوا بيحفظ البرواز وبيكتب <b>البرواز اتحفظ.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة اللي وقعت.</p>
+<p>والبرواز المحفوظ بيحفظ رقمه ومقاس الصورة والبرواز والمقاس من برة في الاتجاهين والخشب. والرقم بيبقى <code>ITR-26-0001</code> وبعده <code>ITR-26-0002</code> بترتيب الحفظ؛ وحذف واحد مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>الصورة</th><th>البرواز</th><th>من برة</th><th>الخشب</th></tr>
+<tr><td>٣٠ في ٤٠</td><td>٥</td><td>٤٠ في ٥٠</td><td>١٨٠</td></tr>
+<tr><td>٢٠ في ٢٠</td><td>٠</td><td>٢٠ في ٢٠</td><td>٨٠</td></tr>
+<tr><td>١٠٠ في ٦٠</td><td>١٠</td><td>١٢٠ في ٨٠</td><td>٤٠٠</td></tr>
+<tr><td>٥ في ٥</td><td>١٥</td><td>٣٥ في ٣٥</td><td>١٤٠</td></tr>
+<tr><td>٧٠ في ١٠٠</td><td>٨</td><td>٨٦ في ١١٦</td><td>٤٠٤</td></tr>
+<tr><td>١٣ في ١٨</td><td>٣</td><td>١٩ في ٢٤</td><td>٨٦</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: صورة ٣٠ سم ببرواز ٥ سم على كل ناحية يعني ٣٠ زايد ١٠، ٤٠ سم عرض، و٤٠ زايد ١٠، ٥٠ سم طول؛ والخشب ٤٠ زايد ٥٠، في اتنين، ١٨٠ سم. والصف التاني حالة من غير برواز، فالبرواز بيقفل على الصورة والمقاس من برة هو الصورة. والصف الرابع صورة صغيرة ببرواز واسع: ٥ سم زايد ١٥ على كل ناحية يعني ٣٥، والبرواز تلات أضعاف الصورة.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>من غير برواز:</b> مقبول، والمقاس من برة هو الصورة بالظبط.</li>
+<li><b>برواز أعرض من الصورة:</b> مقبول، والرسم بيوريه.</li>
+<li><b>أعرض برواز:</b> ١٥ سم على كل ناحية بيضيف ٣٠ سم لكل اتجاه.</li>
+<li><b>أكبر صورة:</b> ١٠٠ في ١٠٠ ببرواز ١٥ سم يعني ١٣٠ في ١٣٠، و٥٢٠ سم خشب.</li>
+<li><b>أصغر صورة:</b> ٥ في ٥ من غير برواز يعني ٥ في ٥ و٢٠ سم خشب.</li>
+<li><b>الخشب هو المقاس من برة مش الزجاج:</b> الرقم هو الطول اللي بيلف ضهر البرواز، وهو اللي بتشتريه.</li>
+<li><b>البراويز من غير حاجة:</b> بيكتب <b>مفيش براويز لسه. احسب واحد وهتلاقيه هنا.</b></li>
+<li><b>الحذف:</b> البرواز بيروح على طول و<b>البرواز اتحذف.</b> بيظهر فوق تبويب المحفوظ. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> البراويز بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، وكل رقم بيتكتب أرقام لاتينية (9 مش ٩). والرسم متماثل، فبيبان زي ما هو في الاتجاهين. والتلات خانات بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. والأرقام المرجعية زي <code>ITR-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Frame outside (cm wide) و Moulding round it (cm)، فكل رقم بيفضل رقم نضيف. والاتجاهين بيتكتبوا 40 × 50 بعلامة الضرب بينهم، وبتتقري زي ما هي في اللغتين.</p>
+</div>
+</body>
+</html>
