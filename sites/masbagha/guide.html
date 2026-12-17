@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MASBAGHA — how to use it</title>
+<style>
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
+:root{--ink:#2F4858;--rule:#AFC0C9;--mute:#5D7686;--stitch:#C1553B;--paper:#F7FAFB}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"ar-digits",Georgia,"Times New Roman",serif;line-height:1.62}
+.wrap{max-width:830px;margin:0 auto;padding:34px 26px 60px}
+header{border-bottom:2px solid var(--ink);padding-bottom:13px;margin-bottom:20px}
+h1{font-size:28px;margin:0 0 4px}
+.sub{color:var(--mute);font-size:13.5px;margin:0}
+h2{font-size:18px;margin:27px 0 8px;border-bottom:1px solid var(--rule);padding-bottom:6px;color:var(--stitch)}
+h3{font-size:14.5px;margin:15px 0 5px}
+p,li{font-size:14px}
+table{width:100%;border-collapse:collapse;margin:9px 0 4px;font-size:13px}
+th,td{border:1px solid var(--rule);padding:6px 8px;text-align:start;vertical-align:top}
+th{background:#EDF3F6;font-weight:600}
+code,.ref{font-family:"ar-digits",ui-monospace,Consolas,monospace;font-size:12.5px;background:#EDF3F6;padding:1px 5px;border-radius:3px}
+.ar{direction:rtl;text-align:right;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.note{background:#EDF3F6;border-inline-start:3px solid #D9A05B;padding:10px 14px;font-size:13px;margin:11px 0}
+.split{border:0;border-top:2px solid var(--ink);margin:40px 0 22px}
+footer{margin-top:32px;border-top:1px solid var(--rule);padding-top:12px;font-size:12px;color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>MASBAGHA — how to use it</h1>
+<p class="sub">Laundry counter · garment, wash, pieces · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804</p>
+</header>
+
+<h2>1. What this page is</h2>
+<p>MASBAGHA is a laundry counter. Four garments, three washes, a price per piece for each garment and a surcharge per piece for each wash. You write how many pieces of each garment, the ticket works out the price, and saving it prints a reference with a collection day two days out. A second view keeps every saved ticket.</p>
+<p>Everything is sample data. The garments, the prices and the tickets are demo records kept in this browser. Nothing is washed or charged, and 01203151804 is a contact number only.</p>
+
+<h2>2. The controls, in the order you meet them</h2>
+<table>
+<tr><th>Control</th><th>Exact label</th><th>What it does</th></tr>
+<tr><td>Language button</td><td><code>العربية</code> / <code>English</code></td><td>Switches the page between English and Arabic. In Arabic the page turns right to left and the button reads <code>English</code>.</td></tr>
+<tr><td>Ticket tab</td><td><code>Ticket</code></td><td>The counter: the stub, one tag per garment, the total and the save button.</td></tr>
+<tr><td>Ledger tab</td><td><code>Ledger</code></td><td>Every saved ticket, newest first: reference, pieces, total.</td></tr>
+<tr><td>Guide tab</td><td><code>Guide</code></td><td>Opens this document.</td></tr>
+<tr><td>Stub</td><td><code>—</code> until a ticket is saved</td><td>Shows the last saved reference, on a dashed perforation.</td></tr>
+<tr><td>Garment tags</td><td><code>Shirt</code>, <code>Trousers</code>, <code>Suit</code>, <code>Blanket</code></td><td>One tag per garment, each with its wash menu, a pieces box and the line price.</td></tr>
+<tr><td>Wash menu</td><td><code>Normal wash</code>, <code>Gentle wash</code>, <code>Dry clean</code></td><td>Sets the wash for that garment. A surcharge per piece is shown after a plus sign, for example <code>Dry clean +25</code>.</td></tr>
+<tr><td>Pieces box</td><td>headed <code>Pieces</code></td><td>A whole number of pieces for that garment, from 0 to 99. The line price and the ticket total follow as you type.</td></tr>
+<tr><td>Line price</td><td>headed <code>Price</code></td><td>Garment price plus wash surcharge, multiplied by the pieces. A tag with no pieces prints a dash.</td></tr>
+<tr><td>Total tag</td><td><code>Ticket total</code></td><td>The pieces count and the sum of the four line prices.</td></tr>
+<tr><td>Save button</td><td><code>Save the ticket</code></td><td>Checks the four pieces boxes, then stores the ticket and prints its reference, total, pieces and collection day.</td></tr>
+<tr><td>Saved block</td><td><code>Ready on</code></td><td>The last ticket: its reference, total, pieces and the weekday it is ready, two days out.</td></tr>
+<tr><td>Ledger table</td><td><code>Reference</code>, <code>Pieces</code>, <code>Total</code></td><td>One row per saved ticket, newest first.</td></tr>
+<tr><td>Guide link in the footer</td><td><code>How to use MASBAGHA (PDF)</code></td><td>Opens this document again.</td></tr>
+<tr><td>WhatsApp link in the footer</td><td><code>WhatsApp</code></td><td>Opens a chat with 01203151804.</td></tr>
+</table>
+
+<h2>3. How the price is worked out</h2>
+<ul>
+<li><b>Line price</b> = (garment price + wash surcharge) x pieces.</li>
+<li><b>Ticket total</b> = the four line prices added.</li>
+<li>Garment prices: shirt 25, trousers 30, suit 90, blanket 70. Wash surcharges per piece: normal 0, gentle 10, dry clean 25.</li>
+</ul>
+<p>So three shirts on a normal wash come to 75, and one suit on dry clean comes to 115. Together the ticket reads 190 over four pieces.</p>
+<div class="note">The ticket reference is built from the year and the count of saved tickets: <code>MSB</code>, the last two digits of the year, then a four-digit counter. It is an identifier, so it stays Latin in both languages. Collection is two days out, and the saved block names that weekday.</div>
+
+<h2>4. Worked example, from an empty counter to a reference</h2>
+<ol>
+<li>Open the page. Every tag starts at no pieces, every wash at normal, and each line price shows a dash.</li>
+<li>Write 3 in the shirt pieces box. The shirt line reads 75 and the total tag reads 75 over 3 pieces.</li>
+<li>Set the suit wash to dry clean and write 1 piece. The suit line reads 115 and the total reads 190 over 4 pieces.</li>
+<li>Press <code>Save the ticket</code>. The stub and the saved block print <code>MSB-26-0001</code> with 190, 4 pieces and the collection weekday.</li>
+<li>Open <code>Ledger</code>. One row: <code>MSB-26-0001</code>, 4, 190.</li>
+</ol>
+
+<h3>The two errors the page can show</h3>
+<table>
+<tr><th>When</th><th>Message, English</th><th>Message, Arabic</th></tr>
+<tr><td>A pieces box holds something that is not a whole number from 0 to 99</td><td>Pieces must be a whole number from 0 to 99.</td><td>العدد لازم يكون رقم صحيح من ٠ لـ ٩٩.</td></tr>
+<tr><td>Every pieces box is empty or zero</td><td>Write at least one piece before saving.</td><td>اكتب قطعة واحدة على الأقل قبل الحفظ.</td></tr>
+</table>
+
+<h2>5. Edge cases worth knowing</h2>
+<ul>
+<li><b>A half piece.</b> 2.5 is refused by the save, because a piece is counted whole.</li>
+<li><b>Ninety-nine is the top.</b> 99 passes, 100 is refused.</li>
+<li><b>A tag at zero.</b> It prints a dash and adds nothing to the total.</li>
+<li><b>A reload.</b> The pieces and the washes come back, because they are kept in this browser, and so does the ledger.</li>
+<li><b>Clearing site data.</b> The saved tickets go with it.</li>
+</ul>
+
+<hr class="split">
+
+<div class="ar">
+<h2>١. الصفحة دي إيه</h2>
+<p>مصبغة كاونتر. أربع قطع، وتلات أنواع غسيل، وسعر للقطعة ولكل نوع غسيل زيادة على القطعة. بتكتب عدد القطع من كل نوع، والتذكرة بتحسب السعر، ولما تحفظها بتطبع رقم ويوم استلام بعد يومين. وشاشة تانية فيها كل التذاكر المحفوظة.</p>
+<p>كل حاجة بيانات تجريبية. القطع والأسعار والتذاكر سجلات تجريبية في المتصفح ده. مفيش حاجة بتتغسل أو بتتحاسب فعلاً و01203151804 رقم للتواصل بس.</p>
+
+<h2>٢. الأزرار بالترتيب اللي هتقابله بيه</h2>
+<table>
+<tr><th>الزرار</th><th>مكتوب عليه</th><th>بيعمل إيه</th></tr>
+<tr><td>زرار اللغة</td><td><code>العربية</code> / <code>English</code></td><td>بيقلب الصفحة بين الإنجليزي والعربي. في العربي الصفحة بتتقلب من اليمين للشمال والزرار بيبقى مكتوب عليه <code>English</code>.</td></tr>
+<tr><td>تبويب التذكرة</td><td><code>التذكرة</code></td><td>الكاونتر: الجزء المقطوع، وتاج لكل قطعة، والإجمالي، وزرار الحفظ.</td></tr>
+<tr><td>تبويب الدفتر</td><td><code>الدفتر</code></td><td>كل تذكرة محفوظة، الأحدث الأول: الرقم والقطع والإجمالي.</td></tr>
+<tr><td>تبويب الدليل</td><td><code>دليل</code></td><td>بيفتح الورقة دي.</td></tr>
+<tr><td>الجزء المقطوع</td><td><code>—</code> لحد ما تتحفظ تذكرة</td><td>بيوري رقم آخر تذكرة محفوظة، على خط متقطع.</td></tr>
+<tr><td>تاجات القطع</td><td><code>قميص</code>، <code>بنطلون</code>، <code>بدلة</code>، <code>بطانية</code></td><td>تاج لكل قطعة، وفيه قائمة الغسيل وخانة العدد وسعر السطر.</td></tr>
+<tr><td>قائمة الغسيل</td><td><code>غسيل عادي</code>، <code>غسيل لطيف</code>، <code>تنظيف جاف</code></td><td>بتحدد الغسيل للقطعة دي. والزيادة على القطعة بتظهر بعد علامة زائد، زي <code>تنظيف جاف + ٢٥</code>.</td></tr>
+<tr><td>خانة العدد</td><td>عنوانها <code>العدد</code></td><td>عدد صحيح من القطع للقطعة دي، من ٠ لـ ٩٩. وسعر السطر وإجمالي التذكرة بيتحدثوا وانت بتكتب.</td></tr>
+<tr><td>سعر السطر</td><td>عنوانه <code>السعر</code></td><td>سعر القطعة زائد زيادة الغسيل، مضروب في العدد. والتاج اللي من غير عدد بيطبع شرطة.</td></tr>
+<tr><td>تاج الإجمالي</td><td><code>إجمالي التذكرة</code></td><td>عدد القطع ومجموع أسعار السطور الأربعة.</td></tr>
+<tr><td>زرار الحفظ</td><td><code>احفظ التذكرة</code></td><td>بيتأكد من خانات العدد الأربعة، وبعدها بيحفظ التذكرة ويطبع رقمها وإجماليها وعدد قطعها ويوم استلامها.</td></tr>
+<tr><td>بلوك المحفوظ</td><td><code>جاهزة يوم</code></td><td>آخر تذكرة: رقمها وإجماليها وقطعها واليوم اللي بتبقى جاهزة فيه، بعد يومين.</td></tr>
+<tr><td>جدول الدفتر</td><td><code>الرقم</code>، <code>القطع</code>، <code>الإجمالي</code></td><td>سطر لكل تذكرة محفوظة، الأحدث الأول.</td></tr>
+<tr><td>لينك الدليل في الفوتر</td><td><code>طريقة استخدام مصبغة (PDF)</code></td><td>بيفتح الورقة دي تاني.</td></tr>
+<tr><td>لينك واتساب في الفوتر</td><td><code>WhatsApp</code></td><td>بيفتح شات مع 01203151804.</td></tr>
+</table>
+
+<h2>٣. السعر بيتحسب إزاي</h2>
+<ul>
+<li><b>سعر السطر</b> = (سعر القطعة + زيادة الغسيل) × العدد.</li>
+<li><b>إجمالي التذكرة</b> = أسعار السطور الأربعة مجموعها.</li>
+<li>أسعار القطع: قميص ٢٥، بنطلون ٣٠، بدلة ٩٠، بطانية ٧٠. وزيادة الغسيل على القطعة: عادي ٠، لطيف ١٠، تنظيف جاف ٢٥.</li>
+</ul>
+<p>يعني تلات قمصان بغسيل عادي بتبقى ٧٥، وبدلة واحدة بتنظيف جاف بتبقى ١١٥. ومع بعض التذكرة بتقول ١٩٠ على أربع قطع.</p>
+<div class="note">رقم التذكرة بيتبني من السنة وعدد التذاكر المحفوظة: <code>MSB</code>، وبعدها آخر رقمين من السنة، وبعدها عدّاد أربع خانات يبدأ من <code>MSB-26-0001</code>. ده مُعرّف، فبيفضل لاتيني في اللغتين. والاستلام بعد يومين، وبلوك المحفوظ بيقول اليوم ده.</div>
+
+<h2>٤. مثال كامل، من كاونتر فاضي لحد رقم</h2>
+<ol>
+<li>افتح الصفحة. كل تاج من غير عدد، وكل غسيل عادي، وسعر كل سطر شرطة.</li>
+<li>اكتب ٣ في خانة عدد القميص. سطر القميص بيبقى ٧٥ وتاج الإجمالي ٧٥ على ٣ قطع.</li>
+<li>خلي غسيل البدلة تنظيف جاف واكتب ١. سطر البدلة بيبقى ١١٥ والإجمالي ١٩٠ على ٤ قطع.</li>
+<li>دوس <code>احفظ التذكرة</code>. الجزء المقطوع وبلوك المحفوظ بيطبعوا <code>MSB-26-0001</code> مع ١٩٠ و٤ قطع ويوم الاستلام.</li>
+<li>افتح <code>الدفتر</code>. سطر واحد: <code>MSB-26-0001</code>، ٤، ١٩٠.</li>
+</ol>
+
+<h3>الغلطتين اللي الصفحة بتوريهم</h3>
+<table>
+<tr><th>إمتى</th><th>الرسالة</th></tr>
+<tr><td>خانة عدد فيها حاجة مش رقم صحيح من ٠ لـ ٩٩</td><td>العدد لازم يكون رقم صحيح من ٠ لـ ٩٩.</td></tr>
+<tr><td>كل خانات العدد فاضية أو صفر</td><td>اكتب قطعة واحدة على الأقل قبل الحفظ.</td></tr>
+</table>
+
+<h2>٥. حاجات تستاهل تعرفها</h2>
+<ul>
+<li><b>نص قطعة.</b> ٢٫٥ بترفض عند الحفظ، لأن القطعة بتتعد صحيحة.</li>
+<li><b>تسعة وتسعين هي الآخر.</b> ٩٩ بتمشي، و١٠٠ بترفض.</li>
+<li><b>تاج على صفر.</b> بيطبع شرطة ومش بيضيف حاجة للإجمالي.</li>
+<li><b>لو عملت ريفريش.</b> الأعداد والغسيل بيرجعوا، لأنهم محفوظين في المتصفح ده، والدفتر كمان.</li>
+<li><b>لو مسحت بيانات الموقع.</b> التذاكر المحفوظة بتروح معاها.</li>
+</ul>
+
+<h2>٦. نصوص الصفحة زي ما هي</h2>
+<ul>
+<li><code>الكاونتر 01203151804</code> — شريط فوق.</li>
+<li><code>كاونتر المصبغة</code> — تحت الاسم.</li>
+<li><code>قطعة · غسيل · عدد</code> — السطر الصغير فوق العنوان.</li>
+<li><code>اختار الغسيل لكل قطعة، واكتب عدد القطع، والتذكرة بتحسب السعر. احفظها والكاونتر بيحتفظ بالتذكرة برقم، والاستلام بعد يومين.</code></li>
+<li><code>كاونتر نموذجي: القطع والأسعار والتذاكر سجلات تجريبية في المتصفح ده. مفيش حاجة بتتغسل أو بتتحاسب فعلاً و01203151804 رقم للتواصل بس.</code></li>
+<li><code>القطعة</code> · <code>الغسيل</code> · <code>العدد</code> · <code>السعر</code> — عنوان سطور التذكرة.</li>
+<li><code>قطعة</code> — بعد عدد القطع في تاج الإجمالي.</li>
+<li><code>مفيش تذكرة محفوظة لسه.</code> — لما يكون مفيش تذاكر.</li>
+<li><code>طريقة استخدام مصبغة (PDF)</code> — لينك الفوتر.</li>
+<li><code>كاونتر نموذجي: القطع والأسعار والتذاكر سجلات تجريبية في المتصفح ده. مفيش حاجة بتتغسل أو بتتحاسب فعلاً و01203151804 رقم للتواصل فقط.</code> — سطر الفوتر.</li>
+</ul>
+</div>
+
+<footer>
+<p>MASBAGHA · laundry counter · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804 · sample records only, kept in this browser.</p>
+</footer>
+</div>
+</body>
+</html>
