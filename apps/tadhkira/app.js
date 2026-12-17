@@ -12,7 +12,7 @@ const UI = {
   lead:["Write what is handed in, and the roll gives it the next tag number. The rail lists what is still held, newest first; handing an item back tears its tag and moves it to the returned pile.",
         "اكتب اللي بيتسلم، والرول بيدي التذكرة اللي بعدها رقمها. والشماعة بتوري اللي لسه محفوظ، الأحدث الأول؛ وترجيع الحاجة بيقطع تذكرتها وينقلها للمرتجع."],
   sample:["Sample cloakroom: the items, the tags and the times are demo records kept in this browser. Nothing is stored anywhere else and 01203151804 is a contact number only.",
-          "أمانة نموذجية: الحاجات والتذاكر والمواعيد سجلات تجريبية في المتصفح ده. مفيش حاجة متخزنة في أي حتة تانية و01203151804 رقم للتواصل بس."],
+          "أمانة نموذجية: الحاجات والتذاكر والمواعيد سجلات تجريبية في المتصفح ده. مفيش حاجة متخزنة في أي حتة تانية، ومفيش حاجة بتتطلب، و01203151804 رقم للتواصل بس."],
   formH:["Hand something in","سلّم حاجة"],
   fWhat:["What is it","إيه هي"],
   fColour:["Tag colour","لون التذكرة"],
@@ -40,7 +40,7 @@ const UI = {
   doneP:["written on the ticket and kept on the rail.","اتكتبت على التذكرة واتحفظت على الشماعة."],
   footguide:["How to use TADHKIRA (PDF)","طريقة استخدام تذاكر الأمانة (PDF)"],
   fnote:["Sample cloakroom: the items, the tags and the times are demo records kept in this browser. Nothing is stored anywhere else and 01203151804 is a contact number only.",
-         "أمانة نموذجية: الحاجات والتذاكر والمواعيد سجلات تجريبية في المتصفح ده. مفيش حاجة متخزنة في أي حتة تانية و01203151804 رقم للتواصل بس."]
+         "أمانة نموذجية: الحاجات والتذاكر والمواعيد سجلات تجريبية في المتصفح ده. مفيش حاجة متخزنة في أي حتة تانية، ومفيش حاجة بتتطلب، و01203151804 رقم للتواصل بس."]
 };
 /* every statement that carries a number is derived from TAG and from the stored list */
 function facts(list) {
@@ -169,7 +169,7 @@ render();
   var UNITS = [[/\bEGP\b/g, "جنيه"], [/\bLE\b/g, "جنيه"], [/cm\b/g, "سم"], [/\bmm\b/g, "مم"],
     [/\bm²/g, "م²"], [/\bm2\b/g, "م²"], [/\bkm\b/g, "كم"], [/\bkg\b/g, "كجم"], [/\bml\b/g, "مل"],
     [/\blitres?\b/gi, "لتر"], [/\bliters?\b/gi, "لتر"], [/\bGB\b/g, "جيجا"], [/\bMB\b/g, "ميجا"]];
-  var KEEP = /(\b01[0-9]{9}\b|\b[A-Z]{1,4}[-.][0-9A-Z][0-9A-Z.\-]*\b|\b[A-Z]{2,4}\b)/g;
+  var KEEP = /(\b01[0-9]{9}\b|[A-Za-z][A-Za-z0-9._\-]*|[0-9][0-9._\-]*\.[A-Za-z]{2,})/g;
   var AR = function (s) { return s.replace(/[0-9]/g, function (d) { return "٠١٢٣٤٥٦٧٨٩"[+d]; }); };
   function convert(s) {
     var out = "", last = 0, m;
