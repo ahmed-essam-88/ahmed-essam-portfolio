@@ -12,7 +12,7 @@
       strip: 'Embroidery 01203151804', season: 'Tickets EMB-26',
       kicker: 'Embroidery workshop · sample studio',
       h1: 'The motif grows with the square of its width',
-      lead: 'A motif is quoted in stitches at a ten centimetre width, and a hoop twice that wide needs four times the stitches, because the thread has to fill the area. The machine lays seven hundred stitches a minute, so the minutes are the stitches divided by that. The price is the stitches by the hundred at the thread rate, plus twenty pounds for every colour after the first.',
+      lead: 'A motif is quoted in stitches at a ten centimetre width, and a hoop twice that wide needs four times the stitches, because the thread has to fill the area. The machine lays seven hundred stitches a minute, so the minutes are the stitches over seven hundred, rounded up to the whole minute. The price is the stitches in whole hundreds, rounded up, at the rate of the first thread, plus twenty pounds for every colour after the first.',
       sample: 'This is a sample studio. The motifs, the threads and the job tickets are demo records kept in this browser only. Nothing is stitched and nothing is charged. 01203151804 is a contact number, not a number to transfer to.',
       lmotif: 'Motif', lwid: 'Width (cm)', lthreads: 'Threads',
       go: 'Stitch it and save a ticket',
@@ -31,7 +31,7 @@
       strip: 'مشغل تطريز 01203151804', season: 'تذاكر EMB-26',
       kicker: 'مشغل تطريز · ورشة تجريبية',
       h1: 'الموتيف بيكبر بمربع عرضه',
-      lead: 'الموتيف بيتحسب بالغرز على عرض عشرة سنتيمتر، والطارة اللي عرضها الضعف محتاجة أربع أضعاف الغرز، لأن الخيط بيملا المساحة. والماكينة بتحط سبعمية غرزة في الدقيقة، فالدقايق هي الغرز مقسومة على كده. والسعر هو الغرز على المية بسعر الخيط، وزائد عشرين جنيه لكل لون بعد الأول.',
+      lead: 'الموتيف بيتحسب بالغرز على عرض عشرة سنتيمتر، والطارة اللي عرضها الضعف محتاجة أربع أضعاف الغرز، لأن الخيط بيملا المساحة. والماكينة بتحط سبعمية غرزة في الدقيقة، فالدقايق هي الغرز على سبعمية مقرّبة لفوق للدقيقة الكاملة. والسعر هو الغرز بالميات مقرّبة لفوق بسعر أول خيط، وزائد عشرين جنيه لكل لون بعد الأول.',
       sample: 'ده مشغل تجريبي. الموتيفات والخيوط وتذاكر الشغل سجلات تجريبية محفوظة في المتصفح ده بس. مفيش حاجة بتتطرّز ولا فلوس بتتحصل. 01203151804 رقم للتواصل بس، مش رقم للتحويل.',
       lmotif: 'الموتيف', lwid: 'العرض (سم)', lthreads: 'الخيوط',
       go: 'طرّز واحفظ التذكرة',
@@ -96,8 +96,8 @@
     var rad = Math.sqrt(dx * dx + dy * dy);
     if (rad > rr) return false;
     if (motif === 'leaf') {
-      var a = rr * 0.5, b = rr * 0.92;
-      return (dx * dx) / (a * a) + (dy * dy) / (b * b) <= 1;
+      var half = rr * 0.62 * (1 - Math.pow(Math.abs(dy) / (rr * 0.95), 1.8));
+      return Math.abs(dx) <= half;
     }
     if (motif === 'star') {
       var ang = Math.atan2(dy, dx);
