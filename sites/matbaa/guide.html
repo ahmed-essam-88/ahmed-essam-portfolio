@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MATBA'A — how to use it</title>
+<style>
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
+:root{--ink:#1B1B18;--line:#D9D2BE;--soft:#6B6455;--verm:#C8452D;--plate:#2C4A6B;--sheet:#F4F1E8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--sheet);color:var(--ink);font-family:"ar-digits",Georgia,"Times New Roman",serif;line-height:1.62}
+.wrap{max-width:830px;margin:0 auto;padding:34px 26px 60px}
+header{border-bottom:2px solid var(--ink);padding-bottom:14px;margin-bottom:20px}
+h1{font-size:29px;margin:0 0 4px}
+.sub{color:var(--soft);font-size:13.5px;margin:0}
+h2{font-size:18px;margin:28px 0 8px;border-bottom:1px solid var(--line);padding-bottom:6px;color:var(--plate)}
+h3{font-size:14.5px;margin:16px 0 5px}
+p,li{font-size:14px}
+table{width:100%;border-collapse:collapse;margin:9px 0 4px;font-size:13px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:start;vertical-align:top}
+th{background:#EDE8D8;font-weight:600}
+code,.ref{font-family:"ar-digits",ui-monospace,Consolas,monospace;font-size:12.5px;background:#EDE8D8;padding:1px 5px;border-radius:3px}
+.ar{direction:rtl;text-align:right;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.note{background:#EFEADC;border-inline-start:3px solid var(--verm);padding:10px 14px;font-size:13px;margin:11px 0}
+.split{border:0;border-top:2px solid var(--ink);margin:42px 0 24px}
+footer{margin-top:34px;border-top:1px solid var(--line);padding-top:12px;font-size:12px;color:var(--soft)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>MATBA'A — how to use it</h1>
+<p class="sub">Letterpress · quote, ticket, stock · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804</p>
+</header>
+
+<h2>1. What this page is</h2>
+<p>MATBA'A is a one-page quote desk for a small letterpress shop. You choose a job, a stock and a number of sheets, and the page writes the price the way the press works it out: paper by the hundred sheets, two plates, and one make-ready charge. When the price is right you press one button and the page writes a ticket with a reference you can quote back at the desk.</p>
+<p>Everything is sample data. The stocks, the jobs and the tickets are demo records kept in this browser. Nothing is ordered, nothing is paid, and 01203151804 is a contact number only.</p>
+
+<h2>2. The controls, in the order you meet them</h2>
+<table>
+<tr><th>Control</th><th>Exact label</th><th>What it does</th></tr>
+<tr><td>Language button</td><td><code>العربية</code> / <code>English</code></td><td>Switches the page between English and Arabic. In Arabic the sheet turns right to left and the button reads <code>English</code>.</td></tr>
+<tr><td>Quote tab</td><td><code>Quote</code></td><td>The quote desk: job, stock, sheet count, the price lines and the ticket.</td></tr>
+<tr><td>Stocks tab</td><td><code>Stocks</code></td><td>The five stocks on the shelf, with weight, sheet size and price per hundred.</td></tr>
+<tr><td>Guide tab</td><td><code>Guide</code></td><td>Opens this document.</td></tr>
+<tr><td>Job buttons</td><td><code>Letterpress</code>, <code>Foil stamp</code>, <code>Die cut</code></td><td>Picks the job. The chosen one is filled in black. Each carries a multiplier on the paper cost and a line of note under the row.</td></tr>
+<tr><td>Stock buttons</td><td><code>Bulky cream</code>, <code>Cotton rag</code>, <code>Kraft board</code>, <code>Grey board</code>, <code>Tracing sheet</code></td><td>Picks the paper. Under the row the page prints that stock's weight, sheet size and price per hundred.</td></tr>
+<tr><td>Sheet count field</td><td><code>Sheets</code></td><td>The number of sheets to print. Whole numbers from 50 to 5000.</td></tr>
+<tr><td>Write button</td><td><code>Write the ticket</code></td><td>Checks the sheet count, then stores the ticket and prints its reference and one-line summary.</td></tr>
+<tr><td>Guide link in the footer</td><td><code>How to use MATBA'A (PDF)</code></td><td>Opens this document again.</td></tr>
+<tr><td>WhatsApp link in the footer</td><td><code>WhatsApp</code></td><td>Opens a chat with 01203151804.</td></tr>
+</table>
+
+<h2>3. How the price is built</h2>
+<p>Four numbers, and every one of them comes from the same constants the page uses, so the lines and the total cannot disagree:</p>
+<ul>
+<li><b>Paper</b> = the number of hundred-sheet batches, rounded up, times the stock price, times the job multiplier.</li>
+<li><b>Plates</b> = 2 plates at 120 each, which is 240.</li>
+<li><b>Make-ready</b> = 250, once per job.</li>
+<li><b>Total</b> = paper + plates + make-ready.</li>
+</ul>
+<table>
+<tr><th>Job</th><th>Multiplier</th><th>What it means</th></tr>
+<tr><td>Letterpress</td><td>1</td><td>One pass, one colour, deep impression.</td></tr>
+<tr><td>Foil stamp</td><td>1.35</td><td>Metal foil, needs a warmer plate.</td></tr>
+<tr><td>Die cut</td><td>1.6</td><td>A cutting forme as well as a plate.</td></tr>
+</table>
+
+<h3>The five stocks</h3>
+<table>
+<tr><th>Stock</th><th>Weight</th><th>Sheet</th><th>Per 100 sheets</th></tr>
+<tr><td>Bulky cream</td><td>270 g/m²</td><td>50 × 70 cm</td><td>340 EGP</td></tr>
+<tr><td>Cotton rag</td><td>300 g/m²</td><td>50 × 70 cm</td><td>460 EGP</td></tr>
+<tr><td>Kraft board</td><td>250 g/m²</td><td>50 × 70 cm</td><td>260 EGP</td></tr>
+<tr><td>Grey board</td><td>350 g/m²</td><td>50 × 70 cm</td><td>300 EGP</td></tr>
+<tr><td>Tracing sheet</td><td>110 g/m²</td><td>50 × 70 cm</td><td>180 EGP</td></tr>
+</table>
+
+<h2>4. Worked example, from an empty page to a reference</h2>
+<ol>
+<li>Open the page. Letterpress and Bulky cream are already chosen and the sheet count is 250. The lines read Paper 1,020 EGP, Plates 240 EGP, Make-ready 250 EGP, and the total is 1,510 EGP. That is 3 batches × 340 × 1 = 1,020, plus 240, plus 250.</li>
+<li>Press <code>Foil stamp</code>. The paper line becomes 1,377 EGP and the total 1,867 EGP, because 3 × 340 × 1.35 = 1,377.</li>
+<li>Press <code>Cotton rag</code>. Paper becomes 1,863 EGP and the total 2,353 EGP, because 3 × 460 × 1.35 = 1,863.</li>
+<li>Type 40 in <code>Sheets</code> and press <code>Write the ticket</code>. Nothing is written and the message under the field reads <code>Write a number of sheets between 50 and 5000.</code></li>
+<li>Type 250 again and press <code>Write the ticket</code>. The ticket block prints <code>MTB-26-0001</code> with the job, the stock, the sheet count and the total.</li>
+<li>Press it again with the same numbers and you get <code>MTB-26-0002</code>. Every press of the button is a new ticket, even when nothing changed.</li>
+</ol>
+<p>The reference is built from the year and the count of stored tickets: <code>MTB</code>, the last two digits of the year, then a four-digit counter from <code>0001</code>. It is an identifier, so it stays Latin in both languages.</p>
+
+<h3>The one error the page can show</h3>
+<table>
+<tr><th>When</th><th>Message, English</th><th>Message, Arabic</th></tr>
+<tr><td><code>Write the ticket</code> pressed with a sheet count below 50, above 5000, or not a number</td><td>Write a number of sheets between 50 and 5000.</td><td>اكتب عدد فرخات بين ٥٠ و٥٠٠٠.</td></tr>
+</table>
+
+<h2>5. Edge cases worth knowing</h2>
+<ul>
+<li><b>Rounding up to a batch.</b> The paper is bought in hundreds. 250 sheets is 3 batches, and so is 201; 200 is 2 batches.</li>
+<li><b>The price updates as you choose.</b> Job and stock change the lines and the total at once, before you write anything.</li>
+<li><b>A reload.</b> The job, the stock and the sheet count come back, and the last ticket is still on the page, because all of it is kept in this browser.</li>
+<li><b>Switching language.</b> The numbers stay the same and the reference stays Latin; only the words change.</li>
+<li><b>Clearing site data.</b> The tickets go with it.</li>
+</ul>
+
+<hr class="split">
+
+<div class="ar">
+<h2>١. الصفحة دي إيه</h2>
+<p>مطبعة صفحة واحدة لتقدير سعر الشغل في مطبعة حروف بارزة صغيرة. بتختار الشغل والورق وعدد الفرخات، والصفحة بتحسب السعر بالطريقة اللي المطبعة بتحسب بيها: الورق بالميت فرخ، وقالبين، وتجهيزة واحدة. ولما السعر يبقى مظبوط بتدوس زرار واحد والصفحة بتكتب تذكرة برقم ترجع بيه للمكتب.</p>
+<p>كل حاجة بيانات تجريبية. الورق والشغل والتذاكر سجلات تجريبية في المتصفح ده. مفيش حاجة بتتطلب، ومفيش حاجة بتتدفع، و01203151804 رقم للتواصل بس.</p>
+
+<h2>٢. الأزرار بالترتيب اللي هتقابله بيه</h2>
+<table>
+<tr><th>الزرار</th><th>مكتوب عليه</th><th>بيعمل إيه</th></tr>
+<tr><td>زرار اللغة</td><td><code>العربية</code> / <code>English</code></td><td>بيقلب الصفحة بين الإنجليزي والعربي. في العربي الفرخ بيتقلب من اليمين للشمال والزرار بيبقى مكتوب عليه <code>English</code>.</td></tr>
+<tr><td>تبويب التقدير</td><td><code>تقدير</code></td><td>مكتب التقدير: الشغل والورق وعدد الفرخات وسطور السعر والتذكرة.</td></tr>
+<tr><td>تبويب الورق</td><td><code>الورق</code></td><td>الخمس أنواع اللي على الرف، بالوزن ومقاس الفرخ والسعر لكل مية.</td></tr>
+<tr><td>تبويب الدليل</td><td><code>دليل</code></td><td>بيفتح الورقة دي.</td></tr>
+<tr><td>أزرار الشغل</td><td><code>حروف بارزة</code>، <code>فويل</code>، <code>تقطيع</code></td><td>بيختار الشغل. اللي مختاره بيتلوّن أسود. وكل واحد وراه مضاعف على سعر الورق وسطر ملاحظة تحته.</td></tr>
+<tr><td>أزرار الورق</td><td><code>بلكي كريمي</code>، <code>قطن</code>، <code>كرافت</code>، <code>كرتون رمادي</code>، <code>ورق شفاف</code></td><td>بيختار الورق. وتحت السطر الصفحة بتطبع وزن النوع ده ومقاس الفرخ وسعره لكل مية.</td></tr>
+<tr><td>خانة عدد الفرخات</td><td><code>عدد الفرخات</code></td><td>عدد الفرخات اللي هتتطبع. أرقام صحيحة من ٥٠ لـ ٥٠٠٠.</td></tr>
+<tr><td>زرار الكتابة</td><td><code>اكتب التذكرة</code></td><td>بيتأكد من عدد الفرخات، وبعدها بيحفظ التذكرة ويطبع رقمها وسطر ملخص ليها.</td></tr>
+<tr><td>لينك الدليل في الفوتر</td><td><code>طريقة استخدام مطبعة (PDF)</code></td><td>بيفتح الورقة دي تاني.</td></tr>
+<tr><td>لينك واتساب في الفوتر</td><td><code>WhatsApp</code></td><td>بيفتح شات مع 01203151804.</td></tr>
+</table>
+
+<h2>٣. السعر بيتبني إزاي</h2>
+<p>أربع أرقام، وكل واحد منهم جاي من نفس الثوابت اللي الصفحة بتستخدمها، فالسطور والإجمالي مش ممكن يختلفوا:</p>
+<ul>
+<li><b>الورق</b> = عدد دفعات المية فرخ، مقرّبة لفوق، في سعر النوع، في مضاعف الشغل.</li>
+<li><b>الأقلام</b> = قالبين بـ١٢٠ للواحد، يعني ٢٤٠.</li>
+<li><b>التجهيز</b> = ٢٥٠، مرة واحدة للشغل.</li>
+<li><b>الإجمالي</b> = الورق + الأقلام + التجهيز.</li>
+</ul>
+<table>
+<tr><th>الشغل</th><th>المضاعف</th><th>معناه</th></tr>
+<tr><td>حروف بارزة</td><td>١</td><td>مرور واحد، لون واحد، غاطس في الورق.</td></tr>
+<tr><td>فويل</td><td>١٫٣٥</td><td>فويل معدني، محتاج قالب أسخن.</td></tr>
+<tr><td>تقطيع</td><td>١٫٦</td><td>قالب تقطيع كمان، مش قالب طبع بس.</td></tr>
+</table>
+
+<h3>الخمس أنواع</h3>
+<table>
+<tr><th>النوع</th><th>الوزن</th><th>الفرخ</th><th>لكل ١٠٠ فرخ</th></tr>
+<tr><td>بلكي كريمي</td><td>٢٧٠ جم/م²</td><td>٥٠ × ٧٠ سم</td><td>٣٤٠ جنيه</td></tr>
+<tr><td>قطن</td><td>٣٠٠ جم/م²</td><td>٥٠ × ٧٠ سم</td><td>٤٦٠ جنيه</td></tr>
+<tr><td>كرافت</td><td>٢٥٠ جم/م²</td><td>٥٠ × ٧٠ سم</td><td>٢٦٠ جنيه</td></tr>
+<tr><td>كرتون رمادي</td><td>٣٥٠ جم/م²</td><td>٥٠ × ٧٠ سم</td><td>٣٠٠ جنيه</td></tr>
+<tr><td>ورق شفاف</td><td>١١٠ جم/م²</td><td>٥٠ × ٧٠ سم</td><td>١٨٠ جنيه</td></tr>
+</table>
+
+<h2>٤. مثال كامل، من صفحة فاضية لحد رقم</h2>
+<ol>
+<li>افتح الصفحة. حروف بارزة وبلكي كريمي مختارين أصلاً وعدد الفرخات ٢٥٠. السطور بتقول الورق ١٠٢٠ جنيه، والأقلام ٢٤٠ جنيه، والتجهيز ٢٥٠ جنيه، والإجمالي ١٥١٠ جنيه. ده ٣ دفعات × ٣٤٠ × ١ = ١٠٢٠، زائد ٢٤٠، زائد ٢٥٠.</li>
+<li>دوس <code>فويل</code>. سطر الورق بيبقى ١٣٧٧ جنيه والإجمالي ١٨٦٧ جنيه، لأن ٣ × ٣٤٠ × ١٫٣٥ = ١٣٧٧.</li>
+<li>دوس <code>قطن</code>. الورق بيبقى ١٨٦٣ جنيه والإجمالي ٢٣٥٣ جنيه، لأن ٣ × ٤٦٠ × ١٫٣٥ = ١٨٦٣.</li>
+<li>اكتب ٤٠ في <code>عدد الفرخات</code> ودوس <code>اكتب التذكرة</code>. مفيش حاجة بتتكتب والرسالة تحت الخانة بتقول <code>اكتب عدد فرخات بين ٥٠ و٥٠٠٠.</code></li>
+<li>اكتب ٢٥٠ تاني ودوس <code>اكتب التذكرة</code>. بلوك التذكرة بيطبع <code>MTB-26-0001</code> مع الشغل والورق وعدد الفرخات والإجمالي.</li>
+<li>دوس تاني بنفس الأرقام وهتاخد <code>MTB-26-0002</code>. كل دوسة تذكرة جديدة، حتى لو مفيش حاجة اتغيرت.</li>
+</ol>
+<p>الرقم بيتبني من السنة وعدد التذاكر المحفوظة: <code>MTB</code>، وبعدها آخر رقمين من السنة، وبعدها عدّاد أربع خانات من <code>0001</code>. ده مُعرّف، فبيفضل لاتيني في اللغتين.</p>
+
+<h3>الغلطة الوحيدة اللي الصفحة بتوريها</h3>
+<table>
+<tr><th>إمتى</th><th>الرسالة بالإنجليزي</th><th>الرسالة بالعربي</th></tr>
+<tr><td>دوست <code>اكتب التذكرة</code> وعدد الفرخات أقل من ٥٠ أو أكتر من ٥٠٠٠ أو مش رقم</td><td>Write a number of sheets between 50 and 5000.</td><td>اكتب عدد فرخات بين ٥٠ و٥٠٠٠.</td></tr>
+</table>
+
+<h2>٥. حاجات تستاهل تعرفها</h2>
+<ul>
+<li><b>التقريب لدفعة.</b> الورق بيتجاب بالميات. ٢٥٠ فرخ تبقى ٣ دفعات، و٢٠١ كمان ٣ دفعات؛ و٢٠٠ تبقى دفعتين.</li>
+<li><b>السعر بيتحدث وانت بتختار.</b> الشغل والورق بيغيروا السطور والإجمالي على طول، قبل ما تكتب أي حاجة.</li>
+<li><b>لو عملت ريفريش.</b> الشغل والورق وعدد الفرخات بيرجعوا، وآخر تذكرة بتفضل على الصفحة، لأن كل ده محفوظ في المتصفح ده.</li>
+<li><b>لو غيّرت اللغة.</b> الأرقام بيفضلوا زي ما هما والرقم بيفضل لاتيني؛ الكلام بس اللي بيتغير.</li>
+<li><b>لو مسحت بيانات الموقع.</b> التذاكر بتروح معاها.</li>
+</ul>
+</div>
+
+<footer>
+<p>MATBA'A · letterpress · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804 · sample records only, kept in this browser.</p>
+</footer>
+</div>
+</body>
+</html>
