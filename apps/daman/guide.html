@@ -37,7 +37,7 @@ a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:
 <li><b>Items tracked</b> (<b>حاجات متسجلة</b>) — how many items are in the list.</li>
 <li><b>In warranty</b> (<b>في الضمان</b>) — items whose warranty is running, including those ending soon.</li>
 <li><b>Ending within 60 days</b> (<b>هتخلص في ٦٠ يوم</b>) — the ones to act on.</li>
-<li><b>Total paid</b> (<b>إجمالي المدفوع</b>) — the sum of every price entered, in EGP.</li>
+<li><b>Total paid (EGP)</b> (<b>إجمالي المدفوع (جنيه)</b>) — the sum of every price entered.</li>
 </ul>
 <h3>1.3 The filter row</h3>
 <ul>
@@ -62,7 +62,7 @@ a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:
 <li><b>Shop</b> — optional, up to 40 characters.</li>
 <li><b>Bought on</b> — a date, required, default today.</li>
 <li><b>Warranty months</b> — a number from 0 to 120, required, default 12.</li>
-<li><b>Price EGP</b> — a number, default 0.</li>
+<li><b>Price (EGP)</b> — a number, default 0.</li>
 <li><b>Note</b> — optional, up to 200 characters.</li>
 <li>Four buttons: <b>Add to the list</b>, <b>Download a backup</b>, <b>Restore a backup</b> (a file picker) and <b>Clear all</b>.</li>
 <li>A line under the buttons: <b>Saved in this browser only. Download a backup before clearing your browser data.</b></li>
@@ -104,7 +104,7 @@ a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:
 <tr><td>Shop</td><td>empty</td><td>The shop name, up to 40 characters</td><td>Optional. Empty shows a dash in the meta line. Longer text is cut at 40.</td></tr>
 <tr><td>Bought on</td><td>today</td><td>A date</td><td>Required: an empty date blocks the save.</td></tr>
 <tr><td>Warranty months</td><td>12</td><td>A whole number from 0 to 120</td><td>Required. Empty or outside 0–120 blocks the save. 0 means no warranty.</td></tr>
-<tr><td>Price EGP</td><td>0</td><td>A whole number from 0 up</td><td>Optional; empty counts as 0. A negative value is blocked by the field.</td></tr>
+<tr><td>Price (EGP)</td><td>0</td><td>A whole number from 0 up</td><td>Optional; empty counts as 0. A negative value is blocked by the field.</td></tr>
 <tr><td>Note</td><td>empty</td><td>Up to 200 characters</td><td>Optional. Empty means the note line does not appear at all.</td></tr>
 <tr><td>Service date</td><td>today</td><td>A date</td><td>Required for the visit: an empty date blocks adding it.</td></tr>
 <tr><td>What was done</td><td>empty</td><td>Up to 120 characters</td><td>Required: empty blocks adding the visit. Longer text is cut at 120.</td></tr>
@@ -185,7 +185,7 @@ a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:
 <li><b>المحل</b>: اختياري، لحد ٤٠ حرف.</li>
 <li><b>تاريخ الشراء</b>: تاريخ مطلوب، والنهاردة افتراضيًا.</li>
 <li><b>شهور الضمان</b>: رقم من ٠ لـ١٢٠، مطلوب، و١٢ افتراضيًا.</li>
-<li><b>السعر بالجنيه</b>: رقم، و٠ افتراضيًا.</li>
+<li><b>السعر (جنيه)</b>: رقم، و٠ افتراضيًا.</li>
 <li><b>الملاحظة</b>: اختيارية، لحد ٢٠٠ حرف.</li>
 <li>أربع أزرار: <b>ضيف للقايمة</b>، <b>نزّل نسخة احتياطية</b>، <b>استرجع نسخة</b> (بيفتح اختيار ملف)، و<b>امسح الكل</b>.</li>
 <li>سطر تحت الأزرار: <b>محفوظ في المتصفح ده بس. نزّل نسخة احتياطية قبل ما تمسح بيانات المتصفح.</b></li>
@@ -227,7 +227,7 @@ a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:
 <tr><td>المحل</td><td>فاضية</td><td>اسم المحل، لحد ٤٠ حرف</td><td>اختياري. وفاضي بيظهر شرطة في سطر البيانات. والأطول بيتقطع عند ٤٠.</td></tr>
 <tr><td>تاريخ الشراء</td><td>النهاردة</td><td>تاريخ</td><td>مطلوب: تاريخ فاضي بيمنع الحفظ.</td></tr>
 <tr><td>شهور الضمان</td><td>١٢</td><td>رقم صحيح من ٠ لـ١٢٠</td><td>مطلوب. فاضي أو بره ٠–١٢٠ بيمنع الحفظ. و٠ معناها بدون ضمان.</td></tr>
-<tr><td>السعر بالجنيه</td><td>٠</td><td>رقم صحيح من ٠ وطالع</td><td>اختياري؛ وفاضي بيتحسب ٠. والقيمة السالبة الخانة بتمنعها.</td></tr>
+<tr><td>السعر (جنيه)</td><td>٠</td><td>رقم صحيح من ٠ وطالع</td><td>اختياري؛ وفاضي بيتحسب ٠. والقيمة السالبة الخانة بتمنعها.</td></tr>
 <tr><td>الملاحظة</td><td>فاضية</td><td>لحد ٢٠٠ حرف</td><td>اختيارية. وفاضية معناها سطر الملاحظة مش بيظهر خالص.</td></tr>
 <tr><td>تاريخ الزيارة</td><td>النهاردة</td><td>تاريخ</td><td>مطلوب للزيارة: تاريخ فاضي بيمنع الإضافة.</td></tr>
 <tr><td>اتعمل إيه</td><td>فاضية</td><td>لحد ١٢٠ حرف</td><td>مطلوبة: فاضية بتمنع إضافة الزيارة. والأطول بيتقطع عند ١٢٠.</td></tr>

@@ -108,7 +108,7 @@ function renderBook(app, id) {
   app.innerHTML = `
     <a class="btn ghost" href="#/">${t("back")}</a>
     <h1 style="margin-top:16px">${t("bookH")}</h1>
-    <p class="lead">${esc(s[lang].name)} · ${t("yourplat")} ${s.platform} · ${s.departs} → ${s.arrives} · ${t("from")} ${FMT.int(s.fare, lang)}</p>
+    <p class="lead">${esc(s[lang].name)} · ${t("yourplat")} ${s.platform} · ${s.departs} → ${s.arrives} · ${t("from")} ${FMT.int(s.fare, lang)} EGP</p>
     <form id="f">
       <div class="grid">
         <label>${t("device")}<input name="device" required maxlength="60" placeholder="${t("devicePh")}"></label>

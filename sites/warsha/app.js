@@ -123,7 +123,7 @@ function renderHome(app) {
           <span class="cat">${catName(s.cat)}</span>
           <h3>${esc(s[lang].name)}</h3>
           <p>${esc(s[lang].desc)}</p>
-          <div class="meta"><span>${t("from")} ${s.from}</span><span>${s.mins} ${t("mins")}</span></div>
+          <div class="meta"><span>${t("from")} EGP ${s.from}</span><span>${s.mins} ${t("mins")}</span></div>
         </a>`).join("") : `<p class="empty">${lang === "en" ? "No service matches that." : "مفيش خدمة بالاسم ده."}</p>`}
     </section>`;
   document.getElementById("q").addEventListener("input", (e) => { query = e.target.value; renderHome(app); document.getElementById("q").focus(); });
@@ -140,7 +140,7 @@ function renderService(app, id) {
       <h2>${esc(s[lang].name)}</h2>
       <p class="lead">${esc(s[lang].desc)}</p>
       <div class="specs">
-        <div><b>${t("price")}</b>${s.from}</div>
+        <div><b>${t("price")}</b>EGP ${s.from}</div>
         <div><b>${t("turnaround")}</b>${s.mins} ${t("mins")}</div>
         <div><b>${t("category")}</b>${catName(s.cat)}</div>
       </div>
@@ -157,7 +157,7 @@ function renderBook(app, id) {
     <section class="sheet">
       <a href="#/service/${s.id}" class="chip">${t("back")}</a>
       <h2>${t("formTitle")}</h2>
-      <p class="lead">${esc(s[lang].name)} · ${t("from")} ${s.from}</p>
+      <p class="lead">${esc(s[lang].name)} · ${t("from")} EGP ${s.from}</p>
       <form class="stack" id="f">
         <label>${t("name")}<input name="name" required maxlength="60"></label>
         <label>${t("phone")}<input name="phone" required maxlength="20" inputmode="tel"></label>

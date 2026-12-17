@@ -38,7 +38,7 @@ a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:
 <li>Kicker <b>Before you buy</b> (<b>قبل ما تشتري</b>), heading <b>Six questions between you and the checkout.</b> (<b>ست أسئلة بينك وبين الشرا.</b>)</li>
 <li>Paragraph explaining that nothing leaves the browser.</li>
 <li><b>What are you about to buy?</b> — a text field, up to 60 characters, placeholder <b>Headphones</b> (<b>سماعات</b>).</li>
-<li><b>Price in EGP</b> — a number field, default <b>0</b>.</li>
+<li><b>Price (EGP)</b> — a number field, default <b>0</b>.</li>
 <li><b>Start the deck</b> button (<b>ابدأ الكوتشينة</b>).</li>
 </ul>
 <h3>1.3 The history under the start card</h3>
@@ -69,7 +69,7 @@ a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:
 <ol>
 <li><b>Open the page.</b> The start card is showing, the history says <b>Nothing checked yet.</b>, and there is no Clear button yet.</li>
 <li><b>Name the thing.</b> Click the first field and type <code>Headphones</code>.</li>
-<li><b>Give the price.</b> In <b>Price in EGP</b> type <code>3500</code>.</li>
+<li><b>Give the price.</b> In <b>Price (EGP)</b> type <code>3500</code>.</li>
 <li><b>Start.</b> Press <b>Start the deck</b>. Question 1 appears with one dot filled.</li>
 <li><b>Answer.</b> Press <b>Yes</b>, <b>Not sure</b> or <b>No</b>. The card moves to the next question and one more dot fills. There is no back button: an answer cannot be changed once given, so read each question before pressing.</li>
 <li><b>Finish all six.</b> After the sixth answer the verdict card appears with the score, the verdict and the consequence line.</li>
@@ -102,7 +102,7 @@ a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:
 <table>
 <tr><th>Field</th><th>Arabic label</th><th>What to type</th><th>Rules</th><th>If empty or wrong</th></tr>
 <tr><td>What are you about to buy?</td><td>هتشتري إيه؟</td><td>The item, in a few words</td><td>Up to 60 characters; the deck keeps the first 60</td><td>Empty: pressing Start the deck shows the browser dialog <b>Name the thing and its price first.</b> (<b>اكتب الحاجة وسعرها الأول.</b>) and nothing starts.</td></tr>
-<tr><td>Price in EGP</td><td>السعر بالجنيه</td><td>A whole or decimal amount, for example 3500</td><td>Default 0; negative numbers are accepted by the field</td><td>Empty counts as 0. A price of 0 is allowed and the verdict then keeps back 0 EGP. A negative price is accepted and will subtract from the kept-back total.</td></tr>
+<tr><td>Price (EGP)</td><td>السعر (جنيه)</td><td>A whole or decimal amount, for example 3500</td><td>Default 0; negative numbers are accepted by the field</td><td>Empty counts as 0. A price of 0 is allowed and the verdict then keeps back 0 EGP. A negative price is accepted and will subtract from the kept-back total.</td></tr>
 </table>
 
 <h2>5 · What each action does</h2>
@@ -167,7 +167,7 @@ a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:
 <li>سطر <b>قبل ما تشتري</b>، والعنوان <b>ست أسئلة بينك وبين الشرا.</b></li>
 <li>فقرة بتشرح إن مفيش حاجة بتطلع من المتصفح.</li>
 <li><b>هتشتري إيه؟</b> خانة نص، لحد ٦٠ حرف، ونص إرشادي <b>سماعات</b>.</li>
-<li><b>السعر بالجنيه</b> خانة رقم، والقيمة الافتراضية <b>٠</b>.</li>
+<li><b>السعر (جنيه)</b> خانة رقم، والقيمة الافتراضية <b>٠</b>.</li>
 <li>زرار <b>ابدأ الكوتشينة</b>.</li>
 </ul>
 <h3>١.٣ السجل تحت كارت البداية</h3>
@@ -198,7 +198,7 @@ a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:
 <ol>
 <li><b>افتح الصفحة.</b> كارت البداية ظاهر، والسجل بيقول <b>مفيش حاجة اتفحصت لسه.</b>، ومفيش زرار مسح لسه.</li>
 <li><b>اكتب اسم الحاجة.</b> اضغط الخانة الأولى واكتب <code>Headphones</code>.</li>
-<li><b>اكتب السعر.</b> في <b>السعر بالجنيه</b> اكتب <code>٣٥٠٠</code>.</li>
+<li><b>اكتب السعر.</b> في <b>السعر (جنيه)</b> اكتب <code>٣٥٠٠</code>.</li>
 <li><b>ابدأ.</b> اضغط <b>ابدأ الكوتشينة</b>، السؤال الأول يظهر ونقطة واحدة تتلون.</li>
 <li><b>جاوب.</b> اضغط <b>أيوه</b> أو <b>مش متأكد</b> أو <b>لأ</b>. الكارت ينتقل للسؤال اللي بعده ونقطة زيادة تتلون. ومفيش زرار رجوع: الإجابة مش بتتغير بعد ما تضغط، فاقرا السؤال قبل ما تجاوب.</li>
 <li><b>كمّل الستة.</b> بعد الإجابة السادسة بيظهر كارت القرار بالنتيجة والقرار وسطر النتيجة.</li>
@@ -233,7 +233,7 @@ a{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:
 <table>
 <tr><th>الخانة</th><th>تكتب إيه</th><th>الشروط</th><th>لو فاضية أو غلط</th></tr>
 <tr><td>هتشتري إيه؟</td><td>اسم الحاجة بكلمتين</td><td>لحد ٦٠ حرف، والكوتشينة بتحتفظ بأول ٦٠</td><td>فاضية: لما تضغط ابدأ الكوتشينة بيظهر ديالوج المتصفح <b>اكتب الحاجة وسعرها الأول.</b> ومفيش حاجة بتبدأ.</td></tr>
-<tr><td>السعر بالجنيه</td><td>مبلغ صحيح أو بكسر، زي ٣٥٠٠</td><td>الافتراضي ٠، والخانة بتقبل الأرقام السالبة</td><td>فاضية بتتحسب ٠. والسعر ٠ مقبول، والقرار بيحتفظ بـ٠ جنيه. والسعر السالب مقبول وبيخصم من إجمالي اللي اتحفظ.</td></tr>
+<tr><td>السعر (جنيه)</td><td>مبلغ صحيح أو بكسر، زي ٣٥٠٠</td><td>الافتراضي ٠، والخانة بتقبل الأرقام السالبة</td><td>فاضية بتتحسب ٠. والسعر ٠ مقبول، والقرار بيحتفظ بـ٠ جنيه. والسعر السالب مقبول وبيخصم من إجمالي اللي اتحفظ.</td></tr>
 </table>
 
 <h2>٥ · كل عنصر بيعمل إيه</h2>

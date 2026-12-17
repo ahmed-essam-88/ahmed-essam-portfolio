@@ -83,11 +83,11 @@ function render() {
       <div class="hub"></div>
       <div class="readout">
         <span class="num">${money(spent())}</span>
-        <span class="unit">${t("spent")} </span>
+        <span class="unit">${t("spent")} · ${t("egp")}</span>
         <span class="pct">${left >= 0 ? money(left) + " " + t("left") : money(-left) + " " + t("over")} · <bdi dir="ltr">${pct}%</bdi></span>
       </div>
     </div>
-    <p class="cap">${t("cap")}: <b>${money(state.cap)}</b> · ${state.items.length} ${lang === "ar" ? "بند" : state.items.length === 1 ? "item" : "items"}</p>
+    <p class="cap">${t("cap")}: <b>${money(state.cap)} ${t("egp")}</b> · ${state.items.length} ${lang === "ar" ? "بند" : state.items.length === 1 ? "item" : "items"}</p>
     <div class="actions">
       <button class="chunky" id="addbtn" type="button">${t("add")}</button>
     </div>
