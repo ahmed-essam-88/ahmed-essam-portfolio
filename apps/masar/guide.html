@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>MASAR · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Segoe UI",Helvetica,Arial,sans-serif;color:#10312F;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:19pt;margin:0 0 2mm;font-family:"Courier New",monospace}
+h2{font-size:12pt;margin:6mm 0 2mm;border-bottom:1px solid #B9CFC9;padding-bottom:1mm;font-family:"Courier New",monospace}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt}
+th,td{border:1px solid #B9CFC9;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#E3EDE9}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#E3EDE9;padding:0 .6mm;white-space:nowrap}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #E0A458;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#5C7671;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>MASAR · مسار</h1><p class="k">Route line · خط المسار · 01203151804</p></div>
+
+<h1>How to use MASAR</h1>
+<p>MASAR draws a route as a line of stations and works out how much of it is behind you. You give the number of legs, the minutes each leg takes, how many legs are done and the hour you started, and the page fills the legs behind you, rings the station you are at, and gives the minutes done, the minutes left and the clock you arrive. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample run. The runs and the tickets are demo records kept in this browser. Nothing is sent. 01203151804 is a contact number only, not a number to call a driver on.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Route</td><td>The line, the four fields and the three figures. This is where a run is worked out.</td></tr>
+<tr><td>Tickets</td><td>Every ticket saved in this browser, newest first, with the reference, the legs, the minutes a leg, the legs done, the start, the minutes done, the minutes left, the arrival and the day. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The line</h2>
+<p>One dot for every leg, numbered from one under the line. A leg already finished is a filled amber dot, the station you are at now is a larger dot ringed in amber, and the legs ahead are hollow in mist. With nothing done every dot is hollow and the first one is ringed; with everything done every dot is filled.</p>
+<p>In Arabic the line mirrors: leg one sits at the right and the last leg at the left, so the route reads the way the language does.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Legs on the route</td><td>A whole number from 1 to 12.</td><td>Enter legs from 1 to 12.</td></tr>
+<tr><td>Minutes a leg</td><td>A whole number of minutes from 1 to 60. Every leg takes the same time.</td><td>Enter minutes a leg from 1 to 60.</td></tr>
+<tr><td>Legs done</td><td>A whole number from 0 up to the number of legs you typed. Ten legs means 0 to 10.</td><td>Enter legs done from 0 to the number of legs.</td></tr>
+<tr><td>Started at (hour)</td><td>A whole hour from 0 to 23, written as a clock time with the minutes at zero.</td><td>Enter a start hour from 0 to 23.</td></tr>
+</table>
+<p>The line and the figures follow as you type, and a field that is out of range leaves the last valid figures standing. The errors appear under their own fields when you press the button, one at a time, in the order legs, minutes a leg, legs done, start hour.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Minutes done</td><td>The legs done times the minutes a leg.</td></tr>
+<tr><td>Minutes left</td><td>The whole route minus the minutes done, where the whole route is the legs times the minutes a leg.</td></tr>
+<tr><td>Arrival clock</td><td>The start hour plus the whole route, read on a 24-hour clock. A run that passes midnight wraps, so a 23:00 start with twelve hours behind it arrives at 11:00.</td></tr>
+</table>
+<p>The two minute figures always add up to the whole route, so you can check them against each other: 30 done and 60 left is a route of 90 minutes.</p>
+
+<h2>5. Work out the route and save a ticket</h2>
+<p>The button checks the four fields. If they pass it saves a ticket and shows <b>Ticket saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
+<p>A ticket keeps its reference, the legs, the minutes a leg, the legs done, the start, the minutes done, the minutes left and the arrival. The reference is <code>MSR-26-0001</code>, then <code>MSR-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Legs</th><th>Minutes a leg</th><th>Done</th><th>Start</th><th>Done min</th><th>Left min</th><th>Arrive</th></tr>
+<tr><td>6</td><td>15</td><td>2</td><td>09:00</td><td>30</td><td>60</td><td>10:30</td></tr>
+<tr><td>12</td><td>60</td><td>0</td><td>00:00</td><td>0</td><td>720</td><td>12:00</td></tr>
+<tr><td>12</td><td>60</td><td>12</td><td>23:00</td><td>720</td><td>0</td><td>11:00</td></tr>
+<tr><td>1</td><td>1</td><td>0</td><td>23:00</td><td>0</td><td>1</td><td>23:01</td></tr>
+<tr><td>3</td><td>20</td><td>3</td><td>10:00</td><td>60</td><td>0</td><td>11:00</td></tr>
+<tr><td>8</td><td>45</td><td>5</td><td>07:00</td><td>225</td><td>135</td><td>13:00</td></tr>
+</table>
+<p>Check the first row by hand: two legs at fifteen minutes is thirty minutes done, four legs left is sixty minutes, and ninety minutes from nine in the morning is half past ten. The third row is the whole route finished from eleven at night: twelve hours of sixty minutes is 720 minutes, which lands at eleven the next morning, and the clock wraps rather than reading 35:00. The last row is five legs of forty five minutes done, which is 225, three legs left, 135, and 360 minutes from seven in the morning arrives at one in the afternoon.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>Nothing done:</b> every dot is hollow, the first one is ringed, and the minutes done read 0.</li>
+<li><b>Everything done:</b> every dot is filled, the minutes left read 0, and the arrival is the end of the run.</li>
+<li><b>Legs done above the legs on the route:</b> rejected. Five legs cannot have six done, and the button refuses it rather than counting a leg that does not exist.</li>
+<li><b>A run past midnight:</b> the arrival wraps, so 23:00 plus twelve hours reads 11:00, not 35:00.</li>
+<li><b>A single leg of one minute:</b> allowed, and the arrival is one minute after the start.</li>
+<li><b>Arrival on the hour:</b> written 12:00 with the minutes at zero, never 12.</li>
+<li><b>Tickets with none saved:</b> shows <b>No tickets yet. Work out a route and it lands here.</b></li>
+<li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Tickets tab. There is no undo.</li>
+<li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, the line mirrors so leg one is at the right, and every figure is written in Arabic-Indic digits (٩ not 9). The four fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. Clock times read ١٠:٣٠ with the colon kept between the digits, and two legs is written مرحلتين rather than ٢ مراحل. References such as <code>MSR-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, دقايق خلصت and دقايق فاضلة, so each figure stays clean.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام مسار</h1>
+<p>مسار بيرسم المسار خط بمحطات ويحسب قد إيه منه وراك. بتدي عدد المراحل ودقايق كل مرحلة وكام مرحلة خلصت والساعة اللي بدأت فيها، والصفحة بتعبّي المراحل اللي وراك، وبتحط إطار على المحطة اللي انت فيها، وبتطلع الدقايق اللي خلصت والدقايق الفاضلة والساعة اللي توصل فيها. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده مشوار تجريبي. المشاوير والتذاكر سجلات تجريبية محفوظة في المتصفح ده. مفيش حاجة بتتبعت. 01203151804 رقم للتواصل بس، مش رقم تتصل بيه على سواق.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>المسار</td><td>الخط والأربع خانات والتلات أرقام. هنا المشوار بيتحسب.</td></tr>
+<tr><td>التذاكر</td><td>كل تذكرة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والمراحل ودقايق المرحلة والمراحل اللي خلصت والبداية والدقايق اللي خلصت والدقايق الفاضلة والوصول واليوم. كل واحدة ينفع تتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الخط</h2>
+<p>نقطة لكل مرحلة، مرقّمة من واحد تحت الخط. والمرحلة اللي خلصت نقطة نحاسي مليانة، والمحطة اللي انت فيها نقطة أكبر بإطار نحاسي، والمراحل اللي جاية فاضية بلون الضباب. ولو مفيش حاجة خلصت كل النقط فاضية وأول واحدة بإطار؛ ولو كله خلص كل النقط مليانة.</p>
+<p>وفي الإنجليزي الخط بيتقلب: المرحلة واحد على الشمال والأخيرة على اليمين، فالمسار بيتقري في اتجاه اللغة.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>مراحل المسار</td><td>رقم صحيح من ١ لـ ١٢.</td><td>اكتب مراحل من ١ لـ ١٢.</td></tr>
+<tr><td>دقايق المرحلة</td><td>رقم صحيح من ١ لـ ٦٠ دقيقة. وكل المراحل بنفس الوقت.</td><td>اكتب دقايق المرحلة من ١ لـ ٦٠.</td></tr>
+<tr><td>مراحل خلصت</td><td>رقم صحيح من ٠ لحد عدد المراحل اللي كتبته. عشر مراحل يعني من ٠ لـ ١٠.</td><td>اكتب مراحل خلصت من ٠ لـ عدد المراحل.</td></tr>
+<tr><td>بدأت الساعة</td><td>ساعة صحيحة من ٠ لـ ٢٣، وبتتكتب كساعة والدقايق صفر.</td><td>اكتب ساعة بداية من ٠ لـ ٢٣.</td></tr>
+</table>
+<p>الخط والأرقام بيتحركوا وانت بتكتب، والخانة اللي برة المدى بتسيب آخر أرقام صحيحة زي ما هي. والخطأ بيظهر تحت خانته لما تدوس على الزرار، واحد كل مرة، بترتيب المراحل، دقايق المرحلة، المراحل اللي خلصت، ساعة البداية.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>دقايق خلصت</td><td>المراحل اللي خلصت في دقايق المرحلة.</td></tr>
+<tr><td>دقايق فاضلة</td><td>المسار كله ناقص الدقايق اللي خلصت، والمسار كله هو المراحل في دقايق المرحلة.</td></tr>
+<tr><td>ساعة الوصول</td><td>ساعة البداية زايد المسار كله، على ساعة ٢٤. والمشوار اللي بيعدي نص الليل بيلف، فبداية ٢٣:٠٠ واتناشر ساعة وراها بتوصل ١١:٠٠.</td></tr>
+</table>
+<p>والرقمين بتوع الدقايق بيجمعوا المسار كله دايمًا، فتقدر تتأكد منهم على بعض: ٣٠ خلصت و٦٠ فاضلة يعني مسار ٩٠ دقيقة.</p>
+
+<h2>٥. احسب المسار واحفظ تذكرة</h2>
+<p>الزرار بيتأكد من الأربع خانات. لو عدّوا بيحفظ تذكرة وبيكتب <b>التذكرة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة اللي وقعت.</p>
+<p>التذكرة بتحفظ رقمها والمراحل ودقايق المرحلة والمراحل اللي خلصت والبداية والدقايق اللي خلصت والدقايق الفاضلة والوصول. والرقم بيبقى <code>MSR-26-0001</code> وبعده <code>MSR-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>المراحل</th><th>دقايق المرحلة</th><th>خلصت</th><th>البداية</th><th>دقايق خلصت</th><th>دقايق فاضلة</th><th>الوصول</th></tr>
+<tr><td>٦</td><td>١٥</td><td>٢</td><td>٠٩:٠٠</td><td>٣٠</td><td>٦٠</td><td>١٠:٣٠</td></tr>
+<tr><td>١٢</td><td>٦٠</td><td>٠</td><td>٠٠:٠٠</td><td>٠</td><td>٧٢٠</td><td>١٢:٠٠</td></tr>
+<tr><td>١٢</td><td>٦٠</td><td>١٢</td><td>٢٣:٠٠</td><td>٧٢٠</td><td>٠</td><td>١١:٠٠</td></tr>
+<tr><td>١</td><td>١</td><td>٠</td><td>٢٣:٠٠</td><td>٠</td><td>١</td><td>٢٣:٠١</td></tr>
+<tr><td>٣</td><td>٢٠</td><td>٣</td><td>١٠:٠٠</td><td>٦٠</td><td>٠</td><td>١١:٠٠</td></tr>
+<tr><td>٨</td><td>٤٥</td><td>٥</td><td>٠٧:٠٠</td><td>٢٢٥</td><td>١٣٥</td><td>١٣:٠٠</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: مرحلتين بخمستاشر دقيقة يعني ٣٠ دقيقة خلصت، وأربع مراحل فاضلة يعني ٦٠ دقيقة، وتسعين دقيقة من تسعة الصبح يعني عشرة ونص. والصف التالت المسار كله خلص من حداشر بالليل: اتناشر ساعة بستين دقيقة يعني ٧٢٠ دقيقة، وبتوصل حداشر الصبح، والساعة بتلف بدل ما تقرا ٣٥:٠٠. وآخر صف خمس مراحل بخمسة وأربعين دقيقة خلصت، يعني ٢٢٥، وتلات مراحل فاضلة، ١٣٥، و٣٦٠ دقيقة من سبعة الصبح توصل واحدة بعد الضهر.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>مفيش حاجة خلصت:</b> كل النقط فاضية وأول واحدة بإطار، والدقايق اللي خلصت ٠.</li>
+<li><b>كله خلص:</b> كل النقط مليانة، والدقايق الفاضلة ٠، والوصول آخر المشوار.</li>
+<li><b>مراحل خلصت أكتر من المراحل:</b> مرفوض. خمس مراحل مينفعش يبقى خلص منهم ستة، والزرار بيرفض بدل ما يعد مرحلة مش موجودة.</li>
+<li><b>مشوار بيعدي نص الليل:</b> الوصول بيلف، فـ ٢٣:٠٠ زايد اتناشر ساعة بيقرا ١١:٠٠، مش ٣٥:٠٠.</li>
+<li><b>مرحلة واحدة بدقيقة:</b> مقبولة، والوصول بعد البداية بدقيقة.</li>
+<li><b>الوصول على الساعة بالظبط:</b> بيتكتب ١٢:٠٠ والدقايق صفر، مش ١٢.</li>
+<li><b>التذاكر من غير حاجة:</b> بيكتب <b>مفيش تذاكر لسه. احسب مسار وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> التذكرة بتروح على طول و<b>التذكرة اتحذفت.</b> بيظهر فوق تبويب التذاكر. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التذاكر بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، والخط بيتقلب فالمرحلة واحد على الشمال، وكل رقم بيتكتب أرقام لاتينية (9 مش ٩). والأربع خانات بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. والساعات بتتقري 10:30 والنقطتين بين الأرقام، ومرحلتين بتتكتب 2 legs. والأرقام المرجعية زي <code>MSR-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Minutes done و Minutes left، فكل رقم بيفضل رقم نضيف.</p>
+</div>
+</body>
+</html>

@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MASAR · مسار</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="strip"><span id="stripcontact"></span><span id="stripseason"></span></div>
+  <header class="top">
+    <a class="brand" href="#/"><b id="brandname">MASAR</b><span id="brandsub">route line</span></a>
+    <nav>
+      <a href="#/" id="navroute">Route</a>
+      <a href="#/tickets" id="navtickets">Tickets</a>
+      <a href="guide.html" id="navguide">Guide</a>
+      <button type="button" id="lang">العربية</button>
+    </nav>
+  </header>
+
+  <section id="routeview">
+    <p class="kick" id="kicker"></p>
+    <h1 id="h1"></h1>
+    <p class="lead" id="lead"></p>
+    <p class="sample" id="sample"></p>
+
+    <div class="pane">
+      <svg id="line" viewBox="0 0 320 96" role="img" aria-labelledby="linelbl">
+        <title id="linelbl">Route line</title>
+        <g id="lineg"></g>
+      </svg>
+      <p class="who" id="wholine"></p>
+      <p class="chip" id="chipline"></p>
+    </div>
+
+    <div class="card">
+      <label class="flab" for="legs" id="llegs"></label>
+      <input type="text" inputmode="numeric" id="legs" value="6">
+      <p class="err" id="elegs" hidden></p>
+
+      <label class="flab" for="per" id="lper"></label>
+      <input type="text" inputmode="numeric" id="per" value="15">
+      <p class="err" id="eper" hidden></p>
+
+      <label class="flab" for="done" id="ldone"></label>
+      <input type="text" inputmode="numeric" id="done" value="2">
+      <p class="err" id="edone" hidden></p>
+
+      <label class="flab" for="start" id="lstart"></label>
+      <input type="text" inputmode="numeric" id="start" value="9">
+      <p class="err" id="estart" hidden></p>
+
+      <button type="button" class="go" id="go">Work out the route and save a ticket</button>
+      <p class="ok" id="msg" hidden></p>
+    </div>
+
+    <div class="figs">
+      <div class="fig"><p class="flab" id="fdone"></p><b id="vdone">0</b></div>
+      <div class="fig"><p class="flab" id="fleft"></p><b id="vleft">0</b></div>
+      <div class="fig"><p class="flab" id="farr"></p><b id="varr">0</b></div>
+    </div>
+  </section>
+
+  <section id="tickets" hidden>
+    <h2 id="th2"></h2>
+    <p class="empty" id="tempty"></p>
+    <table id="ttable" hidden>
+      <thead><tr>
+        <th id="hRef"></th><th id="hLegs"></th><th id="hPer"></th><th id="hDone"></th>
+        <th id="hStart"></th><th id="hDoneMin"></th><th id="hLeftMin"></th><th id="hArr"></th><th id="hDay"></th><th></th>
+      </tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p><span id="fname">احمد عصام محمد توفيق حسن</span> · 01203151804 · <a href="https://wa.me/201203151804" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p id="fnote"></p>
+    <p><a href="guide.html" id="fguide"></a></p>
+  </footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
