@@ -102,6 +102,9 @@ const KEYW = "shagara.water.v1", KEYC = "shagara.cases.v1", KEYV = "shagara.visi
 const waters = () => { try { return JSON.parse(localStorage.getItem(KEYW)) || {}; } catch (e) { return {}; } };
 const cases = () => { try { return JSON.parse(localStorage.getItem(KEYC)) || []; } catch (e) { return []; } };
 const visits = () => { try { return JSON.parse(localStorage.getItem(KEYV)) || []; } catch (e) { return []; } };
+function plantName(c){ try{ const x=PLANTS.find((y)=>y.id===c.plantId); if(x) return L(x); }catch(e){} return c.plant||""; }
+function causeName(c){ try{ const x=CAUSES[c.causeId]; if(x) return L(x); }catch(e){} return c.cause||""; }
+function symptomNames(c){ return (c.symptomIds||[]).map((id)=>{ const s=SYMPTOMS.find((x)=>x.id===id); return s?L(s):""; }).filter(Boolean); }
 function diagnose() {
   const score = {};
   ticks.forEach((id) => {
@@ -214,7 +217,7 @@ function visitForm(p) {
 }
 function notesPage() {
   const l = cases();
-  const rows = l.length ? l.slice().reverse().map((c) => `<li><b>${esc(c.plant)}</b> · ${esc(c.cause)}<br><span class="note">${esc(c.symptoms.join(", "))} · ${esc(dmyL(c.day))}</span></li>`).join("")
+  const rows = l.length ? l.slice().reverse().map((c) => `<li><b>${esc(plantName(c))}</b> · ${esc(causeName(c))}<br><span class="note">${esc(symptomNames(c).join(", "))} · ${esc(dmyL(c.day))}</span></li>`).join("")
     : `<li>${t("notesNone")}</li>`;
   return `<p class="kicker">${t("navnotes")}</p><h1>${t("notesH")}</h1><p class="lead">${t("notesP")}</p><div class="notes"><ul>${rows}</ul></div>`;
 }
@@ -254,7 +257,7 @@ function bind() {
     const p = plant(plantId); if (!p || !ticks.size) return;
     const dg = diagnose();
     const l = cases();
-    l.push({ id: "c" + Date.now(), plant: L(p), cause: L(CAUSES[dg.first]), symptoms: [...ticks].map((id) => { const s = SYMPTOMS.find((x) => x.id === id); return L(s); }), day: today() });
+    l.push({ id: "c" + Date.now(), plantId: p.id, causeId: dg.first, symptomIds: [...ticks], day: today() });
     localStorage.setItem(KEYC, JSON.stringify(l));
     sc.textContent = t("caseSaved");
   });

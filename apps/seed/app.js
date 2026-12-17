@@ -78,6 +78,7 @@ function packetsPage() {
     </div>`).join("")}</div>
     <div class="err" id="e_add"></div>`;
 }
+const planNames = (p) => (p.itemIds || []).map((id) => { const k = pk(id); return k ? L(k.name) : ""; }).filter(Boolean);
 function bedPage() {
   const l = plans();
   return `<p class="kicker">${t("navbed")}</p>
@@ -89,7 +90,7 @@ function bedPage() {
     <div class="err" id="e_bed"></div>
     ${lastRef ? `<div class="out"><div class="ref">${esc(lastRef)}</div><p class="note" style="margin:7px 0 0">${t("savedP")}</p></div>` : ""}
     <h2>${t("plansH")}</h2>
-    ${l.length ? `<ul class="bedlist">${l.slice().reverse().map((p) => `<li><span><b>${esc(p.ref)}</b> · ${esc(p.items.join(lang === "ar" ? "، " : ", "))}</span><span class="note"><bdi>${num(p.used)} ${esc(cm())}</bdi></span></li>`).join("")}</ul>` : `<div class="sample">${t("nonePlan")}</div>`}`;
+    ${l.length ? `<ul class="bedlist">${l.slice().reverse().map((p) => `<li><span><b>${esc(p.ref)}</b> · ${esc(planNames(p).join(lang === "ar" ? "، " : ", "))}</span><span class="note"><bdi>${num(p.used)} ${esc(cm())}</bdi></span></li>`).join("")}</ul>` : `<div class="sample">${t("nonePlan")}</div>`}`;
 }
 function render() {
   applyLang();
@@ -125,7 +126,7 @@ function bind() {
     const l = plans();
     const yy = String(new Date().getFullYear()).slice(2);
     const ref = "SDP-" + yy + "-" + String(l.length + 1).padStart(4, "0");
-    l.push({ ref, items: bed.map((id) => L(pk(id).name)), used: used(), at: new Date().toISOString() });
+    l.push({ ref, itemIds: bed.slice(), used: used(), at: new Date().toISOString() });
     localStorage.setItem(KEY, JSON.stringify(l));
     lastRef = ref; render();
   });

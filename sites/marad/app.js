@@ -80,6 +80,7 @@ const seen = () => { try { return new Set(JSON.parse(localStorage.getItem(KEYS))
 const viewings = () => { try { return JSON.parse(localStorage.getItem(KEYV)) || []; } catch (e) { return []; } };
 const work = (id) => WORKS.find((w) => w.id === id);
 
+function workTitle(v){ try{ const w=work(v.work); if(w&&w.title) return L(w.title); }catch(e){} return v.title||""; }
 function applyLang() {
   document.documentElement.lang = lang;
   document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
@@ -153,7 +154,7 @@ function viewForm() {
 }
 function viewingsPage() {
   const l = viewings();
-  const rows = l.length ? l.slice().reverse().map((v) => `<li><b>${esc(v.ref)}</b><br>${esc(v.title)}
+  const rows = l.length ? l.slice().reverse().map((v) => `<li><b>${esc(v.ref)}</b><br>${esc(workTitle(v))}
     <span class="m">${esc(v.name)} · <bdi>${esc(v.phone)}</bdi> · <bdi>${esc(dg(v.date))}</bdi>${v.note ? " · " + esc(v.note) : ""}</span></li>`).join("")
     : `<li>${t("none")}</li>`;
   return `<p class="kicker">${t("navviewings")}</p><h1>${t("viewingsH")}</h1><p class="lead">${t("viewingsP")}</p><ul class="notes">${rows}</ul>`;
@@ -201,7 +202,7 @@ function bind() {
     const l = viewings();
     const yy = String(new Date().getFullYear()).slice(2);
     const ref = "MRD-" + yy + "-" + String(l.length + 1).padStart(4, "0");
-    l.push({ ref, name, phone, work: wid, title: L(work(wid).title), date, note, at: new Date().toISOString() });
+    l.push({ ref, name, phone, work: wid, date, note, at: new Date().toISOString() });
     localStorage.setItem(KEYV, JSON.stringify(l));
     const box = document.createElement("div");
     box.className = "done";

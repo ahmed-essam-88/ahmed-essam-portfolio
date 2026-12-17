@@ -116,7 +116,7 @@ function bind() {
     const l = trials();
     const yy = String(new Date().getFullYear()).slice(2);
     const ref = "MSQ-" + yy + "-" + String(l.length + 1).padStart(4, "0");
-    l.push({ ref, name, phone, course: cid, courseName: L(course(cid).name), day: Number(dRaw), dayName: dayName(Number(dRaw)), at: new Date().toISOString() });
+    l.push({ ref, name, phone, course: cid, day: Number(dRaw), at: new Date().toISOString() });
     localStorage.setItem(KEY, JSON.stringify(l));
     lastRef = ref; render();
   });

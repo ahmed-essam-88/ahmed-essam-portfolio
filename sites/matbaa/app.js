@@ -57,6 +57,8 @@ function quote(n) {
   return { batches, paper, plates, setup, total: paper + plates + setup };
 }
 
+const jobName = (x) => { const j = JOBS.find((y) => y.id === x.jobId); return j ? L(j) : (x.job || ""); };
+const stockName = (x) => { const s2 = STOCKS.find((y) => y.id === x.stockId); return s2 ? L(s2) : (x.stock || ""); };
 function quotePage() {
   const q = quote(qty);
   const last = tickets().slice(-1)[0];
@@ -86,7 +88,7 @@ function quotePage() {
       </dl>
       <p class="sum"><span>${t("total")}</span><b>${num(q.total)} ${egp()}</b></p>
       <h2><i>05</i>${t("ticketH")}</h2>
-      ${last ? `<div class="out"><div class="ref">${esc(last.ref)}</div><p class="hint">${esc(last.job)} · ${esc(last.stock)} · <bdi>${num(last.qty)}</bdi> ${t("qtyH")} · ${num(last.total)} ${egp()}</p></div>` : `<p class="hint">${t("none")}</p>`}
+      ${last ? `<div class="out"><div class="ref">${esc(last.ref)}</div><p class="hint">${esc(jobName(last))} · ${esc(stockName(last))} · <bdi>${num(last.qty)}</bdi> ${t("qtyH")} · ${num(last.total)} ${egp()}</p></div>` : `<p class="hint">${t("none")}</p>`}
     </aside>
   </div>`;
 }
@@ -135,7 +137,7 @@ function bind() {
     const list = tickets();
     const yy = String(new Date().getFullYear()).slice(2);
     const ref = "MTB-" + yy + "-" + String(list.length + 1).padStart(4, "0");
-    list.push({ ref, job: L(jb()), stock: L(st()), qty, total: quote(v).total, at: new Date().toISOString() });
+    list.push({ ref, jobId: job, stockId: stock, qty, total: quote(v).total, at: new Date().toISOString() });
     localStorage.setItem(KEY, JSON.stringify(list));
     render();
   });
