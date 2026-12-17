@@ -65,6 +65,14 @@ function coursesPage() {
     <h2>${t("termH")}</h2>
     <p class="note"><bdi>${num(SCHOOL.termWeeks)}</bdi> ${t("lessons")} · <bdi>${num(SCHOOL.lessonMinutes)}</bdi> ${t("mins")} ${lang === "ar" ? "لكل حصة" : "a lesson"}</p>`;
 }
+function courseLabel(x) {
+  try { const c = course(x.course); if (c && c.name) return L(c.name); } catch (e) {}
+  return x.courseName || "";
+}
+function dayLabel(x) {
+  try { if (x.day != null && x.day >= 0 && x.day < DAYS.length) return dayName(x.day); } catch (e) {}
+  return x.dayName || "";
+}
 function trialPage() {
   const l = trials();
   return `<p class="kicker">${t("navtrial")}</p>
@@ -79,7 +87,7 @@ function trialPage() {
     ${lastRef ? `<div class="out"><div class="ref">${esc(lastRef)}</div><p class="note" style="margin:7px 0 0">${t("doneP")}</p></div>` : ""}
     <h2>${t("reqH")}</h2>
     <p class="note">${t("reqP")}</p>
-    ${l.length ? `<ul class="list">${l.slice().reverse().map((x) => `<li><b>${esc(x.ref)}</b> · ${esc(x.name)}<br><span class="note">${esc(x.courseName)} · ${esc(x.dayName)} · <bdi>${esc(x.phone)}</bdi></span></li>`).join("")}</ul>` : `<div class="sample">${t("none")}</div>`}`;
+    ${l.length ? `<ul class="list">${l.slice().reverse().map((x) => `<li><b>${esc(x.ref)}</b> · ${esc(x.name)}<br><span class="note">${esc(courseLabel(x))} · ${esc(dayLabel(x))} · <bdi>${esc(x.phone)}</bdi></span></li>`).join("")}</ul>` : `<div class="sample">${t("none")}</div>`}`;
 }
 function render() {
   applyLang();
