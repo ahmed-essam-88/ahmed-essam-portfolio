@@ -7,8 +7,8 @@ function compute() {
   const cost = litres * p;
   const money = (n) => n.toLocaleString(undefined, { maximumFractionDigits: 2 });
   const stat = (l, v, s) => '<div class="item"><p class="mini">' + l + '</p><h2 style="margin:6px 0 0">' + v + "</h2>" + (s ? '<p class="mini" style="margin-top:6px">' + s + "</p>" : "") + "</div>";
-  out.innerHTML = '<div class="row">' + stat(L("Fuel for the trip", "بنزين المشوار"), money(cost), litres.toFixed(1) + L(" litres", " لتر")) +
-    stat(L("Cost per kilometre", "تكلفة الكيلومتر"), money(cost / d), "") +
+  out.innerHTML = '<div class="row">' + stat(L("Fuel for the trip (EGP)", "بنزين المشوار (جنيه)"), money(cost), litres.toFixed(1) + L(" litres", " لتر")) +
+    stat(L("Cost per kilometre (EGP)", "تكلفة الكيلومتر (جنيه)"), money(cost / d), "") +
     stat(L("Each person pays", "نصيب كل واحد"), money(cost / ppl), ppl + L(" people", " أشخاص")) +
     stat(L("There and back", "رايح جاي"), money(cost * 2), litres * 2 + L(" litres", " لتر")) + "</div>";
   done = true;

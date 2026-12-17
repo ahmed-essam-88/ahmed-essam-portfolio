@@ -14,8 +14,8 @@ function compute() {
     stat(L("Percent of the number", "نسبة من الرقم"), money(part), p + "% × " + money(a)) +
     stat(L("Change to the compare number", "التغير للرقم التاني"), isFinite(chg) ? (chg >= 0 ? "+" : "") + chg.toFixed(2) + "%" : "—", money(a) + " → " + money(b) + (isFinite(chg) ? " · " + (chg >= 0 ? L("increase", "زيادة") : L("decrease", "نقص")) : "")) +
     stat(L("After a discount", "بعد الخصم"), money(after), L("You save ", "بتوفر ") + money(a - after)) +
-    stat(L("Price with VAT added", "السعر بعد الضريبة"), money(withVat), vat + "% " + L("VAT", "ضريبة") + " · " + L("tax ", "الضريبة ") + money(withVat - a)) +
-    stat(L("Price before VAT", "السعر قبل الضريبة"), money(beforeVat), L("If the number already includes ", "لو الرقم شامل ") + vat + "%") +
+    stat(L("Price with VAT added (EGP)", "السعر بعد الضريبة (جنيه)"), money(withVat), vat + "% " + L("VAT", "ضريبة") + " · " + L("tax ", "الضريبة ") + money(withVat - a)) +
+    stat(L("Price before VAT (EGP)", "السعر قبل الضريبة (جنيه)"), money(beforeVat), L("If the number already includes ", "لو الرقم شامل ") + vat + "%") +
     "</div>" + '<div class="item"><h3>' + L("The working", "الخطوات") + "</h3><ul style='font-family:ui-monospace,monospace;font-size:.88rem'>" +
     "<li>" + p + "% of " + money(a) + " = " + money(a) + " × " + (p / 100) + " = " + money(part) + "</li>" +
     "<li>" + money(a) + " − " + p + "% = " + money(after) + "</li>" +
