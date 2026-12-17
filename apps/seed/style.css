@@ -50,3 +50,7 @@ footer a{color:var(--ink);text-decoration:underline;text-underline-offset:4px}
 [dir=rtl] body{font-family:"ar-digits","Segoe UI",Tahoma,Georgia,serif}
 [dir=rtl] .strip,[dir=rtl] .kicker,[dir=rtl] h2,[dir=rtl] footer,[dir=rtl] .note,[dir=rtl] .sample{letter-spacing:normal;text-transform:none}
 @media(max-width:620px){.packets{grid-template-columns:1fr}.wrap{margin:8px}main{padding:16px 13px 8px}h1{font-size:22px}}
+
+.strip{flex-wrap:wrap}
+.strip>span{white-space:normal}
+.months span{display:inline-block;margin:0 0 5px 5px}
