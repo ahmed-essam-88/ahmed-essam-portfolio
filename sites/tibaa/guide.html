@@ -46,7 +46,7 @@ bdi{font-style:normal}
 <li><b>The strip.</b> Four frames in a row, <span class="lit">Expose</span>, <span class="lit">Develop</span>, <span class="lit">Stop</span> and <span class="lit">Fix</span>, each with the seconds it takes on the right. The exposure frame is the one that changes with your figure and it is outlined while it is live.</li>
 <li><b>The beam.</b> A thin bar under the strip that fills as the exposure gets longer, so 5 seconds is a sliver and 120 seconds fills it.</li>
 <li><b>The bench.</b> <span class="lit">Copies</span>, <span class="lit">Exposure (seconds)</span>, the <span class="lit">Paper</span> choices, under a legend line that reads <span class="lit">Rates in EGP, per print</span>, so the figure on each paper is pounds for one print.</li>
-<li><b>The ticket.</b> <span class="lit">Total time</span> and <span class="lit">Price (EGP)</span>, then <span class="lit">Start the print</span>, then the last ticket you started.</li>
+<li><b>The ticket.</b> <span class="lit">Time per print</span> and <span class="lit">Price (EGP)</span>, then <span class="lit">Start the print</span>, then the last ticket you started.</li>
 </ul>
 <p>The top bar carries <span class="lit">Print</span>, <span class="lit">Queue</span> and <span class="lit">Guide</span>, and the <span class="lit">العربية</span> button that turns the whole page into Arabic, right to left. Your language, your copies, your exposure and your paper are remembered next time you open the page.</p>
 
@@ -77,7 +77,7 @@ bdi{font-style:normal}
 <li><b>Stop.</b> 30 seconds, always.</li>
 <li><b>Fix.</b> 120 seconds, always.</li>
 </ul>
-<p><span class="lit">Total time</span> is those four added up, in whole minutes rounded up: 20 seconds of exposure is 260 seconds in all, which reads 5 min. That is the time for one print, not for the whole queue.</p>
+<p><span class="lit">Time per print</span> is those four added up, in whole minutes rounded up: 20 seconds of exposure is 260 seconds in all, which reads 5 min. The label says per print because that is what the figure is; the price beside it is the whole job, which is why the two are named differently.</p>
 
 <h2>6. The price</h2>
 <p>The price is the copies times the paper's rate, with no decimals, because the darkroom quotes whole pounds. Ten A4 sheets at 18 is 180.</p>
@@ -93,12 +93,12 @@ bdi{font-style:normal}
 <h2>8. Worked examples</h2>
 <h3>Example one: ten A4 sheets</h3>
 <ol>
-<li>Type <span class="lit">10</span> in copies and <span class="lit">20</span> in exposure. The strip reads 20 s, 90 s, 30 s and 120 s, the total reads 5 min, and the price reads 180.</li>
+<li>Type <span class="lit">10</span> in copies and <span class="lit">20</span> in exposure. The strip reads 20 s, 90 s, 30 s and 120 s, the time per print reads 5 min, and the price reads 180.</li>
 <li>Press <span class="lit">Start the print</span>. The ticket reads <span class="lit">PRN-26-0001</span>, then A4 sheet · 10 · 180 · the clock time.</li>
 </ol>
 <h3>Example two: two A3 sheets with a long exposure</h3>
 <ol>
-<li>Type <span class="lit">2</span> and <span class="lit">90</span>, then choose <span class="lit">A3 sheet</span>. The exposure frame reads 90 s, the total reads 6 min, because 90 + 90 + 30 + 120 is 330 seconds, and the price reads 64.</li>
+<li>Type <span class="lit">2</span> and <span class="lit">90</span>, then choose <span class="lit">A3 sheet</span>. The exposure frame reads 90 s, the time per print reads 6 min, because 90 + 90 + 30 + 120 is 330 seconds, and the price reads 64.</li>
 <li>The beam is three quarters across, because 90 of 120 seconds is three quarters of the longest exposure.</li>
 </ol>
 <h3>Example three: a decimal</h3>
@@ -115,7 +115,7 @@ bdi{font-style:normal}
 <ul>
 <li><b>A reload.</b> Your copies, exposure and paper survive it, and so do your tickets. They live in this browser only, so another browser or a private window starts empty.</li>
 <li><b>Exactly 1 and exactly 60 copies.</b> Both accepted; 0 and 61 refused with the copies message. Exactly 5 and exactly 120 seconds are accepted; 4 and 121 refused with the exposure message.</li>
-<li><b>Nothing typed at all.</b> The strip shows a dash for the exposure, the total and the price show a dash, and the beam is empty.</li>
+<li><b>Nothing typed at all.</b> The strip shows a dash for the exposure, the time per print and the price show a dash, and the beam is empty.</li>
 <li><b>Two tickets the same size.</b> Both written, with consecutive references; the darkroom does not merge them.</li>
 <li><b>A long queue.</b> The ready time is worked out per ticket, so two tickets started a minute apart can carry ready times far apart if their exposures differ.</li>
 <li><b>Arabic.</b> The page turns right to left, the numbers become Arabic-Indic, the reference stays <span class="lit">PRN-26-0001</span>, the paper <span class="lit">A4</span> stays Latin and the phone number stays <span class="lit">01203151804</span>.</li>
@@ -140,7 +140,7 @@ bdi{font-style:normal}
 <li><b>الشريط.</b> أربع كادرات في صف: <span class="lit">التعريض</span> و<span class="lit">التحميض</span> و<span class="lit">الإيقاف</span> و<span class="lit">التثبيت</span>، وكل واحدة جنبها ثوانيها. كادر التعريض هو اللي بيتغير برقمك وبيتحدد بإطار وهو شغال.</li>
 <li><b>الشعاع.</b> شريط رفيع تحت الشريط بيتملي كل ما التعريض يطول، فـ٥ ثواني شريحة صغيرة و١٢٠ ثانية تملّيه.</li>
 <li><b>الترابيزة.</b> <span class="lit">العدد</span> و<span class="lit">التعريض (ثانية)</span> واختيارات <span class="lit">الورق</span>، وفوقهم سطر بيقول <span class="lit">الأسعار بالجنيه، للطبعة</span>، فالرقم اللي على كل ورق جنيه للطبعة الواحدة.</li>
-<li><b>التذكرة.</b> <span class="lit">الوقت الكلي</span> و<span class="lit">السعر (جنيه)</span>، وبعدهم <span class="lit">ابدأ الطباعة</span>، وبعده آخر تذكرة بدأتها.</li>
+<li><b>التذكرة.</b> <span class="lit">وقت الطبعة</span> و<span class="lit">السعر (جنيه)</span>، وبعدهم <span class="lit">ابدأ الطباعة</span>، وبعده آخر تذكرة بدأتها.</li>
 </ul>
 <p>الشريط اللي فوق فيه <span class="lit">الطباعة</span> و<span class="lit">الطابور</span> و<span class="lit">دليل</span>، وزرار <span class="lit">العربية</span> اللي بيقلب الصفحة كلها عربي ومن اليمين للشمال. لغتك وعددك وتعريضك وورقك بيتحفظوا لما تفتح الصفحة تاني.</p>
 
@@ -151,7 +151,7 @@ bdi{font-style:normal}
 <h2>٣. التعريض</h2>
 <p>اكتب التعريض بالثواني، رقم صحيح من ٥ لـ ١٢٠. دوس الزرار بأي حاجة تانية والسطر بيقول:</p>
 <p class="err">التعريض لازم يكون رقم صحيح بالثواني من ٥ لـ ١٢٠.</p>
-<p>العدد بيتفحص الأول، فلو الاتنين غلط بتشوف رسالة العدد، تصلحها، تدوس تاني، فتشوف رسالة التعريض. مفيش حاجة بتتحفظ وانت شايف رسالة، والرسالة بتتمسح أول ما تذكرة تبدأ بنجاح. ولو رقم منهم بره المدى، الوقت الكلي والسعر بيفضلوا شرطة مش صفر.</p>
+<p>العدد بيتفحص الأول، فلو الاتنين غلط بتشوف رسالة العدد، تصلحها، تدوس تاني، فتشوف رسالة التعريض. مفيش حاجة بتتحفظ وانت شايف رسالة، والرسالة بتتمسح أول ما تذكرة تبدأ بنجاح. ولو رقم منهم بره المدى، وقت الطبعة والسعر بيفضلوا شرطة مش صفر.</p>
 
 <h2>٤. الورق، وسعر كل نوع</h2>
 <table>
@@ -171,7 +171,7 @@ bdi{font-style:normal}
 <li><b>الإيقاف.</b> ٣٠ ثانية، دايماً.</li>
 <li><b>التثبيت.</b> ١٢٠ ثانية، دايماً.</li>
 </ul>
-<p><span class="lit">الوقت الكلي</span> هو الأربعة مجمّعين، بدقايق كاملة مقرّبة لفوق: ٢٠ ثانية تعريض = ٢٦٠ ثانية بالإجمالي، يعني ٥ دقيقة. ده وقت الطبعة الواحدة، مش الطابور كله.</p>
+<p><span class="lit">وقت الطبعة</span> هو الأربعة مجمّعين، بدقايق كاملة مقرّبة لفوق: ٢٠ ثانية تعريض = ٢٦٠ ثانية بالإجمالي، يعني ٥ دقيقة. والعنوان بيقول للطبعة لأن ده اللي الرقم بيقيسه؛ والسعر جنبه للشغل كله، عشان كده الاتنين اسمهم مختلف.</p>
 
 <h2>٦. السعر</h2>
 <p>السعر هو العدد في سعر الورق، من غير كسور، لأن الدارك روم بيسعّر بالجنيه الصحيح. عشرة ورقات A4 بـ١٨ يعني ١٨٠.</p>
@@ -187,12 +187,12 @@ bdi{font-style:normal}
 <h2>٨. أمثلة محلولة</h2>
 <h3>المثال الأول: عشرة ورقات A4</h3>
 <ol>
-<li>اكتب <span class="lit">١٠</span> في العدد و<span class="lit">٢٠</span> في التعريض. الشريط يقرا ٢٠ ث و٩٠ ث و٣٠ ث و١٢٠ ث، والوقت الكلي يقرا ٥ دقيقة، والسعر يقرا ١٨٠.</li>
+<li>اكتب <span class="lit">١٠</span> في العدد و<span class="lit">٢٠</span> في التعريض. الشريط يقرا ٢٠ ث و٩٠ ث و٣٠ ث و١٢٠ ث، ووقت الطبعة يقرا ٥ دقيقة، والسعر يقرا ١٨٠.</li>
 <li>دوس <span class="lit">ابدأ الطباعة</span>. التذكرة تقرا <span class="lit">PRN-26-0001</span>، وبعدها ورقة A4 · ١٠ · ١٨٠ · وقت الساعة.</li>
 </ol>
 <h3>المثال التاني: ورقتين A3 بتعريض طويل</h3>
 <ol>
-<li>اكتب <span class="lit">٢</span> و<span class="lit">٩٠</span>، وبعدهم اختار <span class="lit">ورقة A3</span>. كادر التعريض يقرا ٩٠ ث، والوقت الكلي يقرا ٦ دقايق، لأن ٩٠ + ٩٠ + ٣٠ + ١٢٠ = ٣٣٠ ثانية، والسعر يقرا ٦٤.</li>
+<li>اكتب <span class="lit">٢</span> و<span class="lit">٩٠</span>، وبعدهم اختار <span class="lit">ورقة A3</span>. كادر التعريض يقرا ٩٠ ث، ووقت الطبعة يقرا ٦ دقايق، لأن ٩٠ + ٩٠ + ٣٠ + ١٢٠ = ٣٣٠ ثانية، والسعر يقرا ٦٤.</li>
 <li>الشعاع على تلات ترباع العرض، لأن ٩٠ من ١٢٠ ثانية هي تلات ترباع أطول تعريض.</li>
 </ol>
 <h3>المثال التالت: كسر</h3>
@@ -209,7 +209,7 @@ bdi{font-style:normal}
 <ul>
 <li><b>لو عملت ريفريش.</b> عددك وتعريضك وورقك بيفضلوا، وتذاكرك كمان. بس هما عايشين في المتصفح ده لوحده، فمتصفح تاني أو نافذة خاصة بيبدأوا فاضيين.</li>
 <li><b>١ بالظبط و٦٠ بالظبط عدد.</b> الاتنين مقبولين؛ ٠ و٦١ مرفوضين برسالة العدد. و٥ بالظبط و١٢٠ بالظبط ثانية مقبولين؛ ٤ و١٢١ مرفوضين برسالة التعريض.</li>
-<li><b>مفيش حاجة مكتوبة خالص.</b> الشريط بيوري شرطة للتعريض، والوقت الكلي والسعر بيوروا شرطة، والشعاع فاضي.</li>
+<li><b>مفيش حاجة مكتوبة خالص.</b> الشريط بيوري شرطة للتعريض، ووقت الطبعة والسعر بيوروا شرطة، والشعاع فاضي.</li>
 <li><b>تذكرتين بنفس المقاس.</b> الاتنين بيتكتبوا، بأكواد ورا بعض؛ الدارك روم مش بيدمجهم.</li>
 <li><b>طابور طويل.</b> وقت الجهوزية بيتحسب لكل تذكرة لوحدها، فتذكرتين اتبدأوا بدقيقة فرق ممكن يبقى وقت جهوزيتهم بعيد لو تعريضهم مختلف.</li>
 <li><b>العربي.</b> الصفحة تلف من اليمين للشمال، والأرقام تبقى عربية هندية، والكود يفضل <span class="lit">PRN-26-0001</span>، والورق <span class="lit">A4</span> يفضل لاتيني، ورقم التليفون يفضل <span class="lit">01203151804</span>.</li>

@@ -13,7 +13,7 @@ const UI = {
   stripH: ["The strip", "الشريط"],
   fCopies: ["Copies", "العدد"], fSeconds: ["Exposure (seconds)", "التعريض (ثانية)"], fPaper: ["Paper", "الورق"],
   rateH: ["Rates in EGP, per print", "الأسعار بالجنيه، للطبعة"],
-  totalH: ["Total time", "الوقت الكلي"], priceH: ["Price (EGP)", "السعر (جنيه)"],
+  totalH: ["Time per print", "وقت الطبعة"], priceH: ["Price (EGP)", "السعر (جنيه)"],
   sec: ["s", "ث"], min: ["min", "دقيقة"],
   save: ["Start the print", "ابدأ الطباعة"],
   queueH: ["Print queue", "طابور الطباعة"],
