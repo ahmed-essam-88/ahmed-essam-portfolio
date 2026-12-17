@@ -13,7 +13,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PORT = 9521
 BASE = "http://127.0.0.1:3999"
 SITES = "warsha karim salama najjar mahatta nomra dokkan siyana qitaa shagara marad maqha arshif maqam matbaa khiyata furn nazzar masbagha".split()
-APPS = "daman safqa taqseem miqdar nawm saqaf lamba jura sandoq moun loom tadhkira till seed zahma qirsh miftah saboora".split()
+APPS = "daman safqa taqseem miqdar nawm saqaf lamba jura sandoq moun loom tadhkira till seed zahma qirsh miftah saboora sharit".split()
 ITEMS = [(s, "sites") for s in SITES] + [(a, "apps") for a in APPS]
 
 DIR_JS = r"""(()=>{const bad=[];document.querySelectorAll('p,li,div,span,tr,dd,dt,b,strong,em,article,header,footer').forEach(e=>{

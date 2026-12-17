@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SHARIT — how to use it</title>
+<style>
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
+:root{--ink:#221B16;--rule:#C9BFAE;--mute:#6E6355;--orange:#B4521F;--paper:#F6F1E7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"ar-digits","Helvetica Neue",Arial,sans-serif;line-height:1.6}
+.wrap{max-width:830px;margin:0 auto;padding:34px 26px 60px}
+header{border-bottom:2px solid var(--ink);padding-bottom:13px;margin-bottom:20px}
+h1{font-size:28px;margin:0 0 4px}
+.sub{color:var(--mute);font-size:13.5px;margin:0}
+h2{font-size:18px;margin:27px 0 8px;border-bottom:1px solid var(--rule);padding-bottom:6px;color:var(--orange)}
+h3{font-size:14.5px;margin:15px 0 5px}
+p,li{font-size:14px}
+table{width:100%;border-collapse:collapse;margin:9px 0 4px;font-size:13px}
+th,td{border:1px solid var(--rule);padding:6px 8px;text-align:start;vertical-align:top}
+th{background:#EDE6D8;font-weight:600}
+code,.ref{font-family:"ar-digits",ui-monospace,Consolas,monospace;font-size:12.5px;background:#EDE6D8;padding:1px 5px;border-radius:3px}
+.ar{direction:rtl;text-align:right;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.note{background:#EDE6D8;border-inline-start:3px solid var(--orange);padding:10px 14px;font-size:13px;margin:11px 0}
+.split{border:0;border-top:2px solid var(--ink);margin:40px 0 22px}
+footer{margin-top:32px;border-top:1px solid var(--rule);padding-top:12px;font-size:12px;color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>SHARIT — how to use it</h1>
+<p class="sub">Contact sheet · frame, pick, roll · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804</p>
+</header>
+
+<h2>1. What this page is</h2>
+<p>SHARIT is a contact sheet for one roll of twelve frames. Each frame has a caption and two marks: pick or reject. The sheet counts how many frames are picked, rejected and still unmarked. Saving the sheet keeps the roll with a reference, the picked frame numbers and the rejected ones, and a second view lists every saved roll.</p>
+<p>Everything is sample data. The frames, the picks and the saved rolls are demo records kept in this browser. No film was shot or developed, and 01203151804 is a contact number only.</p>
+
+<h2>2. The controls, in the order you meet them</h2>
+<table>
+<tr><th>Control</th><th>Exact label</th><th>What it does</th></tr>
+<tr><td>Language button</td><td><code>العربية</code> / <code>English</code></td><td>Switches the page between English and Arabic. In Arabic the sheet runs right to left and the button reads <code>English</code>.</td></tr>
+<tr><td>Roll tab</td><td><code>Roll</code></td><td>The sheet: twelve frames, the two marks on each, the tally and the save button.</td></tr>
+<tr><td>Rolls tab</td><td><code>Rolls</code></td><td>Every saved roll, newest first: reference, picks, rejects and the date.</td></tr>
+<tr><td>Guide tab</td><td><code>Guide</code></td><td>Opens this document.</td></tr>
+<tr><td>Frame number</td><td><code>01</code> to <code>12</code></td><td>The frame's place on the roll, printed at the top corner of the frame.</td></tr>
+<tr><td>Frame caption</td><td>for example <code>Harbour wall</code></td><td>What the frame shows.</td></tr>
+<tr><td>Pick button</td><td><code>Pick</code></td><td>Marks the frame as a pick: the button turns green and a chinagraph circle is drawn round the frame. Pressing it again clears the mark.</td></tr>
+<tr><td>Reject button</td><td><code>Reject</code></td><td>Marks the frame as a reject: the button turns red, the frame dims and its caption is struck through. Pressing it again clears the mark.</td></tr>
+<tr><td>Tally</td><td><code>Picked</code>, <code>Rejected</code>, <code>Unmarked</code></td><td>Three counts under the sheet. They always add up to twelve.</td></tr>
+<tr><td>Save button</td><td><code>Save the roll</code></td><td>Checks that at least one frame is picked, then stores the roll and prints its reference with the counts.</td></tr>
+<tr><td>Saved block</td><td><code>Picks</code>, <code>Rejects</code></td><td>The last saved roll: its reference, how many picks, how many rejects and how many frames the roll had.</td></tr>
+<tr><td>Rolls table</td><td><code>Roll</code>, <code>Picks</code>, <code>Rejects</code>, <code>Developed</code></td><td>One row per saved roll, newest first, with the frame numbers that were picked and rejected.</td></tr>
+<tr><td>Guide link in the footer</td><td><code>How to use SHARIT (PDF)</code></td><td>Opens this document again.</td></tr>
+<tr><td>WhatsApp link in the footer</td><td><code>WhatsApp</code></td><td>Opens a chat with 01203151804.</td></tr>
+</table>
+
+<h2>3. The rules</h2>
+<ul>
+<li>A frame carries one mark at a time: a pick or a reject, never both. Marking a picked frame as a reject moves it.</li>
+<li>Pressing the same button again clears the mark and the frame goes back to unmarked.</li>
+<li>The three counts always add up to twelve, because every frame is in exactly one of them.</li>
+<li>The reference is built from the year and the count of saved rolls: <code>SHR</code>, the last two digits of the year, then a four-digit counter. It is an identifier, so it stays Latin in both languages.</li>
+</ul>
+<div class="note">A saved roll keeps the frame numbers, not the captions. That is why a roll saved in English prints its numbers correctly when the page is in Arabic, and the other way round.</div>
+
+<h2>4. Worked example, from a blank sheet to a reference</h2>
+<ol>
+<li>Open the page. All twelve frames are unmarked, so the tally reads 0 picked, 0 rejected and 12 unmarked.</li>
+<li>Press <code>Pick</code> on frame 03. The button turns green, a circle is drawn round the frame, and the tally reads 1, 0 and 11.</li>
+<li>Press <code>Pick</code> on frame 07. The tally reads 2, 0 and 10.</li>
+<li>Press <code>Reject</code> on frame 05. The tally reads 2, 1 and 9, and frame 05 dims with its caption struck through.</li>
+<li>Press <code>Save the roll</code>. The saved block prints <code>SHR-26-0001</code> with 2 picks, 1 reject and 12 frames.</li>
+<li>Open <code>Rolls</code>. One row: <code>SHR-26-0001</code>, picks <code>03, 07</code>, rejects <code>05</code>, and the date.</li>
+</ol>
+
+<h3>The one error the page can show</h3>
+<table>
+<tr><th>When</th><th>Message, English</th><th>Message, Arabic</th></tr>
+<tr><td>No frame is marked as a pick when the save is pressed</td><td>Mark at least one frame as a pick before saving the roll.</td><td>علّم كادر واحد على الأقل إنه مختار قبل ما تحفظ الشريط.</td></tr>
+</table>
+
+<h2>5. Edge cases worth knowing</h2>
+<ul>
+<li><b>A reject only.</b> A sheet with rejects and no picks is refused, because a roll is saved for what you are keeping.</li>
+<li><b>All twelve picked.</b> That saves, with 12 picks, 0 rejects and 0 unmarked.</li>
+<li><b>Swapping a mark.</b> Picking a rejected frame moves it: rejects fall by one and picks rise by one.</li>
+<li><b>A reload.</b> The marks come back, because they are kept in this browser, and so does the rolls list.</li>
+<li><b>Clearing site data.</b> The marks and the saved rolls go with it.</li>
+</ul>
+
+<hr class="split">
+
+<div class="ar">
+<h2>١. الصفحة دي إيه</h2>
+<p>شريط أفلام لكادرات فيلم واحد، اتناشر كادر. كل كادر ليه وصف وعلامتين: مختار أو مرفوض. والشريط بيعد كام كادر مختار وكام مرفوض وكام من غير علامة. ولما تحفظ الشريط بيتحفظ برقم وأرقام الكادرات المختارة والمرفوضة، وشاشة تانية فيها كل الأشرطة المحفوظة.</p>
+<p>كل حاجة بيانات تجريبية. الكادرات والاختيارات والأشرطة المحفوظة سجلات تجريبية في المتصفح ده. مفيش فيلم بيتصور أو بيتحمّض فعلاً و01203151804 رقم للتواصل بس.</p>
+
+<h2>٢. الأزرار بالترتيب اللي هتقابله بيه</h2>
+<table>
+<tr><th>الزرار</th><th>مكتوب عليه</th><th>بيعمل إيه</th></tr>
+<tr><td>زرار اللغة</td><td><code>العربية</code> / <code>English</code></td><td>بيقلب الصفحة بين الإنجليزي والعربي. في العربي الشريط بيمشي من اليمين للشمال والزرار بيبقى مكتوب عليه <code>English</code>.</td></tr>
+<tr><td>تبويب الشريط</td><td><code>الشريط</code></td><td>الشريط: اتناشر كادر، والعلامتين على كل واحد، والعد، وزرار الحفظ.</td></tr>
+<tr><td>تبويب الأشرطة</td><td><code>الأشرطة</code></td><td>كل شريط محفوظ، الأحدث الأول: الرقم والمختار والمرفوض والتاريخ.</td></tr>
+<tr><td>تبويب الدليل</td><td><code>دليل</code></td><td>بيفتح الورقة دي.</td></tr>
+<tr><td>رقم الكادر</td><td>من <code>٠١</code> لـ <code>١٢</code></td><td>مكان الكادر في الشريط، مطبوع في ركن الكادر.</td></tr>
+<tr><td>وصف الكادر</td><td>زي <code>سور المينا</code></td><td>الكادر فيه إيه.</td></tr>
+<tr><td>زرار الاختيار</td><td><code>اختار</code></td><td>بيعلّم الكادر إنه مختار: الزرار بيبقى أخضر ودائرة بتترسم حوالين الكادر. ولو دُست عليه تاني العلامة بتتشال.</td></tr>
+<tr><td>زرار الرفض</td><td><code>ارفض</code></td><td>بيعلّم الكادر إنه مرفوض: الزرار بيبقى أحمر والكادر بيبهت ووصفه بيتشطب. ولو دُست عليه تاني العلامة بتتشال.</td></tr>
+<tr><td>العد</td><td><code>مختار</code>، <code>مرفوض</code>، <code>من غير علامة</code></td><td>تلات أعداد تحت الشريط. مجموعهم دايمًا اتناشر.</td></tr>
+<tr><td>زرار الحفظ</td><td><code>احفظ الشريط</code></td><td>بيتأكد إن فيه كادر واحد على الأقل مختار، وبعدها بيحفظ الشريط ويطبع رقمه والعدادات.</td></tr>
+<tr><td>بلوك المحفوظ</td><td><code>المختار</code>، <code>المرفوض</code></td><td>آخر شريط محفوظ: رقمه، وكام مختار، وكام مرفوض، وكام كادر في الشريط.</td></tr>
+<tr><td>جدول الأشرطة</td><td><code>الشريط</code>، <code>المختار</code>، <code>المرفوض</code>، <code>اتحمّض</code></td><td>سطر لكل شريط محفوظ، الأحدث الأول، بأرقام الكادرات المختارة والمرفوضة.</td></tr>
+<tr><td>لينك الدليل في الفوتر</td><td><code>طريقة استخدام شريط (PDF)</code></td><td>بيفتح الورقة دي تاني.</td></tr>
+<tr><td>لينك واتساب في الفوتر</td><td><code>WhatsApp</code></td><td>بيفتح شات مع 01203151804.</td></tr>
+</table>
+
+<h2>٣. القواعد</h2>
+<ul>
+<li>الكادر بيشيل علامة واحدة في المرة: مختار أو مرفوض، مش الاتنين. ولو علّمت كادر مختار إنه مرفوض، العلامة بتتنقل.</li>
+<li>لو دُست على نفس الزرار تاني، العلامة بتتشال والكادر بيرجع من غير علامة.</li>
+<li>التلات أعداد مجموعهم دايمًا اتناشر، لأن كل كادر في واحد منهم بالظبط.</li>
+<li>الرقم بيتبني من السنة وعدد الأشرطة المحفوظة: <code>SHR</code>، وبعدها آخر رقمين من السنة، وبعدها عدّاد أربع خانات يبدأ من <code>SHR-26-0001</code>. ده مُعرّف، فبيفضل لاتيني في اللغتين.</li>
+</ul>
+<div class="note">الشريط المحفوظ بيحتفظ بأرقام الكادرات، مش بأوصافها. عشان كده شريط اتحفظ بالإنجليزي بيطبع أرقامه صح والصفحة بالعربي، والعكس.</div>
+
+<h2>٤. مثال كامل، من شريط فاضي لحد رقم</h2>
+<ol>
+<li>افتح الصفحة. الاتناشر كادر من غير علامة، فالعد بيقول ٠ مختار و٠ مرفوض و١٢ من غير علامة.</li>
+<li>دوس <code>اختار</code> على الكادر ٠٣. الزرار بيبقى أخضر ودائرة بتترسم حوالين الكادر، والعد بيقول ١ و٠ و١١.</li>
+<li>دوس <code>اختار</code> على الكادر ٠٧. العد بيقول ٢ و٠ و١٠.</li>
+<li>دوس <code>ارفض</code> على الكادر ٠٥. العد بيقول ٢ و١ و٩، والكادر ٠٥ بيبهت ووصفه بيتشطب.</li>
+<li>دوس <code>احفظ الشريط</code>. بلوك المحفوظ بيطبع <code>SHR-26-0001</code> مع ٢ مختار و١ مرفوض و١٢ كادر.</li>
+<li>افتح <code>الأشرطة</code>. سطر واحد: <code>SHR-26-0001</code>، المختار <code>٠٣، ٠٧</code>، المرفوض <code>٠٥</code>، والتاريخ.</li>
+</ol>
+
+<h3>الغلطة الوحيدة اللي الصفحة بتوريها</h3>
+<table>
+<tr><th>إمتى</th><th>الرسالة</th></tr>
+<tr><td>مفيش كادر متعلّم إنه مختار وقت الحفظ</td><td>علّم كادر واحد على الأقل إنه مختار قبل ما تحفظ الشريط.</td></tr>
+</table>
+
+<h2>٥. حاجات تستاهل تعرفها</h2>
+<ul>
+<li><b>رفض من غير اختيار.</b> شريط فيه مرفوض ومفيش مختار بيترفض، لأن الشريط بيتحفظ على اللي هتسيبه.</li>
+<li><b>الاتناشر كلهم مختارين.</b> بيتحفظ عادي، بـ١٢ مختار و٠ مرفوض و٠ من غير علامة.</li>
+<li><b>تبديل العلامة.</b> لو علّمت كادر مرفوض إنه مختار، المرفوض بيقل واحد والمختار بيزيد واحد.</li>
+<li><b>لو عملت ريفريش.</b> العلامات بترجع، لأنها محفوظة في المتصفح ده، وجدول الأشرطة كمان.</li>
+<li><b>لو مسحت بيانات الموقع.</b> العلامات والأشرطة المحفوظة بتروح معاها.</li>
+</ul>
+
+<h2>٦. نصوص الصفحة زي ما هي</h2>
+<ul>
+<li><code>الدارك روم 01203151804</code> — شريط فوق.</li>
+<li><code>شريط أفلام</code> — تحت الاسم.</li>
+<li><code>كادر · اختيار · شريط</code> — السطر الصغير فوق العنوان.</li>
+<li><code>علّم كل كادر إنه مختار أو مرفوض، والشريط بيعد اللي فاضل. احفظ الشريط والدارك روم بيحتفظ بيه برقم، والمختار والمرفوض بأرقام الكادرات.</code></li>
+<li><code>شريط نموذجي: الكادرات والاختيارات والأشرطة المحفوظة سجلات تجريبية في المتصفح ده. مفيش فيلم بيتصور أو بيتحمّض فعلاً و01203151804 رقم للتواصل بس.</code></li>
+<li><code>الشريط</code> — عنوان اللوحة.</li>
+<li><code>مفيش شريط محفوظ لسه.</code> — لما يكون مفيش أشرطة.</li>
+<li><code>طريقة استخدام شريط (PDF)</code> — لينك الفوتر.</li>
+<li><code>شريط نموذجي: الكادرات والاختيارات والأشرطة المحفوظة سجلات تجريبية في المتصفح ده. مفيش فيلم بيتصور أو بيتحمّض فعلاً و01203151804 رقم للتواصل فقط.</code> — سطر الفوتر.</li>
+</ul>
+</div>
+
+<footer>
+<p>SHARIT · contact sheet · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804 · sample records only, kept in this browser.</p>
+</footer>
+</div>
+</body>
+</html>
