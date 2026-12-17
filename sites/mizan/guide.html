@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>MIZAN · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Helvetica Neue",Arial,sans-serif;color:#1F1F1D;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #D8D6CD;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt}
+th,td{border:1px solid #C9C6BB;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#F3F2EC}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#F3F2EC;padding:0 .6mm}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #3A3F42;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#6A665C;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>MIZAN · ميزان</h1><p class="k">Weighbridge office · مكتب ميزان قبان · 01203151804</p></div>
+
+<h1>How to use MIZAN</h1>
+<p>MIZAN weighs a load by difference. You type the gross weight of the loaded truck and the tare of the same truck empty, both in whole kilos, and the page gives the net in kilos and in tonnes, works the charge from the goods rate, and saves a ticket. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample weighbridge. The goods, the rates and the tickets are demo records kept in this browser. No truck is weighed, no load leaves and nothing is charged. 01203151804 is a contact number only, not a number to transfer to.</p>
+
+<h2>1. The two tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Weigh</td><td>The beam, the three inputs and the four figures. This is where a truck is weighed.</td></tr>
+<tr><td>Book</td><td>Every ticket saved in this browser, newest first, with both weights, the net, the rate and the charge. Each one can be deleted.</td></tr>
+</table>
+<p>Guide opens this document. The last button in the tab row switches the whole page between English and العربية and the direction flips with it; the choice is kept when you come back to the page.</p>
+
+<h2>2. The beam</h2>
+<p>The beam is the picture of the weighing, not a control. The grey plate on the left is the gross: it stays near the end of the beam because the gross is what the truck puts on. The amber weight on the right slides further out as the net grows, so a heavier load pushes it toward the end of the beam, and the beam itself tilts from level by up to eight degrees either way across the 60,000 kg range. Under the beam two plates carry the numbers the picture is drawn from: the gross in kilos on the left and the net in tonnes on the right, and the tare sits under the beam in the middle. Nothing on the beam can be dragged.</p>
+
+<h2>3. The inputs</h2>
+<table>
+<tr><th>Field</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Gross (kg)</td><td>A whole number of kilos from 1 to 60,000. No decimals, no units.</td><td>Enter a gross weight in whole kilos, from 1 to 60,000.</td></tr>
+<tr><td>Tare (kg)</td><td>A whole number of kilos from 0 to 60,000. Zero is allowed, for a load weighed without the truck.</td><td>Enter a tare in whole kilos, from 0 to 60,000.</td></tr>
+<tr><td>Goods</td><td>Sand at 180 EGP/t, Gravel at 210, Cement at 950, Scrap steel at 620. The rate is written inside the option.</td><td>Choose the goods. (One is always selected, so this cannot appear.)</td></tr>
+</table>
+<p>There is one error that belongs to the pair rather than to a field: if the gross is not more than the tare, the line <b>The gross weight must be more than the tare.</b> appears under the tare field and nothing is saved. The beam and the figures keep the last valid weighing until both weights make sense again.</p>
+
+<h2>4. The four figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Net</td><td>Gross minus tare, in kilos.</td></tr>
+<tr><td>Net (t)</td><td>The same weight divided by a thousand, to three decimals of a tonne. In English the point sits on the baseline; in Arabic the Arabic decimal separator is raised with the fraction, as that character is drawn.</td></tr>
+<tr><td>Charge (EGP)</td><td>The net in tonnes times the goods rate, rounded to the nearest pound.</td></tr>
+<tr><td>Rate (EGP/t)</td><td>The goods rate as a clean number: the unit is in the label, not on the figure.</td></tr>
+</table>
+<p>Nothing on this page is stored as a formatted string: a ticket keeps the two weights and the rate it was issued at, so changing a rate later never rewrites an old ticket.</p>
+
+<h2>5. Weigh and save ticket</h2>
+<p>The button checks the three inputs. If they pass it saves a ticket and shows <b>Ticket saved.</b>; if not, nothing is saved and the error appears under the field it belongs to.</p>
+<p>A ticket keeps its reference, the goods, the gross, the tare, the net in kilos and tonnes, the rate and the charge, and the date and time it was issued. The reference is <code>WB-26-0001</code>, then <code>WB-26-0002</code>, in the order the tickets were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Gross</th><th>Tare</th><th>Goods</th><th>Net</th><th>Net (t)</th><th>Charge (EGP)</th></tr>
+<tr><td>28,400</td><td>9,800</td><td>Sand, 180</td><td>18,600 kg</td><td>18.600</td><td>3,348</td></tr>
+<tr><td>40,000</td><td>12,000</td><td>Gravel, 210</td><td>28,000 kg</td><td>28.000</td><td>5,880</td></tr>
+<tr><td>12,000</td><td>9,800</td><td>Scrap steel, 620</td><td>2,200 kg</td><td>2.200</td><td>1,364</td></tr>
+<tr><td>60,000</td><td>0</td><td>Cement, 950</td><td>60,000 kg</td><td>60.000</td><td>57,000</td></tr>
+</table>
+<p>Check the first row by hand: 28,400 less 9,800 is 18,600 kg, which is 18.6 tonnes, and 18.6 at 180 is 3,348. The last row is the heaviest load the fields allow, weighed without a truck: 60 tonnes of cement at 950 is 57,000.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>Gross equal to the tare:</b> rejected with the pair error, because a net of zero is not a weighing.</li>
+<li><b>Tare greater than the gross:</b> the same pair error, and no negative net is ever shown.</li>
+<li><b>A tare of zero:</b> allowed, and the net equals the gross.</li>
+<li><b>0 in the gross, or 60,001 in either field:</b> the field error appears and nothing is saved.</li>
+<li><b>A decimal such as 28400.5:</b> rejected, because both weights are whole kilos.</li>
+<li><b>Book with no tickets:</b> shows <b>No tickets yet. Weigh a truck on the Weigh tab and it lands here.</b></li>
+<li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Book tab. There is no undo.</li>
+<li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, and every number is written in Arabic-Indic digits (٢٨٬٤٠٠ not 28,400). References such as <code>WB-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. Units are Arabic words, كجم and طن, not the Latin symbols. The labels carry their units, السعر (جنيه) and الفئة (جنيه/طن), so each figure stays a clean number.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام ميزان</h1>
+<p>ميزان بيوزن الحمل بالفرق. بتكتب الوزن القائم للعربية محمّلة والوزن الفارغ لنفس العربية فاضية، الاتنين بالكيلو الصحيح، والصفحة بتطلع الصافي بالكيلو وبالطن، وبتحسب السعر من فئة البضاعة، وبتتحفظ تذكرة. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده ميزان تجريبي. البضائع والأسعار والتذاكر سجلات تجريبية محفوظة في المتصفح ده. مفيش عربية بتتوزن ولا حمل بيخرج ولا فلوس بتتحصل. 01203151804 رقم للتواصل بس، مش رقم للتحويل.</p>
+
+<h2>١. التبويبين</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الوزن</td><td>الكفة والمدخلات التلاتة والأربع أرقام. هنا العربية بتتوزن.</td></tr>
+<tr><td>الدفتر</td><td>كل تذكرة محفوظة في المتصفح ده، الأحدث الأول، بالوزنين والصافي والفئة والسعر. كل واحدة ينفع تتحذف.</td></tr>
+</table>
+<p>الدليل بيفتح المستند ده. وآخر زرار في صف التبويبات بيقلب الصفحة كلها بين English والعربية واتجاه الصفحة بيتقلب معاها، والاختيار بيفضل لما ترجع للصفحة.</p>
+
+<h2>٢. الكفة</h2>
+<p>الكفة هي صورة الوزن، مش زرار. اللوح الرمادي على الشمال هو القائم: بيفضل عند طرف الكفة لأن القائم هو اللي العربية بتحطه. والثقل الكهرماني على اليمين بيزحف لبره كل ما الصافي يكبر، فالحمل الأتقل بيوديه لآخر الكفة، والكفة نفسها بتميل عن الأفق لحد تمن درجات في أي ناحية على مدى ٦٠٬٠٠٠ كجم. وتحت الكفة لوحين شايلين الأرقام اللي الرسمة محسوبة منها: القائم بالكيلو على الشمال والصافي بالطن على اليمين، والفارغ تحت الكفة في النص. ومفيش حاجة في الكفة بتتسحب.</p>
+
+<h2>٣. المدخلات</h2>
+<table>
+<tr><th>الحقل</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>القائم (كجم)</td><td>رقم صحيح بالكيلو من ١ لـ ٦٠٬٠٠٠. مفيش كسور ومفيش وحدات.</td><td>اكتب وزن قائم بالكيلو الصحيح، من ١ لـ ٦٠٬٠٠٠.</td></tr>
+<tr><td>الفارغ (كجم)</td><td>رقم صحيح بالكيلو من ٠ لـ ٦٠٬٠٠٠. الصفر مسموح، لحمل بيتوزن من غير العربية.</td><td>اكتب وزن فارغ بالكيلو الصحيح، من ٠ لـ ٦٠٬٠٠٠.</td></tr>
+<tr><td>البضاعة</td><td>رملة بـ ١٨٠ جنيه/طن، زلط بـ ٢١٠، أسمنت بـ ٩٥٠، خردة حديد بـ ٦٢٠. الفئة مكتوبة جوه الاختيار.</td><td>اختر البضاعة. (فيه واحدة مختارة دايمًا، فالخطأ ده مش بيظهر.)</td></tr>
+</table>
+<p>وفيه خطأ واحد بيخص الاتنين مش حقل واحد: لو القائم مش أكبر من الفارغ، سطر <b>الوزن القائم لازم يبقى أكبر من الفارغ.</b> بيظهر تحت حقل الفارغ ومفيش حاجة بتتحفظ. والكفة والأرقام بتفضل على آخر وزن صحيح لحد ما الوزنين يبقوا منطقيين تاني.</p>
+
+<h2>٤. الأربع أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>الصافي</td><td>القائم ناقص الفارغ، بالكيلو.</td></tr>
+<tr><td>الصافي (طن)</td><td>نفس الوزن مقسوم على ألف، بتلات أرقام بعد الفاصلة بالطن. في العربي فاصلة العشرية العربية مرفوعة مع الكسر زي ما الحرف نفسه مرسوم، وفي الإنجليزي النقطة قاعدة على السطر.</td></tr>
+<tr><td>السعر (جنيه)</td><td>الصافي بالطن في فئة البضاعة، مقرّب لأقرب جنيه.</td></tr>
+<tr><td>الفئة (جنيه/طن)</td><td>فئة البضاعة كرقم نضيف: الوحدة في اللافتة، مش على الرقم.</td></tr>
+</table>
+<p>مفيش حاجة في الصفحة بتتحفظ كنص منسّق: التذكرة بتحفظ الوزنين والفئة اللي اتصدرت بيها، فتغيير فئة بعدين مبيبصمش على تذكرة قديمة.</p>
+
+<h2>٥. زِن واحفظ التذكرة</h2>
+<p>الزرار بيتأكد من التلات مدخلات. لو عدّوا بيحفظ تذكرة وبيكتب <b>التذكرة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت حقله.</p>
+<p>التذكرة بتحفظ رقمها والبضاعة والقائم والفارغ والصافي بالكيلو وبالطن والفئة والسعر وتاريخ ووقت الإصدار. الرقم بيبقى <code>WB-26-0001</code> وبعده <code>WB-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>القائم</th><th>الفارغ</th><th>البضاعة</th><th>الصافي</th><th>الصافي (طن)</th><th>السعر (جنيه)</th></tr>
+<tr><td>٢٨٬٤٠٠</td><td>٩٬٨٠٠</td><td>رملة، ١٨٠</td><td>١٨٬٦٠٠ كجم</td><td>١٨٫٦٠٠</td><td>٣٬٣٤٨</td></tr>
+<tr><td>٤٠٬٠٠٠</td><td>١٢٬٠٠٠</td><td>زلط، ٢١٠</td><td>٢٨٬٠٠٠ كجم</td><td>٢٨٫٠٠٠</td><td>٥٬٨٨٠</td></tr>
+<tr><td>١٢٬٠٠٠</td><td>٩٬٨٠٠</td><td>خردة حديد، ٦٢٠</td><td>٢٬٢٠٠ كجم</td><td>٢٫٢٠٠</td><td>١٬٣٦٤</td></tr>
+<tr><td>٦٠٬٠٠٠</td><td>٠</td><td>أسمنت، ٩٥٠</td><td>٦٠٬٠٠٠ كجم</td><td>٦٠٫٠٠٠</td><td>٥٧٬٠٠٠</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: ٢٨٬٤٠٠ ناقص ٩٬٨٠٠ = ١٨٬٦٠٠ كجم، يعني ١٨٫٦ طن، و١٨٫٦ في ١٨٠ = ٣٬٣٤٨. والصف الأخير هو أتقل حمل بتقبله الحقول، بيتوزن من غير عربية: ٦٠ طن أسمنت في ٩٥٠ = ٥٧٬٠٠٠.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>القائم يساوي الفارغ:</b> مرفوض بخطأ الاتنين، لأن صافي صفر مش وزن.</li>
+<li><b>الفارغ أكبر من القائم:</b> نفس خطأ الاتنين، ومفيش صافي سالب بيتعرض أبدًا.</li>
+<li><b>فارغ صفر:</b> مسموح، والصافي بيساوي القائم.</li>
+<li><b>٠ في القائم، أو ٦٠٬٠٠١ في أي حقل:</b> خطأ الحقل بيظهر ومفيش حاجة بتتحفظ.</li>
+<li><b>كسر زي ٢٨٤٠٠٫٥:</b> مرفوض، لأن الوزنين كيلو صحيح.</li>
+<li><b>الدفتر من غير تذاكر:</b> بيكتب <b>مفيش تذاكر لسه. زِن عربية من تبويب الوزن وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> التذكرة بتروح على طول و<b>التذكرة اتحذفت.</b> بيظهر فوق تبويب الدفتر. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التذاكر بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، وكل رقم بيتكتب أرقام لاتينية (28,400 مش ٢٨٬٤٠٠). والأرقام المرجعية زي <code>WB-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. والوحدات بالعربي كلمات، كجم وطن، مش الرموز اللاتينية. واللافتات شايلة وحداتها، السعر (جنيه) والفئة (جنيه/طن)، فالرقم نفسه بيفضل نضيف.</p>
+</div>
+</body>
+</html>
