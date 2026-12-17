@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>RAYY · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:Georgia,"Times New Roman",serif;color:#243027;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #D6CDBE;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt}
+th,td{border:1px solid #D6CDBE;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#EFEAE0}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#EFEAE0;padding:0 .6mm;white-space:nowrap}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #6E9C4E;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#7A7365;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>RAYY · ري</h1><p class="k">Irrigation plan · خطة ري · 01203151804</p></div>
+
+<h1>How to use RAYY</h1>
+<p>RAYY works out how much water a field needs and how many tanks of your size it takes to carry it. You give the two sides of the field, the litres a square metre the crop wants and the size of your tank, and the page gives the litres the field needs, the tanks to fill and how much goes into the last tank. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample field. The plans and the tickets are demo records kept in this browser. No water is ordered and nothing is sent. 01203151804 is a contact number only, not a number to order a tanker on.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Plan</td><td>The tank rows, the four fields and the three figures. This is where a plan is worked out.</td></tr>
+<tr><td>Tickets</td><td>Every ticket saved in this browser, newest first, with the reference, the field, the area, the litres a metre, the tank, the litres, the tanks, the last tank and the day. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The tank rows</h2>
+<p>Every tank the field needs is one row of ten pips. A row that is full is a tank filled to the top; the last row fills only as far as the last tank goes, so a field that needs one and a half tanks shows one full row and a second row filled to five. The rows are drawn in water blue, except the last one, which is clay so you can see where the tanks end. If a plan needs more than twelve tanks the page draws the first twelve rows and says so under the drawing; the figures still count every tank.</p>
+<p>In Arabic the pips fill from the right, so the row reads the way the language does.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Field width (metres)</td><td>A whole number of metres from 1 to 40.</td><td>Enter a side from 1 to 40 metres.</td></tr>
+<tr><td>Field length (metres)</td><td>A whole number of metres from 1 to 40.</td><td>Enter a side from 1 to 40 metres.</td></tr>
+<tr><td>Litres a square metre</td><td>A whole number of litres from 1 to 10. This is what the crop takes for each square metre.</td><td>Enter litres a square metre from 1 to 10.</td></tr>
+<tr><td>Tank size (litres)</td><td>A whole number of litres from 100 to 2000.</td><td>Enter a tank from 100 to 2000 litres.</td></tr>
+</table>
+<p>The drawing and the figures follow as you type, and a field that is out of range leaves the last valid figures standing. The errors appear under their own fields when you press the button, one at a time, first field first.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Litres the field needs</td><td>The width times the length, times the litres a square metre.</td></tr>
+<tr><td>Tanks to fill</td><td>The litres the field needs divided by the tank size, rounded up, so a part tank still counts as a tank you have to fill.</td></tr>
+<tr><td>Litres in the last tank</td><td>What is left after the full tanks. When the litres divide exactly into the tank size, the last tank is full, so the figure is the whole tank.</td></tr>
+</table>
+<p>Round up only once, at the tanks. The litres figure is exact, so you can check the tanks against it by hand: 900 litres at 500 a tank is one full tank and 400 into the second.</p>
+
+<h2>5. Work out the tanks and save a ticket</h2>
+<p>The button checks the four fields. If they pass it saves a ticket and shows <b>Ticket saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
+<p>A ticket keeps its reference, both sides, the area, the litres a metre, the tank size, the litres, the tanks, the last tank and the day. The reference is <code>RYY-26-0001</code>, then <code>RYY-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Field</th><th>Area</th><th>Litres a m²</th><th>Tank</th><th>Litres</th><th>Tanks</th><th>Last tank</th></tr>
+<tr><td>10 × 10 m</td><td>100 m²</td><td>4</td><td>100 L</td><td>400</td><td>4</td><td>100</td></tr>
+<tr><td>20 × 15 m</td><td>300 m²</td><td>3</td><td>500 L</td><td>900</td><td>2</td><td>400</td></tr>
+<tr><td>12 × 9 m</td><td>108 m²</td><td>2</td><td>250 L</td><td>216</td><td>1</td><td>216</td></tr>
+<tr><td>5 × 4 m</td><td>20 m²</td><td>5</td><td>100 L</td><td>100</td><td>1</td><td>100</td></tr>
+<tr><td>1 × 1 m</td><td>1 m²</td><td>1</td><td>100 L</td><td>1</td><td>1</td><td>1</td></tr>
+<tr><td>40 × 40 m</td><td>1600 m²</td><td>10</td><td>2000 L</td><td>16000</td><td>8</td><td>2000</td></tr>
+</table>
+<p>Check the second row by hand: 20 by 15 metres is 300 square metres, at three litres each that is 900 litres, which is one full 500 litre tank and 400 into the next, so two tanks with 400 in the last. The first row divides exactly, so the four tanks are all full and the last tank reads 100. The fifth row is the smallest field the page allows and still needs one tank, because a part tank is still a tank.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>A field that divides exactly:</b> the last tank is a whole tank, and the tank row is full. There is no empty part tank.</li>
+<li><b>A field smaller than one tank:</b> one tank, and the last tank figure is the whole need.</li>
+<li><b>More than twelve tanks:</b> the drawing shows the first twelve rows and says how many there are; the figures count them all.</li>
+<li><b>A side of 0 or 41:</b> rejected with the side error. Both sides are checked, width first.</li>
+<li><b>0 litres a metre or 11:</b> rejected with the litres error.</li>
+<li><b>A tank of 99 or 2001 litres:</b> rejected with the tank error.</li>
+<li><b>Tickets with none saved:</b> shows <b>No tickets yet. Work out a plan and it lands here.</b></li>
+<li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Tickets tab. There is no undo.</li>
+<li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, the pips fill from the right, and every figure is written in Arabic-Indic digits (٩ not 9). The four fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. The sizes read ١٠×١٠ متر and the area reads ١٠٠ متر مربع, so the sides and the area never share a unit. References such as <code>RYY-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, اللترات اللي الحقل محتاجها and تانكات تتعبى, so each figure stays a clean number.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام ري</h1>
+<p>ري بيحسب الحقل محتاج مياه قد إيه والتانكات بتاعتك هتاخد كام تانك. بتدي ضلعين الحقل، واللترات اللي المتر المربع محتاجها، وحجم التانك، والصفحة بتطلع اللترات اللي الحقل محتاجها والتانكات اللي تتعبى واللي بيدخل في آخر تانك. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده حقل تجريبي. الخطط والتذاكر سجلات تجريبية محفوظة في المتصفح ده. مفيش مياه بتتطلب ولا حاجة بتتبعت. 01203151804 رقم للتواصل بس، مش رقم تطلب بيه تنكر.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الخطة</td><td>صفوف التانكات والأربع خانات والتلات أرقام. هنا الخطة بتتحسب.</td></tr>
+<tr><td>التذاكر</td><td>كل تذكرة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والحقل والمساحة واللترات للمتر والتانك واللترات والتانكات وآخر تانك واليوم. كل واحدة ينفع تتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. صفوف التانكات</h2>
+<p>كل تانك الحقل محتاجه صف من عشر نقط. الصف الكامل تانك متعبّي لآخره؛ وآخر صف بيتعبى على قد آخر تانك، فالحقل اللي محتاج تانك ونص بيوري صف كامل وصف تاني متعبّي خمسة. الصفوف مرسومة بالأزرق المائي، ما عدا آخر صف، فهو بلون الطين عشان تشوف التانكات بتخلص فين. ولو الخطة محتاجة أكتر من اتناشر تانك، الصفحة بترسم أول اتناشر صف وبتقول كده تحت الرسم؛ والأرقام بتعد التانكات كلها.</p>
+<p>وفي العربي النقط بتتعبى من اليمين، فالصف بيتقري في اتجاه اللغة.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>عرض الحقل (متر)</td><td>عدد متر صحيح من ١ لـ ٤٠.</td><td>اكتب ضلع من ١ لـ ٤٠ متر.</td></tr>
+<tr><td>طول الحقل (متر)</td><td>عدد متر صحيح من ١ لـ ٤٠.</td><td>اكتب ضلع من ١ لـ ٤٠ متر.</td></tr>
+<tr><td>لترات المتر المربع</td><td>عدد لترات صحيح من ١ لـ ١٠. ده اللي المحصول بياخده لكل متر مربع.</td><td>اكتب لترات المتر من ١ لـ ١٠.</td></tr>
+<tr><td>حجم التانك (لتر)</td><td>عدد لترات صحيح من ١٠٠ لـ ٢٠٠٠.</td><td>اكتب تانك من ١٠٠ لـ ٢٠٠٠ لتر.</td></tr>
+</table>
+<p>الرسم والأرقام بيتحركوا وانت بتكتب، والخانة اللي برة المدى بتسيب آخر أرقام صحيحة زي ما هي. والخطأ بيظهر تحت خانته لما تدوس على الزرار، واحد كل مرة، أول خانة الأول.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>اللترات اللي الحقل محتاجها</td><td>العرض في الطول، في اللترات اللي المتر المربع محتاجها.</td></tr>
+<tr><td>تانكات تتعبى</td><td>اللترات اللي الحقل محتاجها على حجم التانك، مرفوعة لفوق، فأي جزء تانك بيتحسب تانك لازم يتعبّى.</td></tr>
+<tr><td>لترات في آخر تانك</td><td>اللي فاضل بعد التانكات الكاملة. ولما اللترات بتتقسم على حجم التانك بالظبط، آخر تانك بيبقى كامل، فالرقم هو التانك كله.</td></tr>
+</table>
+<p>التقريب مرة واحدة بس، عند التانكات. ورقم اللترات بالظبط، فتقدر تتأكد من التانكات بإيدك: ٩٠٠ لتر على ٥٠٠ في التانك يعني تانك كامل و٤٠٠ في التاني.</p>
+
+<h2>٥. احسب التانكات واحفظ تذكرة</h2>
+<p>الزرار بيتأكد من الأربع خانات. لو عدّوا بيحفظ تذكرة وبيكتب <b>التذكرة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة اللي وقعت.</p>
+<p>التذكرة بتحفظ رقمها والضلعين والمساحة واللترات للمتر وحجم التانك واللترات والتانكات وآخر تانك واليوم. والرقم بيبقى <code>RYY-26-0001</code> وبعده <code>RYY-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>الحقل</th><th>المساحة</th><th>لتر للمتر</th><th>التانك</th><th>اللترات</th><th>التانكات</th><th>آخر تانك</th></tr>
+<tr><td>١٠ × ١٠ متر</td><td>١٠٠ متر مربع</td><td>٤</td><td>١٠٠ لتر</td><td>٤٠٠</td><td>٤</td><td>١٠٠</td></tr>
+<tr><td>٢٠ × ١٥ متر</td><td>٣٠٠ متر مربع</td><td>٣</td><td>٥٠٠ لتر</td><td>٩٠٠</td><td>٢</td><td>٤٠٠</td></tr>
+<tr><td>١٢ × ٩ متر</td><td>١٠٨ متر مربع</td><td>٢</td><td>٢٥٠ لتر</td><td>٢١٦</td><td>١</td><td>٢١٦</td></tr>
+<tr><td>٥ × ٤ متر</td><td>٢٠ متر مربع</td><td>٥</td><td>١٠٠ لتر</td><td>١٠٠</td><td>١</td><td>١٠٠</td></tr>
+<tr><td>١ × ١ متر</td><td>١ متر مربع</td><td>١</td><td>١٠٠ لتر</td><td>١</td><td>١</td><td>١</td></tr>
+<tr><td>٤٠ × ٤٠ متر</td><td>١٦٠٠ متر مربع</td><td>١٠</td><td>٢٠٠٠ لتر</td><td>١٦٠٠٠</td><td>٨</td><td>٢٠٠٠</td></tr>
+</table>
+<p>اتأكد من الصف التاني بإيدك: ٢٠ في ١٥ متر يعني ٣٠٠ متر مربع، وعلى تلات لترات للمتر يعني ٩٠٠ لتر، وده تانك كامل من ٥٠٠ و٤٠٠ في اللي بعده، يعني تانكين و٤٠٠ في آخر واحد. والصف الأول بيتقسم بالظبط، فالتانكات الأربعة كلهم كاملين وآخر تانك بيقرا ١٠٠. والصف الخامس أصغر حقل بتقبله الصفحة وبرضه محتاج تانك واحد، لأن جزء التانك بيتحسب تانك.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>حقل بيتقسم بالظبط:</b> آخر تانك تانك كامل، وصف التانكات كامل. مفيش جزء تانك فاضي.</li>
+<li><b>حقل أصغر من تانك:</b> تانك واحد، ورقم آخر تانك هو الحاجة كلها.</li>
+<li><b>أكتر من اتناشر تانك:</b> الرسم بيوري أول اتناشر صف وبيقول فيه كام، والأرقام بتعدهم كلهم.</li>
+<li><b>ضلع ٠ أو ٤١:</b> مرفوض بخطأ الضلع. الضلعين بيتأكدوا، العرض الأول.</li>
+<li><b>٠ لتر للمتر أو ١١:</b> مرفوض بخطأ اللترات.</li>
+<li><b>تانك ٩٩ أو ٢٠٠١ لتر:</b> مرفوض بخطأ التانك.</li>
+<li><b>التذاكر من غير حاجة:</b> بيكتب <b>مفيش تذاكر لسه. احسب خطة وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> التذكرة بتروح على طول و<b>التذكرة اتحذفت.</b> بيظهر فوق تبويب التذاكر. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التذاكر بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، والنقط بتتعبى من الشمال، وكل رقم بيتكتب أرقام لاتينية (9 مش ٩). والخانات الأربعة بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. والمقاسات بتتقري 10×10 metres والمساحة 100 square metres، فالضلعين والمساحة عمرهم ما بيشاركوا وحدة. والأرقام المرجعية زي <code>RYY-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Litres the field needs و Tanks to fill، فكل رقم بيفضل رقم نضيف.</p>
+</div>
+</body>
+</html>
