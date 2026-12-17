@@ -140,10 +140,10 @@ function renderOrders(app) {
       <div class="tw" style="margin-top:18px"><table>
         <thead><tr><th>${t("colcode")}</th><th>${t("colsvc")}</th><th>${t("colwho")}</th><th>${t("colst")}</th></tr></thead>
         <tbody>${l.map((x) => `<tr>
-          <td><b>${esc(x.code)}</b></td>
-          <td>${esc(sOf(x)[lang].name)}<br><span style="color:#6B5842;font-size:12px">${esc(x.device)}</span></td>
-          <td>${esc(x.name)}<br><span style="color:#6B5842;font-size:12px">${esc(x.phone)}</span></td>
-          <td>${stName(x.status)}</td>
+          <td data-label="${t("colcode")}"><b>${esc(x.code)}</b></td>
+          <td data-label="${t("colsvc")}">${esc(sOf(x)[lang].name)}<br><span style="color:#6B5842;font-size:12px">${esc(x.device)}</span></td>
+          <td data-label="${t("colwho")}">${esc(x.name)}<br><span style="color:#6B5842;font-size:12px">${esc(x.phone)}</span></td>
+          <td data-label="${t("colst")}">${stName(x.status)}</td>
         </tr>`).join("")}</tbody></table></div>` : `<p class="empty">${t("none")}</p>`}`;
 }
 
@@ -155,11 +155,11 @@ function renderDesk(app) {
     ${l.length ? `<div class="tw"><table>
       <thead><tr><th>${t("colcode")}</th><th>${t("colsvc")}</th><th>${t("colwho")}</th><th>${t("colst")}</th><th></th></tr></thead>
       <tbody>${l.map((x, i) => `<tr>
-        <td><b>${esc(x.code)}</b></td>
-        <td>${esc(sOf(x)[lang].name)}<br><span style="color:#6B5842;font-size:12px">${esc(x.device)}</span></td>
-        <td>${esc(x.name)}<br><span style="color:#6B5842;font-size:12px">${esc(x.phone)}</span></td>
-        <td>${stName(x.status)}</td>
-        <td style="white-space:nowrap">
+        <td data-label="${t("colcode")}"><b>${esc(x.code)}</b></td>
+        <td data-label="${t("colsvc")}">${esc(sOf(x)[lang].name)}<br><span style="color:#6B5842;font-size:12px">${esc(x.device)}</span></td>
+        <td data-label="${t("colwho")}">${esc(x.name)}<br><span style="color:#6B5842;font-size:12px">${esc(x.phone)}</span></td>
+        <td data-label="${t("colst")}">${stName(x.status)}</td>
+        <td class="acts" style="white-space:nowrap">
           ${x.status !== "done" ? `<button class="btn" data-adv="${i}">${t("next")}</button>` : ""}
           <button class="btn ghost" data-cancel="${i}">${t("cancel")}</button>
         </td>

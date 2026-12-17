@@ -58,3 +58,16 @@ th{background:#14453C;color:var(--mustard);font:700 10.5px/1 ui-monospace,monosp
 .fcontact{font:600 12.5px/1.7 ui-monospace,monospace;color:var(--mustard)}
 .empty{color:#9a8f7d;padding:24px 4px}
 @media(max-width:760px){.top{flex-wrap:wrap;gap:10px}.lang{margin-inline-start:auto}nav{order:3;width:100%;margin-inline-start:0;gap:12px;border-top:1px solid var(--line);padding-top:10px}.seats{gap:4px}}
+
+/* 390: ticket tables become stacked cards so no value wraps inside itself */
+@media (max-width:760px){
+  .tw table, .tw thead, .tw tbody, .tw tr, .tw td{display:block;width:auto}
+  .tw thead{display:none}
+  .tw tr{border:1px solid #2b4a41;background:#173A32;padding:10px 12px;margin-bottom:10px}
+  .tw td{border:0;padding:5px 0;font-size:13px}
+  .tw td:before{content:attr(data-label);display:block;font:700 9px/1 "Source Sans 3",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:#8fae9f;margin-bottom:3px}
+  .tw td b{white-space:nowrap}
+  .tw td span{display:block}
+  .tw td.acts{padding-top:10px}
+  .tw td.acts .chip{margin-top:6px}
+}

@@ -176,11 +176,11 @@ function renderDesk(app) {
     <div class="tw"><table>
       <thead><tr><th>${t("colnum")}</th><th>${t("colsvc")}</th><th>${t("colwho")}</th><th>${t("colst")}</th><th></th></tr></thead>
       <tbody>${l.map((x, i) => `<tr>
-        <td><b>${num(x.n)}</b></td>
-        <td>${esc(sOf(x)[lang].name)}<br><span style="color:#5C736A;font-size:12px">${esc(x.device)}</span></td>
-        <td>${esc(x.name)}<br><span style="color:#5C736A;font-size:12px">${esc(x.phone)}</span></td>
-        <td>${st(x)}</td>
-        <td style="white-space:nowrap">
+        <td data-label="${t("colnum")}"><b>${num(x.n)}</b></td>
+        <td data-label="${t("colsvc")}">${esc(sOf(x)[lang].name)}<br><span style="color:#5C736A;font-size:12px">${esc(x.device)}</span></td>
+        <td data-label="${t("colwho")}">${esc(x.name)}<br><span style="color:#5C736A;font-size:12px">${esc(x.phone)}</span></td>
+        <td data-label="${t("colst")}">${st(x)}</td>
+        <td class="acts" style="white-space:nowrap">
           ${x.status === "repairing" ? `<button class="btn" data-done="${i}">${t("done")}</button>` : ""}
           ${x.status === "waiting" ? `<button class="btn ghost" data-cancel="${i}">${t("cancel")}</button>` : ""}
         </td>

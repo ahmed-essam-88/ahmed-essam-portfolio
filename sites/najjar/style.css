@@ -55,3 +55,16 @@ th{background:#0f1418;color:var(--muted);font:700 10.5px/1 ui-monospace,monospac
 .step.done{border-color:var(--cyan);color:var(--cyan)}
 .step.on{border-color:var(--amber);color:var(--amber)}
 @media(max-width:760px){.top{gap:10px}.lang{margin-inline-start:auto}nav{order:3;width:100%;margin-inline-start:0;border-top:1px solid var(--line);padding-top:10px}}
+
+/* 390: bench rows become stacked cards so no value wraps inside itself */
+@media (max-width:760px){
+  .tw table, .tw thead, .tw tbody, .tw tr, .tw td{display:block;width:auto}
+  .tw thead{display:none}
+  .tw tr{border:1px solid var(--line);background:var(--surface);padding:10px 12px;margin-bottom:10px}
+  .tw td{border:0;padding:5px 0;font-size:13px}
+  .tw td:before{content:attr(data-label);display:block;font:700 9px/1 "Source Sans 3",sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:3px}
+  .tw td b{white-space:nowrap}
+  .tw td span{display:block}
+  .tw td.acts{padding-top:10px}
+  .tw td.acts .btn{margin-top:6px}
+}

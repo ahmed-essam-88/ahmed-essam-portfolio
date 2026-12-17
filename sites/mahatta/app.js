@@ -167,11 +167,11 @@ function renderDesk(app) {
       <tbody>${l.map((x, i) => {
         const s = svc(x.service) || { [lang]: { name: x.service } };
         return `<tr>
-          <td><b>${esc(x.ref)}</b><br><span style="color:#5A6672;font-size:12px">${esc(x.device)} · ${esc(x.name)}</span></td>
-          <td>${esc(s[lang].name)}</td>
-          <td>${esc(String(x.platform))}</td>
-          <td>${statusName(x.status)}</td>
-          <td style="white-space:nowrap">
+          <td data-label="${t("colwho")}"><b>${esc(x.ref)}</b><br><span style="color:#5A6672;font-size:12px">${esc(x.device)} · ${esc(x.name)}</span></td>
+          <td data-label="${t("colsvc")}">${esc(s[lang].name)}</td>
+          <td data-label="${t("yourplat")}">${esc(String(x.platform))}</td>
+          <td data-label="${t("colst")}">${statusName(x.status)}</td>
+          <td class="acts" style="white-space:nowrap">
             ${x.status !== "ready" ? `<button class="btn" data-adv="${i}">${t("next")}</button>` : ""}
             <button class="btn ghost" data-cancel="${i}">${t("cancel")}</button>
           </td>

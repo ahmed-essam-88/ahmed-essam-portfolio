@@ -155,10 +155,10 @@ function renderDesk(app) {
     ${l.length ? `<div class="tw"><table><thead><tr><th>${t("ref")}</th><th>${t("piece")}</th><th>${t("size")}</th><th>${t("finish")}</th><th>${t("stage")}</th><th></th></tr></thead><tbody>
       ${l.map((o, i) => {
         const x = piece(o.piece) || { [lang]: { name: o.piece } };
-        return `<tr><td><b>${esc(o.ref)}</b><br><span class="lead" style="font-size:12px">${esc(o.name)}</span></td>
-          <td>${esc(x[lang].name)}</td><td>${esc(o.size || "—")}</td><td>${esc(finishOf(o.finish)[lang === "ar" ? 2 : 1])}</td>
-          <td>${stageName(o.stage)}</td>
-          <td>${o.stage !== "ready" ? `<button class="btn" data-adv="${i}" style="padding:9px 11px;font-size:11px">${t("advance")}</button>` : ""}</td></tr>`;
+        return `<tr><td data-label="${t("ref")}"><b>${esc(o.ref)}</b><br><span class="lead" style="font-size:12px">${esc(o.name)}</span></td>
+          <td data-label="${t("piece")}">${esc(x[lang].name)}</td><td data-label="${t("size")}">${esc(o.size || "—")}</td><td data-label="${t("finish")}">${esc(finishOf(o.finish)[lang === "ar" ? 2 : 1])}</td>
+          <td data-label="${t("stage")}">${stageName(o.stage)}</td>
+          <td class="acts">${o.stage !== "ready" ? `<button class="btn" data-adv="${i}" style="padding:9px 11px;font-size:11px">${t("advance")}</button>` : ""}</td></tr>`;
       }).join("")}</tbody></table></div>` : `<p class="empty">${t("none")}</p>`}</section>`;
   app.querySelectorAll("[data-adv]").forEach((b) => b.addEventListener("click", () => {
     const ll = orders(); const o = ll[Number(b.dataset.adv)];

@@ -113,10 +113,10 @@ function renderHome(app) {
       <h2>${t("all")}</h2>
       <div class="tw"><table><thead><tr><th>${t("code")}</th><th>${t("zone")}</th><th>${t("type")}</th><th>${t("size")}</th><th>${t("last")}</th><th>${t("next")}</th><th>${t("status")}</th><th></th></tr></thead>
       <tbody>${list.map((u) => `<tr class="${st(u) === "late" ? "overdue" : ""}">
-        <td><b>${esc(u.code)}</b></td><td>${zoneName(u.zone)}</td><td>${typeName(u.type)}</td><td>${esc(u.size)}</td>
-        <td>${esc(u.last)}</td><td>${nextDue(u)}</td>
-        <td><span class="light ${st(u)}"></span><span class="tag">${t(st(u))}</span></td>
-        <td><a class="btn ghost" href="#/book/${u.id}" style="padding:8px 10px;font-size:11px">${t("book")}</a></td>
+        <td data-label="${t("code")}"><b>${esc(u.code)}</b></td><td data-label="${t("zone")}">${zoneName(u.zone)}</td><td data-label="${t("type")}">${typeName(u.type)}</td><td data-label="${t("size")}">${esc(u.size)}</td>
+        <td data-label="${t("last")}">${esc(u.last)}</td><td data-label="${t("next")}">${nextDue(u)}</td>
+        <td data-label="${t("status")}"><span class="light ${st(u)}"></span><span class="tag">${t(st(u))}</span></td>
+        <td class="acts"><a class="btn ghost" href="#/book/${u.id}" style="padding:8px 10px;font-size:11px">${t("book")}</a></td>
       </tr>`).join("")}</tbody></table></div>
       <h2 style="margin-top:30px">${t("addunit")}</h2>
       <form id="add">
@@ -178,7 +178,7 @@ function renderBookings(app) {
   const l = bookings();
   app.innerHTML = `<section class="sheet"><h2>${t("bookings")}</h2><p class="lead">${t("bookingsLead")}</p>
     ${l.length ? `<div class="tw"><table><thead><tr><th>${t("ref")}</th><th>${t("unit")}</th><th>${t("when")}</th><th>${t("contact")}</th></tr></thead><tbody>
-      ${l.map((b) => `<tr><td><b>${esc(b.ref)}</b></td><td>${esc(b.code)}</td><td>${esc(b.date)}</td><td>${esc(b.name)}<br><span class="tag">${esc(b.phone)}</span></td></tr>`).join("")}
+      ${l.map((b) => `<tr><td data-label="${t("ref")}"><b>${esc(b.ref)}</b></td><td data-label="${t("unit")}">${esc(b.code)}</td><td data-label="${t("when")}">${esc(b.date)}</td><td data-label="${t("contact")}">${esc(b.name)}<br><span class="tag">${esc(b.phone)}</span></td></tr>`).join("")}
     </tbody></table></div>` : `<p class="empty">${t("none")}</p>`}</section>`;
 }
 
@@ -186,9 +186,9 @@ function renderDesk(app) {
   const l = bookings();
   app.innerHTML = `<section class="sheet"><h2>${t("desk")}</h2><p class="lead">${t("deskLead")}</p>
     ${l.length ? `<div class="tw"><table><thead><tr><th>${t("ref")}</th><th>${t("unit")}</th><th>${t("when")}</th><th>${t("contact")}</th><th>${t("note")}</th><th></th></tr></thead><tbody>
-      ${l.map((b, i) => `<tr><td><b>${esc(b.ref)}</b></td><td>${esc(b.code)}</td><td>${esc(b.date)}</td>
-        <td>${esc(b.name)}<br><span class="tag">${esc(b.phone)}</span></td><td>${esc(b.note || "—")}</td>
-        <td><button class="btn" data-mark="${i}" style="padding:9px 11px;font-size:11px">${t("mark")}</button></td></tr>`).join("")}
+      ${l.map((b, i) => `<tr><td data-label="${t("ref")}"><b>${esc(b.ref)}</b></td><td data-label="${t("unit")}">${esc(b.code)}</td><td data-label="${t("when")}">${esc(b.date)}</td>
+        <td data-label="${t("contact")}">${esc(b.name)}<br><span class="tag">${esc(b.phone)}</span></td><td data-label="${t("note")}">${esc(b.note || "—")}</td>
+        <td class="acts"><button class="btn" data-mark="${i}" style="padding:9px 11px;font-size:11px">${t("mark")}</button></td></tr>`).join("")}
     </tbody></table></div>` : `<p class="empty">${t("none")}</p>`}</section>`;
   app.querySelectorAll("[data-mark]").forEach((btn) => btn.addEventListener("click", () => {
     const bl = bookings(); const b = bl[Number(btn.dataset.mark)];

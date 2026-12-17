@@ -198,9 +198,9 @@ function renderBookings(app) {
     <section class="sheet">
       <h2>${t("mytickets")}</h2>
       <p class="lead">${t("mylead")}</p>
-      ${list.length ? `<table><thead><tr><th>${t("code")}</th><th>${t("film")}</th><th>${t("when")}</th><th>${t("seatsLabel")}</th><th>${t("total")}</th></tr></thead><tbody>
-        ${list.map((b) => `<tr><td><b>${esc(b.code)}</b></td><td>${esc((film(b.film) || {})[lang]?.title || b.film)}</td><td>${esc(b.time)}</td><td>${esc(b.seats.join(", "))}</td><td>${b.total} EGP</td></tr>`).join("")}
-      </tbody></table>` : `<p class="empty">${t("none")}</p>`}
+      ${list.length ? `<div class="tw"><table><thead><tr><th>${t("code")}</th><th>${t("film")}</th><th>${t("when")}</th><th>${t("seatsLabel")}</th><th>${t("total")}</th></tr></thead><tbody>
+        ${list.map((b) => `<tr><td data-label="${t("code")}"><b>${esc(b.code)}</b></td><td data-label="${t("film")}">${esc((film(b.film) || {})[lang]?.title || b.film)}</td><td data-label="${t("when")}">${esc(b.time)}</td><td data-label="${t("seatsLabel")}">${esc(b.seats.join(", "))}</td><td data-label="${t("total")}">${b.total} EGP</td></tr>`).join("")}
+      </tbody></table></div>` : `<p class="empty">${t("none")}</p>`}
     </section>`;
 }
 
@@ -210,16 +210,16 @@ function renderDesk(app) {
     <section class="sheet">
       <h2>${t("desk")}</h2>
       <p class="lead">${t("desklead")}</p>
-      ${list.length ? `<table><thead><tr><th>${t("code")}</th><th>${t("film")}</th><th>${t("when")}</th><th>${t("seatsLabel")}</th><th>${t("name")}</th><th></th></tr></thead><tbody>
+      ${list.length ? `<div class="tw"><table><thead><tr><th>${t("code")}</th><th>${t("film")}</th><th>${t("when")}</th><th>${t("seatsLabel")}</th><th>${t("name")}</th><th></th></tr></thead><tbody>
         ${list.map((b, i) => `<tr>
-          <td><b>${esc(b.code)}</b><br><span style="color:#8d8375;font-size:12px">${esc(b.at)}</span></td>
-          <td>${esc((film(b.film) || {})[lang]?.title || b.film)}</td>
-          <td>${esc(b.time)}</td>
-          <td>${esc(b.seats.join(", "))}</td>
-          <td>${esc(b.name)}<br><span style="color:#8d8375;font-size:12px">${esc(b.phone)}</span></td>
-          <td><button class="chip" data-cancel="${i}">${t("cancel")}</button></td>
+          <td data-label="${t("code")}"><b>${esc(b.code)}</b><br><span style="color:#8d8375;font-size:12px">${esc(b.at)}</span></td>
+          <td data-label="${t("film")}">${esc((film(b.film) || {})[lang]?.title || b.film)}</td>
+          <td data-label="${t("when")}">${esc(b.time)}</td>
+          <td data-label="${t("seatsLabel")}">${esc(b.seats.join(", "))}</td>
+          <td data-label="${t("name")}">${esc(b.name)}<br><span style="color:#8d8375;font-size:12px">${esc(b.phone)}</span></td>
+          <td class="acts"><button class="chip" data-cancel="${i}">${t("cancel")}</button></td>
         </tr>`).join("")}
-      </tbody></table>` : `<p class="empty">${t("none")}</p>`}
+      </tbody></table></div>` : `<p class="empty">${t("none")}</p>`}
     </section>`;
   app.querySelectorAll("[data-cancel]").forEach((btn) => btn.addEventListener("click", () => {
     const l = bookings(); l.splice(Number(btn.dataset.cancel), 1); save(l); renderDesk(app);
