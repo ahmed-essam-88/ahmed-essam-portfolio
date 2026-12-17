@@ -1,0 +1,181 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MIFTAH — how to use it</title>
+<style>
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
+:root{--ink:#232219;--line:#CFC7B2;--soft:#5F5A48;--brass:#8A6B10;--paper:#F6F1E4}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"ar-digits",Georgia,"Times New Roman",serif;line-height:1.62}
+.wrap{max-width:830px;margin:0 auto;padding:34px 26px 60px}
+header{border-bottom:2px solid var(--ink);padding-bottom:13px;margin-bottom:20px}
+h1{font-size:28px;margin:0 0 4px}
+.sub{color:var(--soft);font-size:13.5px;margin:0}
+h2{font-size:18px;margin:27px 0 8px;border-bottom:1px solid var(--line);padding-bottom:6px;color:var(--brass)}
+h3{font-size:14.5px;margin:15px 0 5px}
+p,li{font-size:14px}
+table{width:100%;border-collapse:collapse;margin:9px 0 4px;font-size:13px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:start;vertical-align:top}
+th{background:#EDE6D3;font-weight:600}
+code,.ref{font-family:"ar-digits",ui-monospace,Consolas,monospace;font-size:12.5px;background:#EDE6D3;padding:1px 5px;border-radius:3px}
+.ar{direction:rtl;text-align:right;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.note{background:#F0EADA;border-inline-start:3px solid var(--brass);padding:10px 14px;font-size:13px;margin:11px 0}
+.split{border:0;border-top:2px solid var(--ink);margin:40px 0 22px}
+footer{margin-top:32px;border-top:1px solid var(--line);padding-top:12px;font-size:12px;color:var(--soft)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>MIFTAH — how to use it</h1>
+<p class="sub">Key cabinet · hook, key, holder · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804</p>
+</header>
+
+<h2>1. What this page is</h2>
+<p>MIFTAH is the inside of a key cabinet for a building's front desk. Six hooks, one key each. You pick a key, write who is taking it, and the cabinet records the issue; when the key comes back you press Return on that key and it goes back on its hook. Every move is written in the log with a reference.</p>
+<p>Everything is sample data. The keys, the staff names and the log are demo records kept in this browser. Nothing is issued for real and 01203151804 is a contact number only.</p>
+
+<h2>2. The controls, in the order you meet them</h2>
+<table>
+<tr><th>Control</th><th>Exact label</th><th>What it does</th></tr>
+<tr><td>Language button</td><td><code>العربية</code> / <code>English</code></td><td>Switches the page between English and Arabic. In Arabic the cabinet turns right to left and the button reads <code>English</code>.</td></tr>
+<tr><td>Cabinet tab</td><td><code>Cabinet</code></td><td>The board of six hooks, the holder field, the issue button and the return buttons.</td></tr>
+<tr><td>Log tab</td><td><code>Log</code></td><td>Every issue and return in this browser, newest first, in a table.</td></tr>
+<tr><td>Guide tab</td><td><code>Guide</code></td><td>Opens this document.</td></tr>
+<tr><td>A hook</td><td><code>Main door</code>, <code>Store room</code>, <code>Office</code>, <code>Roof hatch</code>, <code>Cash box</code>, <code>Van</code></td><td>Picks the key. Its hook number is on the brass tag, and the state under it reads <code>On the hook</code> or <code>Out</code> with the holder's name.</td></tr>
+<tr><td>Holder field</td><td><code>Name of the holder</code></td><td>Who is taking the key. Three letters or more.</td></tr>
+<tr><td>Issue button</td><td><code>Issue the key</code></td><td>Checks that the key is on the hook and the name is long enough, then writes the issue.</td></tr>
+<tr><td>Return button</td><td><code>Return</code> followed by the key's name</td><td>Writes the return for that key and puts it back on the hook. It appears only for keys that are out.</td></tr>
+<tr><td>Guide link in the footer</td><td><code>How to use MIFTAH (PDF)</code></td><td>Opens this document again.</td></tr>
+<tr><td>WhatsApp link in the footer</td><td><code>WhatsApp</code></td><td>Opens a chat with 01203151804.</td></tr>
+</table>
+
+<h2>3. The six keys</h2>
+<table>
+<tr><th>Hook</th><th>Key</th></tr>
+<tr><td>1</td><td>Main door</td></tr>
+<tr><td>2</td><td>Store room</td></tr>
+<tr><td>3</td><td>Office</td></tr>
+<tr><td>4</td><td>Roof hatch</td></tr>
+<tr><td>5</td><td>Cash box</td></tr>
+<tr><td>6</td><td>Van</td></tr>
+</table>
+
+<h2>4. What the log records</h2>
+<p>Each line carries the reference, the key, the holder, the move and the time. A return line carries the same holder as the issue it closes, so the two lines read together.</p>
+<table>
+<tr><th>Column</th><th>What it holds</th></tr>
+<tr><td><code>Reference</code></td><td><code>MFT</code>, the last two digits of the year, then a four-digit counter from <code>0001</code>.</td></tr>
+<tr><td><code>Key</code></td><td>The key's name, in the language you are reading.</td></tr>
+<tr><td><code>Holder</code></td><td>The name exactly as it was typed, in either language.</td></tr>
+<tr><td><code>Move</code></td><td><code>Issued</code> or <code>Returned</code>.</td></tr>
+<tr><td><code>Time</code></td><td>The hour and minute the move was written.</td></tr>
+</table>
+
+<h2>5. Worked example, from an empty cabinet to a reference</h2>
+<ol>
+<li>Open the page. All six hooks read <code>On the hook</code> and no return button is shown.</li>
+<li>Press the <code>Store room</code> hook and type <code>Ali Hassan</code> in the holder field.</li>
+<li>Press <code>Issue the key</code>. Store room's state becomes <code>Out · Ali Hassan</code> and a <code>Return · Store room</code> button appears.</li>
+<li>Press <code>Issue the key</code> again without returning it. Nothing is written and the message reads <code>Pick a key that is on the hook.</code></li>
+<li>Press <code>Return · Store room</code>. The hook reads <code>On the hook</code> again and the return line is written.</li>
+<li>Open <code>Log</code>. Two lines: <code>MFT-26-0001</code> issued, then <code>MFT-26-0002</code> returned, both for Store room with Ali Hassan.</li>
+</ol>
+<p>The reference is an identifier, so it stays Latin in both languages. The holder's name is not translated: it is stored as typed.</p>
+
+<h3>The two errors the page can show</h3>
+<table>
+<tr><th>When</th><th>Message, English</th><th>Message, Arabic</th></tr>
+<tr><td>The picked key is already out</td><td>Pick a key that is on the hook.</td><td>اختار مفتاح على العلاقة.</td></tr>
+<tr><td>The holder's name is shorter than three letters</td><td>Write the holder's name, three letters or more.</td><td>اكتب اسم المستلم، تلات حروف أو أكتر.</td></tr>
+</table>
+
+<h2>6. Edge cases worth knowing</h2>
+<ul>
+<li><b>A key that is out.</b> It stays on the board with its holder's name, and it cannot be issued twice; the second press is refused.</li>
+<li><b>Two keys out at once.</b> Each key is tracked on its own, so the board can hold several out with different names.</li>
+<li><b>A reload.</b> The board comes back in the state you left it, and the log is still there, because both are kept in this browser.</li>
+<li><b>Switching language.</b> The key names change language, the holder names do not, and the references stay Latin.</li>
+<li><b>Clearing site data.</b> The log goes with it and every key returns to its hook.</li>
+</ul>
+
+<hr class="split">
+
+<div class="ar">
+<h2>١. الصفحة دي إيه</h2>
+<p>مفتاح هو داخل لوحة مفاتيح لاستقبال عمارة. ست علاقات، وكل واحدة فيها مفتاح. بتختار مفتاح، وبتكتب مين بياخده، واللوحة بتسجل التسليم؛ ولما المفتاح يرجع بتدوس رجّع على المفتاح ده وبيرجع على علاقته. وكل حركة بتتكتب في السجل برقم.</p>
+<p>كل حاجة بيانات تجريبية. المفاتيح وأسماء الموظفين والسجل سجلات تجريبية في المتصفح ده. مفيش حاجة بتتسلّم فعلاً و01203151804 رقم للتواصل بس.</p>
+
+<h2>٢. الأزرار بالترتيب اللي هتقابله بيه</h2>
+<table>
+<tr><th>الزرار</th><th>مكتوب عليه</th><th>بيعمل إيه</th></tr>
+<tr><td>زرار اللغة</td><td><code>العربية</code> / <code>English</code></td><td>بيقلب الصفحة بين الإنجليزي والعربي. في العربي اللوحة بتتقلب من اليمين للشمال والزرار بيبقى مكتوب عليه <code>English</code>.</td></tr>
+<tr><td>تبويب اللوحة</td><td><code>اللوحة</code></td><td>لوحة الست علاقات، وخانة المستلم، وزرار التسليم، وأزرار الاسترجاع.</td></tr>
+<tr><td>تبويب السجل</td><td><code>السجل</code></td><td>كل تسليم واسترجاع في المتصفح ده، الأحدث الأول، في جدول.</td></tr>
+<tr><td>تبويب الدليل</td><td><code>دليل</code></td><td>بيفتح الورقة دي.</td></tr>
+<tr><td>العلاقة</td><td><code>الباب الرئيسي</code>، <code>المخزن</code>، <code>المكتب</code>، <code>باب السطح</code>، <code>خزانة الكاش</code>، <code>العربية</code></td><td>بتختار المفتاح. ورقم العلاقة على التاج النحاسي، والحالة تحته بتقول <code>على العلاقة</code> أو <code>مسلّم</code> مع اسم المستلم.</td></tr>
+<tr><td>خانة المستلم</td><td><code>اسم المستلم</code></td><td>مين بياخد المفتاح. تلات حروف أو أكتر.</td></tr>
+<tr><td>زرار التسليم</td><td><code>سلّم المفتاح</code></td><td>بيتأكد إن المفتاح على العلاقة وإن الاسم طويل كفاية، وبعدها بيكتب التسليم.</td></tr>
+<tr><td>زرار الاسترجاع</td><td><code>رجّع</code> وبعده اسم المفتاح</td><td>بيكتب استرجاع المفتاح ده وبيرجّعه على العلاقة. وبيظهر بس للمفاتيح اللي برة.</td></tr>
+<tr><td>لينك الدليل في الفوتر</td><td><code>طريقة استخدام مفتاح (PDF)</code></td><td>بيفتح الورقة دي تاني.</td></tr>
+<tr><td>لينك واتساب في الفوتر</td><td><code>WhatsApp</code></td><td>بيفتح شات مع 01203151804.</td></tr>
+</table>
+
+<h2>٣. الست مفاتيح</h2>
+<table>
+<tr><th>العلاقة</th><th>المفتاح</th></tr>
+<tr><td>١</td><td>الباب الرئيسي</td></tr>
+<tr><td>٢</td><td>المخزن</td></tr>
+<tr><td>٣</td><td>المكتب</td></tr>
+<tr><td>٤</td><td>باب السطح</td></tr>
+<tr><td>٥</td><td>خزانة الكاش</td></tr>
+<tr><td>٦</td><td>العربية</td></tr>
+</table>
+
+<h2>٤. السجل بيسجل إيه</h2>
+<p>كل سطر فيه الرقم والمفتاح والمستلم والحركة والوقت. وسطر الاسترجاع بيمسك نفس مستلم التسليم اللي بيقفله، فالسطرين بيتقروا مع بعض.</p>
+<table>
+<tr><th>العمود</th><th>فيه إيه</th></tr>
+<tr><td><code>الرقم</code></td><td><code>MFT</code>، وبعدها آخر رقمين من السنة، وبعدها عدّاد أربع خانات من <code>0001</code>.</td></tr>
+<tr><td><code>المفتاح</code></td><td>اسم المفتاح، باللغة اللي بتقرا بيها.</td></tr>
+<tr><td><code>المستلم</code></td><td>الاسم زي ما اتكتب بالظبط، في أي لغة.</td></tr>
+<tr><td><code>الحركة</code></td><td><code>تسليم</code> أو <code>استرجاع</code>.</td></tr>
+<tr><td><code>الوقت</code></td><td>الساعة والدقيقة اللي الحركة اتكتبت فيها.</td></tr>
+</table>
+
+<h2>٥. مثال كامل، من لوحة فاضية لحد رقم</h2>
+<ol>
+<li>افتح الصفحة. الست علاقات بتقول <code>على العلاقة</code> ومفيش زرار استرجاع.</li>
+<li>دوس علاقة <code>المخزن</code> واكتب <code>Ali Hassan</code> في خانة المستلم.</li>
+<li>دوس <code>سلّم المفتاح</code>. حالة المخزن بتبقى <code>مسلّم · Ali Hassan</code> وبيظهر زرار <code>رجّع · المخزن</code>.</li>
+<li>دوس <code>سلّم المفتاح</code> تاني من غير ما ترجّعه. مفيش حاجة بتتكتب والرسالة بتقول <code>اختار مفتاح على العلاقة.</code></li>
+<li>دوس <code>رجّع · المخزن</code>. العلاقة بترجع <code>على العلاقة</code> وسطر الاسترجاع بيتكتب.</li>
+<li>افتح <code>السجل</code>. سطرين: <code>MFT-26-0001</code> تسليم، وبعده <code>MFT-26-0002</code> استرجاع، الاتنين للمخزن باسم Ali Hassan.</li>
+</ol>
+<p>الرقم مُعرّف، فبيفضل لاتيني في اللغتين. واسم المستلم مش بيترجم: بيتحفظ زي ما اتكتب.</p>
+
+<h3>الغلطتين اللي الصفحة بتوريهم</h3>
+<table>
+<tr><th>إمتى</th><th>الرسالة بالإنجليزي</th><th>الرسالة بالعربي</th></tr>
+<tr><td>المفتاح المختار مسلّم أصلاً</td><td>Pick a key that is on the hook.</td><td>اختار مفتاح على العلاقة.</td></tr>
+<tr><td>اسم المستلم أقل من تلات حروف</td><td>Write the holder's name, three letters or more.</td><td>اكتب اسم المستلم، تلات حروف أو أكتر.</td></tr>
+</table>
+
+<h2>٦. حاجات تستاهل تعرفها</h2>
+<ul>
+<li><b>مفتاح برة.</b> بيفضل على اللوحة باسم مستلمه، ومش ممكن يتسلّم مرتين؛ الدوسة التانية بتترفض.</li>
+<li><b>مفتاحين برة في نفس الوقت.</b> كل مفتاح متتابع لوحده، فاللوحة بتشيل كذا مفتاح برة بأسماء مختلفة.</li>
+<li><b>لو عملت ريفريش.</b> اللوحة بترجع زي ما سيبتها، والسجل لسه موجود، لأن الاتنين محفوظين في المتصفح ده.</li>
+<li><b>لو غيّرت اللغة.</b> أسماء المفاتيح بتتغير لغة، وأسماء المستلمين لأ، والأرقام بتفضل لاتينية.</li>
+<li><b>لو مسحت بيانات الموقع.</b> السجل بتروح معاها وكل مفتاح بيرجع على علاقته.</li>
+</ul>
+</div>
+
+<footer>
+<p>MIFTAH · key cabinet · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804 · sample records only, kept in this browser.</p>
+</footer>
+</div>
+</body>
+</html>
