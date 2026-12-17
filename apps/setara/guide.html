@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>SETARA · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Trebuchet MS",Verdana,sans-serif;color:#2B2226;font-size:10.2pt;line-height:1.55;margin:0}
+h1{font-family:Georgia,serif;font-size:19pt;margin:0 0 2mm}
+h2{font-family:Georgia,serif;font-size:12pt;margin:6mm 0 2mm;border-bottom:1px solid #3B2A32;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.2pt}
+th,td{border:1px solid #3B2A32;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#F5EEF0}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#F5EEF0;padding:0 .6mm;white-space:nowrap}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.ar h1,.ar h2{font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-weight:800}
+.hd{border-bottom:2px solid #B0577A;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#6B5F66;font-size:8.8pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>SETARA · ستارة</h1><p class="k">Curtain cut · قص القماش · 01203151804</p></div>
+
+<h1>How to use SETARA</h1>
+<p>SETARA works out a curtain cut. You give the width of the window, how full you want the curtains and the width of the fabric on the bolt, and it works out the fabric the window needs, how many panels that cuts into, the width of each panel and what is left over. The panels are hung across the window in the drawing. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample window. The saved cuts are demo records kept in this browser only. Nothing is sent. 01203151804 is a contact number only, not a number to call a tailor on.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Cut</td><td>The window, the three fields and the three figures. This is where a cut is worked out.</td></tr>
+<tr><td>Cuts</td><td>Every cut saved in this browser, newest first, with the reference, the window, the fullness, the bolt, the fabric, the panels, the width of a panel and what is left over. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The drawing</h2>
+<p>The drawing is the window from the front: the rod across the top with an end cap each side, the window behind it with its glazing bar, and one panel for every panel the fabric cuts into, hanging from the rod to the floor and alternating two shades of rose so you can count them. The more panels, the narrower each one is drawn.</p>
+<p>In Arabic the drawing mirrors, so the panels start from the other side.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Window width (cm)</td><td>A whole number of centimetres from 60 to 400. Measure the window or the rod, whichever the curtains hang on.</td><td>Enter a window width from 60 to 400 cm.</td></tr>
+<tr><td>Fullness (times the width)</td><td>A number from 1.5 to 3, whole or with one decimal: 1.5, 2, 2.5, 3. Two means twice the window width of fabric.</td><td>Enter a fullness from 1.5 to 3.</td></tr>
+<tr><td>Fabric width on the bolt (cm)</td><td>A whole number from 110 to 300. This is the width the fabric comes in, not the length you buy.</td><td>Enter a fabric width from 110 to 300 cm.</td></tr>
+</table>
+<p>The drawing and the figures follow as you type, and a field that is out of range leaves the last valid cut standing. The errors appear under their own fields when you press the button, one at a time, in the order window width, fullness, bolt width.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Fabric needed (cm)</td><td>The window width times the fullness, rounded to a whole centimetre. A 200 cm window at a fullness of 2 needs 400 cm of fabric across.</td></tr>
+<tr><td>Panels</td><td>The fabric needed divided by the bolt width, rounded up. You cannot buy part of a bolt width, so 400 cm from a 140 cm bolt is three panels.</td></tr>
+<tr><td>Left over (cm)</td><td>The panels times the bolt width, minus the fabric needed. Three panels of 140 is 420, so 20 cm is left over.</td></tr>
+</table>
+<p>The line under the drawing gives the panels and the width each one is cut to, and the line under that gives the window, the fullness, the bolt and what is left over. The width of a panel is the fabric needed divided by the panels, to one decimal.</p>
+
+<h2>5. Work out the cut and save it</h2>
+<p>The button checks the three fields. If they pass it saves the cut and shows <b>Cut saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
+<p>A saved cut keeps its reference, the window, the fullness, the bolt, the fabric, the panels, the panel width and the leftover. The reference is <code>STR-26-0001</code>, then <code>STR-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Window</th><th>Fullness</th><th>Bolt</th><th>Fabric</th><th>Panels</th><th>Per panel</th><th>Left over</th></tr>
+<tr><td>200</td><td>2</td><td>140</td><td>400</td><td>3</td><td>133.3</td><td>20</td></tr>
+<tr><td>150</td><td>1.5</td><td>280</td><td>225</td><td>1</td><td>225</td><td>55</td></tr>
+<tr><td>400</td><td>3</td><td>110</td><td>1200</td><td>11</td><td>109.1</td><td>10</td></tr>
+<tr><td>60</td><td>2.5</td><td>300</td><td>150</td><td>1</td><td>150</td><td>150</td></tr>
+<tr><td>300</td><td>2</td><td>200</td><td>600</td><td>3</td><td>200</td><td>0</td></tr>
+<tr><td>250</td><td>1.5</td><td>150</td><td>375</td><td>3</td><td>125</td><td>75</td></tr>
+</table>
+<p>Check the first row by hand: a 200 cm window at a fullness of 2 is 400 cm of fabric, which is two and a bit bolt widths of 140, so three panels; three panels of 140 is 420, so 20 cm is left over and each panel is cut to 133.3. The second row shows a wide bolt doing the work: 225 cm of fabric fits inside one 280 cm bolt, so it is one panel and 55 cm is left over. The fifth row is the exact fit: 600 cm of fabric on a 200 cm bolt is three panels with nothing left over.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>An exact fit:</b> the left over reads 0 and the panels read the exact number.</li>
+<li><b>One panel:</b> allowed, and it happens whenever the fabric fits inside one bolt width.</li>
+<li><b>A narrow window on a wide bolt:</b> a 60 cm window at 2.5 is 150 cm of fabric, one panel on a 300 cm bolt, and half the bolt is left over.</li>
+<li><b>The widest window:</b> 400 cm at a fullness of 3 is 1200 cm of fabric, eleven panels on a 110 cm bolt.</li>
+<li><b>A fullness of 1.5:</b> allowed, and it is the flattest the page will cut. Three is the fullest.</li>
+<li><b>Left over is not waste to the page:</b> it is what the bolt gives you beyond the window, and it is there for hems and turnings.</li>
+<li><b>Cuts with none saved:</b> shows <b>No cuts yet. Work one out and it lands here.</b></li>
+<li><b>Delete:</b> the cut goes at once and <b>Cut deleted.</b> appears at the top of the Cuts tab. There is no undo.</li>
+<li><b>Reloading:</b> the saved cuts stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, the window mirrors, and every figure is written in Arabic-Indic digits (٩ not 9). A decimal point becomes the raised Arabic separator, so 1.5 reads ١٫٥ and 133.3 reads ١٣٣٫٣. The three fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. The panels follow the Arabic number rules: one is ستارة واحدة, two is ستارتين, three to ten is ستائر and eleven and up takes the singular, ١١ ستارة. References such as <code>STR-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, القماش المطلوب (سم) and الفاضل (سم), so each figure stays clean.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام ستارة</h1>
+<p>ستارة بتحسب قص الستائر. بتدي عرض الشباك، والكثافة اللي عايزها للستارة، وعرض القماش في التوب، وهي بتحسب القماش اللي الشباك بياخده، وكام ستارة هيتقسم عليهم، وعرض الستارة الواحدة، والفاضل قد إيه. والستائر بتتعلّق على الشباك في الرسم. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده شباك تجريبي. القصّات المحفوظة سجلات تجريبية محفوظة في المتصفح ده بس. مفيش حاجة بتتبعت. 01203151804 رقم للتواصل بس، مش رقم تتصل بيه على ترزي.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>القص</td><td>الشباك والتلات خانات والتلات أرقام. هنا القص بيتحسب.</td></tr>
+<tr><td>المحفوظ</td><td>كل قص محفوظ في المتصفح ده، الأحدث الأول، بالرقم والشباك والكثافة والتوب والقماش والستائر وعرض الستارة والفاضل. كل واحد ينفع يتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الرسم</h2>
+<p>الرسم الشباك من قدام: القصبة فوق بطرف على كل ناحية، والشباك وراها وفيه عارضة، وستارة لكل ستارة القماش بيتقسم عليها، نازلة من القصبة للأرض وبلونين من الوردي بالتبادل عشان تعدّهم. وكل ما الستائر تزيد كل ما كل واحدة تترسم أضيق.</p>
+<p>وفي الإنجليزي الرسم بيتقلب، فالستائر بتبدأ من الناحية التانية.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>عرض الشباك (سم)</td><td>رقم صحيح بالسنتيمتر من ٦٠ لـ ٤٠٠. قيس الشباك أو القصبة، اللي الستائر هتتعلّق عليه.</td><td>اكتب عرض شباك من ٦٠ لـ ٤٠٠ سم.</td></tr>
+<tr><td>الكثافة (ضعف العرض)</td><td>رقم من ١٫٥ لـ ٣، صحيح أو بعلامة عشرية واحدة: ١٫٥، ٢، ٢٫٥، ٣. واتنين يعني قماش ضعف عرض الشباك.</td><td>اكتب كثافة من ١٫٥ لـ ٣.</td></tr>
+<tr><td>عرض القماش في التوب (سم)</td><td>رقم صحيح من ١١٠ لـ ٣٠٠. ده العرض اللي القماش بييجي بيه، مش الطول اللي بتشتريه.</td><td>اكتب عرض قماش من ١١٠ لـ ٣٠٠ سم.</td></tr>
+</table>
+<p>الرسم والأرقام بيتحركوا وانت بتكتب، والخانة اللي برة المدى بتسيب آخر قص صحيح زي ما هو. والخطأ بيظهر تحت خانته لما تدوس على الزرار، واحد كل مرة، بترتيب عرض الشباك، الكثافة، عرض التوب.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>القماش المطلوب (سم)</td><td>عرض الشباك في الكثافة، مقرّب لسنتيمتر صحيح. شباك ٢٠٠ سم بكثافة ٢ محتاج ٤٠٠ سم قماش بالعرض.</td></tr>
+<tr><td>عدد الستائر</td><td>القماش المطلوب على عرض التوب، مقرّب لفوق. مينفعش تشتري جزء من عرض توب، فـ ٤٠٠ سم من توب ١٤٠ سم يعني تلات ستائر.</td></tr>
+<tr><td>الفاضل (سم)</td><td>الستائر في عرض التوب، ناقص القماش المطلوب. تلات ستائر ١٤٠ يعني ٤٢٠، فالفاضل ٢٠ سم.</td></tr>
+</table>
+<p>والسطر اللي تحت الرسم بيدي الستائر وعرض الستارة الواحدة، والسطر اللي تحته بيدي الشباك والكثافة والتوب والفاضل. وعرض الستارة هو القماش المطلوب على عدد الستائر، بعلامة عشرية واحدة.</p>
+
+<h2>٥. احسب القص واحفظه</h2>
+<p>الزرار بيتأكد من التلات خانات. لو عدّوا بيحفظ القص وبيكتب <b>القص اتحفظ.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة اللي وقعت.</p>
+<p>والقص المحفوظ بيحفظ رقمه والشباك والكثافة والتوب والقماش والستائر وعرض الستارة والفاضل. والرقم بيبقى <code>STR-26-0001</code> وبعده <code>STR-26-0002</code> بترتيب الحفظ؛ وحذف واحد مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>الشباك</th><th>الكثافة</th><th>التوب</th><th>القماش</th><th>الستائر</th><th>للواحدة</th><th>الفاضل</th></tr>
+<tr><td>٢٠٠</td><td>٢</td><td>١٤٠</td><td>٤٠٠</td><td>٣</td><td>١٣٣٫٣</td><td>٢٠</td></tr>
+<tr><td>١٥٠</td><td>١٫٥</td><td>٢٨٠</td><td>٢٢٥</td><td>١</td><td>٢٢٥</td><td>٥٥</td></tr>
+<tr><td>٤٠٠</td><td>٣</td><td>١١٠</td><td>١٢٠٠</td><td>١١</td><td>١٠٩٫١</td><td>١٠</td></tr>
+<tr><td>٦٠</td><td>٢٫٥</td><td>٣٠٠</td><td>١٥٠</td><td>١</td><td>١٥٠</td><td>١٥٠</td></tr>
+<tr><td>٣٠٠</td><td>٢</td><td>٢٠٠</td><td>٦٠٠</td><td>٣</td><td>٢٠٠</td><td>٠</td></tr>
+<tr><td>٢٥٠</td><td>١٫٥</td><td>١٥٠</td><td>٣٧٥</td><td>٣</td><td>١٢٥</td><td>٧٥</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: شباك ٢٠٠ سم بكثافة ٢ يعني ٤٠٠ سم قماش، وده توب ١٤٠ سم مرتين وشوية، فتلات ستائر؛ وتلات ستائر ١٤٠ يعني ٤٢٠، فالفاضل ٢٠ سم وكل ستارة بتتقص ١٣٣٫٣. والصف التاني بيوري توب عريض وهو اللي بيعمل الشغل: ٢٢٥ سم قماش بيدخلوا في توب ٢٨٠ سم، فتبقى ستارة واحدة والفاضل ٥٥ سم. والصف الخامس هو الملائم بالظبط: ٦٠٠ سم قماش على توب ٢٠٠ سم يعني تلات ستائر من غير فاضل.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>ملائم بالظبط:</b> الفاضل بيقرا ٠ والستائر بتقرا الرقم المظبوط.</li>
+<li><b>ستارة واحدة:</b> مقبولة، وبتطلع كل ما القماش يدخل في عرض توب واحد.</li>
+<li><b>شباك ضيق وتوب عريض:</b> شباك ٦٠ سم بكثافة ٢٫٥ يعني ١٥٠ سم قماش، ستارة واحدة على توب ٣٠٠ سم، ونص التوب فاضل.</li>
+<li><b>أعرض شباك:</b> ٤٠٠ سم بكثافة ٣ يعني ١٢٠٠ سم قماش، حداشر ستارة على توب ١١٠ سم.</li>
+<li><b>كثافة ١٫٥:</b> مقبولة، وهي أقل حاجة الصفحة بتقصها. وتلات هي الأكمل.</li>
+<li><b>الفاضل مش هدر عند الصفحة:</b> هو اللي التوب بيديه زيادة على الشباك، وموجود للهوامش والتكفيت.</li>
+<li><b>القصّات من غير حاجة:</b> بيكتب <b>مفيش قصّات لسه. احسب واحدة وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> القص بيروح على طول و<b>القص اتحذف.</b> بيظهر فوق تبويب المحفوظ. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> القصّات بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، والشباك بيتقلب، وكل رقم بيتكتب أرقام لاتينية (9 مش ٩). والعلامة العشرية بتبقى نقطة على السطر، فـ ١٫٥ بتتكتب 1.5 و١٣٣٫٣ بتتكتب 133.3. والتلات خانات بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. والستائر بتتكتب 1 panel و3 panels. والأرقام المرجعية زي <code>STR-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Fabric needed (cm) و Left over (cm)، فكل رقم بيفضل رقم نضيف.</p>
+</div>
+</body>
+</html>
