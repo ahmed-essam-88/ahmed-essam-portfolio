@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FURN — how to use it</title>
+<style>
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
+:root{--ink:#2B1A12;--line:#DCC8B2;--soft:#6B4A38;--terra:#7A3B22;--paper:#F8EFE2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"ar-digits",Georgia,"Times New Roman",serif;line-height:1.62}
+.wrap{max-width:830px;margin:0 auto;padding:34px 26px 60px}
+header{border-bottom:2px solid var(--ink);padding-bottom:13px;margin-bottom:20px}
+h1{font-size:28px;margin:0 0 4px}
+.sub{color:var(--soft);font-size:13.5px;margin:0}
+h2{font-size:18px;margin:27px 0 8px;border-bottom:1px solid var(--line);padding-bottom:6px;color:var(--terra)}
+h3{font-size:14.5px;margin:15px 0 5px}
+p,li{font-size:14px}
+table{width:100%;border-collapse:collapse;margin:9px 0 4px;font-size:13px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:start;vertical-align:top}
+th{background:#EFE2D0;font-weight:600}
+code,.ref{font-family:"ar-digits",ui-monospace,Consolas,monospace;font-size:12.5px;background:#EFE2D0;padding:1px 5px;border-radius:3px}
+.ar{direction:rtl;text-align:right;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.note{background:#F1E5D4;border-inline-start:3px solid #C9A227;padding:10px 14px;font-size:13px;margin:11px 0}
+.split{border:0;border-top:2px solid var(--ink);margin:40px 0 22px}
+footer{margin-top:32px;border-top:1px solid var(--line);padding-top:12px;font-size:12px;color:var(--soft)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>FURN — how to use it</h1>
+<p class="sub">Bakery bake board · bread, hour, order · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804</p>
+</header>
+
+<h2>1. What this page is</h2>
+<p>FURN is a bake board for a neighbourhood bakery. It lists the hours the oven runs, which breads come out at each hour, and it turns a bread and a number of loaves into a weight, a price and a bag count. When the figures are right one button writes an order with a reference.</p>
+<p>Everything is sample data. The breads, the hours and the orders are demo records kept in this browser. Nothing is ordered and 01203151804 is a contact number only.</p>
+
+<h2>2. The controls, in the order you meet them</h2>
+<table>
+<tr><th>Control</th><th>Exact label</th><th>What it does</th></tr>
+<tr><td>Language button</td><td><code>العربية</code> / <code>English</code></td><td>Switches the page between English and Arabic. In Arabic the board turns right to left and the button reads <code>English</code>.</td></tr>
+<tr><td>Board tab</td><td><code>Board</code></td><td>The bake board, the loaf count and the order block.</td></tr>
+<tr><td>Orders tab</td><td><code>Orders</code></td><td>Every order written in this browser, newest first, in a table.</td></tr>
+<tr><td>Guide tab</td><td><code>Guide</code></td><td>Opens this document.</td></tr>
+<tr><td>Bread buttons on an hour row</td><td><code>Baladi</code>, <code>Fino</code>, <code>Shami</code>, <code>Whole wheat</code></td><td>Picks the bread. A bread appears only on the hours it actually comes out, and the chosen one is filled in terracotta.</td></tr>
+<tr><td>Loaves field</td><td><code>Loaves</code></td><td>How many loaves. Whole numbers from 1 to 200.</td></tr>
+<tr><td>Write button</td><td><code>Write the order</code></td><td>Checks the loaf count, then stores the order and prints its reference.</td></tr>
+<tr><td>Guide link in the footer</td><td><code>How to use FURN (PDF)</code></td><td>Opens this document again.</td></tr>
+<tr><td>WhatsApp link in the footer</td><td><code>WhatsApp</code></td><td>Opens a chat with 01203151804.</td></tr>
+</table>
+
+<h2>3. The breads and the hours</h2>
+<table>
+<tr><th>Bread</th><th>Weight of one loaf</th><th>Price of one loaf</th><th>Out of the oven at</th></tr>
+<tr><td>Baladi</td><td>90 g</td><td>2 EGP</td><td>6:00, 8:00, 12:00, 16:00</td></tr>
+<tr><td>Fino</td><td>70 g</td><td>3 EGP</td><td>6:00, 10:00, 16:00</td></tr>
+<tr><td>Shami</td><td>120 g</td><td>4 EGP</td><td>8:00, 12:00</td></tr>
+<tr><td>Whole wheat</td><td>110 g</td><td>5 EGP</td><td>10:00, 16:00</td></tr>
+</table>
+<p>The board shows five hour rows, 6:00, 8:00, 10:00, 12:00 and 16:00, and each row carries only the breads that come out at that hour. The same hour can carry more than one bread; 6:00 carries Baladi and Fino.</p>
+
+<h2>4. How the three figures are worked out</h2>
+<ul>
+<li><b>Weight</b> = loaves times the bread's grams, divided by 1000, to one decimal. 12 Shami is 12 × 120 = 1440 g, which is 1.4 kg.</li>
+<li><b>Price</b> = loaves times the bread's price. 12 Shami at 4 is 48 EGP.</li>
+<li><b>Bags</b> = the loaves divided by 6, rounded up, because a bag holds six. 12 loaves is 2 bags; 13 is 3.</li>
+</ul>
+
+<h2>5. Worked example, from an empty board to a reference</h2>
+<ol>
+<li>Open the page. Baladi is chosen, the count is 12, and the three figures read 1.1 kg, 24 EGP and 2 bags, because 12 × 90 = 1080 g and 12 × 2 = 24.</li>
+<li>Press <code>Shami</code> on the 8:00 row. The figures become 1.4 kg, 48 EGP and 2 bags.</li>
+<li>Press <code>Write the order</code>. The order block prints <code>FRN-26-0001</code> and under it Shami · 12 Loaves · 48 EGP.</li>
+<li>Press it again and you get <code>FRN-26-0002</code>. Every press is a new order.</li>
+<li>Open <code>Orders</code>. The table lists both, newest first, with the bread, the loaves, the weight and the price.</li>
+</ol>
+<p>The reference is built from the year and the count of stored orders: <code>FRN</code>, the last two digits of the year, then a four-digit counter from <code>0001</code>. It is an identifier, so it stays Latin in both languages.</p>
+
+<h3>The one error the page can show</h3>
+<table>
+<tr><th>When</th><th>Message, English</th><th>Message, Arabic</th></tr>
+<tr><td><code>Write the order</code> pressed with a count below 1, above 200, empty or not a number</td><td>Write a number of loaves from 1 to 200.</td><td>اكتب عدد أرغفة من ١ لـ ٢٠٠.</td></tr>
+</table>
+
+<h2>6. Edge cases worth knowing</h2>
+<ul>
+<li><b>Thirteen loaves.</b> Two bags hold twelve, so thirteen loaves need three bags; the bag count rounds up, never down.</li>
+<li><b>The weight is not rounded to whole kilos.</b> 12 Baladi reads 1.1 kg, not 1 kg, because the field is to one decimal.</li>
+<li><b>A bread on another hour.</b> Pressing a bread on a row selects that bread; the figures follow the bread, not the hour.</li>
+<li><b>A reload.</b> The bread, the count and the last order come back, because all of it is kept in this browser.</li>
+<li><b>Clearing site data.</b> The orders go with it.</li>
+</ul>
+
+<hr class="split">
+
+<div class="ar">
+<h2>١. الصفحة دي إيه</h2>
+<p>فرن لوحة خبيز لفرن حي صغير. بتسرد الساعات اللي الفرن شغال فيها، وأنهي أنواع العيش بتطلع في كل ساعة، وبتقلب نوع العيش وعدد الأرغفة لوزن وسعر وعدد أكياس. ولما الأرقام تبقى مظبوطة زرار واحد بيكتب أوردر برقم.</p>
+<p>كل حاجة بيانات تجريبية. أنواع العيش والساعات والأوردرات سجلات تجريبية في المتصفح ده. مفيش حاجة بتتطلب و01203151804 رقم للتواصل بس.</p>
+
+<h2>٢. الأزرار بالترتيب اللي هتقابله بيه</h2>
+<table>
+<tr><th>الزرار</th><th>مكتوب عليه</th><th>بيعمل إيه</th></tr>
+<tr><td>زرار اللغة</td><td><code>العربية</code> / <code>English</code></td><td>بيقلب الصفحة بين الإنجليزي والعربي. في العربي اللوحة بتتقلب من اليمين للشمال والزرار بيبقى مكتوب عليه <code>English</code>.</td></tr>
+<tr><td>تبويب اللوحة</td><td><code>اللوحة</code></td><td>لوحة الخبيز، وعدد الأرغفة، وبلوك الأوردر.</td></tr>
+<tr><td>تبويب الأوردرات</td><td><code>الأوردرات</code></td><td>كل أوردر اتكتب في المتصفح ده، الأحدث الأول، في جدول.</td></tr>
+<tr><td>تبويب الدليل</td><td><code>دليل</code></td><td>بيفتح الورقة دي.</td></tr>
+<tr><td>أزرار العيش على سطر الساعة</td><td><code>بلدي</code>، <code>فينو</code>، <code>شامي</code>، <code>قمح كامل</code></td><td>بتختار العيش. والنوع بيظهر بس في الساعات اللي بيطلع فيها فعلاً، والمختار بيتلوّن طوبي.</td></tr>
+<tr><td>خانة الأرغفة</td><td><code>عدد الأرغفة</code></td><td>عدد الأرغفة. أرقام صحيحة من ١ لـ ٢٠٠.</td></tr>
+<tr><td>زرار الكتابة</td><td><code>اكتب الأوردر</code></td><td>بيتأكد من عدد الأرغفة، وبعدها بيحفظ الأوردر ويطبع رقمه.</td></tr>
+<tr><td>لينك الدليل في الفوتر</td><td><code>طريقة استخدام فرن (PDF)</code></td><td>بيفتح الورقة دي تاني.</td></tr>
+<tr><td>لينك واتساب في الفوتر</td><td><code>WhatsApp</code></td><td>بيفتح شات مع 01203151804.</td></tr>
+</table>
+
+<h2>٣. أنواع العيش والساعات</h2>
+<table>
+<tr><th>النوع</th><th>وزن الرغيف</th><th>سعر الرغيف</th><th>بيطلع من الفرن الساعة</th></tr>
+<tr><td>بلدي</td><td>٩٠ جم</td><td>٢ جنيه</td><td>٦:٠٠، ٨:٠٠، ١٢:٠٠، ١٦:٠٠</td></tr>
+<tr><td>فينو</td><td>٧٠ جم</td><td>٣ جنيه</td><td>٦:٠٠، ١٠:٠٠، ١٦:٠٠</td></tr>
+<tr><td>شامي</td><td>١٢٠ جم</td><td>٤ جنيه</td><td>٨:٠٠، ١٢:٠٠</td></tr>
+<tr><td>قمح كامل</td><td>١١٠ جم</td><td>٥ جنيه</td><td>١٠:٠٠، ١٦:٠٠</td></tr>
+</table>
+<p>اللوحة بتوري خمس سطور ساعات: ٦:٠٠ و٨:٠٠ و١٠:٠٠ و١٢:٠٠ و١٦:٠٠، وكل سطر فيه بس الأنواع اللي بتطلع في الساعة دي. والساعة الواحدة ممكن يكون فيها أكتر من نوع؛ ٦:٠٠ فيها بلدي وفينو.</p>
+
+<h2>٤. التلات أرقام بيتحسبوا إزاي</h2>
+<ul>
+<li><b>الوزن</b> = عدد الأرغفة في جرامات النوع، مقسوم على ١٠٠٠، بمنزلة واحدة. ١٢ شامي يعني ١٢ × ١٢٠ = ١٤٤٠ جم، يعني ١٫٤ كجم.</li>
+<li><b>السعر</b> = عدد الأرغفة في سعر الرغيف. ١٢ شامي بـ٤ يعني ٤٨ جنيه.</li>
+<li><b>الأكياس</b> = عدد الأرغفة مقسوم على ٦، مقرّب لفوق، لأن الكيس بياخد ستة. ١٢ رغيف يعني كيسين؛ و١٣ يعني تلاتة.</li>
+</ul>
+
+<h2>٥. مثال كامل، من لوحة فاضية لحد رقم</h2>
+<ol>
+<li>افتح الصفحة. بلدي مختار، والعدد ١٢، والتلات أرقام بتقول ١٫١ كجم و٢٤ جنيه وكيسين، لأن ١٢ × ٩٠ = ١٠٨٠ جم و١٢ × ٢ = ٢٤.</li>
+<li>دوس <code>شامي</code> على سطر ٨:٠٠. الأرقام بتبقى ١٫٤ كجم و٤٨ جنيه وكيسين.</li>
+<li>دوس <code>اكتب الأوردر</code>. بلوك الأوردر بيطبع <code>FRN-26-0001</code> وتحته شامي · ١٢ عدد الأرغفة · ٤٨ جنيه.</li>
+<li>دوس تاني وهتاخد <code>FRN-26-0002</code>. كل دوسة أوردر جديد.</li>
+<li>افتح <code>الأوردرات</code>. الجدول بيسرد الاتنين، الأحدث الأول، بالنوع والأرغفة والوزن والسعر.</li>
+</ol>
+<p>الرقم بيتبني من السنة وعدد الأوردرات المحفوظة: <code>FRN</code>، وبعدها آخر رقمين من السنة، وبعدها عدّاد أربع خانات من <code>0001</code>. ده مُعرّف، فبيفضل لاتيني في اللغتين.</p>
+
+<h3>الغلطة الوحيدة اللي الصفحة بتوريها</h3>
+<table>
+<tr><th>إمتى</th><th>الرسالة بالإنجليزي</th><th>الرسالة بالعربي</th></tr>
+<tr><td>دوست <code>اكتب الأوردر</code> والعدد أقل من ١ أو أكتر من ٢٠٠ أو فاضي أو مش رقم</td><td>Write a number of loaves from 1 to 200.</td><td>اكتب عدد أرغفة من ١ لـ ٢٠٠.</td></tr>
+</table>
+
+<h2>٦. حاجات تستاهل تعرفها</h2>
+<ul>
+<li><b>تلتاشر رغيف.</b> الكيس بياخد ستة، فتلتاشر رغيف محتاجين تلات أكياس؛ وعدد الأكياس بيتقرّب لفوق، مش لتحت.</li>
+<li><b>الوزن مش بيتقرّب لكيلو صحيح.</b> ١٢ بلدي بتقرا ١٫١ كجم مش ١ كجم، لأن الخانة بمنزلة واحدة.</li>
+<li><b>نوع على ساعة تانية.</b> الدوس على نوع في أي سطر بيختار النوع ده؛ والأرقام بتتبع النوع، مش الساعة.</li>
+<li><b>لو عملت ريفريش.</b> النوع والعدد وآخر أوردر بيرجعوا، لأن كل ده محفوظ في المتصفح ده.</li>
+<li><b>لو مسحت بيانات الموقع.</b> الأوردرات بتروح معاها.</li>
+</ul>
+</div>
+
+<footer>
+<p>FURN · bakery bake board · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804 · sample records only, kept in this browser.</p>
+</footer>
+</div>
+</body>
+</html>

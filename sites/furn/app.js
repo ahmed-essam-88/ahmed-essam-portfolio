@@ -53,7 +53,7 @@ function boardPage() {
   <div class="order">
     <label class="field"><span>${t("loavesH")}</span><input id="loaves" type="text" inputmode="numeric" autocomplete="off" value="${lang === "ar" ? FMT.digits(String(loaves), "ar") : loaves}"></label>
     <div class="facts">
-      <div><span>${t("weightH")}</span><b><bdi>${num(weightKg(loaves) * 10)}</bdi> ${lang === "ar" ? "٠" : ""}${lang === "ar" ? "" : ""}${num(weightKg(loaves))} ${t("kg")}</b></div>
+      <div><span>${t("weightH")}</span><b>${FMT.dec(weightKg(loaves), lang, 1)} ${t("kg")}</b></div>
       <div><span>${t("priceH")}</span><b>${num(priceOf(loaves))} ${t("egp")}</b></div>
       <div><span>${t("bagsH")}</span><b>${num(bags(loaves))}</b></div>
     </div>
@@ -67,7 +67,7 @@ function ordersPage() {
   return `<p class="kicker">${t("kicker")}</p>
   <h1>${t("navorders")}</h1>
   <div class="tw"><table><thead><tr><th>${t("thref")}</th><th>${t("thbread")}</th><th>${t("thcount")}</th><th>${t("thweight")}</th><th>${t("thprice")}</th></tr></thead><tbody>
-  ${l.length ? l.map((x) => `<tr><td data-label="${t("thref")}"><b class="ref">${esc(x.ref)}</b></td><td data-label="${t("thbread")}">${esc(brName(x))}</td><td data-label="${t("thcount")}"><bdi>${num(x.loaves)}</bdi></td><td data-label="${t("thweight")}"><bdi>${num(x.weight)}</bdi> ${t("kg")}</td><td data-label="${t("thprice")}"><bdi>${num(x.price)}</bdi> ${t("egp")}</td></tr>`).join("") : `<tr><td colspan="5">${t("none")}</td></tr>`}
+  ${l.length ? l.map((x) => `<tr><td data-label="${t("thref")}"><b class="ref">${esc(x.ref)}</b></td><td data-label="${t("thbread")}">${esc(brName(x))}</td><td data-label="${t("thcount")}"><bdi>${num(x.loaves)}</bdi></td><td data-label="${t("thweight")}"><bdi>${FMT.dec(x.weight, lang, 1)}</bdi> ${t("kg")}</td><td data-label="${t("thprice")}"><bdi>${num(x.price)}</bdi> ${t("egp")}</td></tr>`).join("") : `<tr><td colspan="5">${t("none")}</td></tr>`}
   </tbody></table></div>`;
 }
 const brName = (x) => { const f = BREADS.find((b) => b.id === x.breadId); return f ? L(f) : (x.breadName || ""); };
@@ -90,7 +90,7 @@ function bind() {
     const v = Number(toLatin(lv.value).replace(/[^0-9]/g, ""));
     if (Number.isFinite(v) && v > 0) { loaves = v; localStorage.setItem("furn.loaves", String(loaves)); }
     const bs = document.querySelectorAll(".facts b");
-    if (bs.length === 3) { bs[0].innerHTML = `${num(weightKg(loaves))} ${t("kg")}`; bs[1].textContent = `${num(priceOf(loaves))} ${t("egp")}`; bs[2].textContent = num(bags(loaves)); }
+    if (bs.length === 3) { bs[0].textContent = `${FMT.dec(weightKg(loaves), lang, 1)} ${t("kg")}`; bs[1].textContent = `${num(priceOf(loaves))} ${t("egp")}`; bs[2].textContent = num(bags(loaves)); }
   });
   const w = document.getElementById("write");
   if (w) w.addEventListener("click", () => {
