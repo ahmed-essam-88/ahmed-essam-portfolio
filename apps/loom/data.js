@@ -4,10 +4,10 @@ const PATTERNS = [
     rule:{en:"Knit two, purl two, to the end",ar:"اتنين عدل، اتنين مقلوب، لحد آخر السطر"},
     yarn:{perRow:0.55, skein:200} },
   { id:"cowl", name:{en:"Moss stitch cowl",ar:"كوفية غرزة الطحلب"}, sts:18, rows:24, rep:2,
-    rule:{en:"Knit one, purl one, and shift by one every other row",ar:"واحد عدل، واحد مقلوب، وبدّل بواحد كل سطرين"},
+    rule:{en:"Knit one, purl one, and flip every square on the next row",ar:"واحد عدل، واحد مقلوب، واقلب كل مربع في السطر اللي بعده"},
     yarn:{perRow:0.42, skein:150} },
   { id:"blanket", name:{en:"Chevron blanket",ar:"بطانية شيفرون"}, sts:30, rows:20, rep:10,
-    rule:{en:"Six knit, a decrease, a yarn over, and back out again",ar:"ستة عدل، تنقيص، لفّة، وترجع تاني"},
+    rule:{en:"A decrease, five knit, three purl, then a yarn over",ar:"تنقيص، خمسة عدل، تلاتة مقلوب، وبعدهم لفّة"},
     yarn:{perRow:0.8, skein:400} }
 ];
 function chartRows(p) {
