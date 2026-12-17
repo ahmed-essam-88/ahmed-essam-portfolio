@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BOSTA · بوسطة</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="strip"><span id="stripcontact"></span><span id="stripseason"></span></div>
+  <header class="top">
+    <a class="brand" href="#/"><b id="brandname">BOSTA</b><span id="brandsub">parcel postage</span></a>
+    <nav>
+      <a href="#/" id="navparcel">Parcel</a>
+      <a href="#/slips" id="navslips">Slips</a>
+      <a href="guide.html" id="navguide">Guide</a>
+      <button type="button" id="lang">العربية</button>
+    </nav>
+  </header>
+
+  <section id="parcel">
+    <p class="kick" id="kicker"></p>
+    <h1 id="h1"></h1>
+    <p class="lead" id="lead"></p>
+    <p class="sample" id="sample"></p>
+
+    <div class="pane">
+      <svg id="box" viewBox="0 0 320 150" role="img" aria-labelledby="boxlbl">
+        <title id="boxlbl">Parcel</title>
+        <g id="boxg"></g>
+      </svg>
+      <p class="chip" id="chipline"></p>
+    </div>
+
+    <div class="card">
+      <p class="flab" id="lserv"></p>
+      <div class="chips" id="servs"></div>
+
+      <p class="flab" id="lzone"></p>
+      <div class="chips" id="zones"></div>
+
+      <label class="flab" for="kg" id="lkg"></label>
+      <input type="text" inputmode="numeric" id="kg" value="5">
+      <p class="err" id="ekg" hidden></p>
+
+      <button type="button" class="go" id="go">Weigh it and save a slip</button>
+      <p class="ok" id="msg" hidden></p>
+    </div>
+
+    <div class="slip">
+      <div class="row"><span id="fprice"></span><b id="vprice">0</b></div>
+      <div class="row"><span id="fdays"></span><b id="vdays">0</b></div>
+      <div class="row"><span id="fkg"></span><b id="vkg">0</b></div>
+    </div>
+  </section>
+
+  <section id="slips" hidden>
+    <h2 id="th2"></h2>
+    <p class="empty" id="tempty"></p>
+    <table id="ttable" hidden>
+      <thead><tr>
+        <th id="hRef"></th><th id="hServ"></th><th id="hZone"></th><th id="hKg"></th>
+        <th id="hPrice"></th><th id="hDays"></th><th id="hPerKg"></th><th id="hDay"></th><th></th>
+      </tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p><span id="fname">احمد عصام محمد توفيق حسن</span> · 01203151804 · <a href="https://wa.me/201203151804" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p id="fnote"></p>
+    <p><a href="guide.html" id="fguide"></a></p>
+  </footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

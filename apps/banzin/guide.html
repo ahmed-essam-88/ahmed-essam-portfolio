@@ -54,10 +54,10 @@ code{font-family:"Courier New",monospace;font-size:9pt;background:#E9EEF2;paddin
 <table>
 <tr><th>Figure</th><th>How it is worked out</th></tr>
 <tr><td>Litres</td><td>The distance times the consumption, over a hundred, rounded up to the next tenth of a litre. A trip that needs 7.44 litres is written 7.5.</td></tr>
-<tr><td>Cost (EGP)</td><td>The litres times the price of a litre, rounded up to the next whole pound.</td></tr>
+<tr><td>Cost (EGP)</td><td>The litres times the price of a litre, rounded up to the next whole EGP.</td></tr>
 <tr><td>Cost a km (EGP)</td><td>The cost divided by the distance, to two decimals.</td></tr>
 </table>
-<p>Both roundings go up, and that is deliberate: a litre is bought, not measured out, and a pound of fuel is paid, not split. So the page never shows 0.0 litres for a trip you actually took, and never shows a cost of nothing.</p>
+<p>Both roundings go up, and that is deliberate: a litre is bought, not measured out, and a whole EGP of fuel is paid, not split. So the page never shows 0.0 litres for a trip you actually took, and never shows a cost of nothing.</p>
 
 <h2>5. Work out the trip and save a ticket</h2>
 <p>The button checks the three fields. If they pass it saves a ticket and shows <b>Ticket saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
@@ -73,7 +73,7 @@ code{font-family:"Courier New",monospace;font-size:9pt;background:#E9EEF2;paddin
 <tr><td>Small, 6.2</td><td>5 km</td><td>14 EGP</td><td>0.4</td><td>6 EGP</td><td>1.20 EGP</td></tr>
 <tr><td>Small, 6.2</td><td>1 km</td><td>10 EGP</td><td>0.1</td><td>1 EGP</td><td>1.00 EGP</td></tr>
 </table>
-<p>Check the first row by hand: a hundred and twenty kilometres at six point two for every hundred is a hundred and twenty times six point two, over a hundred, which is seven point four four litres; rounded up to the next tenth that is 7.5. At fourteen pounds a litre that is a hundred and five pounds exactly, and a hundred and five over a hundred and twenty kilometres is nought point eight eight a kilometre. The last row is the shortest trip the page allows: one kilometre at six point two is nought point nought six two of a litre, which rounds up to 0.1, and a tenth of a litre at ten pounds is one pound.</p>
+<p>Check the first row by hand: a hundred and twenty kilometres at six point two for every hundred is a hundred and twenty times six point two, over a hundred, which is seven point four four litres; rounded up to the next tenth that is 7.5. At fourteen EGP a litre that is a hundred and five EGP exactly, and a hundred and five over a hundred and twenty kilometres is nought point eight eight a kilometre. The last row is the shortest trip the page allows: one kilometre at six point two is nought point nought six two of a litre, which rounds up to 0.1, and a tenth of a litre at ten EGP is one EGP.</p>
 
 <h2>7. Edge cases</h2>
 <ul>
@@ -82,8 +82,8 @@ code{font-family:"Courier New",monospace;font-size:9pt;background:#E9EEF2;paddin
 <li><b>9 or 31 on the price:</b> rejected with the price error.</li>
 <li><b>7.45 on the consumption:</b> accepted as far as the field goes but the figure is kept to one decimal, so it works out as 7.5 for the trip. Type 7.4 or 7.5 to be exact.</li>
 <li><b>A chip after typing:</b> pressing a car chip replaces the consumption field with that car's own figure, and the figures follow.</li>
-<li><b>A tiny trip:</b> one kilometre at the smallest consumption is 0.1 litres and one pound, never 0.0 litres and never nothing.</li>
-<li><b>A long trip:</b> nine hundred and ninety nine kilometres at the biggest consumption is ninety one litres and 2730 pounds. No figure carries a thousands separator, so a decimal never sits beside a thousands figure.</li>
+<li><b>A tiny trip:</b> one kilometre at the smallest consumption is 0.1 litres and one EGP, never 0.0 litres and never nothing.</li>
+<li><b>A long trip:</b> nine hundred and ninety nine kilometres at the biggest consumption is ninety one litres and 2730 EGP. No figure carries a thousands separator, so a decimal never sits beside a thousands figure.</li>
 <li><b>Tickets with none saved:</b> shows <b>No tickets yet. Work out a trip and it lands here.</b></li>
 <li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Tickets tab. There is no undo.</li>
 <li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>

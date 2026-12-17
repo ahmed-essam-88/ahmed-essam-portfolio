@@ -1,0 +1,55 @@
+:root{--page:#FAF6EF;--ink:#23201C;--soft:#6E6459;--line:#D9CFC0;--post:#1F5673;--must:#D9A441;--card:#FFFDF9}
+*{box-sizing:border-box}
+body{margin:0;background:var(--page);color:var(--ink);font-family:Georgia,"Times New Roman",serif;line-height:1.55}
+.wrap{max-width:760px;margin:0 auto;padding:0 0 24px}
+.strip{display:flex;justify-content:space-between;gap:10px;font-family:"Courier New",monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft);padding:10px 18px;border-bottom:1px solid var(--line)}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:16px 18px;border-bottom:3px double var(--post)}
+.brand{text-decoration:none;color:var(--ink);display:flex;align-items:baseline;gap:8px}
+.brand b{font-family:"Courier New",monospace;font-size:27px;letter-spacing:.16em}
+.brand span{font-family:"Courier New",monospace;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft)}
+nav{display:flex;flex-wrap:wrap;gap:6px}
+nav a,nav button{font:inherit;font-size:13px;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);padding:7px 11px;cursor:pointer}
+nav a.on{background:var(--post);color:#FFFDF9;border-color:var(--post)}
+#parcel,#slips{padding:0 18px}
+.kick{font-family:"Courier New",monospace;font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--post);margin:20px 0 8px}
+h1{font-size:31px;line-height:1.15;margin:0 0 12px;font-weight:normal}
+h2{font-size:23px;margin:20px 0 10px;font-weight:normal}
+.lead{margin:0 0 14px;font-size:15px}
+.sample{margin:0 0 18px;font-size:13px;color:var(--soft);border-inline-start:3px solid var(--must);padding:8px 12px;background:var(--card)}
+.pane{border:1px solid var(--line);background:#F3EDE2;padding:8px}
+#box{display:block;width:100%;height:auto}
+.chip{font-family:"Courier New",monospace;font-size:12px;color:var(--soft);margin:6px 2px 0}
+.card{border:1px solid var(--line);background:var(--card);padding:14px;margin:16px 0 0}
+.flab{font-family:"Courier New",monospace;font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin:12px 0 6px}
+.card .flab:first-child{margin-top:0}
+input{width:100%;font:inherit;font-family:"Courier New",monospace;font-size:16px;padding:9px 10px;border:1px solid var(--line);background:#F7F2E9;color:var(--ink)}
+.chips{display:flex;flex-wrap:wrap;gap:6px}
+.chips button{font:inherit;font-size:13px;padding:7px 10px;border:1px solid var(--line);background:#F7F2E9;color:var(--ink);cursor:pointer}
+.chips button.on{background:var(--post);border-color:var(--post);color:#FFFDF9}
+.go{width:100%;font:inherit;font-size:15px;background:var(--post);color:#FFFDF9;border:0;padding:11px 12px;cursor:pointer;margin-top:16px}
+.err{color:#9E2B1E;font-size:13px;margin:6px 0 0}
+.ok{color:#1F6B4A;font-size:13px;margin:8px 0 0;font-weight:bold}
+.slip{border:1px dashed var(--line);background:var(--card);margin:16px 0 0;padding:6px 14px}
+.slip .row{display:flex;align-items:baseline;justify-content:space-between;gap:14px;border-bottom:1px dotted var(--line);padding:9px 0}
+.slip .row:last-child{border-bottom:0}
+.slip .row span{font-family:"Courier New",monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--soft)}
+.slip .row b{font-family:"Courier New",monospace;font-size:25px;font-weight:bold}
+.slip .row:first-child b{color:var(--post)}
+.slip .row:last-child b{color:#8A6A16}
+table{width:100%;border-collapse:collapse;font-size:13px;background:var(--card)}
+th,td{border:1px solid var(--line);padding:7px 8px;text-align:start;vertical-align:top}
+th{background:#F3EDE2;font-family:"Courier New",monospace;font-size:10px;letter-spacing:.1em;text-transform:uppercase;color:var(--soft)}
+td.num{font-family:"Courier New",monospace}
+td button{font:inherit;font-size:12px;border:1px solid var(--line);background:#F7F2E9;color:var(--ink);padding:3px 7px;cursor:pointer}
+.empty{color:var(--soft);font-size:14px}
+footer{padding:20px 18px 0;margin-top:24px;border-top:1px solid var(--line);color:var(--soft);font-size:13px}
+footer p{margin:0 0 6px}
+a{color:var(--post)}
+html[dir="rtl"] body{font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+html[dir="rtl"] .kick,html[dir="rtl"] .flab,html[dir="rtl"] .strip,html[dir="rtl"] th,html[dir="rtl"] .slip .row span{font-family:"Segoe UI",Tahoma,Arial,sans-serif;letter-spacing:0}
+html[dir="rtl"] .chip,html[dir="rtl"] .slip .row b,html[dir="rtl"] td.num,html[dir="rtl"] input,html[dir="rtl"] .brand b,html[dir="rtl"] .brand span{font-family:"Segoe UI",Tahoma,Arial,sans-serif;letter-spacing:0}
+html[dir="rtl"] .slip .row b{font-size:22px}
+html[dir="rtl"] footer p{unicode-bidi:plaintext}
+#fname{display:inline-block}
+.chip{white-space:normal;overflow-wrap:break-word}
+@media(max-width:520px){.strip{font-size:9.5px;letter-spacing:.04em;gap:8px}nav a,nav button{font-size:12px;padding:6px 9px}h1{font-size:26px}}
