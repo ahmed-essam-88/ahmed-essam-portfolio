@@ -1,0 +1,69 @@
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
+:root{--chalk:#F7F4EE;--indigo:#2E4057;--rust:#A8552F;--sage:#8FA68E;--ink:#1B1B1B;--mute:#6E675C;--line:#DCD5C8;--card:#FFFDF8}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--chalk);color:var(--ink);font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6;-webkit-text-size-adjust:100%;font-size:15px}
+h1,h2,.brand b,.swatch span{font-family:"ar-digits",Georgia,"Times New Roman",serif}
+html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] .brand b{font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif;font-weight:700}
+.house{max-width:960px;margin:0 auto;padding-bottom:30px}
+.strip{display:flex;justify-content:space-between;gap:10px;padding:9px 24px;border-bottom:1px solid var(--line);font-family:"ar-digits",ui-monospace,monospace;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--mute)}
+html[dir="rtl"] .strip{font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif;letter-spacing:0;text-transform:none;font-size:13px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:20px 24px;border-bottom:2px solid var(--indigo)}
+.brand{display:flex;align-items:baseline;gap:10px;text-decoration:none;color:var(--ink)}
+.brand b{font-size:30px;letter-spacing:.02em}
+.brand span{font-size:14px;color:var(--mute)}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:7px}
+nav a,nav button{font-family:"ar-digits",ui-monospace,monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:2px;padding:7px 11px;cursor:pointer}
+html[dir="rtl"] nav a,html[dir="rtl"] nav button{font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif;letter-spacing:0;text-transform:none;font-size:13px}
+nav a.on{background:var(--indigo);color:#fff;border-color:var(--indigo)}
+main{padding:24px 24px 8px}
+.kicker{font-family:"ar-digits",ui-monospace,monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--rust);margin:0 0 8px}
+html[dir="rtl"] .kicker{font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif;letter-spacing:0;text-transform:none;font-size:13px}
+h1{font-size:34px;line-height:1.16;margin:0 0 12px}
+h2{font-size:13px;margin:26px 0 10px;font-family:"ar-digits",ui-monospace,monospace;letter-spacing:.15em;text-transform:uppercase;color:var(--mute)}
+html[dir="rtl"] h2{font-size:16px;letter-spacing:0;text-transform:none;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.lead{max-width:62ch;margin:0 0 14px}
+.sample{background:var(--card);border-inline-start:3px solid var(--rust);padding:11px 14px;font-size:13px;color:var(--mute);max-width:66ch;margin:0 0 8px}
+.swatch{position:relative;height:150px;border:1px solid var(--line);border-radius:3px;display:flex;align-items:flex-end;justify-content:flex-end;padding:12px;box-shadow:inset 0 0 0 6px rgba(255,255,255,.35)}
+.swatch span{font-size:22px;color:#fff;text-shadow:0 1px 3px rgba(0,0,0,.45)}
+.recipebar{display:flex;height:10px;border:1px solid var(--line);border-top:0;margin:0 0 16px;overflow:hidden}
+.recipebar i{display:block;height:100%;transition:width 260ms ease-out}
+.bench{display:flex;flex-direction:column;gap:10px;border:1px solid var(--line);background:var(--card);border-radius:3px;padding:14px 16px}
+.sub2{font-size:12px;margin:6px 0 0;font-family:"ar-digits",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--mute)}
+html[dir="rtl"] .sub2{font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif;letter-spacing:0;text-transform:none;font-size:14px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.row label,.row .lb{font-size:14px;min-width:120px;color:var(--mute)}
+.row input[type=text]{font:inherit;font-size:16px;width:110px;padding:8px 10px;border:1px solid var(--line);border-radius:2px;background:#fff;color:var(--ink)}
+.rate{font-family:"ar-digits",ui-monospace,monospace;font-size:12.5px;color:var(--mute)}
+.ticket{margin:14px 0 0;padding:0;border-top:2px solid var(--indigo);max-width:440px}
+.ticket div{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid var(--line)}
+.ticket dt{font-size:14px;color:var(--mute);margin:0}
+.ticket dd{margin:0;font-family:"ar-digits",ui-monospace,monospace;font-size:16px}
+.ticket .tot dt{color:var(--ink);font-weight:600}
+.ticket .tot dd{font-size:21px;color:var(--rust)}
+.err{min-height:20px;color:#A33;font-size:13.5px;margin:10px 0 0}
+.btn{font-family:"ar-digits",ui-monospace,monospace;font-size:12px;letter-spacing:.13em;text-transform:uppercase;background:var(--indigo);color:#fff;border:0;border-radius:2px;padding:12px 20px;cursor:pointer}
+html[dir="rtl"] .btn{font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif;letter-spacing:0;text-transform:none;font-size:14.5px}
+.out{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:3px;padding:12px 15px}
+.out .ref{font-family:"ar-digits",ui-monospace,monospace;font-size:18px;color:var(--rust)}
+.hint{font-size:13.5px;color:var(--mute);margin:6px 0 0}
+.batches{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}
+.batches th,.batches td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:start}
+.batches th{font-family:"ar-digits",ui-monospace,monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+html[dir="rtl"] .batches th{font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif;letter-spacing:0;text-transform:none;font-size:13px}
+.batches td.ref{font-family:"ar-digits",ui-monospace,monospace;color:var(--rust)}
+footer{padding:24px 24px 0;border-top:1px solid var(--line);margin-top:24px;font-size:12.5px;color:var(--mute)}
+footer p{margin:0 0 7px}
+footer a{color:var(--ink)}
+@media (max-width:560px){
+  h1{font-size:26px}
+  main{padding:18px 14px 8px}
+  .top,.strip{padding-inline:14px}
+  .row label,.row .lb{min-width:100%}
+  .swatch{height:120px}
+  .ticket{max-width:100%}
+  .batches thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  .batches tr{display:block;border:1px solid var(--line);border-radius:3px;background:var(--card);margin:0 0 10px;padding:6px 10px}
+  .batches td{display:flex;justify-content:space-between;gap:12px;border:0;padding:5px 0}
+  .batches td::before{content:attr(data-label);color:var(--mute);font-size:13px}
+}

@@ -1,0 +1,245 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to use SABGHA · طريقة استخدام صباغة</title>
+<style>
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
+:root{--chalk:#F7F4EE;--indigo:#2E4057;--rust:#A8552F;--sage:#8FA68E;--ink:#1B1B1B;--mute:#6E675C;--line:#DCD5C8;--card:#FFFDF8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--chalk);color:var(--ink);font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6;font-size:15px}
+.page{max-width:820px;margin:0 auto;padding:0 26px 46px}
+.strip{display:flex;justify-content:space-between;gap:10px;padding:10px 26px;border-bottom:1px solid var(--line);font-family:"ar-digits",ui-monospace,monospace;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:var(--mute)}
+h1{font-size:30px;margin:26px 0 6px;line-height:1.2;font-family:"ar-digits",Georgia,serif}
+.rtl h1{font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif;font-weight:700}
+h2{font-size:19px;margin:30px 0 8px;padding-top:12px;border-top:2px solid var(--indigo)}
+h3{font-size:15px;margin:20px 0 6px;font-family:"ar-digits",ui-monospace,monospace;letter-spacing:.11em;text-transform:uppercase;color:var(--mute)}
+p,li{margin:0 0 9px}
+ul,ol{margin:0 0 10px;padding-inline-start:22px}
+.sub{color:var(--mute);font-size:14px;margin:0 0 18px}
+.sample{background:var(--card);border-inline-start:3px solid var(--rust);padding:11px 14px;font-size:13.5px;color:var(--mute);margin:0 0 20px}
+code,.lit{font-family:"ar-digits",ui-monospace,monospace;background:var(--card);border:1px solid var(--line);border-radius:2px;padding:1px 5px;font-size:13px}
+table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:14px}
+th,td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:start;vertical-align:top}
+th{font-family:"ar-digits",ui-monospace,monospace;font-size:11px;letter-spacing:.11em;text-transform:uppercase;color:var(--mute)}
+.err{color:#A33}
+.rtl{direction:rtl;text-align:start}
+.rtl h3,.rtl th{letter-spacing:0;text-transform:none;font-size:13px;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.split{border-top:2px solid var(--rust);margin:40px 0 0;padding-top:18px}
+footer{margin-top:34px;padding-top:14px;border-top:1px solid var(--line);font-size:12.5px;color:var(--mute)}
+bdi{font-style:normal}
+@media print{body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="strip"><span>SABGHA · dye house</span><span>01203151804</span></div>
+<div class="page">
+
+<h1>How to use SABGHA</h1>
+<p class="sub">A dye house for a vat: three dyes as shares of a hundred, a swatch that takes the colour of the mix, and a batch that turns the shares into grams and a price.</p>
+<div class="sample">Sample house: the dyes, the rates and the batches are demo records kept in this browser. Nothing is dyed or charged and 01203151804 is a contact number only.</div>
+
+<h2>1. What is on the screen</h2>
+<p>The mix page is five things, top to bottom:</p>
+<ul>
+<li><b>The swatch.</b> A large colour chip that takes the colour of your mix, with the running total of the shares in its corner, as <span class="lit">60 / 100</span>.</li>
+<li><b>The recipe bar.</b> A thin bar under the swatch split into three, one segment per dye, each segment as wide as that dye's share, so a 60 / 25 / 15 mix looks like 60 / 25 / 15 of the width.</li>
+<li><b>The bench.</b> <span class="lit">Weight (kg)</span>, then three share fields, <span class="lit">Indigo</span>, <span class="lit">Weld</span> and <span class="lit">Madder</span>, each with its price per kilo on the right.</li>
+<li><b>The ticket.</b> <span class="lit">Total</span>, then the grams of each dye in the vat, then <span class="lit">Price</span>.</li>
+<li><b>The button.</b> <span class="lit">Start the batch</span>, and under it the batch you last started.</li>
+</ul>
+<p>The top bar carries <span class="lit">Mix</span>, <span class="lit">Batches</span> and <span class="lit">Guide</span>, and the <span class="lit">العربية</span> button that turns the whole page into Arabic, right to left. Your language, your weight and your shares are remembered next time you open the page.</p>
+
+<h2>2. The shares</h2>
+<p>Each dye takes a share of a hundred. Type a whole number in each of the three fields and make sure the three add up to exactly 100.</p>
+<ul>
+<li>The three shares must total exactly 100. 60, 25 and 15 is a valid mix; 60, 25 and 14 is not, because it totals 99.</li>
+<li>A share can be 0: a mix of 100, 0 and 0 is one dye alone, and the bar shows one segment filling it.</li>
+<li>Arabic-Indic digits read as the same number, so <span class="lit">٦٠</span> and <span class="lit">60</span> both mean 60.</li>
+<li>The <span class="lit">Total</span> row repeats the sum as you type, so you can see 99 before you press anything.</li>
+</ul>
+
+<h2>3. The weight</h2>
+<p>Type the weight of the fabric for this batch, in kilos, as a whole number from 1 to 200. The weight turns the shares into grams and adds the dyeing charge.</p>
+
+<h2>4. What the bench refuses, and the exact words</h2>
+<p>The shares are checked first. If they do not total 100, the line under the ticket reads, in red:</p>
+<p class="err">The three shares must add up to exactly 100.</p>
+<p>If the shares are right and the weight is not a whole number from 1 to 200, the line reads:</p>
+<p class="err">Weight must be a whole number of kilos from 1 to 200.</p>
+<p>Nothing is saved while a message shows, and the message clears when a batch starts successfully. With a total other than 100, the grams and the price stay a dash, not a zero, because a batch that cannot be mixed has no weight and no price.</p>
+
+<h2>5. The dyes, and what each one costs</h2>
+<table>
+<thead><tr><th>Choice on screen</th><th>Price per kilo</th><th>Colour it brings</th></tr></thead>
+<tbody>
+<tr><td>Indigo</td><td>380</td><td>deep blue</td></tr>
+<tr><td>Weld</td><td>260</td><td>a soft yellow</td></tr>
+<tr><td>Madder</td><td>520</td><td>a warm red</td></tr>
+</tbody></table>
+<p>The swatch is the average of the three colours, each weighted by its share, so the mix you see is the mix the figures describe.</p>
+
+<h2>6. The grams in the vat</h2>
+<p>Each dye's grams are the batch weight in kilos times a thousand, times that dye's share over a hundred, rounded to the nearest gram. At 5 kg and 60 / 25 / 15 the vat takes 3,000 g of indigo, 1,250 g of weld and 750 g of madder, which is 5 kg of dye in total.</p>
+
+<h2>7. The price</h2>
+<p>The price is the weight times the dyeing charge of 45 a kilo, plus each dye's kilos times its price. At 5 kg and 60 / 25 / 15 the charge is 225 and the dyes are 1,140 plus 325 plus 390, so the batch reads 2,080.</p>
+
+<h2>8. Starting the batch</h2>
+<p>Press <span class="lit">Start the batch</span> and, with the shares at 100 and the weight valid, the house writes a batch and shows it under the button: the reference, then the weight, the three shares, the price and the day it is ready.</p>
+<ul>
+<li>The reference is the house prefix, the year and a four-digit counter: the first batch of the year is <span class="lit">DYE-26-0001</span>, the second <span class="lit">DYE-26-0002</span>.</li>
+<li>The reference stays in Latin letters and digits in both languages. It is an identifier, not a sentence.</li>
+<li>The mix reads as three shares in order, indigo, weld, madder, so 60 / 25 / 15 reads <span class="lit">60 / 25 / 15</span>.</li>
+<li>The ready day is the next day, written as a day name: started on a Tuesday it reads <span class="lit">Ready on Wednesday</span>; in Arabic, <span class="lit">جاهز يوم الأربع</span>.</li>
+</ul>
+
+<h2>9. Worked examples</h2>
+<h3>Example one: five kilos, a blue-leaning mix</h3>
+<ol>
+<li>Type <span class="lit">5</span> in the weight, then <span class="lit">60</span>, <span class="lit">25</span> and <span class="lit">15</span>. The Total row reads 100 and the swatch takes a blue-brown colour.</li>
+<li>The grams read 3,000, 1,250 and 750. The price reads 2,080.</li>
+<li>Press <span class="lit">Start the batch</span>. The batch reads <span class="lit">DYE-26-0001</span>, then 5 kg · 60 / 25 / 15 · 2,080, and the next day's name.</li>
+</ol>
+<h3>Example two: eight kilos, a warmer mix</h3>
+<ol>
+<li>Type <span class="lit">8</span> in the weight and <span class="lit">40</span>, <span class="lit">40</span> and <span class="lit">20</span>. The grams read 3,200, 3,200 and 1,600.</li>
+<li>The price reads 3,240, because the charge is 360 and the dyes are 1,216 plus 832 plus 832.</li>
+</ol>
+<h3>Example three: a mix that does not add up</h3>
+<ol>
+<li>Type <span class="lit">60</span>, <span class="lit">25</span> and <span class="lit">14</span>. The Total row reads 99 and the grams and the price show a dash.</li>
+<li>Press <span class="lit">Start the batch</span>. The red line reads <span class="lit">The three shares must add up to exactly 100.</span> and no batch is written.</li>
+</ol>
+
+<h2>10. The batches page</h2>
+<p>Press <span class="lit">Batches</span> to see every batch started in this browser, newest first, with four columns: <span class="lit">Batch</span>, <span class="lit">Weight</span>, <span class="lit">Mix</span> and <span class="lit">Price</span>. On a phone each row becomes its own card with the column names beside the values. With no batches the page reads <span class="lit">No batch started yet.</span></p>
+<p>A batch keeps the three shares it was started with, so a 60 / 25 / 15 batch still reads 60 / 25 / 15 after you have changed the bench to another mix. Switch to Arabic and the table follows the language while the reference does not.</p>
+
+<h2>11. Edge cases worth knowing</h2>
+<ul>
+<li><b>A reload.</b> Your weight and shares survive it, and so do your batches. They live in this browser only, so another browser or a private window starts empty.</li>
+<li><b>A share of 0.</b> Allowed. 100 / 0 / 0 is a valid single-dye batch, and the recipe bar shows one segment across the whole width.</li>
+<li><b>Exactly 1 and exactly 200 kilos.</b> Both accepted; 0 and 201 refused with the weight message.</li>
+<li><b>Nothing typed at all.</b> The Total, the grams and the price show a dash, and pressing the button shows the shares message first, because zero does not add up to a hundred.</li>
+<li><b>Two batches of the same mix.</b> Both written, with consecutive references; the house does not merge them.</li>
+<li><b>Arabic.</b> The page turns right to left, the numbers become Arabic-Indic, the reference stays <span class="lit">DYE-26-0001</span> and the phone number stays <span class="lit">01203151804</span>.</li>
+</ul>
+
+<h2>12. This guide, and the house</h2>
+<p>This page is what the footer button opens: <span class="lit">How to use SABGHA (PDF)</span>. The footer also carries the name and the number:</p>
+<ul>
+<li>احمد عصام محمد توفيق حسن</li>
+<li>01203151804, a contact number only</li>
+</ul>
+<p>Sample house: the dyes, the rates and the batches are demo records kept in this browser. Nothing is dyed or charged and 01203151804 is a contact number only.</p>
+
+<div class="split rtl" dir="rtl">
+<h1>طريقة استخدام صباغة</h1>
+<p class="sub">بيت صباغة لحوض: تلات أصباغ كنسب من مية، وعيّنة بتاخد لون الخلطة، ودفعة بتحوّل النسب لجرامات وسعر.</p>
+<div class="sample">بيت نموذجي: الأصباغ والأسعار والدفعات سجلات تجريبية في المتصفح ده. مفيش حاجة بتتصبغ أو بتتحاسب فعلاً و01203151804 رقم للتواصل بس.</div>
+
+<h2>١. اللي على الشاشة</h2>
+<p>صفحة الخلطة خمس حاجات، من فوق لتحت:</p>
+<ul>
+<li><b>العيّنة.</b> شيب لون كبير بياخد لون خلطتك، وفي ركنه مجموع النسب الجاري، زي <span class="lit">٦٠ / ١٠٠</span>.</li>
+<li><b>شريط الخلطة.</b> شريط رفيع تحت العيّنة متقسم تلاتة، قطعة لكل صبغة، وعرض كل قطعة قد نسبة صبغتها، فخلطة ٦٠ / ٢٥ / ١٥ تبان ٦٠ / ٢٥ / ١٥ من العرض.</li>
+<li><b>الترابيزة.</b> <span class="lit">الوزن (كجم)</span>، وبعده تلات خانات نسب: <span class="lit">نيلة</span> و<span class="lit">عصفرة</span> و<span class="lit">قرمز</span>، وكل واحدة جنبها سعر الكيلو على اليمين.</li>
+<li><b>التذكرة.</b> <span class="lit">المجموع</span>، وبعده جرامات كل صبغة في الحوض، وبعدهم <span class="lit">السعر (جنيه)</span>.</li>
+<li><b>الزرار.</b> <span class="lit">ابدأ الدفعة</span>، وتحته آخر دفعة بدأتها.</li>
+</ul>
+<p>الشريط اللي فوق فيه <span class="lit">الخلطة</span> و<span class="lit">الدفعات</span> و<span class="lit">دليل</span>، وزرار <span class="lit">العربية</span> اللي بيقلب الصفحة كلها عربي ومن اليمين للشمال. لغتك ووزنك ونسبك بيتحفظوا لما تفتح الصفحة تاني.</p>
+
+<h2>٢. النسب</h2>
+<p>كل صبغة بتاخد نسبة من مية. اكتب رقم صحيح في كل خانة من التلاتة، وخلي التلاتة يجمعوا ١٠٠ بالظبط.</p>
+<ul>
+<li>التلات نسب لازم يجمعوا ١٠٠ بالظبط. ٦٠ و٢٥ و١٥ خلطة صحيحة؛ ٦٠ و٢٥ و١٤ لأ، لأن مجموعهم ٩٩.</li>
+<li>النسبة تقدر تكون ٠: خلطة ١٠٠ و٠ و٠ صبغة واحدة لوحدها، والشريط بيوري قطعة واحدة مالية العرض.</li>
+<li>الأرقام العربية الهندية بتتقرا نفس الرقم، فـ<span class="lit">٦٠</span> و<span class="lit">60</span> الاتنين يعني ٦٠.</li>
+<li>سطر <span class="lit">المجموع</span> بيكرر الجمع وانت بتكتب، فتشوف ٩٩ قبل ما تدوس أي حاجة.</li>
+</ul>
+
+<h2>٣. الوزن</h2>
+<p>اكتب وزن القماش للدفعة دي، بالكيلو، رقم صحيح من ١ لـ ٢٠٠. الوزن بيحوّل النسب لجرامات وبيضيف مصنعية الصباغة.</p>
+
+<h2>٤. الترابيزة بترفض إيه، وبأي كلام بالظبط</h2>
+<p>النسب بتتفحص الأول. لو مش جمعين ١٠٠، السطر اللي تحت التذكرة بيقول، بالأحمر:</p>
+<p class="err">التلات نسب لازم يجمعوا ١٠٠ بالظبط.</p>
+<p>ولو النسب صح والوزن مش رقم صحيح من ١ لـ ٢٠٠، السطر بيقول:</p>
+<p class="err">الوزن لازم يكون رقم صحيح بالكيلو من ١ لـ ٢٠٠.</p>
+<p>مفيش حاجة بتتحفظ وانت شايف رسالة، والرسالة بتتمسح أول ما دفعة تبدأ بنجاح. ولو المجموع مش ١٠٠، الجرامات والسعر بيفضلوا شرطة مش صفر، لأن دفعة مش قابلة للخلط ملهاش وزن ولا سعر.</p>
+
+<h2>٥. الأصباغ، وسعر كل واحد</h2>
+<table>
+<thead><tr><th>الاختيار على الشاشة</th><th>سعر الكيلو</th><th>اللون اللي بيجيبه</th></tr></thead>
+<tbody>
+<tr><td>نيلة</td><td>٣٨٠</td><td>أزرق غامق</td></tr>
+<tr><td>عصفرة</td><td>٢٦٠</td><td>أصفر هادي</td></tr>
+<tr><td>قرمز</td><td>٥٢٠</td><td>أحمر دافي</td></tr>
+</tbody></table>
+<p>العيّنة هي متوسط التلات ألوان، كل واحد متوزن بنسبته، فالخلطة اللي بتشوفها هي الخلطة اللي الأرقام بتوصفها.</p>
+
+<h2>٦. الجرامات في الحوض</h2>
+<p>جرامات كل صبغة هي وزن الدفعة بالكيلو في ألف، في نسبة الصبغة على مية، مقرّبة لأقرب جرام. عند ٥ كجم و٦٠ / ٢٥ / ١٥ الحوض بياخد ٣٬٠٠٠ جم نيلة و١٬٢٥٠ جم عصفرة و٧٥٠ جم قرمز، يعني ٥ كجم صبغة بالإجمالي.</p>
+
+<h2>٧. السعر</h2>
+<p>السعر هو الوزن في مصنعية الصباغة ٤٥ للكيلو، زايد كيلوات كل صبغة في سعرها. عند ٥ كجم و٦٠ / ٢٥ / ١٥ المصنعية ٢٢٥ والأصباغ ١٬١٤٠ زايد ٣٢٥ زايد ٣٩٠، فالدفعة تقرا ٢٬٠٨٠.</p>
+
+<h2>٨. بدء الدفعة</h2>
+<p>دوس <span class="lit">ابدأ الدفعة</span> والنسب ١٠٠ والوزن صحيح، البيت بيكتب دفعة ويوريها تحت الزرار: الكود، وبعده الوزن والنسب والتلاتة والسعر واليوم اللي تبقى جاهزة فيه.</p>
+<ul>
+<li>الكود هو بادئة البيت والسنة وعداد بأربع أرقام: أول دفعة في السنة <span class="lit">DYE-26-0001</span>، والتانية <span class="lit">DYE-26-0002</span>.</li>
+<li>الكود بيفضل بحروف وأرقام لاتينية في اللغتين. ده معرّف، مش جملة.</li>
+<li>الخلطة بتتقرا تلات نسب بالترتيب: نيلة وعصفرة وقرمز، فـ٦٠ / ٢٥ / ١٥ بتتقرا <span class="lit">٦٠ / ٢٥ / ١٥</span>.</li>
+<li>يوم الجهوزية تاني يوم، مكتوب باسم اليوم: لو بدأت يوم التلات بتقرا <span class="lit">جاهز يوم الأربع</span>؛ وبالإنجليزي <span class="lit">Ready on Wednesday</span>.</li>
+</ul>
+
+<h2>٩. أمثلة محلولة</h2>
+<h3>المثال الأول: خمسة كيلو، خلطة مايلة للأزرق</h3>
+<ol>
+<li>اكتب <span class="lit">٥</span> في الوزن، وبعدهم <span class="lit">٦٠</span> و<span class="lit">٢٥</span> و<span class="lit">١٥</span>. سطر المجموع يقرا ١٠٠ والعيّنة تاخد لون أزرق-بني.</li>
+<li>الجرامات تقرا ٣٬٠٠٠ و١٬٢٥٠ و٧٥٠. والسعر يقرا ٢٬٠٨٠.</li>
+<li>دوس <span class="lit">ابدأ الدفعة</span>. الدفعة تقرا <span class="lit">DYE-26-0001</span>، وبعدها ٥ كجم · ٦٠ / ٢٥ / ١٥ · ٢٬٠٨٠، واسم اليوم اللي بعده.</li>
+</ol>
+<h3>المثال التاني: تمانية كيلو، خلطة أدفأ</h3>
+<ol>
+<li>اكتب <span class="lit">٨</span> في الوزن و<span class="lit">٤٠</span> و<span class="lit">٤٠</span> و<span class="lit">٢٠</span>. الجرامات تقرا ٣٬٢٠٠ و٣٬٢٠٠ و١٬٦٠٠.</li>
+<li>السعر يقرا ٣٬٢٤٠، لأن المصنعية ٣٦٠ والأصباغ ١٬٢١٦ زايد ٨٣٢ زايد ٨٣٢.</li>
+</ol>
+<h3>المثال التالت: خلطة مش جمعا</h3>
+<ol>
+<li>اكتب <span class="lit">٦٠</span> و<span class="lit">٢٥</span> و<span class="lit">١٤</span>. سطر المجموع يقرا ٩٩ والجرامات والسعر بيوروا شرطة.</li>
+<li>دوس <span class="lit">ابدأ الدفعة</span>. السطر الأحمر بيقول <span class="lit">التلات نسب لازم يجمعوا ١٠٠ بالظبط.</span> ومفيش دفعة بتتكتب.</li>
+</ol>
+
+<h2>١٠. صفحة الدفعات</h2>
+<p>دوس <span class="lit">الدفعات</span> عشان تشوف كل دفعة بدأتها في المتصفح ده، الأحدث الأول، بأربع أعمدة: <span class="lit">الدفعة</span> و<span class="lit">الوزن</span> و<span class="lit">الخلطة</span> و<span class="lit">السعر (جنيه)</span>. وعلى الموبايل كل صف بيبقى كارت لوحده وأسماء الأعمدة جنب القيم. ولو مفيش دفعات، الصفحة بتقرا <span class="lit">مفيش دفعة اتبدأت لسه.</span></p>
+<p>الدفعة بتحفظ النسب التلاتة اللي اتبدأت بيها، فدفعة ٦٠ / ٢٥ / ١٥ بتفضل ٦٠ / ٢٥ / ١٥ بعد ما تغيّر الترابيزة لخلطة تانية. ولو قلبت عربي، الجدول بيتابع اللغة والكود لأ.</p>
+
+<h2>١١. حالات تستاهل تعرفها</h2>
+<ul>
+<li><b>لو عملت ريفريش.</b> وزنك ونسبك بيفضلوا، ودفعاتك كمان. بس هما عايشين في المتصفح ده لوحده، فمتصفح تاني أو نافذة خاصة بيبدأوا فاضيين.</li>
+<li><b>نسبة ٠.</b> مقبولة. ١٠٠ / ٠ / ٠ دفعة صحيحة بصيغة واحدة، وشريط الخلطة بيوري قطعة واحدة على العرض كله.</li>
+<li><b>١ بالظبط و٢٠٠ بالظبط كيلو.</b> الاتنين مقبولين؛ ٠ و٢٠١ مرفوضين برسالة الوزن.</li>
+<li><b>مفيش حاجة مكتوبة خالص.</b> المجموع والجرامات والسعر بيوروا شرطة، ولو دوست الزرار بتشوف رسالة النسب الأول، لأن الصفر مش جامع مية.</li>
+<li><b>دفعتين بنفس الخلطة.</b> الاتنين بيتكتبوا، بأكواد ورا بعض؛ البيت مش بيدمجهم.</li>
+<li><b>العربي.</b> الصفحة تلف من اليمين للشمال، والأرقام تبقى عربية هندية، والكود يفضل <span class="lit">DYE-26-0001</span> ورقم التليفون يفضل <span class="lit">01203151804</span>.</li>
+</ul>
+
+<h2>١٢. الدليل والبيت</h2>
+<p>الصفحة دي هي اللي زرار الفوتر بيفتحه: <span class="lit">طريقة استخدام صباغة (PDF)</span>. والفوتر فيه كمان الاسم والرقم:</p>
+<ul>
+<li>احمد عصام محمد توفيق حسن</li>
+<li>01203151804، رقم للتواصل بس</li>
+</ul>
+<p>بيت نموذجي: الأصباغ والأسعار والدفعات سجلات تجريبية في المتصفح ده. مفيش حاجة بتتصبغ أو بتتحاسب فعلاً و01203151804 رقم للتواصل فقط.</p>
+</div>
+
+<footer>
+<p>SABGHA · احمد عصام محمد توفيق حسن · 01203151804</p>
+<p>Sample house: the dyes, the rates and the batches are demo records kept in this browser. Nothing is dyed or charged and 01203151804 is a contact number only.</p>
+</footer>
+</div>
+</body>
+</html>
