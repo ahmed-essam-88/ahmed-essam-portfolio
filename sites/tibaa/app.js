@@ -12,7 +12,7 @@ const UI = {
            "دارك روم نموذجي: الورق والأسعار والطابور سجلات تجريبية في المتصفح ده. مفيش حاجة بتتطبع أو بتتحاسب فعلاً و01203151804 رقم للتواصل بس."],
   stripH: ["The strip", "الشريط"],
   fCopies: ["Copies", "العدد"], fSeconds: ["Exposure (seconds)", "التعريض (ثانية)"], fPaper: ["Paper", "الورق"],
-  rateH: ["Rate (EGP)", "السعر (جنيه)"],
+  rateH: ["Rates in EGP, per print", "الأسعار بالجنيه، للطبعة"],
   totalH: ["Total time", "الوقت الكلي"], priceH: ["Price (EGP)", "السعر (جنيه)"],
   sec: ["s", "ث"], min: ["min", "دقيقة"],
   save: ["Start the print", "ابدأ الطباعة"],
@@ -67,8 +67,7 @@ function printPage() {
   <div class="bench">
     <div class="row"><label for="n">${t("fCopies")}</label><input id="n" type="text" inputmode="numeric" autocomplete="off" value="${form.n ? FMT.digits(String(form.n), lang) : ""}"></div>
     <div class="row"><label for="s">${t("fSeconds")}</label><input id="s" type="text" inputmode="numeric" autocomplete="off" value="${form.s ? FMT.digits(String(form.s), lang) : ""}"></div>
-    <div class="row"><span class="lb">${t("fPaper")}</span><div class="opts">${PAPERS.map((p) => `<button type="button" class="opt${form.paper === p.id ? " on" : ""}" data-paper="${p.id}">${esc(L(p))}<span class="pr">${money(p.rate)}</span></button>`).join("")}</div></div>
-    <p class="rate-head">${t("rateH")}</p>
+    <div class="row"><span class="lb">${t("fPaper")}</span><div class="opts-wrap"><p class="rate-head">${t("rateH")}</p><div class="opts">${PAPERS.map((p) => `<button type="button" class="opt${form.paper === p.id ? " on" : ""}" data-paper="${p.id}">${esc(L(p))}<span class="pr">${money(p.rate)}</span></button>`).join("")}</div></div></div>
   </div>
   <dl class="ticket">
     <div><dt>${t("totalH")}</dt><dd><span data-total>${ok ? FMT.int(Math.ceil(totalSeconds() / 60), lang) + " " + t("min") : "—"}</span></dd></div>

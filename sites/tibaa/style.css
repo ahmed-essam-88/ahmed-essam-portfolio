@@ -43,7 +43,8 @@ html[dir="rtl"] h2{letter-spacing:0;text-transform:none;font-size:15px;font-fami
 .opt{font:inherit;font-size:13px;padding:8px 12px;border:1px solid var(--line);border-radius:2px;background:#0E1729;color:var(--paper);cursor:pointer}
 .opt.on{background:var(--blue);border-color:var(--blue);color:#fff}
 .opt .pr{display:inline-block;margin-inline-start:9px;padding-inline-start:9px;border-inline-start:1px solid currentColor;opacity:.8}
-.rate-head{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:2px 0 0;text-align:end}
+.opts-wrap{display:flex;flex-direction:column;gap:6px;flex:1;min-width:0}
+.rate-head{font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute);margin:0;text-align:start}
 html[dir="rtl"] .rate-head{letter-spacing:0;text-transform:none;font-size:12.5px}
 .ticket{margin:14px 0 0;padding:0;border-top:1px solid var(--blue);max-width:420px}
 .ticket div{display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid var(--line)}
