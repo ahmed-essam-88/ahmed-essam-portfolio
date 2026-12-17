@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>SADA · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:Georgia,"Times New Roman",serif;color:#241B3A;font-size:10.2pt;line-height:1.55;margin:0}
+h1{font-family:Georgia,serif;font-style:italic;font-size:19pt;margin:0 0 2mm}
+h2{font-family:Arial,Helvetica,sans-serif;font-size:11pt;margin:6mm 0 2mm;border-bottom:1px solid #241B3A;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.2pt}
+th,td{border:1px solid #241B3A;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#F2F0FB}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#F2F0FB;padding:0 .6mm;white-space:nowrap}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.ar h1,.ar h2{font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-style:normal;font-weight:800}
+.hd{border-bottom:3px solid #6B4BE0;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#8B87A0;font-size:8.8pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>SADA · صدى</h1><p class="k">Delay line · خط التأخير · 01203151804</p></div>
+
+<h1>How to use SADA</h1>
+<p>SADA works out how late a sound arrives. You give the distance from the speaker to the listener and the air temperature, and it works out the speed of sound at that temperature, the delay in milliseconds and the delay in samples at 48 kHz. The room is drawn with the wave reaching the listener. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample room. The saved setups are demo records kept in this browser only. Nothing is sent. 01203151804 is a contact number only, not a number to call a sound engineer on.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Delay</td><td>The room, the two fields and the three figures. This is where a delay is worked out.</td></tr>
+<tr><td>Setups</td><td>Every setup saved in this browser, newest first, with the reference, the distance, the temperature, the speed, the delay and the samples. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The drawing</h2>
+<p>The drawing is the room from the side: the speaker as a dark box with two drivers, four arcs leaving it as the wavefront, a dashed line for the distance and the listener as a ring at the far end. The arcs open toward the listener, and in Arabic the speaker sits on the other side and the arcs open the other way.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Distance (metres)</td><td>A number from 0.5 to 30, whole or with one decimal: 0.5, 10, 12.5.</td><td>Enter a distance from 0.5 to 30 metres.</td></tr>
+<tr><td>Air temperature (C)</td><td>A whole number from 0 to 40.</td><td>Enter a temperature from 0 to 40 C.</td></tr>
+</table>
+<p>The drawing and the figures follow as you type, and a field that is out of range leaves the last valid setup standing. The errors appear under their own fields when you press the button, one at a time, in the order distance, temperature.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Speed of sound (m/s)</td><td>331.3 plus 0.606 for every degree of Celsius, to one decimal. At 20 C that is 343.4 metres a second.</td></tr>
+<tr><td>Delay (ms)</td><td>The distance divided by the speed, in thousandths of a second, to one decimal.</td></tr>
+<tr><td>Delay (samples at 48 kHz)</td><td>The same time in seconds times 48000, rounded to the whole sample. This is the number you type into a delay unit running at 48 kHz.</td></tr>
+</table>
+<p>The line under the drawing gives the distance and the temperature, and the line under that repeats them with the delay and the samples.</p>
+
+<h2>5. Work out the delay and save it</h2>
+<p>The button checks the two fields. If they pass it saves the setup and shows <b>Setup saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
+<p>A saved setup keeps its reference, the distance, the temperature, the speed, the delay and the samples. The reference is <code>SDA-26-0001</code>, then <code>SDA-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Distance</th><th>Temp</th><th>Speed</th><th>Delay</th><th>Samples</th></tr>
+<tr><td>10</td><td>20</td><td>343.4</td><td>29.1</td><td>1398</td></tr>
+<tr><td>5</td><td>20</td><td>343.4</td><td>14.6</td><td>699</td></tr>
+<tr><td>30</td><td>40</td><td>355.5</td><td>84.4</td><td>4051</td></tr>
+<tr><td>0.5</td><td>0</td><td>331.3</td><td>1.5</td><td>72</td></tr>
+<tr><td>12.5</td><td>35</td><td>352.5</td><td>35.5</td><td>1702</td></tr>
+<tr><td>2</td><td>25</td><td>346.5</td><td>5.8</td><td>277</td></tr>
+</table>
+<p>Check the first row by hand: at 20 C the speed is 331.3 plus 0.606 times 20, which is 343.4 metres a second; ten metres at that speed is 0.02913 seconds, which is 29.1 milliseconds, and 0.02913 times 48000 is 1398 samples. The fourth row is the short case: half a metre in air at freezing is 1.5 milliseconds, 72 samples. The third row is the long case: thirty metres in air at 40 C is 84.4 milliseconds, 4051 samples.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>Half a metre:</b> the shortest distance the page takes, and 72 samples at 48 kHz.</li>
+<li><b>Thirty metres:</b> the longest, and the delay runs past eighty milliseconds.</li>
+<li><b>A whole number of milliseconds:</b> written without a decimal.</li>
+<li><b>Cold air:</b> at 0 C the speed drops to 331.3 metres a second, the lowest the page uses.</li>
+<li><b>Hot air:</b> at 40 C the speed rises to 355.5, so the delay shortens for the same distance.</li>
+<li><b>Another sample rate:</b> the page works the samples at 48 kHz only; for 96 kHz double the samples figure, for 44.1 kHz multiply it by 0.919.</li>
+<li><b>Setups with none saved:</b> shows <b>No setups yet. Work one out and it lands here.</b></li>
+<li><b>Delete:</b> the setup goes at once and <b>Setup deleted.</b> appears at the top of the Setups tab. There is no undo.</li>
+<li><b>Reloading:</b> the saved setups stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, the room mirrors so the speaker sits on the other side, and every figure is written in Arabic-Indic digits (٩ not 9). A decimal point becomes the raised Arabic separator, so 29.1 reads ٢٩٫١ and 0.5 reads ٠٫٥. The two fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. References such as <code>SDA-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal never sits beside a thousands figure and 4051 samples reads ٤٠٥١ without one. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, سرعة الصوت (م/ث) and التأخير (ملي ثانية), so each figure stays clean.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام صدى</h1>
+<p>صدى بيحسب الصوت بيوصل متأخر قد إيه. بتدي المسافة من السماعة للمستمع وحرارة الهوا، وهو بيحسب سرعة الصوت على الحرارة دي، والتأخير بالملي ثانية والتأخير بالعيّنات على ٤٨ كيلوهرتز. والاوضة بتترسم والموجة بتوصل للمستمع. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>دي اوضة تجريبية. الضبطات المحفوظة سجلات تجريبية محفوظة في المتصفح ده بس. مفيش حاجة بتتبعت. 01203151804 رقم للتواصل بس، مش رقم تتصل بيه على مهندس صوت.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>التأخير</td><td>الاوضة والخانتين والتلات أرقام. هنا التأخير بيتحسب.</td></tr>
+<tr><td>المحفوظ</td><td>كل ضبطة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والمسافة والحرارة والسرعة والتأخير والعيّنات. كل واحدة ينفع تتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الرسم</h2>
+<p>الرسم الاوضة من الجنب: السماعة صندوق غامق فيه درايفرين، وأربع أقواس طالعة منها كواجهة الموجة، وخط متقطع للمسافة، والمستمع حلقة في الطرف التاني. والأقواس بتفتح ناحية المستمع، وفي الإنجليزي السماعة بتقعد على الناحية التانية والأقواس بتفتح في الاتجاه التاني.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>المسافة (متر)</td><td>رقم من ٠٫٥ لـ ٣٠، صحيح أو بعلامة عشرية واحدة: ٠٫٥، ١٠، ١٢٫٥.</td><td>اكتب مسافة من ٠٫٥ لـ ٣٠ متر.</td></tr>
+<tr><td>حرارة الهوا (مئوية)</td><td>رقم صحيح من ٠ لـ ٤٠.</td><td>اكتب حرارة من ٠ لـ ٤٠ مئوية.</td></tr>
+</table>
+<p>الرسم والأرقام بيتحركوا وانت بتكتب، والخانة اللي برة المدى بتسيب آخر ضبطة صحيحة زي ما هي. والخطأ بيظهر تحت خانته لما تدوس على الزرار، واحد كل مرة، بترتيب المسافة، الحرارة.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>سرعة الصوت (م/ث)</td><td>٣٣١٫٣ زايد ٠٫٦٠٦ لكل درجة مئوية، بعلامة عشرية واحدة. على ٢٠ مئوية يعني ٣٤٣٫٤ متر في الثانية.</td></tr>
+<tr><td>التأخير (ملي ثانية)</td><td>المسافة على السرعة، بجزء من الألف من الثانية، بعلامة عشرية واحدة.</td></tr>
+<tr><td>التأخير (عيّنة على ٤٨ كيلوهرتز)</td><td>نفس الوقت بالثواني في ٤٨٠٠٠، مقرّب للعيّنة الصحيحة. ده الرقم اللي بتكتبه في وحدة تأخير على ٤٨ كيلوهرتز.</td></tr>
+</table>
+<p>والسطر اللي تحت الرسم بيدي المسافة والحرارة، والسطر اللي تحته بيعيدهم مع التأخير والعيّنات.</p>
+
+<h2>٥. احسب التأخير واحفظه</h2>
+<p>الزرار بيتأكد من الخانتين. لو عدّوا بيحفظ الضبطة وبيكتب <b>الضبطة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة اللي وقعت.</p>
+<p>والضبطة المحفوظة بتحفظ رقمها والمسافة والحرارة والسرعة والتأخير والعيّنات. والرقم بيبقى <code>SDA-26-0001</code> وبعده <code>SDA-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>المسافة</th><th>الحرارة</th><th>السرعة</th><th>التأخير</th><th>العيّنات</th></tr>
+<tr><td>١٠</td><td>٢٠</td><td>٣٤٣٫٤</td><td>٢٩٫١</td><td>١٣٩٨</td></tr>
+<tr><td>٥</td><td>٢٠</td><td>٣٤٣٫٤</td><td>١٤٫٦</td><td>٦٩٩</td></tr>
+<tr><td>٣٠</td><td>٤٠</td><td>٣٥٥٫٥</td><td>٨٤٫٤</td><td>٤٠٥١</td></tr>
+<tr><td>٠٫٥</td><td>٠</td><td>٣٣١٫٣</td><td>١٫٥</td><td>٧٢</td></tr>
+<tr><td>١٢٫٥</td><td>٣٥</td><td>٣٥٢٫٥</td><td>٣٥٫٥</td><td>١٧٠٢</td></tr>
+<tr><td>٢</td><td>٢٥</td><td>٣٤٦٫٥</td><td>٥٫٨</td><td>٢٧٧</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: على ٢٠ مئوية السرعة ٣٣١٫٣ زايد ٠٫٦٠٦ في ٢٠، يعني ٣٤٣٫٤ متر في الثانية؛ وعشرة متر على السرعة دي يعني ٠٫٠٢٩١٣ ثانية، يعني ٢٩٫١ ملي ثانية، و٠٫٠٢٩١٣ في ٤٨٠٠٠ يعني ١٣٩٨ عيّنة. والصف الرابع هو الحالة القصيرة: نص متر في هوا على درجة التجمد يعني ١٫٥ ملي ثانية، ٧٢ عيّنة. والصف التالت هو الحالة الطويلة: تلاتين متر في هوا على ٤٠ مئوية يعني ٨٤٫٤ ملي ثانية، ٤٠٥١ عيّنة.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>نص متر:</b> أقصر مسافة الصفحة بتاخدها، و٧٢ عيّنة على ٤٨ كيلوهرتز.</li>
+<li><b>تلاتين متر:</b> أطول مسافة، والتأخير بيعدي تمانين ملي ثانية.</li>
+<li><b>عدد صحيح من الملي ثانية:</b> بيتكتب من غير علامة عشرية.</li>
+<li><b>هوا بارد:</b> على ٠ مئوية السرعة بتنزل لـ ٣٣١٫٣ متر في الثانية، أقل حاجة الصفحة بتستخدمها.</li>
+<li><b>هوا سخن:</b> على ٤٠ مئوية السرعة بتطلع ٣٥٥٫٥، فالتأخير بيقصر لنفس المسافة.</li>
+<li><b>معدل عيّنات تاني:</b> الصفحة بتحسب العيّنات على ٤٨ كيلوهرتز بس؛ على ٩٦ كيلوهرتز ضاعف رقم العيّنات، وعلى ٤٤٫١ كيلوهرتز اضربه في ٠٫٩١٩.</li>
+<li><b>الضبطات من غير حاجة:</b> بيكتب <b>مفيش ضبطات لسه. احسب واحدة وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> الضبطة بتروح على طول و<b>الضبطة اتحذفت.</b> بيظهر فوق تبويب المحفوظ. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> الضبطات بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، والاوضة بتتقلب فالسماعة تقعد على الناحية التانية، وكل رقم بيتكتب أرقام لاتينية (9 مش ٩). والعلامة العشرية بتبقى نقطة على السطر، فـ ٢٩٫١ بتتكتب 29.1 و٠٫٥ بتتكتب 0.5. والخانتين بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. والأرقام المرجعية زي <code>SDA-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فـ ٤٠٥١ عيّنة بتتكتب 4051 من غير فاصل، ومستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Speed of sound (m/s) و Delay (ms)، فكل رقم بيفضل رقم نضيف.</p>
+</div>
+</body>
+</html>
