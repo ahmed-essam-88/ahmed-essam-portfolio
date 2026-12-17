@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAYL · ميل</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="strip"><span id="stripcontact"></span><span id="stripseason"></span></div>
+  <header class="top">
+    <a class="brand" href="#/"><b id="brandname">MAYL</b><span id="brandsub">slope rule</span></a>
+    <nav>
+      <a href="#/" id="navroute">Slope</a>
+      <a href="#/tickets" id="navtickets">Slopes</a>
+      <a href="guide.html" id="navguide">Guide</a>
+      <button type="button" id="lang">العربية</button>
+    </nav>
+  </header>
+
+  <section id="routeview">
+    <p class="kick" id="kicker"></p>
+    <h1 id="h1"></h1>
+    <p class="lead" id="lead"></p>
+    <p class="sample" id="sample"></p>
+
+    <div class="pane">
+      <svg id="slope" viewBox="0 0 320 150" role="img" aria-labelledby="slopelbl">
+        <title id="slopelbl">Slope</title>
+        <g id="slopeg"></g>
+      </svg>
+      <p class="who" id="wholine"></p>
+      <p class="chip" id="chipline"></p>
+    </div>
+
+    <div class="card">
+      <label class="flab" for="rise" id="lrise"></label>
+      <input type="text" inputmode="numeric" id="rise" value="50">
+      <p class="err" id="erise" hidden></p>
+
+      <label class="flab" for="run" id="lrun"></label>
+      <input type="text" inputmode="numeric" id="run" value="100">
+      <p class="err" id="erun" hidden></p>
+
+      <button type="button" class="go" id="go">Work out the slope and save it</button>
+      <p class="ok" id="msg" hidden></p>
+    </div>
+
+    <div class="readout">
+      <div class="row"><span class="flab" id="fgrade"></span><b id="vgrade">0</b></div>
+      <div class="row"><span class="flab" id="fdeg"></span><b id="vdeg">0</b></div>
+      <div class="row"><span class="flab" id="flen"></span><b id="vlen">0</b></div>
+    </div>
+  </section>
+
+  <section id="tickets" hidden>
+    <h2 id="th2"></h2>
+    <p class="empty" id="tempty"></p>
+    <table id="ttable" hidden>
+      <thead><tr>
+        <th id="hRef"></th><th id="hRise"></th><th id="hRun"></th><th id="hGrade"></th>
+        <th id="hDeg"></th><th id="hLen"></th><th id="hDay"></th><th></th>
+      </tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p><span id="fname">احمد عصام محمد توفيق حسن</span> · 01203151804 · <a href="https://wa.me/201203151804" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p id="fnote"></p>
+    <p><a href="guide.html" id="fguide"></a></p>
+  </footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>

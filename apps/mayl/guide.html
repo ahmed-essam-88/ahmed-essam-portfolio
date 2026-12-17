@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>MAYL · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Segoe UI",Helvetica,Arial,sans-serif;color:#22262B;font-size:10.3pt;line-height:1.55;margin:0}
+h1{font-family:"Trebuchet MS",Verdana,sans-serif;font-size:19pt;margin:0 0 2mm}
+h2{font-family:"Trebuchet MS",Verdana,sans-serif;font-size:12pt;margin:6mm 0 2mm;border-bottom:1px solid #22262B;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.2pt}
+th,td{border:1px solid #22262B;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#EDEFF2}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#EDEFF2;padding:0 .6mm;white-space:nowrap}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.ar h1,.ar h2{font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-weight:800}
+.hd{border-bottom:3px solid #22262B;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#5C6B7A;font-size:8.8pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>MAYL · ميل</h1><p class="k">Slope rule · حساب الميل · 01203151804</p></div>
+
+<h1>How to use MAYL</h1>
+<p>MAYL works out a slope. You give the rise and the run, and it works out the grade in percent, the angle in degrees and the length of the ramp itself. The triangle is drawn to scale with the angle marked. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample slope. The saved slopes are demo records kept in this browser only. Nothing is sent. 01203151804 is a contact number only, not a number to call a surveyor on.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Slope</td><td>The triangle, the two fields and the three figures. This is where a slope is worked out.</td></tr>
+<tr><td>Slopes</td><td>Every slope saved in this browser, newest first, with the reference, the rise, the run, the grade, the angle, the ramp length and the day. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The drawing</h2>
+<p>The drawing is the slope as a right triangle: the black line along the bottom is the run, the black line up the far end is the rise, the red line across is the ramp you actually walk up, and the gold arc in the near corner is the angle. The triangle is drawn to scale, so a 50 over 100 slope looks twice as steep as a 25 over 100.</p>
+<p>In Arabic the triangle mirrors, so the rise stands at the other end and the angle arc sits in the other corner, still between the run and the ramp.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Rise (cm)</td><td>A whole number of centimetres from 3 to 200. This is how far the ground goes up.</td><td>Enter a rise from 3 to 200 cm.</td></tr>
+<tr><td>Run (cm)</td><td>A whole number of centimetres from 20 to 300. This is the flat distance under the slope.</td><td>Enter a run from 20 to 300 cm.</td></tr>
+</table>
+<p>The drawing and the figures follow as you type, and a field that is out of range leaves the last valid slope standing. The errors appear under their own fields when you press the button, one at a time, in the order rise, run.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Grade (%)</td><td>The rise divided by the run, times a hundred, to one decimal. A rise of 50 over a run of 100 is 50 per cent.</td></tr>
+<tr><td>Angle (degrees)</td><td>The angle whose tangent is the rise over the run, to one decimal. The same 50 over 100 is 26.6 degrees.</td></tr>
+<tr><td>Ramp length (cm)</td><td>The square root of the rise squared plus the run squared, to one decimal. This is the surface you walk on, which is always a little longer than the run.</td></tr>
+</table>
+<p>The line under the drawing gives the rise and the run, and the line under that gives the grade, the angle and the ramp length.</p>
+
+<h2>5. Work out the slope and save it</h2>
+<p>The button checks the two fields. If they pass it saves the slope and shows <b>Slope saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
+<p>A saved slope keeps its reference, the rise, the run, the grade, the angle and the ramp length. The reference is <code>MYL-26-0001</code>, then <code>MYL-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Rise</th><th>Run</th><th>Grade</th><th>Angle</th><th>Ramp</th></tr>
+<tr><td>50</td><td>100</td><td>50</td><td>26.6</td><td>111.8</td></tr>
+<tr><td>15</td><td>100</td><td>15</td><td>8.5</td><td>101.1</td></tr>
+<tr><td>100</td><td>100</td><td>100</td><td>45</td><td>141.4</td></tr>
+<tr><td>3</td><td>120</td><td>2.5</td><td>1.4</td><td>120</td></tr>
+<tr><td>200</td><td>50</td><td>400</td><td>76</td><td>206.2</td></tr>
+<tr><td>30</td><td>100</td><td>30</td><td>16.7</td><td>104.4</td></tr>
+</table>
+<p>Check the third row by hand: a rise of 100 over a run of 100 is a grade of 100 per cent, and the angle whose tangent is one is 45 degrees, so the ramp is the diagonal of a square, 141.4 cm. The fourth row is the shallow one: 3 over 120 is 2.5 per cent, under a degree and a half, and the ramp is 120 cm because at that angle the rise barely lengthens it. The fifth row is steep enough that the grade is 400 per cent and the angle is 76 degrees.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>A grade over 100 per cent:</b> allowed and reads 400 on the steepest slope the page takes. Percent grade is not capped at a hundred.</li>
+<li><b>A whole grade and a whole angle:</b> written without decimals, 45 and 76, not 45.0.</li>
+<li><b>A very shallow slope:</b> 3 over 300 is 1 per cent and 0.6 degrees, and the ramp is 300.0 cm, a tenth of a centimetre over the run.</li>
+<li><b>Rise and run equal:</b> the ramp reads the run times the square root of two, and the angle reads 45.</li>
+<li><b>The steepest slope:</b> 200 over 20 is 1000 per cent and 84.3 degrees, the limit of the page.</li>
+<li><b>Slopes with none saved:</b> shows <b>No slopes yet. Work one out and it lands here.</b></li>
+<li><b>Delete:</b> the slope goes at once and <b>Slope deleted.</b> appears at the top of the Slopes tab. There is no undo.</li>
+<li><b>Reloading:</b> the saved slopes stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, the triangle mirrors so the rise stands at the other end, and every figure is written in Arabic-Indic digits (٩ not 9). A decimal point becomes the raised Arabic separator, so 26.6 reads ٢٦٫٦. The percent sign follows the figure. The two fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. References such as <code>MYL-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, النسبة (٪) and الزاوية (درجة), so each figure stays clean.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام ميل</h1>
+<p>ميل بيحسب ميل. بتدي الارتفاع والمسافة الأفقية، وهو بيحسب النسبة في المية والزاوية بالدرجات وطول المنحدر نفسه. والمثلث بيترسم بمقياسه والزاوية متعلّم عليها. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده ميل تجريبي. الأميال المحفوظة سجلات تجريبية محفوظة في المتصفح ده بس. مفيش حاجة بتتبعت. 01203151804 رقم للتواصل بس، مش رقم تتصل بيه على مساح.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الميل</td><td>المثلث والخانتين والتلات أرقام. هنا الميل بيتحسب.</td></tr>
+<tr><td>المحفوظ</td><td>كل ميل محفوظ في المتصفح ده، الأحدث الأول، بالرقم والارتفاع والمسافة والنسبة والزاوية وطول المنحدر واليوم. كل واحد ينفع يتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الرسم</h2>
+<p>الرسم الميل مثلث قايم: الخط الغامق تحت هو المسافة الأفقية، والخط الغامق في الطرف هو الارتفاع، والخط الأحمر اللي في النص هو المنحدر اللي بتمشي عليه فعلًا، والقوس النحاسي في الركن القريب هو الزاوية. والمثلث بيترسم بمقياسه، فميل ٥٠ على ١٠٠ بيبان ضعف ميل ٢٥ على ١٠٠.</p>
+<p>وفي الإنجليزي المثلث بيتقلب، فالارتفاع يقف على الطرف التاني وقوس الزاوية يقعد في الركن التاني، ولسه بين المسافة والمنحدر.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>الارتفاع (سم)</td><td>رقم صحيح بالسنتيمتر من ٣ لـ ٢٠٠. ده قد إيه الأرض بتطلع لفوق.</td><td>اكتب ارتفاع من ٣ لـ ٢٠٠ سم.</td></tr>
+<tr><td>المسافة الأفقية (سم)</td><td>رقم صحيح بالسنتيمتر من ٢٠ لـ ٣٠٠. دي المسافة المستوية تحت الميل.</td><td>اكتب مسافة أفقية من ٢٠ لـ ٣٠٠ سم.</td></tr>
+</table>
+<p>الرسم والأرقام بيتحركوا وانت بتكتب، والخانة اللي برة المدى بتسيب آخر ميل صحيح زي ما هو. والخطأ بيظهر تحت خانته لما تدوس على الزرار، واحد كل مرة، بترتيب الارتفاع، المسافة.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>النسبة (٪)</td><td>الارتفاع على المسافة، في مية، بعلامة عشرية واحدة. ارتفاع ٥٠ على مسافة ١٠٠ يعني ٥٠ في المية.</td></tr>
+<tr><td>الزاوية (درجة)</td><td>الزاوية اللي ظلّها الارتفاع على المسافة، بعلامة عشرية واحدة. نفس الـ ٥٠ على ١٠٠ يعني ٢٦٫٦ درجة.</td></tr>
+<tr><td>طول المنحدر (سم)</td><td>جذر الارتفاع تربيع زايد المسافة تربيع، بعلامة عشرية واحدة. ده السطح اللي بتمشي عليه، وهو دايمًا أطول شوية من المسافة.</td></tr>
+</table>
+<p>والسطر اللي تحت الرسم بيدي الارتفاع والمسافة، والسطر اللي تحته بيدي النسبة والزاوية وطول المنحدر.</p>
+
+<h2>٥. احسب الميل واحفظه</h2>
+<p>الزرار بيتأكد من الخانتين. لو عدّوا بيحفظ الميل وبيكتب <b>الميل اتحفظ.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة اللي وقعت.</p>
+<p>والميل المحفوظ بيحفظ رقمه والارتفاع والمسافة والنسبة والزاوية وطول المنحدر. والرقم بيبقى <code>MYL-26-0001</code> وبعده <code>MYL-26-0002</code> بترتيب الحفظ؛ وحذف واحد مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>الارتفاع</th><th>المسافة</th><th>النسبة</th><th>الزاوية</th><th>المنحدر</th></tr>
+<tr><td>٥٠</td><td>١٠٠</td><td>٥٠</td><td>٢٦٫٦</td><td>١١١٫٨</td></tr>
+<tr><td>١٥</td><td>١٠٠</td><td>١٥</td><td>٨٫٥</td><td>١٠١٫١</td></tr>
+<tr><td>١٠٠</td><td>١٠٠</td><td>١٠٠</td><td>٤٥</td><td>١٤١٫٤</td></tr>
+<tr><td>٣</td><td>١٢٠</td><td>٢٫٥</td><td>١٫٤</td><td>١٢٠</td></tr>
+<tr><td>٢٠٠</td><td>٥٠</td><td>٤٠٠</td><td>٧٦</td><td>٢٠٦٫٢</td></tr>
+<tr><td>٣٠</td><td>١٠٠</td><td>٣٠</td><td>١٦٫٧</td><td>١٠٤٫٤</td></tr>
+</table>
+<p>اتأكد من الصف التالت بإيدك: ارتفاع ١٠٠ على مسافة ١٠٠ يعني نسبة ١٠٠ في المية، والزاوية اللي ظلّها واحد هي ٤٥ درجة، فالمنحدر قطر مربع، ١٤١٫٤ سم. والصف الرابع هو الواطي: ٣ على ١٢٠ يعني ٢٫٥ في المية، أقل من درجة ونص، والمنحدر ١٢٠ سم لأن الزاوية دي الارتفاع بيكمّلها بالعافية. والصف الخامس حاد لدرجة إن النسبة ٤٠٠ في المية والزاوية ٧٦ درجة.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>نسبة فوق ١٠٠ في المية:</b> مقبولة وبتقرا ٤٠٠ على أحاد الميل اللي الصفحة بتاخده. النسبة في المية مش محبوسة عند المية.</li>
+<li><b>نسبة وزاوية صحيحة:</b> بتتكتب من غير علامة عشرية، ٤٥ و٧٦، مش ٤٥٫٠.</li>
+<li><b>ميل واطي جدًا:</b> ٣ على ٣٠٠ يعني ١ في المية و٠٫٦ درجة، والمنحدر ٣٠٠٫٠ سم، عشر سنتيمتر زيادة على المسافة.</li>
+<li><b>الارتفاع يساوي المسافة:</b> المنحدر بيقرا المسافة في جذر اتنين، والزاوية بتقرا ٤٥.</li>
+<li><b>أحادى ميل:</b> ٢٠٠ على ٢٠ يعني ١٠٠٠ في المية و٨٤٫٣ درجة، آخر الصفحة.</li>
+<li><b>الأميال من غير حاجة:</b> بيكتب <b>مفيش أميال لسه. احسب ميل وهتلاقيه هنا.</b></li>
+<li><b>الحذف:</b> الميل بيروح على طول و<b>الميل اتحذف.</b> بيظهر فوق تبويب المحفوظ. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> الأميال بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، والمثلث بيتقلب فالارتفاع يقف على الطرف التاني، وكل رقم بيتكتب أرقام لاتينية (9 مش ٩). والعلامة العشرية بتبقى نقطة على السطر، فـ ٢٦٫٦ بتتكتب 26.6. وعلامة المية بتيجي بعد الرقم. والخانتين بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. والأرقام المرجعية زي <code>MYL-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Grade (%) و Angle (degrees)، فكل رقم بيفضل رقم نضيف.</p>
+</div>
+</body>
+</html>
