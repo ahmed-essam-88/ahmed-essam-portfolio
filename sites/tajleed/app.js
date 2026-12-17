@@ -65,8 +65,8 @@ function orderPage() {
   <dl class="price">
     <div><dt>${t("blockH")}</dt><dd data-block>${blockPrice() ? money(blockPrice()) : "—"}</dd></div>
     <div><dt>${t("coverH")}</dt><dd data-coverp>${money(coverPrice())}</dd></div>
-    <div><dt>${t("foilH")}</dt><dd data-foilp>${money(foilPrice())}</dd></div>
-    <div class="tot"><dt>${t("totalH")}</dt><dd data-total>${money(total())}</dd></div>
+    <div><dt>${t("foilH")}</dt><dd data-foilp>${form.pages >= 1 ? money(foilPrice()) : "—"}</dd></div>
+    <div class="tot"><dt>${t("totalH")}</dt><dd data-total>${form.pages >= 1 ? money(total()) : "—"}</dd></div>
   </dl>
   <div class="err" id="e_order"></div>
   <div class="act"><button class="btn" id="save" type="button">${t("save")}</button></div>
@@ -102,8 +102,8 @@ function refresh(changed) {
   const dp = document.querySelector("[data-block]"), dc = document.querySelector("[data-coverp]"), df = document.querySelector("[data-foilp]"), dt = document.querySelector("[data-total]");
   if (dp) dp.textContent = blockPrice() ? money(blockPrice()) : "—";
   if (dc) dc.textContent = money(coverPrice());
-  if (df) df.textContent = money(foilPrice());
-  if (dt) dt.textContent = money(total());
+  if (df) df.textContent = form.pages >= 1 ? money(foilPrice()) : "—";
+  if (dt) dt.textContent = form.pages >= 1 ? money(total()) : "—";
   const sg = document.querySelector("[data-sig]"); if (sg) sg.textContent = signatures() ? FMT.int(signatures(), lang) : "—";
   const stack = document.querySelector("[data-stack]");
   if (stack) {
