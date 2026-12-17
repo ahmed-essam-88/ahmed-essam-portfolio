@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>SHIFT · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Helvetica Neue",Arial,sans-serif;color:#16202F;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #C7D0DD;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt}
+th,td{border:1px solid #C7D0DD;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#E7EDF5}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#E7EDF5;padding:0 .6mm;white-space:nowrap}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #4C8DF6;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#5C6879;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>SHIFT · شيفت</h1><p class="k">Shift rail · خط الشيفتات · 01203151804</p></div>
+
+<h1>How to use SHIFT</h1>
+<p>SHIFT works out how two people's shifts sit on one day. You give each person the hour they start and the number of hours they work, and the page draws both shifts on a 24-hour rail and gives the hours they are both on, the clock the second person starts and the hours the two of them cover between them. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample day. The shifts and the tickets are demo records kept in this browser. Nobody is rostered and nothing is sent. 01203151804 is a contact number only, not a number to call a shift in to.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Rail</td><td>The rail, the four fields and the three figures. This is where an overlap is worked out.</td></tr>
+<tr><td>Tickets</td><td>Every ticket saved in this browser, newest first, with the reference, both shifts, the overlap, the handover, the hours covered and the day. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The rail</h2>
+<p>The rail is one day drawn left to right from 0 to 24, with a tick and a number every three hours. Above it are two lanes: the first person's shift is the sky bar on the top lane, the second person's is the coral bar on the lane below. Under the lanes, on the axis itself, a mint band marks the hours both of them are on. A shift that runs past midnight is drawn in two pieces, one at the end of the rail and one at the start, because that is where those hours fall in the day.</p>
+<p>In Arabic the whole rail mirrors: hour 0 sits at the right and 24 at the left, so the day runs the way the language reads, and the bars and the band move with it.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>First person starts at (hour)</td><td>A whole hour from 0 to 23. 0 is midnight at the start of the day.</td><td>Enter a start hour from 0 to 23.</td></tr>
+<tr><td>First person works (hours)</td><td>A whole number of hours from 1 to 12.</td><td>Enter a shift of 1 to 12 hours.</td></tr>
+<tr><td>Second person starts at (hour)</td><td>A whole hour from 0 to 23.</td><td>Enter a start hour from 0 to 23.</td></tr>
+<tr><td>Second person works (hours)</td><td>A whole number of hours from 1 to 12.</td><td>Enter a shift of 1 to 12 hours.</td></tr>
+</table>
+<p>The figures and the drawing follow as you type, and a field that is out of range leaves the last valid figures standing. The errors appear under their own fields when you press the button, one at a time, first field first.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Hours both are on</td><td>The hours of the day that fall inside both shifts. Counted hour by hour, so a shift that wraps past midnight is counted on both sides of midnight.</td></tr>
+<tr><td>Second one starts</td><td>The hour the second person starts, written as a clock time. This is the handover, the moment both are on if the first is still there.</td></tr>
+<tr><td>Hours covered between them</td><td>Every hour at least one of them is on. It is never more than 24, and it is the overlap plus the hours only one of them works.</td></tr>
+</table>
+<p>Two shifts of 12 hours that meet end to end cover the whole 24 hours with no overlap: the covered figure reads 24 and the overlap reads 0. That is the page telling you the day is fully staffed but nobody ever hands over.</p>
+
+<h2>5. Work out the overlap and save a ticket</h2>
+<p>The button checks the four fields. If they pass it saves a ticket and shows <b>Ticket saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
+<p>A ticket keeps its reference, both starts and both lengths, the overlap, the handover, the hours covered and the day. The reference is <code>SFT-26-0001</code>, then <code>SFT-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>First</th><th>Second</th><th>Hours both</th><th>Second starts</th><th>Covered</th></tr>
+<tr><td>8 for 8 h (8 to 16)</td><td>14 for 6 h (14 to 20)</td><td>2</td><td>14:00</td><td>12</td></tr>
+<tr><td>0 for 12 h (0 to 12)</td><td>12 for 12 h (12 to 24)</td><td>0</td><td>12:00</td><td>24</td></tr>
+<tr><td>20 for 6 h (20 to 02)</td><td>22 for 8 h (22 to 06)</td><td>4</td><td>22:00</td><td>10</td></tr>
+<tr><td>9 for 1 h (9 to 10)</td><td>9 for 1 h (9 to 10)</td><td>1</td><td>9:00</td><td>1</td></tr>
+<tr><td>6 for 12 h (6 to 18)</td><td>0 for 6 h (0 to 6)</td><td>0</td><td>0:00</td><td>18</td></tr>
+<tr><td>23 for 12 h (23 to 11)</td><td>0 for 1 h (0 to 1)</td><td>1</td><td>0:00</td><td>12</td></tr>
+</table>
+<p>Check the first row by hand: the first shift is 8 to 16 and the second is 14 to 20, so both are on from 14 to 16, which is two hours. Between them they cover 8 to 20, which is twelve hours. The third row wraps: 20 for six hours runs to 2 in the morning, and 22 for eight runs to 6, so both are on from 22 to 2, four hours, and between them they cover 20 to 6, ten hours. The sixth row is the narrow one: the first shift runs 23 to 11 the next morning and the second is midnight to 1, which falls inside it, so the overlap is one hour and the covered figure is the first shift alone, twelve hours.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>A shift ending exactly at midnight:</b> 20 for 4 ends at 0, drawn as one piece to the end of the rail, and the second person starting at 0 does not overlap it.</li>
+<li><b>Two shifts that only touch:</b> one ends at 14 and the other starts at 14. The overlap is 0, because an hour counts only when both are on inside it.</li>
+<li><b>Both the same:</b> two identical shifts overlap completely, so the overlap equals the covered figure.</li>
+<li><b>12 hours each, end to end:</b> covered 24, overlap 0, as above.</li>
+<li><b>Start 24 or -1:</b> rejected with the start hour error. The rail runs 0 to 23 for a start, and a 12-hour shift from 23 is the longest reach past midnight.</li>
+<li><b>0 hours or 13 hours:</b> rejected with the shift error.</li>
+<li><b>Tickets with none saved:</b> shows <b>No tickets yet. Work out an overlap and it lands here.</b></li>
+<li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Tickets tab. There is no undo.</li>
+<li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, the rail mirrors so hour 0 is at the right and the day runs right to left, and every figure is written in Arabic-Indic digits (٩ not 9). The four fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. The clock times read ١٤:٠٠, with the colon kept between the digits. References such as <code>SFT-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, ساعات الاتنين فيها and ساعات متغطية بينهم, so each figure stays a clean number, and two hours is written ساعتين rather than ٢ ساعات.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام شيفت</h1>
+<p>شيفت بيحسب إزاي شيفتات اتنين بيقعدوا على يوم واحد. بتدي كل واحد الساعة اللي بيبدأ فيها وعدد الساعات اللي بيشتغلها، والصفحة بترسم الشيفتين على خط ٢٤ ساعة وبتطلع الساعات اللي الاتنين فيها والساعة اللي تاني واحد بيبدأ فيها والساعات اللي الاتنين بيغطوها بينهم. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده يوم تجريبي. الشيفتات والتذاكر سجلات تجريبية محفوظة في المتصفح ده. مفيش حد متكلف ولا حاجة بتتبعت. 01203151804 رقم للتواصل بس، مش رقم تبلغ بيه إنك مش جاي.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الخط</td><td>الخط والأربع خانات والتلات أرقام. هنا التقاطع بيتحسب.</td></tr>
+<tr><td>التذاكر</td><td>كل تذكرة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والشيفتين والتقاطع والتسليم والساعات المتغطية واليوم. كل واحدة ينفع تتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الخط</h2>
+<p>الخط هو يوم واحد مرسوم من الشمال لليمين من ٠ لـ ٢٤، وعليه شرطة ورقم كل تلات ساعات. وفوقه مسارين: شيفت أول واحد هو الشريط السماوي على المسار اللي فوق، وشيفت تاني واحد هو الشريط المرجاني على المسار اللي تحته. وتحت المسارين، على المحور نفسه، شريط نعناعي بيعلّم الساعات اللي الاتنين فيها. والشيفت اللي بيعدي نص الليل بيترسم على قطعتين، واحدة في آخر الخط وواحدة في أوله، لأن الساعات دي بتقع هناك في اليوم.</p>
+<p>وفي العربي الخط كله بيتقلب: الساعة ٠ بتبقى على اليمين و٢٤ على الشمال، فاليوم بيمشي في اتجاه القراءة، والشرايط والشريط بيتحركوا معاه.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>أول واحد بيبدأ الساعة</td><td>ساعة صحيحة من ٠ لـ ٢٣. والصفر هو نص الليل في أول اليوم.</td><td>اكتب ساعة بداية من ٠ لـ ٢٣.</td></tr>
+<tr><td>أول واحد بيشتغل (ساعات)</td><td>عدد ساعات صحيح من ١ لـ ١٢.</td><td>اكتب شيفت من ١ لـ ١٢ ساعة.</td></tr>
+<tr><td>تاني واحد بيبدأ الساعة</td><td>ساعة صحيحة من ٠ لـ ٢٣.</td><td>اكتب ساعة بداية من ٠ لـ ٢٣.</td></tr>
+<tr><td>تاني واحد بيشتغل (ساعات)</td><td>عدد ساعات صحيح من ١ لـ ١٢.</td><td>اكتب شيفت من ١ لـ ١٢ ساعة.</td></tr>
+</table>
+<p>الأرقام والرسم بيتحركوا وانت بتكتب، والخانة اللي برة المدى بتسيب آخر أرقام صحيحة زي ما هي. والخطأ بيظهر تحت خانته لما تدوس على الزرار، واحد كل مرة، أول خانة الأول.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>ساعات الاتنين فيها</td><td>ساعات اليوم اللي بتقع جوه الشيفتين. بتتعد ساعة ساعة، فالشيفت اللي بيعدي نص الليل بيتعد على جنبتين نص الليل.</td></tr>
+<tr><td>التاني بيبدأ</td><td>الساعة اللي تاني واحد بيبدأ فيها، مكتوبة كساعة. وده التسليم، اللحظة اللي الاتنين فيها لو الأول لسه موجود.</td></tr>
+<tr><td>ساعات متغطية بينهم</td><td>كل ساعة واحد منهم على الأقل فيها. وعمرها ما تعدي ٢٤، وهي التقاطع زايد الساعات اللي واحد بس بيشتغلها.</td></tr>
+</table>
+<p>شيفتين ١٢ ساعة بيلتقوا في الآخر من غير ما يتقاطعوا بيغطوا اليوم كله: الرقم المتغطي بيقرا ٢٤ والتقاطع بيقرا ٠. وده بيقولك إن اليوم متغطي كله بس مفيش تسليم بينهم خالص.</p>
+
+<h2>٥. احسب التقاطع واحفظ تذكرة</h2>
+<p>الزرار بيتأكد من الأربع خانات. لو عدّوا بيحفظ تذكرة وبيكتب <b>التذكرة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة اللي وقعت.</p>
+<p>التذكرة بتحفظ رقمها والبدايتين والطولين والتقاطع والتسليم والساعات المتغطية واليوم. والرقم بيبقى <code>SFT-26-0001</code> وبعده <code>SFT-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>الأول</th><th>التاني</th><th>ساعات الاتنين</th><th>التاني بيبدأ</th><th>المتغطي</th></tr>
+<tr><td>٨ لمدة ٨ ساعات (٨ لـ ١٦)</td><td>١٤ لمدة ٦ ساعات (١٤ لـ ٢٠)</td><td>٢</td><td>١٤:٠٠</td><td>١٢</td></tr>
+<tr><td>٠ لمدة ١٢ ساعة (٠ لـ ١٢)</td><td>١٢ لمدة ١٢ ساعة (١٢ لـ ٢٤)</td><td>٠</td><td>١٢:٠٠</td><td>٢٤</td></tr>
+<tr><td>٢٠ لمدة ٦ ساعات (٢٠ لـ ٠٢)</td><td>٢٢ لمدة ٨ ساعات (٢٢ لـ ٠٦)</td><td>٤</td><td>٢٢:٠٠</td><td>١٠</td></tr>
+<tr><td>٩ لمدة ساعة (٩ لـ ١٠)</td><td>٩ لمدة ساعة (٩ لـ ١٠)</td><td>١</td><td>٩:٠٠</td><td>١</td></tr>
+<tr><td>٦ لمدة ١٢ ساعة (٦ لـ ١٨)</td><td>٠ لمدة ٦ ساعات (٠ لـ ٦)</td><td>٠</td><td>٠:٠٠</td><td>١٨</td></tr>
+<tr><td>٢٣ لمدة ١٢ ساعة (٢٣ لـ ١١)</td><td>٠ لمدة ساعة (٠ لـ ١)</td><td>١</td><td>٠:٠٠</td><td>١٢</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: أول شيفت من ٨ لـ ١٦ والتاني من ١٤ لـ ٢٠، فالاتنين موجودين من ١٤ لـ ١٦، يعني ساعتين. وبينهم بيغطوا من ٨ لـ ٢٠، يعني اتناشر ساعة. والصف التالت بيلف: ٢٠ لمدة ست ساعات بينتهي الساعة ٢ الصبح، و٢٢ لمدة تمانية بينتهي الساعة ٦، فالاتنين موجودين من ٢٢ لـ ٢، أربع ساعات، وبينهم بيغطوا من ٢٠ لـ ٦، عشر ساعات. والصف السادس هو الضيق: أول شيفت من ٢٣ لـ ١١ تاني يوم والتاني من نص الليل لـ ١، اللي بيقع جواه، فالتقاطع ساعة واحدة والرقم المتغطي هو أول شيفت لوحده، اتناشر ساعة.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>شيفت بينتهي بالظبط نص الليل:</b> ٢٠ لمدة ٤ بينتهي الساعة ٠، بيترسم قطعة واحدة لآخر الخط، واللي بيبدأ الساعة ٠ مبيتقاطعش معاه.</li>
+<li><b>شيفتين بيلتقوا وبس:</b> واحد بينتهي ١٤ والتاني بيبدأ ١٤. التقاطع ٠، لأن الساعة بتتعد لما الاتنين يكونوا جواها.</li>
+<li><b>الاتنين زي بعض:</b> شيفتين متطابقين بيتقاطعوا كله، فالتقاطع بيساوي الرقم المتغطي.</li>
+<li><b>١٢ ساعة لكل واحد ورا بعض:</b> المتغطي ٢٤ والتقاطع ٠، زي اللي فوق.</li>
+<li><b>بداية ٢٤ أو ١-:</b> مرفوضة بخطأ ساعة البداية. الخط بيمشي من ٠ لـ ٢٣ للبداية، وأطول وصول بعد نص الليل هو شيفت ١٢ ساعة من ٢٣.</li>
+<li><b>٠ ساعة أو ١٣ ساعة:</b> مرفوض بخطأ الشيفت.</li>
+<li><b>التذاكر من غير حاجة:</b> بيكتب <b>مفيش تذاكر لسه. احسب تقاطع وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> التذكرة بتروح على طول و<b>التذكرة اتحذفت.</b> بيظهر فوق تبويب التذاكر. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التذاكر بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، والخط بيتقلب فالساعة ٠ بتبقى على الشمال واليوم بيمشي من الشمال لليمين، وكل رقم بيتكتب أرقام لاتينية (9 مش ٩). والخانات الأربعة بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. والساعات بتتقري 14:00، والنقطتين بين الأرقام. والأرقام المرجعية زي <code>SFT-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Hours both are on و Hours covered between them، فكل رقم بيفضل رقم نضيف، وساعتين بتتكتب 2 hours مش ٢ ساعات.</p>
+</div>
+</body>
+</html>
