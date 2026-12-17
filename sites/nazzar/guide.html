@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NAZZAR — how to use it</title>
+<style>
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
+:root{--ink:#16181A;--line:#D3D4CC;--soft:#5E615B;--red:#8F1F18;--green:#1F6B4A;--paper:#FBFBF7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"ar-digits",Helvetica,Arial,sans-serif;line-height:1.62}
+.wrap{max-width:830px;margin:0 auto;padding:34px 26px 60px}
+header{border-bottom:2px solid var(--ink);padding-bottom:13px;margin-bottom:20px}
+h1{font-size:28px;margin:0 0 4px}
+.sub{color:var(--soft);font-size:13.5px;margin:0}
+h2{font-size:18px;margin:27px 0 8px;border-bottom:1px solid var(--line);padding-bottom:6px;color:var(--red)}
+h3{font-size:14.5px;margin:15px 0 5px}
+p,li{font-size:14px}
+table{width:100%;border-collapse:collapse;margin:9px 0 4px;font-size:13px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:start;vertical-align:top}
+th{background:#F0F0EA;font-weight:600}
+code,.ref{font-family:"ar-digits",ui-monospace,Consolas,monospace;font-size:12.5px;background:#F0F0EA;padding:1px 5px;border-radius:3px}
+.ar{direction:rtl;text-align:right;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.note{background:#F2F2EC;border-inline-start:3px solid var(--red);padding:10px 14px;font-size:13px;margin:11px 0}
+.split{border:0;border-top:2px solid var(--ink);margin:40px 0 22px}
+footer{margin-top:32px;border-top:1px solid var(--line);padding-top:12px;font-size:12px;color:var(--soft)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>NAZZAR — how to use it</h1>
+<p class="sub">Optician · frame, lens, coating, prescription · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804</p>
+</header>
+
+<h2>1. What this page is</h2>
+<p>NAZZAR is a quote desk for an optician. You pick a frame, a lens and a coating, write the prescription for each eye, and the page adds the three prices and writes an order with a reference. A second view tables every order kept.</p>
+<p>Everything is sample data. The frames, the lenses and the orders are demo records kept in this browser. Nothing is ordered and 01203151804 is a contact number only.</p>
+
+<h2>2. The controls, in the order you meet them</h2>
+<table>
+<tr><th>Control</th><th>Exact label</th><th>What it does</th></tr>
+<tr><td>Language button</td><td><code>العربية</code> / <code>English</code></td><td>Switches the page between English and Arabic. In Arabic the page turns right to left and the button reads <code>English</code>.</td></tr>
+<tr><td>Quote tab</td><td><code>Quote</code></td><td>The desk: chart, three pickers, the four prescription boxes, the total and the order block.</td></tr>
+<tr><td>Orders tab</td><td><code>Orders</code></td><td>Every order written in this browser, newest first, in a table.</td></tr>
+<tr><td>Guide tab</td><td><code>Guide</code></td><td>Opens this document.</td></tr>
+<tr><td>Frame buttons</td><td><code>Metal, thin</code>, <code>Acetate, black</code>, <code>Titanium</code>, <code>Rimless</code></td><td>Picks the frame. Each button carries its own price.</td></tr>
+<tr><td>Lens buttons</td><td><code>Single vision</code>, <code>Progressive</code>, <code>Screen filter</code></td><td>Picks the lens, with its price on the button.</td></tr>
+<tr><td>Coating buttons</td><td><code>No coating</code>, <code>Anti-reflective</code></td><td>Picks the coating, with its price on the button.</td></tr>
+<tr><td>Prescription boxes</td><td><code>Right eye</code> and <code>Left eye</code>, each with <code>SPH</code> and <code>CYL</code></td><td>Four numbers, in steps of a quarter. SPH from -10 to 10, CYL from -4 to 0.</td></tr>
+<tr><td>Write button</td><td><code>Write the order</code></td><td>Checks the four numbers, then stores the order and prints its reference.</td></tr>
+<tr><td>Guide link in the footer</td><td><code>How to use NAZZAR (PDF)</code></td><td>Opens this document again.</td></tr>
+<tr><td>WhatsApp link in the footer</td><td><code>WhatsApp</code></td><td>Opens a chat with 01203151804.</td></tr>
+</table>
+
+<h2>3. The prices</h2>
+<table>
+<tr><th>Frame</th><th>Price</th><th>Lens</th><th>Price</th><th>Coating</th><th>Price</th></tr>
+<tr><td>Metal, thin</td><td>450</td><td>Single vision</td><td>320</td><td>No coating</td><td>0</td></tr>
+<tr><td>Acetate, black</td><td>620</td><td>Progressive</td><td>980</td><td>Anti-reflective</td><td>140</td></tr>
+<tr><td>Titanium</td><td>890</td><td>Screen filter</td><td>540</td><td></td><td></td></tr>
+<tr><td>Rimless</td><td>760</td><td></td><td></td><td></td><td></td></tr>
+</table>
+<p>The total is the frame plus the lens plus the coating, with nothing else added. The figure on the total line and the figure on the order are the same sum.</p>
+
+<h2>4. Worked example, from an empty page to a reference</h2>
+<ol>
+<li>Open the page. Metal, thin, Single vision and No coating are chosen, the four boxes hold -1.50, 0, -1.25 and 0, and the total reads 770 EGP.</li>
+<li>Press <code>Titanium</code>. The total becomes 1,210 EGP, which is 890 + 320 + 0.</li>
+<li>Type 12 in the right eye's <code>SPH</code> and press <code>Write the order</code>. Nothing is written and the message reads <code>SPH must be between -10 and 10, in steps of a quarter.</code></li>
+<li>Type -1.50 back and press <code>Write the order</code>. The order block prints <code>NZR-26-0001</code> and under it Metal, thin · Single vision · 770 EGP.</li>
+<li>Open <code>Orders</code>. The table lists the order with its frame, its lens and its total.</li>
+</ol>
+<p>The reference is built from the year and the count of stored orders: <code>NZR</code>, the last two digits of the year, then a four-digit counter from <code>0001</code>. It is an identifier, so it stays Latin in both languages. A minus in a prescription is written with the minus sign, and in Arabic the figures are Arabic-Indic with the same sign.</p>
+
+<h3>The two errors the page can show</h3>
+<table>
+<tr><th>When</th><th>Message, English</th><th>Message, Arabic</th></tr>
+<tr><td>An SPH box outside -10 to 10 or not on a quarter</td><td>SPH must be between -10 and 10, in steps of a quarter.</td><td>الكروي لازم يكون بين ١٠- و١٠، بخطوات ربع.</td></tr>
+<tr><td>A CYL box outside -4 to 0 or not on a quarter</td><td>CYL must be between -4 and 0, in steps of a quarter.</td><td>الأسطواني لازم يكون بين ٤- و٠، بخطوات ربع.</td></tr>
+</table>
+
+<h2>5. Edge cases worth knowing</h2>
+<ul>
+<li><b>Zero is a value.</b> 0 in CYL is accepted; an empty box is not.</li>
+<li><b>Quarter steps.</b> -1.50 and -1.25 pass; -1.30 does not, because it is not a quarter.</li>
+<li><b>Both eyes checked.</b> A bad right eye and a bad left eye are refused together, with the SPH message first when both kinds are wrong.</li>
+<li><b>A reload.</b> The three picks, the four numbers and the last order come back, because all of it is kept in this browser.</li>
+<li><b>Clearing site data.</b> The orders go with it.</li>
+</ul>
+
+<hr class="split">
+
+<div class="ar">
+<h2>١. الصفحة دي إيه</h2>
+<p>نظّار مكتب تقدير لنظارات. بتختار إطار وعدسة وطبقة، وبتكتب الروشتة لكل عين، والصفحة بتجمع التلات أسعار وبتكتب أوردر برقم. وشاشة تانية فيها جدول لكل أوردر محفوظ.</p>
+<p>كل حاجة بيانات تجريبية. الإطارات والعدسات والأوردرات سجلات تجريبية في المتصفح ده. مفيش حاجة بتتطلب و01203151804 رقم للتواصل بس.</p>
+
+<h2>٢. الأزرار بالترتيب اللي هتقابله بيه</h2>
+<table>
+<tr><th>الزرار</th><th>مكتوب عليه</th><th>بيعمل إيه</th></tr>
+<tr><td>زرار اللغة</td><td><code>العربية</code> / <code>English</code></td><td>بيقلب الصفحة بين الإنجليزي والعربي. في العربي الصفحة بتتقلب من اليمين للشمال والزرار بيبقى مكتوب عليه <code>English</code>.</td></tr>
+<tr><td>تبويب التقدير</td><td><code>التقدير</code></td><td>المكتب: الشارت، وتلات اختيارات، وأربع خانات الروشتة، والإجمالي، وبلوك الأوردر.</td></tr>
+<tr><td>تبويب الأوردرات</td><td><code>الأوردرات</code></td><td>كل أوردر اتكتب في المتصفح ده، الأحدث الأول، في جدول.</td></tr>
+<tr><td>تبويب الدليل</td><td><code>دليل</code></td><td>بيفتح الورقة دي.</td></tr>
+<tr><td>أزرار الإطار</td><td><code>معدن رفيع</code>، <code>أسيتات أسود</code>، <code>تيتانيوم</code>، <code>بدون إطار</code></td><td>بتختار الإطار. وكل زرار عليه سعره.</td></tr>
+<tr><td>أزرار العدسة</td><td><code>عدسة واحدة</code>، <code>متعددة المسافات</code>، <code>فلتر شاشة</code></td><td>بتختار العدسة، وسعرها على الزرار.</td></tr>
+<tr><td>أزرار الطبقة</td><td><code>بدون طبقة</code>، <code>ضد الانعكاس</code></td><td>بتختار الطبقة، وسعرها على الزرار.</td></tr>
+<tr><td>خانات الروشتة</td><td><code>العين اليمين</code> و<code>العين الشمال</code>، وكل واحدة فيها <code>الكروي</code> و<code>الأسطواني</code></td><td>أربع أرقام، بخطوات ربع. الكروي من ١٠- لـ ١٠، والأسطواني من ٤- لـ ٠.</td></tr>
+<tr><td>زرار الكتابة</td><td><code>اكتب الأوردر</code></td><td>بيتأكد من الأربع أرقام، وبعدها بيحفظ الأوردر ويطبع رقمه.</td></tr>
+<tr><td>لينك الدليل في الفوتر</td><td><code>طريقة استخدام نظّار (PDF)</code></td><td>بيفتح الورقة دي تاني.</td></tr>
+<tr><td>لينك واتساب في الفوتر</td><td><code>WhatsApp</code></td><td>بيفتح شات مع 01203151804.</td></tr>
+</table>
+
+<h2>٣. الأسعار</h2>
+<table>
+<tr><th>الإطار</th><th>السعر</th><th>العدسة</th><th>السعر</th><th>الطبقة</th><th>السعر</th></tr>
+<tr><td>معدن رفيع</td><td>٤٥٠</td><td>عدسة واحدة</td><td>٣٢٠</td><td>بدون طبقة</td><td>٠</td></tr>
+<tr><td>أسيتات أسود</td><td>٦٢٠</td><td>متعددة المسافات</td><td>٩٨٠</td><td>ضد الانعكاس</td><td>١٤٠</td></tr>
+<tr><td>تيتانيوم</td><td>٨٩٠</td><td>فلتر شاشة</td><td>٥٤٠</td><td></td><td></td></tr>
+<tr><td>بدون إطار</td><td>٧٦٠</td><td></td><td></td><td></td><td></td></tr>
+</table>
+<p>الإجمالي هو الإطار زائد العدسة زائد الطبقة، ومفيش أي حاجة تانية بتتضاف. والرقم اللي على سطر الإجمالي هو نفسه اللي في الأوردر.</p>
+
+<h2>٤. مثال كامل، من صفحة فاضية لحد رقم</h2>
+<ol>
+<li>افتح الصفحة. معدن رفيع وعدسة واحدة وبدون طبقة مختارين، والأربع خانات فيهم ١٫٥٠- و٠ و١٫٢٥- و٠، والإجمالي ٧٧٠ جنيه.</li>
+<li>دوس <code>تيتانيوم</code>. الإجمالي بيبقى ١٢١٠ جنيه، يعني ٨٩٠ + ٣٢٠ + ٠.</li>
+<li>اكتب ١٢ في <code>الكروي</code> بتاع العين اليمين ودوس <code>اكتب الأوردر</code>. مفيش حاجة بتتكتب والرسالة بتقول <code>الكروي لازم يكون بين ١٠- و١٠، بخطوات ربع.</code></li>
+<li>اكتب ١٫٥٠- تاني ودوس <code>اكتب الأوردر</code>. بلوك الأوردر بيطبع <code>NZR-26-0001</code> وتحته معدن رفيع · عدسة واحدة · ٧٧٠ جنيه.</li>
+<li>افتح <code>الأوردرات</code>. الجدول بيسرد الأوردر بإطاره وعدسته وإجماليه.</li>
+</ol>
+<p>الرقم بيتبني من السنة وعدد الأوردرات المحفوظة: <code>NZR</code>، وبعدها آخر رقمين من السنة، وبعدها عدّاد أربع خانات من <code>0001</code>. ده مُعرّف، فبيفضل لاتيني في اللغتين. والسالب في الروشتة بيتكتب بعلامة السالب، وفي العربي الأرقام عربية-هندية بنفس العلامة.</p>
+
+<h3>الغلطتين اللي الصفحة بتوريهم</h3>
+<table>
+<tr><th>إمتى</th><th>الرسالة بالإنجليزي</th><th>الرسالة بالعربي</th></tr>
+<tr><td>خانة كروي برة ١٠- لـ ١٠ أو مش على ربع</td><td>SPH must be between -10 and 10, in steps of a quarter.</td><td>الكروي لازم يكون بين ١٠- و١٠، بخطوات ربع.</td></tr>
+<tr><td>خانة أسطواني برة ٤- لـ ٠ أو مش على ربع</td><td>CYL must be between -4 and 0, in steps of a quarter.</td><td>الأسطواني لازم يكون بين ٤- و٠، بخطوات ربع.</td></tr>
+</table>
+
+<h2>٥. حاجات تستاهل تعرفها</h2>
+<ul>
+<li><b>الصفر قيمة.</b> ٠ في الأسطواني مقبول؛ والخانة الفاضية لأ.</li>
+<li><b>خطوات الربع.</b> ١٫٥٠- و١٫٢٥- بيمشوا؛ ١٫٣٠- لأ، لأنه مش على ربع.</li>
+<li><b>العينين مع بعض.</b> عين يمين غلط وعين شمال غلط بيترفضوا مع بعض، ورسالة الكروي بتيجي الأول لما الاتنين غلط.</li>
+<li><b>لو عملت ريفريش.</b> التلات اختيارات والأربع أرقام وآخر أوردر بيرجعوا، لأن كل ده محفوظ في المتصفح ده.</li>
+<li><b>لو مسحت بيانات الموقع.</b> الأوردرات بتروح معاها.</li>
+</ul>
+</div>
+
+<footer>
+<p>NAZZAR · optician · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804 · sample records only, kept in this browser.</p>
+</footer>
+</div>
+</body>
+</html>
