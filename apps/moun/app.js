@@ -237,13 +237,24 @@ document.getElementById("lang").addEventListener("click", () => {
 });
 render();
 
-/* Arabic unit pass: a unit or dimension printed inside an Arabic line carries Arabic-Indic
-   digits and an Arabic unit word. Latin codes, phone numbers and references are skipped. */
+/* Arabic digit and unit pass: inside an Arabic view every number prints in Arabic-Indic
+   digits, and a unit prints as an Arabic word. Phone numbers, references, accession
+   numbers and Latin codes keep their Latin form, as do field values the user types. */
 (function () {
   var UNITS = [[/\bEGP\b/g, "جنيه"], [/\bLE\b/g, "جنيه"], [/cm\b/g, "سم"], [/\bmm\b/g, "مم"],
-    [/m²/g, "م²"], [/\bm2\b/g, "م²"], [/\bkm\b/g, "كم"], [/\bkg\b/g, "كجم"], [/\bml\b/g, "مل"],
+    [/\bm²/g, "م²"], [/\bm2\b/g, "م²"], [/\bkm\b/g, "كم"], [/\bkg\b/g, "كجم"], [/\bml\b/g, "مل"],
     [/\blitres?\b/gi, "لتر"], [/\bliters?\b/gi, "لتر"], [/\bGB\b/g, "جيجا"], [/\bMB\b/g, "ميجا"]];
+  var KEEP = /(\b01[0-9]{9}\b|\b[A-Z]{2,4}[-.][0-9A-Z][0-9A-Z.\-]*\b|\b[A-Z]{2,4}\b)/g;
   var AR = function (s) { return s.replace(/[0-9]/g, function (d) { return "٠١٢٣٤٥٦٧٨٩"[+d]; }); };
+  function convert(s) {
+    var out = "", last = 0, m;
+    KEEP.lastIndex = 0;
+    while ((m = KEEP.exec(s))) {
+      out += AR(s.slice(last, m.index)) + m[0];
+      last = m.index + m[0].length;
+    }
+    return out + AR(s.slice(last));
+  }
   var busy = false;
   function fix() {
     if (busy || document.documentElement.lang !== "ar") return;
@@ -253,10 +264,10 @@ render();
       var n;
       while ((n = w.nextNode())) {
         var el = n.parentElement;
-        if (!el || el.closest("code,.ref,.acc,[data-latin],script,style,option,input,textarea")) continue;
-        var s = n.nodeValue, o = s, hit = false;
-        for (var i = 0; i < UNITS.length; i++) { if (UNITS[i][0].test(s)) { hit = true; s = s.replace(UNITS[i][0], UNITS[i][1]); } }
-        if (hit) s = AR(s);
+        if (!el || el.closest("code,.ref,.acc,[data-latin],script,style,option,select,input,textarea")) continue;
+        var s = n.nodeValue, o = s;
+        for (var i = 0; i < UNITS.length; i++) s = s.replace(UNITS[i][0], UNITS[i][1]);
+        s = convert(s);
         if (s !== o) n.nodeValue = s;
       }
     } catch (e) {}
@@ -268,4 +279,5 @@ render();
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start); else start();
   document.addEventListener("click", function () { setTimeout(fix, 30); setTimeout(fix, 200); }, true);
+  document.addEventListener("input", function () { setTimeout(fix, 60); }, true);
 })();
