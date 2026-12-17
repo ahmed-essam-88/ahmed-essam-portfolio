@@ -8,7 +8,7 @@ const REELS = [
     note:{en:"Eight frames on the line that joined the two halves of the town.",ar:"تمن فريمات عن الخط اللي وصّل نصين البلد."},
     headline:{en:"Bus line opens, fare set at two piastres",ar:"خط الأتوبيس افتتح، والتذكرة بتعرين قرشين"} },
   { id:"r03", no:"03", year:1983, name:{en:"The market fire",ar:"حريقة السوق"}, frames:10,
-    note:{en:"Ten frames from the week the covered market burned and was rebuilt.",ar:"عشر فريمات من الأسبوع اللي السوق اتولد فيه واتبنى تاني."},
+    note:{en:"Ten frames from the week the covered market burned and was rebuilt.",ar:"عشر فريمات من الأسبوع اللي السوق اتحرق فيه واتبنى تاني."},
     headline:{en:"Market roof lost, stalls back within a month",ar:"سقف السوق راح، والبسطات رجعت في شهر"} },
   { id:"r04", no:"04", year:1991, name:{en:"The last tram",ar:"آخر ترام"}, frames:6,
     note:{en:"Six frames from the final week of the tram line.",ar:"ست فريمات من آخر أسبوع في خط الترام."},

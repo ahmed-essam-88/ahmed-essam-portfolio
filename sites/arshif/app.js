@@ -11,7 +11,7 @@ const UI = {
   lead:["Pick a reel and read it frame by frame in the viewer. Each reel is one year of the town's paper, and a copy of any frame can be asked for at the foot of the page.",
         "اختار بكرة واقراها فريم فريم في العارضة. كل بكرة سنة من جرايد البلد، وتقدر تطلب نسخة من أي فريم من آخر الصفحة."],
   sample:["Sample archive: the issues, the frames and the copy requests are demo records kept in this browser. Nothing is printed or charged and 01203151804 is a contact number only.",
-          "أرشيف نموذجي: الأعداد والفريمات وطلبات النسخ سجلات تجريبية في المتصفح ده. مفيش حاجة بتتطبع وبتتحاسب و01203151804 رقم للتواصل بس."],
+          "أرشيف نموذجي: الأعداد والفريمات وطلبات النسخ سجلات تجريبية في المتصفح ده. مفيش حاجة بتتطبع ولا بتتحاسب و01203151804 رقم للتواصل بس."],
   frames:["Reels","البكرات"],
   reelWord:["REEL","بكرة"],
   reelsH:["The reels","البكرات"],
@@ -44,7 +44,7 @@ const UI = {
   noMatch:["No reel matches that word.","مفيش بكرة فيها الكلمة دي."],
   footguide:["How to use ARSHIF (PDF)","طريقة استخدام غرفة الميكروفيش (PDF)"],
   fnote:["Sample archive: the issues, the frames and the copy requests are demo records kept in this browser. Nothing is printed or charged and 01203151804 is a contact number only.",
-         "أرشيف نموذجي: الأعداد والفريمات وطلبات النسخ سجلات تجريبية في المتصفح ده. مفيش حاجة بتتطبع وبتتحاسب و01203151804 رقم للتواصل بس."]
+         "أرشيف نموذجي: الأعداد والفريمات وطلبات النسخ سجلات تجريبية في المتصفح ده. مفيش حاجة بتتطبع ولا بتتحاسب و01203151804 رقم للتواصل بس."]
 };
 let lang = localStorage.getItem("arshif.lang") || "en";
 let year = 0, q = "", open = null, frame = 1, lastRef = "";
