@@ -68,7 +68,7 @@ footer{margin-top:32px;border-top:1px solid var(--rule);padding-top:12px;font-si
 
 <h2>4. Worked example, from an empty bench to a reference</h2>
 <ol>
-<li>Open the page. The pages box is empty, the size sits on A5, the cover on cloth, foil is off, and every figure in the price list reads 0.</li>
+<li>Open the page. The pages box is empty, the size sits on A5, the cover on cloth and foil is off, so block, foil and total read a dash; the cover still shows its own price because it is chosen.</li>
 <li>Write 100 in the pages box. The signatures heading reads 7, seven bars appear in the stack, the block reads 280 and the total 400.</li>
 <li>Tick <code>Foil lettering</code>. The foil line reads 45 and the total 445.</li>
 <li>Press <code>Write the order</code>. The block prints <code>TJL-26-0001</code> with 445, 100 pages and the ready weekday.</li>
@@ -87,6 +87,7 @@ footer{margin-top:32px;border-top:1px solid var(--rule);padding-top:12px;font-si
 <li><b>Seventeen pages.</b> Two signatures, because the odd page still needs a whole one.</li>
 <li><b>Nine hundred and sixty.</b> The top: 60 signatures. 961 is refused.</li>
 <li><b>A long book.</b> The stack draws at most 24 bars; the count above it always states the true number.</li>
+<li><b>An empty bench.</b> Until the page count is a valid number, block, foil and total read a dash rather than a figure, so nothing is priced on a book that has no pages yet.</li>
 <li><b>A reload.</b> The page count, size, cover and foil come back, because they are kept in this browser, and so does the ledger.</li>
 <li><b>Clearing site data.</b> The written orders go with it.</li>
 </ul>
@@ -129,7 +130,7 @@ footer{margin-top:32px;border-top:1px solid var(--rule);padding-top:12px;font-si
 
 <h2>٤. مثال كامل، من ترابيزة فاضية لحد رقم</h2>
 <ol>
-<li>افتح الصفحة. خانة الورق فاضية، والمقاس على أ٥، والغلاف على قماش، والتذهيب مقفول، وكل رقم في قائمة السعر ٠.</li>
+<li>افتح الصفحة. خانة الورق فاضية، والمقاس على أ٥، والغلاف على قماش، والتذهيب مقفول، فالبلوك والتذهيب والإجمالي بيقروا شرطة؛ والغلاف بيفضل واخد سعره لأنه مختار.</li>
 <li>اكتب ١٠٠ في خانة الورق. عنوان الملازم بيقول ٧، وسبع شرايط بتظهر في الرصّة، والبلوك ٢٨٠ والإجمالي ٤٠٠.</li>
 <li>علّم <code>حروف مذهبة</code>. سطر التذهيب بيقول ٤٥ والإجمالي ٤٤٥.</li>
 <li>دوس <code>اكتب الأوردر</code>. البلوك بيطبع <code>TJL-26-0001</code> مع ٤٤٥ و١٠٠ ورقة ويوم الجاهزية.</li>
@@ -148,6 +149,7 @@ footer{margin-top:32px;border-top:1px solid var(--rule);padding-top:12px;font-si
 <li><b>سبعتاشر ورقة.</b> ملزمتين، لأن الورقة الزيادة محتاجة ملزمة كاملة.</li>
 <li><b>تسعمية وستين.</b> الآخر: ٦٠ ملزمة. و٩٦١ بيترفض.</li>
 <li><b>كتاب طويل.</b> الرصّة بترسم ٢٤ شريط كتير على الآخر، والعدد فوقها بيقول الرقم الحقيقي دايمًا.</li>
+<li><b>ترابيزة فاضية.</b> لحد ما عدد الورق يبقى رقم صحيح، البلوك والتذهيب والإجمالي بيقروا شرطة مش رقم، فمفيش حاجة بتتسعّر على كتاب من غير ورق.</li>
 <li><b>لو عملت ريفريش.</b> عدد الورق والمقاس والغلاف والتذهيب بيرجعوا، لأنهم محفوظين في المتصفح ده، والدفتر كمان.</li>
 <li><b>لو مسحت بيانات الموقع.</b> الأوردرات المكتوبة بتروح معاها.</li>
 </ul>
