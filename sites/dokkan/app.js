@@ -6,6 +6,7 @@ const UI = {
   navorders: ["Work orders", "أوامر الشغل"],
   navdesk: ["Bench", "الترابيزة"],
   navguide: ["Guide", "دليل"],
+  priceL: ["Price (EGP)", "السعر (جنيه)"],
   fnote: ["Sample pegboard: services, work orders and the hook row are demo records kept in this browser. No payment is taken and nothing is repaired for real.",
           "لوحة نموذجية: الخدمات وأوامر الشغل وصف الحُكام سجلات تجريبية في المتصفح ده. مفيش فلوس بتتحصل ومفيش حاجة بتتصلح بجد."],
   footguide: ["How to use DOKKAN (PDF)", "طريقة استخدام دكان (PDF)"],
@@ -81,7 +82,7 @@ function renderBoard(app) {
     <p class="note">${t("sample")}</p>
     ${GROUPS.map((g) => `<h2>${esc(g[lang])}</h2>
       <div class="group">${SERVICES.filter((s) => s.g === g.id).map((s) => `<article class="tag" style="--tilt:${s.tilt}deg">
-        <span class="price">${money(s.price)} ${lang === "ar" ? "جنيه" : "EGP"}</span>
+        <span class="price">${t("priceL")} ${money(s.price)}</span>
         <h3>${esc(s[lang].name)}</h3>
         <p>${esc(s[lang].note)}</p>
         <a class="btn green" href="#/order/${s.id}">${t("hook")}</a>
@@ -94,7 +95,7 @@ function renderOrder(app, id) {
   app.innerHTML = `
     <a class="btn ghost" href="#/">${t("back")}</a>
     <h1 style="margin-top:16px">${t("orderH")}</h1>
-    <p class="lead">${esc(s[lang].name)} · ${money(s.price)} ${lang === "ar" ? "جنيه" : "EGP"}</p>
+    <p class="lead">${esc(s[lang].name)} · ${t("priceL")} ${money(s.price)}</p>
     <form id="f" class="order">
       <div class="grid">
         <label>${t("device")}<input name="device" required maxlength="60" placeholder="${t("devicePh")}"></label>
@@ -118,7 +119,7 @@ function renderOrder(app, id) {
     document.getElementById("out").innerHTML = `<div class="ticket">
       <p class="k">${t("clipped")}</p>
       <p class="code">${code}</p>
-      <p>${esc(s[lang].name)} · ${esc(String(f.get("device")).slice(0, 60))} · ${money(s.price)} ${lang === "ar" ? "جنيه" : "EGP"}</p>
+      <p>${esc(s[lang].name)} · ${esc(String(f.get("device")).slice(0, 60))} · ${t("priceL")} ${money(s.price)}</p>
       <p class="note" style="margin-bottom:0">${t("sample")}</p>
       <p><a class="btn ghost" href="#/orders">${t("navorders")}</a></p>
     </div>`;
