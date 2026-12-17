@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SABOORA — how to use it</title>
+<style>
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
+:root{--ink:#22322B;--line:#CBD2C6;--soft:#5A665F;--dust:#8A7434;--paper:#F7F5EC}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"ar-digits",Georgia,"Times New Roman",serif;line-height:1.62}
+.wrap{max-width:830px;margin:0 auto;padding:34px 26px 60px}
+header{border-bottom:2px solid var(--ink);padding-bottom:13px;margin-bottom:20px}
+h1{font-size:28px;margin:0 0 4px}
+.sub{color:var(--soft);font-size:13.5px;margin:0}
+h2{font-size:18px;margin:27px 0 8px;border-bottom:1px solid var(--line);padding-bottom:6px;color:var(--dust)}
+h3{font-size:14.5px;margin:15px 0 5px}
+p,li{font-size:14px}
+table{width:100%;border-collapse:collapse;margin:9px 0 4px;font-size:13px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:start;vertical-align:top}
+th{background:#EDEADC;font-weight:600}
+code,.ref{font-family:"ar-digits",ui-monospace,Consolas,monospace;font-size:12.5px;background:#EDEADC;padding:1px 5px;border-radius:3px}
+.ar{direction:rtl;text-align:right;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.note{background:#F0EDDF;border-inline-start:3px solid var(--dust);padding:10px 14px;font-size:13px;margin:11px 0}
+.split{border:0;border-top:2px solid var(--ink);margin:40px 0 22px}
+footer{margin-top:32px;border-top:1px solid var(--line);padding-top:12px;font-size:12px;color:var(--soft)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>SABOORA — how to use it</h1>
+<p class="sub">Class marks board · student, three marks, average · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804</p>
+</header>
+
+<h2>1. What this page is</h2>
+<p>SABOORA is a class marks board. Four students, three marks each out of twenty, an average for each student and an average for the class. One button saves the sheet with a reference, and a second view lists the sheets kept.</p>
+<p>Everything is sample data. The students, the marks and the saved sheets are demo records kept in this browser. Nothing is sent anywhere and 01203151804 is a contact number only.</p>
+
+<h2>2. The controls, in the order you meet them</h2>
+<table>
+<tr><th>Control</th><th>Exact label</th><th>What it does</th></tr>
+<tr><td>Language button</td><td><code>العربية</code> / <code>English</code></td><td>Switches the page between English and Arabic. In Arabic the board turns right to left and the button reads <code>English</code>.</td></tr>
+<tr><td>Sheet tab</td><td><code>Sheet</code></td><td>The board: four student rows, three mark boxes each, the averages and the save button.</td></tr>
+<tr><td>Saved tab</td><td><code>Saved</code></td><td>Every saved sheet in this browser, newest first, in a table.</td></tr>
+<tr><td>Guide tab</td><td><code>Guide</code></td><td>Opens this document.</td></tr>
+<tr><td>Student rows</td><td><code>Nour</code>, <code>Hana</code>, <code>Omar</code>, <code>Yara</code></td><td>One row each, with the three mark boxes and the student's average at the trailing edge.</td></tr>
+<tr><td>Mark boxes</td><td>headed <code>First</code>, <code>Second</code>, <code>Third</code></td><td>A mark from 0 to 20, in halves. The average beside the row and the class average at the foot update as you type.</td></tr>
+<tr><td>Average column</td><td><code>Average</code></td><td>The student's three marks divided by three, to one decimal.</td></tr>
+<tr><td>Class row</td><td><code>Class average</code></td><td>The four students' averages divided by four, to one decimal.</td></tr>
+<tr><td>Save button</td><td><code>Save the sheet</code></td><td>Checks all twelve marks, then stores the sheet and prints its reference.</td></tr>
+<tr><td>Guide link in the footer</td><td><code>How to use SABOORA (PDF)</code></td><td>Opens this document again.</td></tr>
+<tr><td>WhatsApp link in the footer</td><td><code>WhatsApp</code></td><td>Opens a chat with 01203151804.</td></tr>
+</table>
+
+<h2>3. How the averages are worked out</h2>
+<ul>
+<li><b>Student average</b> = the three marks added and divided by three, to one decimal.</li>
+<li><b>Class average</b> = the four student averages added and divided by four, to one decimal.</li>
+</ul>
+<p>With the starting marks the board reads Nour 15.0, Hana 17.3, Omar 9.3 and Yara 13.7, and the class average is 13.8. Those five figures come from the same twelve marks, so they cannot disagree.</p>
+<div class="note">Averages print with the decimal mark given room between the two parts, so 17.3 cannot be read as 173 on a phone.</div>
+
+<h2>4. Worked example, from an empty board to a reference</h2>
+<ol>
+<li>Open the page. The four rows hold their starting marks and the five averages read as above.</li>
+<li>Change Omar's first mark to 20. His average becomes 13.3 and the class average becomes 14.8.</li>
+<li>Type 25 in any box and press <code>Save the sheet</code>. Nothing is saved and the message reads <code>A mark must be a number from 0 to 20, in halves.</code></li>
+<li>Put a mark of 20 back and press <code>Save the sheet</code>. The sheet block prints <code>SBR-26-0001</code> with the class average and the four student averages.</li>
+<li>Open <code>Saved</code>. The table lists the sheet with its class average and the four averages in order.</li>
+</ol>
+<p>The reference is built from the year and the count of stored sheets: <code>SBR</code>, the last two digits of the year, then a four-digit counter from <code>0001</code>. It is an identifier, so it stays Latin in both languages.</p>
+
+<h3>The one error the page can show</h3>
+<table>
+<tr><th>When</th><th>Message, English</th><th>Message, Arabic</th></tr>
+<tr><td>Any of the twelve boxes holds a mark outside 0 to 20, or not on a half</td><td>A mark must be a number from 0 to 20, in halves.</td><td>الدرجة لازم تكون رقم من ٠ لـ ٢٠، بأنصاف.</td></tr>
+</table>
+
+<h2>5. Edge cases worth knowing</h2>
+<ul>
+<li><b>Halves only.</b> 12 and 12.5 pass; 12.3 does not, because it is not a half.</li>
+<li><b>A box left empty.</b> It counts as zero in the average, and the save refuses until it holds a number.</li>
+<li><b>Twenty is the top.</b> 20 is accepted; 20.5 is not.</li>
+<li><b>A reload.</b> The twelve marks and the last saved sheet come back, because all of it is kept in this browser.</li>
+<li><b>Clearing site data.</b> The saved sheets go with it.</li>
+</ul>
+
+<hr class="split">
+
+<div class="ar">
+<h2>١. الصفحة دي إيه</h2>
+<p>سبورة كشف درجات فصل. أربع طلبة، وتلات درجات لكل واحد من عشرين، ومتوسط لكل طالب ومتوسط للفصل. وزرار واحد بيحفظ الكشف برقم، وشاشة تانية فيها جدول بالكشوف المحفوظة.</p>
+<p>كل حاجة بيانات تجريبية. الطلبة والدرجات والكشوف المحفوظة سجلات تجريبية في المتصفح ده. مفيش حاجة بتتبعت في أي مكان و01203151804 رقم للتواصل بس.</p>
+
+<h2>٢. الأزرار بالترتيب اللي هتقابله بيه</h2>
+<table>
+<tr><th>الزرار</th><th>مكتوب عليه</th><th>بيعمل إيه</th></tr>
+<tr><td>زرار اللغة</td><td><code>العربية</code> / <code>English</code></td><td>بيقلب الصفحة بين الإنجليزي والعربي. في العربي اللوحة بتتقلب من اليمين للشمال والزرار بيبقى مكتوب عليه <code>English</code>.</td></tr>
+<tr><td>تبويب الكشف</td><td><code>الكشف</code></td><td>اللوحة: أربع سطور طلبة، وتلات خانات لكل واحد، والمتوسطات، وزرار الحفظ.</td></tr>
+<tr><td>تبويب المحفوظ</td><td><code>المحفوظ</code></td><td>كل كشف محفوظ في المتصفح ده، الأحدث الأول، في جدول.</td></tr>
+<tr><td>تبويب الدليل</td><td><code>دليل</code></td><td>بيفتح الورقة دي.</td></tr>
+<tr><td>سطور الطلبة</td><td><code>نور</code>، <code>هنا</code>، <code>عمر</code>، <code>يارا</code></td><td>سطر لكل واحد، وفيه التلات خانات ومتوسط الطالب في الآخر.</td></tr>
+<tr><td>خانات الدرجات</td><td>عنوانها <code>الأولى</code>، <code>التانية</code>، <code>التالتة</code></td><td>درجة من ٠ لـ ٢٠، بأنصاف. والمتوسط جنب السطر ومتوسط الفصل تحت بيتحدثوا وانت بتكتب.</td></tr>
+<tr><td>عمود المتوسط</td><td><code>المتوسط</code></td><td>تلات درجات الطالب مقسومة على تلاتة، بمنزلة واحدة.</td></tr>
+<tr><td>سطر الفصل</td><td><code>متوسط الفصل</code></td><td>متوسطات الأربع طلبة مقسومة على أربعة، بمنزلة واحدة.</td></tr>
+<tr><td>زرار الحفظ</td><td><code>احفظ الكشف</code></td><td>بيتأكد من الاتناشر درجة، وبعدها بيحفظ الكشف ويطبع رقمه.</td></tr>
+<tr><td>لينك الدليل في الفوتر</td><td><code>طريقة استخدام سبورة (PDF)</code></td><td>بيفتح الورقة دي تاني.</td></tr>
+<tr><td>لينك واتساب في الفوتر</td><td><code>WhatsApp</code></td><td>بيفتح شات مع 01203151804.</td></tr>
+</table>
+
+<h2>٣. المتوسطات بتتحسب إزاي</h2>
+<ul>
+<li><b>متوسط الطالب</b> = التلات درجات مجموعهم مقسوم على تلاتة، بمنزلة واحدة.</li>
+<li><b>متوسط الفصل</b> = متوسطات الأربع طلبة مجموعهم مقسوم على أربعة، بمنزلة واحدة.</li>
+</ul>
+<p>بالدرجات اللي في الأول اللوحة بتقول نور ١٥٫٠، هنا ١٧٫٣، عمر ٩٫٣، يارا ١٣٫٧، ومتوسط الفصل ١٣٫٨. الخمس أرقام دول جايين من نفس الاتناشر درجة، فمش ممكن يختلفوا.</p>
+<div class="note">المتوسطات بتتطبع بمسافة بين الجزئين عند العلامة العشرية، فـ١٧٫٣ مش ممكن تتقري ١٧٣ على الموبايل.</div>
+
+<h2>٤. مثال كامل، من لوحة فاضية لحد رقم</h2>
+<ol>
+<li>افتح الصفحة. الأربع سطور فيهم درجاتهم، والخمس متوسطات زي اللي فوق.</li>
+<li>غيّر أول درجة لعمر لـ ٢٠. متوسطه بيبقى ١٣٫٣ ومتوسط الفصل ١٤٫٨.</li>
+<li>اكتب ٢٥ في أي خانة ودوس <code>احفظ الكشف</code>. مفيش حاجة بتتحفظ والرسالة بتقول <code>الدرجة لازم تكون رقم من ٠ لـ ٢٠، بأنصاف.</code></li>
+<li>رجّع درجة ٢٠ ودوس <code>احفظ الكشف</code>. بلوك الكشف بيطبع <code>SBR-26-0001</code> مع متوسط الفصل ومتوسطات الأربع طلبة.</li>
+<li>افتح <code>المحفوظ</code>. الجدول بيسرد الكشف بمتوسط الفصل والأربع متوسطات بالترتيب.</li>
+</ol>
+<p>الرقم بيتبني من السنة وعدد الكشوف المحفوظة: <code>SBR</code>، وبعدها آخر رقمين من السنة، وبعدها عدّاد أربع خانات يبدأ من <code>SBR-26-0001</code>. ده مُعرّف، فبيفضل لاتيني في اللغتين.</p>
+
+<h3>الغلطة الوحيدة اللي الصفحة بتوريها</h3>
+<table>
+<tr><th>إمتى</th><th>الرسالة</th></tr>
+<tr><td>أي خانة من الاتناشر فيها درجة برة ٠ لـ ٢٠ أو مش على نص</td><td>الدرجة لازم تكون رقم من ٠ لـ ٢٠، بأنصاف.</td></tr>
+</table>
+
+<h2>٥. حاجات تستاهل تعرفها</h2>
+<ul>
+<li><b>أنصاف بس.</b> ١٢ و١٢٫٥ بيمشوا؛ ١٢٫٣ لأ، لأنه مش نص.</li>
+<li><b>خانة فاضية.</b> بتتحسب صفر في المتوسط، والحفظ بيترفض لحد ما يبقى فيها رقم.</li>
+<li><b>العشرين هي الآخر.</b> ٢٠ مقبولة؛ ٢٠٫٥ لأ.</li>
+<li><b>لو عملت ريفريش.</b> الاتناشر درجة وآخر كشف محفوظ بيرجعوا، لأن كل ده محفوظ في المتصفح ده.</li>
+<li><b>لو مسحت بيانات الموقع.</b> الكشوف المحفوظة بتروح معاها.</li>
+</ul>
+<h2>٦. نصوص الصفحة زي ما هي</h2>
+<p>السطور دي بتظهر على الصفحة بالحرف، ومكتوبة هنا بنفس الشكل:</p>
+<ul>
+<li><code>غرفة المدرسين 01203151804</code> — شريط فوق.</li>
+<li><code>درجات الفصل</code> — تحت اسم سبورة.</li>
+<li><code>طالب · درجة · متوسط</code> — السطر الصغير فوق العنوان.</li>
+<li><code>اكتب تلات درجات لكل طالب من عشرين. اللوحة بتحسب متوسط كل طالب ومتوسط الفصل، والكشف المحفوظ بيحتفظ بالرقم.</code></li>
+<li><code>فصل نموذجي: الطلبة والدرجات والكشوف المحفوظة سجلات تجريبية في المتصفح ده. مفيش حاجة بتتبعت في أي مكان و01203151804 رقم للتواصل بس.</code></li>
+<li><code>الكشوف المحفوظة</code> — عنوان شاشة المحفوظ.</li>
+<li><code>مفيش كشف محفوظ لسه.</code> — لما يكون مفيش كشوف.</li>
+<li><code>طريقة استخدام سبورة (PDF)</code> — لينك الفوتر.</li>
+<li><code>فصل نموذجي: الطلبة والدرجات والكشوف المحفوظة سجلات تجريبية في المتصفح ده. مفيش حاجة بتتبعت في أي مكان و01203151804 رقم للتواصل فقط.</code> — سطر الفوتر.</li>
+</ul>
+</div>
+
+<footer>
+<p>SABOORA · class marks board · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804 · sample records only, kept in this browser.</p>
+</footer>
+</div>
+</body>
+</html>
