@@ -15,6 +15,7 @@ const UI = {
   fMetal: ["Metal", "المعدن"],
   plateH: ["Plating time", "زمن الطلي"], priceH: ["Price", "السعر"],
   min: ["min", "دقيقة"], egp: ["EGP", "جنيه"],
+  unitA: ["dm²", "دسم²"], unitM: ["µm", "ميكرون"],
   save: ["Start the bath", "ابدأ الحوض"],
   ticketsH: ["Plating tickets", "تذاكر الطلي"],
   none: ["No ticket started yet.", "مفيش تذكرة اتبدأت لسه."],
@@ -43,7 +44,7 @@ const price = () => Math.round(form.a * metalOf(form.metal).rate * (form.m / 10)
 const store = () => localStorage.setItem("tali.form", JSON.stringify(form));
 const dayName = (d) => (lang === "ar" ? ["الأحد", "الاتنين", "التلات", "الأربع", "الخميس", "الجمعة", "السبت"][d.getDay()] : ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"][d.getDay()]);
 const readyDate = () => { const d = new Date(); d.setDate(d.getDate() + SHOP.days); return d; };
-const specLabel = (x) => FMT.int(x.a, lang) + " " + t("fArea").replace(/\s*\(.*\)/, "") + " · " + FMT.int(x.m, lang) + " " + t("fMicron").replace(/\s*\(.*\)/, "");
+const specLabel = (x) => FMT.int(x.a, lang) + " " + t("unitA") + " · " + FMT.int(x.m, lang) + " " + t("unitM");
 function metalLabel(id) { const g = METALS.find((x) => x.id === id); return g ? L(g) : id; }
 
 function bathPage() {
