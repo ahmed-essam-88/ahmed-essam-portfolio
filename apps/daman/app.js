@@ -243,3 +243,36 @@ document.getElementById("clear").addEventListener("click", () => {
 });
 
 applyLang(); fillSelects(); renderAll();
+
+/* ---- no browser validation bubbles: every form is checked in the page, in the page's own language ---- */
+(function () {
+  const msgText = () => (document.documentElement.lang === "ar"
+    ? "راجع الخانات: فيه خانة مطلوبة فاضية أو فيها قيمة مش مقبولة."
+    : "Check the fields: one is required and empty, or holds a value that is not accepted.");
+  const constrained = (el) => el.matches("input,select,textarea") &&
+    (el.required || el.getAttribute("pattern") || el.type === "email" || el.getAttribute("min") || el.getAttribute("max") || el.getAttribute("step"));
+  function show(form, bad) {
+    let m = form.querySelector(".reqmsg");
+    if (!m) {
+      m = document.createElement("div");
+      m.className = "reqmsg";
+      m.style.cssText = "margin-top:8px;font:700 12.5px/1.5 inherit;color:#E4572E";
+      form.appendChild(m);
+    }
+    m.textContent = msgText();
+    if (bad[0] && bad[0].focus) bad[0].focus();
+  }
+  document.addEventListener("submit", (e) => {
+    const form = e.target;
+    if (!form || form.tagName !== "FORM") return;
+    form.setAttribute("novalidate", "novalidate");
+    const bad = [...form.elements].filter((el) => constrained(el) && !el.checkValidity());
+    const old = form.querySelector(".reqmsg");
+    if (old) old.textContent = "";
+    if (bad.length) { e.preventDefault(); e.stopPropagation(); show(form, bad); }
+  }, true);
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelectorAll("form").forEach((f) => f.setAttribute("novalidate", "novalidate"));
+  });
+  document.querySelectorAll("form").forEach((f) => f.setAttribute("novalidate", "novalidate"));
+})();
