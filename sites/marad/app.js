@@ -155,7 +155,7 @@ function viewForm() {
 function viewingsPage() {
   const l = viewings();
   const rows = l.length ? l.slice().reverse().map((v) => `<li><b>${esc(v.ref)}</b><br>${esc(workTitle(v))}
-    <span class="m">${esc(v.name)} · <bdi>${esc(v.phone)}</bdi> · <bdi>${esc(dg(v.date))}</bdi>${v.note ? " · " + esc(v.note) : ""}</span></li>`).join("")
+    <span class="m">${esc(v.name)} · <bdi>${esc(v.phone)}</bdi> · <bdi>${esc(dg(v.date))}</bdi>${v.note ? " · <bdi dir=\"auto\">" + esc(v.note) + "</bdi>" : ""}</span></li>`).join("")
     : `<li>${t("none")}</li>`;
   return `<p class="kicker">${t("navviewings")}</p><h1>${t("viewingsH")}</h1><p class="lead">${t("viewingsP")}</p><ul class="notes">${rows}</ul>`;
 }
