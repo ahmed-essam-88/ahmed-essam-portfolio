@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>MAQAM — complete usage guide</title>
+<style>
+@page{size:A4;margin:15mm}
+body{font:11.5px/1.65 Georgia,"Times New Roman",serif;color:#1E1B16;max-width:700px;margin:0 auto;padding:20px;background:#FCFAF3;font-variant-numeric:tabular-nums}
+h1{font:700 23px/1.25 Georgia,serif;margin:0 0 4px}
+h2{font:700 10px/1.2 ui-monospace,Consolas,monospace;margin:20px 0 7px;border-bottom:1px solid #1E1B16;padding-bottom:4px;text-transform:uppercase;letter-spacing:.16em;page-break-after:avoid}
+h3{font:700 9.5px/1.3 ui-monospace,Consolas,monospace;margin:12px 0 3px;text-transform:uppercase;letter-spacing:.12em;color:#9E2B25;page-break-after:avoid}
+.k{font:700 9px/1 ui-monospace,Consolas,monospace;letter-spacing:.2em;text-transform:uppercase;color:#9E2B25}
+ol,ul{margin:5px 0 0;padding-inline-start:18px}li{margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin-top:6px;font-size:10.5px}
+th,td{border:1px solid #C9C2AE;padding:4px 6px;text-align:start;vertical-align:top}
+th{background:#EFEADA;font-weight:700;font-family:ui-monospace,monospace;font-size:9px;letter-spacing:.06em;text-transform:uppercase}
+code{font-weight:600;font-family:ui-monospace,monospace;background:#EFEADA;padding:1px 4px}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Georgia,serif}
+.box{border:1px solid #C9C2AE;border-inline-start:3px solid #9E2B25;background:#F7F3E6;padding:8px 10px;margin:10px 0}
+footer{margin-top:18px;border-top:3px double #1E1B16;padding-top:8px;font:10.5px/1.7 ui-monospace,monospace;color:#6E6A5E}
+.pb{page-break-before:always}
+a{text-decoration:underline;text-underline-offset:3px}
+</style></head><body>
+<p class="k">MAQAM · complete usage guide · version 2026-12-17</p>
+<h1>MAQAM — the music school, course by course</h1>
+<p>MAQAM is a small music school that runs in one page: five courses written on staff lines, each with its day, its hour, its length and its teacher, the three people who teach them, and a trial-lesson request that prints a reference. Everything is kept in this browser. This guide names every control in the order you meet it, prints every message the page can show in both languages, shows which numbers come from which constants, and works one request from an empty form to a printed reference.</p>
+<div class="box"><b>Everything here is a demo.</b> The courses, the times and the requests are sample records kept in this browser. Nothing is booked, no fee is taken, and <b>01203151804</b> is a contact number printed in the strip and the footer.</div>
+
+<h2>1 · The screens, in order</h2>
+<h3>1.1 The sheet and the header</h3>
+<ul>
+<li>The page is one sheet of manuscript paper: staff lines run behind the text, and the content sits on them.</li>
+<li>The strip carries <b>School desk 01203151804</b> on one side and <b>music school</b> on the other.</li>
+<li>The wordmark <b>MAQAM</b> sits beside <b>مدرسة مقام</b> and returns to the courses.</li>
+<li>Three links: <b>Courses</b>, <b>Trial lesson</b>, <b>Guide</b> (<b>الكورسات</b>, <b>حصة تجريبية</b>, <b>دليل</b>). The open one is underlined in red.</li>
+<li>The language button reads <b>العربية</b> in English and <b>English</b> in Arabic.</li>
+</ul>
+<h3>1.2 The head block</h3>
+<ul>
+<li>Kicker <b>term · course · teacher</b>, headline <b>Five courses, one staff.</b>, then a lead paragraph and the sample note in a box.</li>
+</ul>
+<h3>1.3 The courses</h3>
+<ul>
+<li>Headline <b>The courses</b>, then five rows: <b>Oud, first year</b>, <b>Piano, beginners</b>, <b>Voice and breath</b>, <b>Nay, one year in</b>, <b>Theory, once a week</b>.</li>
+<li>Each row carries the name, the monthly fee on the trailing edge, a line with the day, the hour, the lesson length and the teacher, and a line of note.</li>
+<li>Nothing on a course row is a button; the whole page is read, not clicked.</li>
+</ul>
+<h3>1.4 Who teaches</h3>
+<ul>
+<li>Headline <b>Who teaches</b>, then three lines: <b>Karim Halim</b> (oud and nay), <b>Mona Fahmy</b> (piano and theory), <b>Hala Sobhy</b> (voice).</li>
+</ul>
+<h3>1.5 The term</h3>
+<ul>
+<li>Headline <b>The term</b>, then one line: <b>12 lessons · 50 minutes a lesson</b>.</li>
+</ul>
+<h3>1.6 The trial lesson</h3>
+<ul>
+<li>Opened from <b>Trial lesson</b>. Headline <b>Ask for a trial lesson</b>, note <b>One lesson, at the course time, with the teacher of that course.</b></li>
+<li>Four fields: <b>Your name</b>, <b>Phone</b>, <b>Course</b> (a list opening on <b>Choose…</b>), <b>Preferred day</b> (a list of the seven days opening on <b>Choose…</b>).</li>
+<li>Button <b>Send the request</b>. On success a box prints the reference, for example <b>MSQ-26-0001</b>, and the request joins <b>Your requests</b> under the form with the reference, the name, the course, the day and the phone.</li>
+<li>With no requests the page reads <b>No requests yet.</b></li>
+</ul>
+<h3>1.7 The footer</h3>
+<ul>
+<li><b>احمد عصام محمد توفيق حسن</b>, <b>01203151804</b>, and a <b>WhatsApp</b> link to <code>wa.me/201203151804</code>.</li>
+<li>The sample note again, and the link <b>How to use MAQAM (PDF)</b> to this file.</li>
+</ul>
+
+<h2>2 · Which numbers come from which constants</h2>
+<table>
+<tr><th>Constant</th><th>Value</th><th>What the page says with it</th></tr>
+<tr><td>Lesson length</td><td>50 minutes</td><td>The line on every course and the term line</td></tr>
+<tr><td>Term</td><td>12 lessons</td><td>The term line</td></tr>
+<tr><td>Currency</td><td>EGP / جنيه</td><td>Every monthly fee</td></tr>
+</table>
+<p>The lesson length and the term count are read from one constants block, so a course row and the term line cannot state different lengths. A monthly fee is the course's own number, and it is printed with the currency of the page's language.</p>
+
+<h2>3 · The five courses</h2>
+<table>
+<tr><th>Course</th><th>Day and hour</th><th>Teacher</th><th>Month</th></tr>
+<tr><td>Oud, first year</td><td>Monday 17:00</td><td>Karim Halim</td><td>600</td></tr>
+<tr><td>Piano, beginners</td><td>Wednesday 18:00</td><td>Mona Fahmy</td><td>700</td></tr>
+<tr><td>Voice and breath</td><td>Tuesday 19:00</td><td>Hala Sobhy</td><td>550</td></tr>
+<tr><td>Nay, one year in</td><td>Thursday 17:30</td><td>Karim Halim</td><td>600</td></tr>
+<tr><td>Theory, once a week</td><td>Saturday 11:00</td><td>Mona Fahmy</td><td>400</td></tr>
+</table>
+
+<h2>4 · Every message the page can print</h2>
+<table>
+<tr><th>Where</th><th>English</th><th>Arabic</th></tr>
+<tr><td>Name fails</td><td>Write your name, at least 3 letters.</td><td class="ar">اكتب اسمك، ٣ حروف على الأقل.</td></tr>
+<tr><td>Phone fails</td><td>Write 11 digits starting 01.</td><td class="ar">اكتب ١١ رقم يبدأوا بـ 01.</td></tr>
+<tr><td>Course fails</td><td>Pick a course.</td><td class="ar">اختار كورس.</td></tr>
+<tr><td>Day fails</td><td>Pick a day.</td><td class="ar">اختار يوم.</td></tr>
+<tr><td>Request taken</td><td>MSQ-26-0001</td><td class="ar">MSQ-26-0001</td></tr>
+<tr><td>No requests</td><td>No requests yet.</td><td class="ar">مفيش طلبات لسه.</td></tr>
+</table>
+<p>The form carries <code>novalidate</code>, so the browser never prints a bubble of its own; every refusal above is the page's own line in the page's own language.</p>
+
+<h2>5 · Worked example: a trial on the oud course</h2>
+<ol>
+<li>Open the courses. Five rows are listed; the oud row reads <b>Monday 17:00 · 50 minutes · Karim Halim</b> and <b>600 EGP a month</b>.</li>
+<li>Open <b>Trial lesson</b> and press <b>Send the request</b> with everything empty. Four lines appear at once: the name, the phone, the course and the day, and nothing is sent.</li>
+<li>Type the name and the phone <b>01203151804</b>, choose <b>Oud, first year</b>, and choose <b>Wednesday</b>, which is not the course day.</li>
+<li>Press <b>Send the request</b>. The box prints <b>MSQ-26-0001</b>, and <b>Your requests</b> lists one line: the reference, the name, the course, the day and the phone.</li>
+<li>Send a second request and it takes <b>MSQ-26-0002</b>, because the counter is the number of requests already stored in this browser.</li>
+</ol>
+
+<h2>6 · Edge cases and the phone</h2>
+<ul>
+<li>The day you ask for is a preference, not a booking: the page stores the day you picked and does not check it against the course day.</li>
+<li>Clearing site data empties the request list and resets the reference to 0001. There is no account and no copy anywhere else.</li>
+<li>Switching language keeps the requests, because they live in the browser; a request keeps the course and day names it was made with.</li>
+<li>At 390 pixels the course rows stack, the form becomes one column, and nothing scrolls sideways.</li>
+<li>In the Arabic view every figure is in Arabic-Indic digits with the word <b>جنيه</b>, while the reference (MSQ-26-0001), the phone number, the brand and the PDF label stay in Latin letters.</li>
+</ul>
+<div class="pb"></div>
+<div class="ar">
+<p class="k">مدرسة مقام · دليل الاستخدام الكامل · نسخة ٢٠٢٦-١٢-١٧</p>
+<h1>مدرسة مقام — المدرسة، كورس كورس</h1>
+<p>مدرسة مقام مدرسة موسيقى صغيرة شغالة في صفحة واحدة: خمس كورسات مكتوبة على سطور النوته، وكل كورس فيه يومه وساعته وطوله ومدرسه، وتلات مدرسين بيدرّسوهم، وطلب حصة تجريبية بيطبع رقم. وكل حاجة بتتحفظ في المتصفح ده. الدليل ده بيسمّي كل زرار بالترتيب اللي هتقابله بيه، وبيطبع كل رسالة الصفحة ممكن توريها في اللغتين، وبيوري أنهي رقم جاي من أنهي ثابت، وبيعمل طلب واحد من فورم فاضي لحد رقم مطبوع.</p>
+<div class="box"><b>كل اللي هنا نموذج.</b> الكورسات والمواعيد والطلبات سجلات تجريبية في المتصفح ده. مفيش حاجة بتتحجز، ومفيش رسوم بتتاخد، و<b>01203151804</b> رقم تواصل مطبوع في الشريط والفوتر.</div>
+
+<h2>١ · الشاشات بالترتيب</h2>
+<h3>١.١ الورقة والهيدر</h3>
+<ul>
+<li>الصفحة ورقة نوته واحدة: سطور المدرج بتمشي ورا النص، والمحتوى قاعد عليها.</li>
+<li>الشريط فيه <b>مكتب المدرسة 01203151804</b> على جنب و<b>مدرسة موسيقى</b> على الجنب التاني.</li>
+<li>اسم <b>MAQAM</b> وجنبه <b>مدرسة مقام</b> وبيرجّعك للكورسات.</li>
+<li>تلات لينكات: <b>الكورسات</b>، <b>حصة تجريبية</b>، <b>دليل</b>. والمفتوح منهم تحته خط أحمر.</li>
+<li>زرار اللغة مكتوب فيه <b>العربية</b> في الإنجليزي و<b>English</b> في العربي.</li>
+</ul>
+<h3>١.٢ بلوك المقدمة</h3>
+<ul>
+<li>سطر صغير <b>ترم · كورس · مدرس</b>، وبعده العنوان <b>خمس كورسات، ونوته واحدة.</b>، وبعده مقدمة ونوتة النموذج في بوكس.</li>
+</ul>
+<h3>١.٣ الكورسات</h3>
+<ul>
+<li>عنوان <b>الكورسات</b>، وبعده خمس سطور: <b>عود، سنة أولى</b>، <b>بيانو، مبتدئين</b>، <b>صوت ونَفَس</b>، <b>ناي، بعد سنة</b>، <b>نظريات، مرة في الأسبوع</b>.</li>
+<li>كل سطر فيه الاسم، والشهرية عند الحرف الآخر، وسطر فيه اليوم والساعة وطول الحصة والمدرس، وسطر نوتة.</li>
+<li>مفيش زرار في سطر الكورس؛ الصفحة بتتقرا مش بتتدوس.</li>
+</ul>
+<h3>١.٤ مين بيدرّس</h3>
+<ul>
+<li>عنوان <b>مين بيدرّس</b>، وبعده تلات سطور: <b>كريم حليم</b> (عود وناي)، <b>منى فهمي</b> (بيانو ونظريات)، <b>هالة صبحي</b> (صوت).</li>
+</ul>
+<h3>١.٥ الترم</h3>
+<ul>
+<li>عنوان <b>الترم</b>، وبعده سطر واحد: <b>١٢ حصة · ٥٠ دقيقة لكل حصة</b>.</li>
+</ul>
+<h3>١.٦ الحصة التجريبية</h3>
+<ul>
+<li>بتتفتح من <b>حصة تجريبية</b>. عنوان <b>اطلب حصة تجريبية</b>، ونوتة <b>حصة واحدة، في ميعاد الكورس، مع مدرس الكورس ده.</b></li>
+<li>أربع خانات: <b>اسمك</b>، <b>التليفون</b>، <b>الكورس</b> (لستة فوقها <b>اختار…</b>)، <b>اليوم اللي يناسبك</b> (لستة السبعة أيام وفوقها <b>اختار…</b>).</li>
+<li>زرار <b>ابعت الطلب</b>. ولو نجح، بوكس بيطبع الرقم، مثلاً <b>MSQ-26-0001</b>، والطلب بينضم لـ<b>طلباتك</b> تحت الفورم بالرقم والاسم والكورس واليوم والتليفون.</li>
+<li>ومن غير طلبات الصفحة بتقرا <b>مفيش طلبات لسه.</b></li>
+</ul>
+<h3>١.٧ الفوتر</h3>
+<ul>
+<li><b>احمد عصام محمد توفيق حسن</b>، و<b>01203151804</b>، ولينك <b>WhatsApp</b> على <code>wa.me/201203151804</code>.</li>
+<li>نوتة النموذج تاني، ولينك <b>طريقة استخدام مدرسة مقام (PDF)</b> على الملف ده.</li>
+</ul>
+
+<h2>٢ · أنهي رقم جاي من أنهي ثابت</h2>
+<p><b>طول الحصة</b> ٥٠ دقيقة، وهو في سطر كل كورس وفي سطر الترم. و<b>الترم</b> ١٢ حصة، وهو في سطر الترم. و<b>العملة</b> جنيه، وهي في كل شهرية.</p>
+<p>وطول الحصة وعدد حصص الترم بيتقروا من ثوابت واحدة، فسطر الكورس وسطر الترم عمرهم ما يقولوا طولين مختلفين. والشهرية رقم الكورس نفسه، وبتتطبع بعملة لغة الصفحة.</p>
+
+<h2>٣ · الخمس كورسات</h2>
+<p><b>عود، سنة أولى</b>: الاتنين ١٧:٠٠، كريم حليم، ٦٠٠ في الشهر · <b>بيانو، مبتدئين</b>: الأربع ١٨:٠٠، منى فهمي، ٧٠٠ · <b>صوت ونَفَس</b>: التلات ١٩:٠٠، هالة صبحي، ٥٥٠ · <b>ناي، بعد سنة</b>: الخميس ١٧:٣٠، كريم حليم، ٦٠٠ · <b>نظريات، مرة في الأسبوع</b>: السبت ١١:٠٠، منى فهمي، ٤٠٠.</p>
+
+<h2>٤ · كل رسالة الصفحة ممكن توريها</h2>
+<p>لو الاسم فشل: <b>اكتب اسمك، ٣ حروف على الأقل.</b> ولو التليفون: <b>اكتب ١١ رقم يبدأوا بـ 01.</b> ولو الكورس: <b>اختار كورس.</b> ولو اليوم: <b>اختار يوم.</b> ولما الطلب يتاخد: <b>MSQ-26-0001</b>. ومن غير طلبات: <b>مفيش طلبات لسه.</b></p>
+<p>الفورم شايل <code>novalidate</code>، فالمتصفح عمره ما بيطلع فقاعة تحقق خاصة بيه؛ وكل رفض من اللي فوق سطر الصفحة نفسها بلغة الصفحة نفسها.</p>
+
+<h2>٥ · مثال شغّال: حصة تجريبية على كورس العود</h2>
+<ol>
+<li>افتح الكورسات. خمس سطور موجودة؛ وسطر العود بيقرا <b>الاتنين ١٧:٠٠ · ٥٠ دقيقة · كريم حليم</b> و<b>٦٠٠ جنيه في الشهر</b>.</li>
+<li>افتح <b>حصة تجريبية</b> ودوس <b>ابعت الطلب</b> وكل حاجة فاضية. أربع سطور بتظهر مرة واحدة: الاسم والتليفون والكورس واليوم، ومفيش حاجة بتتبعت.</li>
+<li>اكتب الاسم والتليفون <b>01203151804</b>، واختار <b>عود، سنة أولى</b>، واختار <b>الأربع</b>، وهو مش يوم الكورس.</li>
+<li>دوس <b>ابعت الطلب</b>. البوكس بيطبع <b>MSQ-26-0001</b>، و<b>طلباتك</b> بقت فيها سطر واحد: الرقم والاسم والكورس واليوم والتليفون.</li>
+<li>ابعت طلب تاني، بياخد <b>MSQ-26-0002</b>، لأن العدّاد هو عدد الطلبات المتخزنة في المتصفح ده.</li>
+</ol>
+
+<h2>٦ · الحالات الطرفية والموبايل</h2>
+<ul>
+<li>اليوم اللي بتطلبه تفضيل مش حجز: الصفحة بتحفظ اليوم اللي اخترته ومش بتقارنه بيوم الكورس.</li>
+<li>مسح بيانات الموقع بيفضّي لستة الطلبات ويرجّع الرقم لـ٠٠٠١. مفيش حساب ومفيش نسخة في أي حتة تانية.</li>
+<li>تغيير اللغة بيحتفظ بالطلبات، لأنها عايشة في المتصفح؛ والطلب بيحتفظ باسم الكورس واليوم اللي اتعمل بيهم.</li>
+<li>على ٣٩٠ بكسل سطور الكورسات بتتراكب، والفورم بيبقى عمود واحد، ومفيش زحلقة جانب.</li>
+<li>في العرض العربي كل رقم بالأرقام العربي مع كلمة <b>جنيه</b>، والرقم المسلسل (MSQ-26-0001) ورقم التليفون والبراند ولافتة الـPDF بيفضلوا حروف لاتيني.</li>
+</ul>
+</div>
+<footer>MAQAM · مدرسة مقام · احمد عصام محمد توفيق حسن · 01203151804 · built 2026-12-17 · static HTML, CSS and JavaScript, no build step, no network calls.</footer>
+</body></html>
