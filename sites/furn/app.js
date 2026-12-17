@@ -60,7 +60,7 @@ function boardPage() {
   </div>
   <div class="err" id="e_form"></div>
   <div class="act"><button class="btn" id="write" type="button">${t("go")}</button></div>
-  ${last ? `<div class="out"><div class="ref">${esc(last.ref)}</div><p class="hint">${esc(last.breadName)} · <bdi>${num(last.loaves)}</bdi> ${t("loavesH")} · ${num(last.price)} ${t("egp")}</p></div>` : `<p class="hint">${t("none")}</p>`}`;
+  ${last ? `<div class="out"><div class="ref">${esc(last.ref)}</div><p class="hint">${esc(brName(last))} · <bdi>${num(last.loaves)}</bdi> ${t("loavesH")} · ${num(last.price)} ${t("egp")}</p></div>` : `<p class="hint">${t("none")}</p>`}`;
 }
 function ordersPage() {
   const l = orders().slice().reverse();
