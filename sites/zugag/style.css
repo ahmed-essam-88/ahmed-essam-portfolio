@@ -1,0 +1,72 @@
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
+:root{
+  --glass:#DCE7E4; --ink:#1E2A2E; --cut:#FFFFFF; --brass:#B08D57; --rule:#9FB3B0;
+  --card:#EDF3F1; --mute:#4F6266;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{background:var(--glass);color:var(--ink);font-family:"ar-digits","Helvetica Neue",Arial,sans-serif;line-height:1.55;-webkit-text-size-adjust:100%}
+.workshop{max-width:960px;margin:0 auto;padding:0 0 34px}
+.strip{display:flex;justify-content:space-between;gap:10px;padding:9px 22px;border-bottom:1px solid var(--rule);font-family:"ar-digits",ui-monospace,monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+html[dir="rtl"] .strip{letter-spacing:0;text-transform:none;font-size:13px}
+.top{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px;padding:18px 22px;border-bottom:2px solid var(--ink)}
+.brand{display:flex;align-items:baseline;gap:9px;text-decoration:none;color:var(--ink)}
+.brand b{font-size:29px;letter-spacing:.18em;font-weight:700}
+.brand span{font-size:15px;color:var(--mute)}
+nav{display:flex;flex-wrap:wrap;align-items:center;gap:7px}
+nav a,nav button{font-family:"ar-digits",ui-monospace,monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;text-decoration:none;color:var(--ink);background:var(--card);border:1px solid var(--rule);border-radius:2px;padding:7px 11px;cursor:pointer}
+html[dir="rtl"] nav a,html[dir="rtl"] nav button{letter-spacing:0;text-transform:none;font-size:13px;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+nav a.on{background:var(--ink);color:var(--glass);border-color:var(--ink)}
+main{padding:22px 22px 8px}
+.kicker{font-family:"ar-digits",ui-monospace,monospace;font-size:11px;letter-spacing:.18em;text-transform:uppercase;color:var(--brass);margin:0 0 8px}
+html[dir="rtl"] .kicker{letter-spacing:0;text-transform:none;font-size:13px;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+h1{font-size:31px;line-height:1.2;margin:0 0 12px;letter-spacing:-.01em}
+h2{font-size:13px;margin:24px 0 10px;font-family:"ar-digits",ui-monospace,monospace;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+html[dir="rtl"] h2{letter-spacing:0;text-transform:none;font-size:16px}
+.lead{font-size:15px;max-width:60ch;margin:0 0 14px}
+.sample{background:var(--card);border-inline-start:3px solid var(--brass);padding:11px 14px;font-size:13px;color:var(--mute);max-width:66ch;margin:0 0 6px}
+.pane{position:relative;height:180px;background:linear-gradient(160deg,#F7FBFA,#CFE0DC);border:2px solid var(--ink);border-radius:2px;margin:0 0 12px;overflow:hidden}
+.pane .dim{position:absolute;font-family:"ar-digits",ui-monospace,monospace;font-size:12px;color:var(--ink);background:var(--glass);padding:1px 6px;border:1px solid var(--rule);border-radius:2px}
+.pane .dim-w{top:-1px;left:50%;transform:translateX(-50%)}
+.pane .dim-h{right:-1px;top:50%;transform:translateY(-50%)}
+.cutline{position:absolute;inset:0;width:100%;height:100%}
+.cutline line{stroke:var(--cut);stroke-width:2.4;stroke-dasharray:7 5;filter:drop-shadow(0 0 1px rgba(30,42,46,.55))}
+.cutline line.draw{animation:cut 300ms ease-out}
+@keyframes cut{from{stroke-dashoffset:120}to{stroke-dashoffset:0}}
+.bench{display:flex;flex-direction:column;gap:10px;border:1px solid var(--rule);background:var(--card);border-radius:3px;padding:14px 16px}
+.row{display:flex;flex-wrap:wrap;align-items:center;gap:10px}
+.row label,.row .lb{font-size:14px;min-width:104px;color:var(--mute)}
+.row input[type=text]{font:inherit;font-size:16px;width:120px;padding:8px 10px;border:1px solid var(--rule);border-radius:2px;background:#fff;color:var(--ink)}
+.opts{display:flex;flex-wrap:wrap;gap:7px}
+.opt{font:inherit;font-size:13.5px;padding:8px 12px;border:1px solid var(--rule);border-radius:2px;background:#fff;color:var(--ink);cursor:pointer}
+.opt.on{background:var(--ink);border-color:var(--ink);color:var(--glass)}
+.opt .pr{display:inline-block;margin-inline-start:9px;padding-inline-start:9px;border-inline-start:1px solid currentColor;opacity:.75;font-family:"ar-digits",ui-monospace,monospace}
+.ticket{margin:14px 0 0;padding:0;border-top:2px solid var(--ink);max-width:420px}
+.ticket div{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid var(--rule)}
+.ticket dt{font-size:14px;color:var(--mute);margin:0}
+.ticket dd{margin:0;font-family:"ar-digits",ui-monospace,monospace;font-size:16px}
+.ticket .tot dt{color:var(--ink);font-weight:600}
+.ticket .tot dd{font-size:20px;color:var(--brass)}
+.err{min-height:20px;color:#A33;font-size:13.5px;margin:10px 0 0}
+.act{margin:4px 0 6px}
+.btn{font-family:"ar-digits",ui-monospace,monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;background:var(--ink);color:var(--glass);border:0;border-radius:2px;padding:12px 20px;cursor:pointer}
+html[dir="rtl"] .btn{letter-spacing:0;text-transform:none;font-size:14.5px;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.out{margin-top:14px;background:var(--card);border:1px solid var(--rule);border-radius:3px;padding:12px 15px}
+.out .ref{font-family:"ar-digits",ui-monospace,monospace;font-size:18px;color:var(--brass)}
+.hint{font-size:13.5px;color:var(--mute);margin:6px 0 0}
+.tickets{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}
+.tickets th,.tickets td{border-bottom:1px solid var(--rule);padding:9px 10px;text-align:start}
+.tickets th{font-family:"ar-digits",ui-monospace,monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+html[dir="rtl"] .tickets th{letter-spacing:0;text-transform:none;font-size:13px;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.tickets td.ref{font-family:"ar-digits",ui-monospace,monospace;color:var(--brass)}
+footer{padding:22px 22px 0;border-top:1px solid var(--rule);margin-top:22px;font-size:12.5px;color:var(--mute)}
+footer p{margin:0 0 7px}
+footer a{color:var(--ink)}
+@media (max-width:560px){
+  h1{font-size:25px}
+  main{padding:18px 14px 8px}
+  .top,.strip{padding-inline:14px}
+  .row label,.row .lb{min-width:100%}
+  .pane{height:150px}
+  .ticket{max-width:100%}
+}

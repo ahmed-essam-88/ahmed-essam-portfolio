@@ -1,0 +1,267 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to use ZUGAG · طريقة استخدام زجاج</title>
+<style>
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
+:root{--glass:#DCE7E4;--ink:#1E2A2E;--brass:#B08D57;--rule:#9FB3B0;--card:#EDF3F1;--mute:#4F6266}
+*{box-sizing:border-box}
+body{margin:0;background:var(--glass);color:var(--ink);font-family:"ar-digits","Helvetica Neue",Arial,sans-serif;line-height:1.6;font-size:15px}
+.page{max-width:820px;margin:0 auto;padding:0 26px 46px}
+.strip{display:flex;justify-content:space-between;gap:10px;padding:10px 26px;border-bottom:1px solid var(--rule);font-family:"ar-digits",ui-monospace,monospace;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--mute)}
+h1{font-size:30px;margin:26px 0 6px;line-height:1.2}
+h2{font-size:19px;margin:30px 0 8px;padding-top:12px;border-top:2px solid var(--ink)}
+h3{font-size:15px;margin:20px 0 6px;font-family:"ar-digits",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+p,li{margin:0 0 9px}
+ul,ol{margin:0 0 10px;padding-inline-start:22px}
+.sub{color:var(--mute);font-size:14px;margin:0 0 18px}
+.sample{background:var(--card);border-inline-start:3px solid var(--brass);padding:11px 14px;font-size:13.5px;color:var(--mute);margin:0 0 20px}
+code,.lit{font-family:"ar-digits",ui-monospace,monospace;background:var(--card);border:1px solid var(--rule);border-radius:2px;padding:1px 5px;font-size:13px}
+table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:14px}
+th,td{border-bottom:1px solid var(--rule);padding:8px 10px;text-align:start;vertical-align:top}
+th{font-family:"ar-digits",ui-monospace,monospace;font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.err{color:#A33}
+.rtl{direction:rtl;text-align:start}
+.rtl h3,.rtl th{letter-spacing:0;text-transform:none;font-size:13px;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.rtl h1,.rtl h2{letter-spacing:0}
+.split{border-top:2px solid var(--brass);margin:40px 0 0;padding-top:18px}
+footer{margin-top:34px;padding-top:14px;border-top:1px solid var(--rule);font-size:12.5px;color:var(--mute)}
+bdi{font-style:normal}
+@media print{body{background:#fff}.strip{color:#555}}
+</style>
+</head>
+<body>
+<div class="strip"><span>ZUGAG · cutting bench</span><span>01203151804</span></div>
+<div class="page">
+
+<h1>How to use ZUGAG</h1>
+<p class="sub">A cutting bench for glass: two dimensions in, a cut line on the pane, and the square metres, the edge run and the price before anything is cut.</p>
+<div class="sample">Sample bench: the glass, the rates and the tickets are demo records kept in this browser. Nothing is cut or charged and 01203151804 is a contact number only.</div>
+
+<h2>1. What is on the screen</h2>
+<p>The page has three parts, top to bottom:</p>
+<ul>
+<li><b>The pane.</b> A drawing of the glass you are pricing, with a white dashed cut line across it and two dimension tags: the width along the top edge and the height along the right edge (the left edge in Arabic).</li>
+<li><b>The bench.</b> Two text boxes, <span class="lit">Width (cm)</span> and <span class="lit">Height (cm)</span>, then the <span class="lit">Glass</span> choices and the <span class="lit">Edge</span> choices. Each choice shows its own rate on the right of its name.</li>
+<li><b>The ticket.</b> Three readouts under the bench, <span class="lit">Area</span> in m², <span class="lit">Edge run</span> in m, and <span class="lit">Price</span>, then the <span class="lit">Cut the ticket</span> button, then the ticket you last cut if there is one.</li>
+</ul>
+<p>The top bar carries the bench name, <span class="lit">Cut</span>, <span class="lit">Tickets</span> and <span class="lit">Guide</span>, and the <span class="lit">العربية</span> button that switches the whole page to Arabic, right to left. Your language, your two dimensions, your glass and your edge are remembered the next time you open the page.</p>
+
+<h2>2. The two dimensions</h2>
+<p>Type the width and the height in centimetres, in either order, and the ticket updates as you type; there is no calculate button.</p>
+<h3>What each box accepts</h3>
+<ul>
+<li>A whole number of centimetres. <span class="lit">120</span> is fine; <span class="lit">12.5</span> is not, and neither is <span class="lit">12,5</span>.</li>
+<li>Arabic-Indic digits are accepted and read as the same number, so <span class="lit">١٢٠</span> and <span class="lit">120</span> both mean 120.</li>
+<li>An empty box counts as nothing, not as zero, so a half-filled bench shows a dash instead of a figure.</li>
+<li>Letters and spaces are ignored when the number is read; if nothing numeric is left, the box counts as empty.</li>
+</ul>
+<h3>What each box refuses, and the exact words</h3>
+<p>When you press <span class="lit">Cut the ticket</span> with a width that is not a whole number from 10 to 300, the line under the ticket reads, in red:</p>
+<p class="err">Width must be a whole number of centimetres from 10 to 300.</p>
+<p>With a height out of range, the same line reads:</p>
+<p class="err">Height must be a whole number of centimetres from 10 to 300.</p>
+<p>The width is checked first, so if both are wrong you see the width message, fix it, press again, and then see the height message. Nothing is saved while a message is showing, and the message clears the moment a ticket is cut successfully.</p>
+<p>A dimension under 10 still lets you type, but the three readouts stay as a dash until both dimensions are valid. That is deliberate: a 5 cm pane has no area worth quoting, so the bench does not quote one.</p>
+
+<h2>3. The glass, and what each one costs</h2>
+<table>
+<thead><tr><th>Choice on screen</th><th>Charged per m²</th></tr></thead>
+<tbody>
+<tr><td>4 mm clear</td><td>320</td></tr>
+<tr><td>6 mm clear</td><td>480</td></tr>
+<tr><td>8 mm clear</td><td>640</td></tr>
+</tbody></table>
+<p>One choice is always on. <span class="lit">4 mm clear</span> is on when you open the page for the first time.</p>
+
+<h2>4. The edge, and what each one costs</h2>
+<table>
+<thead><tr><th>Choice on screen</th><th>Charged per running metre</th></tr></thead>
+<tbody>
+<tr><td>Cut edge</td><td>0</td></tr>
+<tr><td>Polished</td><td>90</td></tr>
+<tr><td>Bevel</td><td>150</td></tr>
+</tbody></table>
+<p>The edge is charged on the whole perimeter, all four sides, which is why the ticket calls it the edge run: a 120 by 80 pane has 4.00 m of edge, not 2.00 m. <span class="lit">Cut edge</span> is free, and it is the choice the bench starts on.</p>
+
+<h2>5. The three readouts</h2>
+<ul>
+<li><b>Area</b> is width times height divided by ten thousand, shown to two decimals, in m². A 120 by 80 pane is <span class="lit">0.96 m²</span>.</li>
+<li><b>Edge run</b> is twice the width plus twice the height, in metres, to two decimals. The same pane is <span class="lit">4.00 m</span>.</li>
+<li><b>Price</b> is the area times the glass rate plus the edge run times the edge rate, rounded to the nearest whole pound. It has no decimals on screen because the shop quotes whole pounds.</li>
+</ul>
+<p>All three show a dash, not a zero, until both dimensions are whole numbers of at least 10 cm. A zero would read as a price.</p>
+
+<h2>6. The cut line</h2>
+<p>The white dashed line across the pane is the cut. It redraws, left to right, every time you change a dimension, so the line you are looking at is the line for the figures on the ticket. The two dimension tags above and beside the pane repeat your figures in the page's own digits, and show a dash while a box is empty.</p>
+
+<h2>7. Cutting the ticket</h2>
+<p>Press <span class="lit">Cut the ticket</span> and, if both dimensions are valid, the bench writes a ticket and shows it under the button: the reference, then the size, the price and the day it is ready, on one line.</p>
+<ul>
+<li>The reference is the shop's prefix, the year and a four-digit counter: the first ticket of the year is <span class="lit">ZGG-26-0001</span>, the second <span class="lit">ZGG-26-0002</span>.</li>
+<li>The reference stays in Latin letters and digits in both languages. It is an identifier, not a sentence.</li>
+<li>The size reads <span class="lit">120 × 80</span>, width first.</li>
+<li>The ready day is two days from the day you cut the ticket, written as a day name. Cut it on a Tuesday and it reads <span class="lit">Ready on Thursday</span>; in Arabic, <span class="lit">جاهز يوم الخميس</span>.</li>
+</ul>
+
+<h2>8. Worked examples</h2>
+<h3>Example one: a shower panel</h3>
+<ol>
+<li>Type <span class="lit">120</span> in the width and <span class="lit">80</span> in the height. The readouts become 0.96 m², 4.00 m and 307.</li>
+<li>Choose <span class="lit">6 mm clear</span>, at 480 the square metre. The price becomes 461, because 0.96 × 480 is 460.80.</li>
+<li>Choose <span class="lit">Polished</span>, at 90 the running metre. The price becomes 821, because the edge adds 4.00 × 90, or 360, to the 460.80.</li>
+<li>Press <span class="lit">Cut the ticket</span>. The ticket reads <span class="lit">ZGG-26-0001</span>, then 120 × 80, 821, and the day two days from today.</li>
+</ol>
+<h3>Example two: a small shelf pane</h3>
+<ol>
+<li>Type <span class="lit">60</span> and <span class="lit">40</span>. The area is 0.24 m² and the edge run is 2.00 m.</li>
+<li>Leave <span class="lit">4 mm clear</span> and <span class="lit">Cut edge</span>. The price is 77, because 0.24 × 320 is 76.80 and the cut edge adds nothing.</li>
+</ol>
+<h3>Example three: what a decimal does</h3>
+<ol>
+<li>Type <span class="lit">120.5</span> in the width and <span class="lit">80</span> in the height. The readouts fill, because the bench can read a decimal.</li>
+<li>Press <span class="lit">Cut the ticket</span>. The red line reads <span class="lit">Width must be a whole number of centimetres from 10 to 300.</span> and no ticket is written. Whole centimetres only, so the shop can cut to the figure on the ticket.</li>
+</ol>
+
+<h2>9. The tickets page</h2>
+<p>Press <span class="lit">Tickets</span> in the top bar to see every ticket you have cut in this browser, newest first, with four columns: <span class="lit">Ticket</span>, <span class="lit">Size</span>, <span class="lit">Glass</span> and <span class="lit">Price</span>. With no tickets yet the page reads <span class="lit">No ticket cut yet.</span></p>
+<p>A ticket keeps the glass you chose, so a ticket cut on 6 mm still says 6 mm after you have switched the bench to 8 mm. Switch the page to Arabic and the glass column follows the language while the reference does not.</p>
+
+<h2>10. Edge cases worth knowing</h2>
+<ul>
+<li><b>A reload.</b> Your dimensions, glass and edge survive it, and so do your tickets. They live in this browser only, so another browser, another phone or a private window starts empty.</li>
+<li><b>Exactly 10 and exactly 300.</b> Both are accepted; 9 and 301 are refused with the message above.</li>
+<li><b>An empty box.</b> The readouts and the dimension tags show a dash. Pressing the button with an empty box shows the width message first, because an empty box is not a whole number from 10 to 300.</li>
+<li><b>Two tickets the same size.</b> Both are written, with consecutive references; the bench does not merge them.</li>
+<li><b>Arabic.</b> Switch to Arabic and the page turns right to left, the numbers become Arabic-Indic, the reference stays <span class="lit">ZGG-26-0001</span> and the phone number stays <span class="lit">01203151804</span>.</li>
+</ul>
+
+<h2>11. This guide, and the shop</h2>
+<p>This page is the guide the button in the site footer opens: <span class="lit">How to use ZUGAG (PDF)</span>. The footer also carries the bench note, the name and the number:</p>
+<ul>
+<li>احمد عصام محمد توفيق حسن</li>
+<li>01203151804, a contact number only</li>
+</ul>
+<p>Sample bench: the glass, the rates and the tickets are demo records kept in this browser. Nothing is cut or charged and 01203151804 is a contact number only.</p>
+
+<div class="split rtl" dir="rtl">
+<h1>طريقة استخدام زجاج</h1>
+<p class="sub">ترابيزة قص للزجاج: مقاسين تدخلهم، وخط قص على اللوح، والمتر المربع وطول الحرف والسعر قبل أي قص.</p>
+<div class="sample">ترابيزة نموذجية: الزجاج والأسعار والتذاكر سجلات تجريبية في المتصفح ده. مفيش حاجة بتتقص أو بتتحاسب فعلاً و01203151804 رقم للتواصل بس.</div>
+
+<h2>١. اللي على الشاشة</h2>
+<p>الصفحة تلات حتت، من فوق لتحت:</p>
+<ul>
+<li><b>اللوح.</b> رسمة للزجاج اللي بتسعّره، عليها خط قص أبيض متقطّع، ومقاسين: العرض على الحرف اللي فوق والارتفاع على الحرف اللي على اليمين (الشمال في العربي).</li>
+<li><b>الترابيزة.</b> خانة <span class="lit">العرض (سم)</span> وخانة <span class="lit">الارتفاع (سم)</span>، وبعديهم اختيارات <span class="lit">الزجاج</span> واختيارات <span class="lit">الحرف</span>. كل اختيار جنبه سعره على يمين اسمه.</li>
+<li><b>التذكرة.</b> تلات قراءات تحت الترابيزة: <span class="lit">المساحة</span> بالمتر المربع، و<span class="lit">طول الحرف</span> بالمتر، و<span class="lit">السعر</span>، وبعديهم زرار <span class="lit">اقص التذكرة</span>، وبعده آخر تذكرة قصيتها لو فيه.</li>
+</ul>
+<p>الشريط اللي فوق فيه اسم الترابيزة و<span class="lit">القص</span> و<span class="lit">التذاكر</span> و<span class="lit">دليل</span>، وزرار <span class="lit">العربية</span> اللي بيقلب الصفحة كلها عربي ومن اليمين للشمال. لغتك ومقاسيك وزجاجك وحرفك بيتحفظوا لما تفتح الصفحة تاني.</p>
+
+<h2>٢. المقاسين</h2>
+<p>اكتب العرض والارتفاع بالسنتيمتر، بأي ترتيب، والتذكرة بتتحدّث وانت بتكتب؛ مفيش زرار حساب.</p>
+<h3>كل خانة بتقبل إيه</h3>
+<ul>
+<li>رقم صحيح بالسنتيمتر. <span class="lit">١٢٠</span> مقبول، و<span class="lit">١٢.٥</span> مش مقبول.</li>
+<li>الأرقام العربية الهندية مقبولة وبتتقرا نفس الرقم، فـ<span class="lit">١٢٠</span> و<span class="lit">120</span> الاتنين يعني ١٢٠.</li>
+<li>الخانة الفاضية بتتحسب لا شيء مش صفر، فترابيزة نصها فاضي بتوري شرطة بدل رقم.</li>
+<li>الحروف والمسافات بتتتشال وانت بتقرا الرقم؛ لو مفيش حاجة رقمية فاضلة، الخانة بتتحسب فاضية.</li>
+</ul>
+<h3>كل خانة بترفض إيه، وبأي كلام بالظبط</h3>
+<p>لما تدوس <span class="lit">اقص التذكرة</span> وعرضك مش رقم صحيح من ١٠ لـ ٣٠٠، السطر اللي تحت التذكرة بيقول، بالأحمر:</p>
+<p class="err">العرض لازم يكون رقم صحيح بالسنتيمتر من ١٠ لـ ٣٠٠.</p>
+<p>ولو الارتفاع بره المدى، نفس السطر بيقول:</p>
+<p class="err">الارتفاع لازم يكون رقم صحيح بالسنتيمتر من ١٠ لـ ٣٠٠.</p>
+<p>العرض بيتفحص الأول، فلو الاتنين غلط بتشوف رسالة العرض، تصلحها، تدوس تاني، فتشوف رسالة الارتفاع. مفيش حاجة بتتحفظ وانت شايف رسالة، والرسالة بتتمسح أول ما تذكرة تتقص بنجاح.</p>
+<p>مقاس تحت ١٠ بتقدر تكتبه، بس التلات قراءات بتفضل شرطة لحد ما المقاسين يبقوا صحيحين. ده مقصود: لوح ٥ سم ملهوش مساحة تتسعّر، فالترابيزة مش بتسعّره.</p>
+
+<h2>٣. الزجاج، وسعر كل نوع</h2>
+<table>
+<thead><tr><th>الاختيار على الشاشة</th><th>السعر للمتر المربع</th></tr></thead>
+<tbody>
+<tr><td>٤ مم شفاف</td><td>٣٢٠</td></tr>
+<tr><td>٦ مم شفاف</td><td>٤٨٠</td></tr>
+<tr><td>٨ مم شفاف</td><td>٦٤٠</td></tr>
+</tbody></table>
+<p>دائماً فيه اختيار شغال. <span class="lit">٤ مم شفاف</span> شغال أول مرة تفتح الصفحة.</p>
+
+<h2>٤. الحرف، وسعر كل نوع</h2>
+<table>
+<thead><tr><th>الاختيار على الشاشة</th><th>السعر للمتر الطولي</th></tr></thead>
+<tbody>
+<tr><td>حرف مقطوع</td><td>٠</td></tr>
+<tr><td>مصقول</td><td>٩٠</td></tr>
+<tr><td>مشطوف</td><td>١٥٠</td></tr>
+</tbody></table>
+<p>الحرف بيتحسب على المحيط كله، الأربع جهات، عشان كده التذكرة بتسميه طول الحرف: لوح ١٢٠ في ٨٠ طول حرفه ٤٫٠٠ م مش ٢٫٠٠ م. <span class="lit">حرف مقطوع</span> ببلاش، وهو الاختيار اللي الترابيزة بتبدأ بيه.</p>
+
+<h2>٥. التلات قراءات</h2>
+<ul>
+<li><b>المساحة</b> هي العرض في الارتفاع على عشرة آلاف، بخانتين عشريتين، بالمتر المربع. لوح ١٢٠ في ٨٠ مساحته <span class="lit">٠٫٩٦ م²</span>.</li>
+<li><b>طول الحرف</b> هو ضعف العرض زائد ضعف الارتفاع، بالمتر، بخانتين عشريتين. نفس اللوح طول حرفه <span class="lit">٤٫٠٠ م</span>.</li>
+<li><b>السعر</b> هو المساحة في سعر الزجاج زائد طول الحرف في سعر الحرف، مقرّب لأقرب جنيه صحيح. من غير كسور على الشاشة لأن الورشة بتسعّر بالجنيه الصحيح.</li>
+</ul>
+<p>التلاتة بيوروا شرطة، مش صفر، لحد ما المقاسين يبقوا أرقام صحيحة ١٠ سم أو أكتر. الصفر كان هيتقرا سعر.</p>
+
+<h2>٦. خط القص</h2>
+<p>الخط الأبيض المتقطّع اللي على اللوح هو القص. بيترسم تاني، من الشمال لليمين، كل مرة تغيّر مقاس، فالخط اللي شايفه هو خط الأرقام اللي على التذكرة. ومقاسين اللوح اللي فوق وجنب اللوح بيكرروا أرقامك بأرقام الصفحة، وبيوروا شرطة وانت لسه مكملتش خانة.</p>
+
+<h2>٧. قص التذكرة</h2>
+<p>دوس <span class="lit">اقص التذكرة</span> ولو المقاسين صحيحين، الترابيزة بتكتب تذكرة وتوريها تحت الزرار: الكود، وبعده المقاس والسعر واليوم اللي تبقى جاهزة فيه، في سطر واحد.</p>
+<ul>
+<li>الكود هو بادئة الورشة والسنة وعداد بأربع أرقام: أول تذكرة في السنة <span class="lit">ZGG-26-0001</span>، والتانية <span class="lit">ZGG-26-0002</span>.</li>
+<li>الكود بيفضل بحروف وأرقام لاتينية في اللغتين. ده معرّف، مش جملة.</li>
+<li>المقاس بيتقرا <span class="lit">١٢٠ × ٨٠</span>، العرض الأول.</li>
+<li>يوم الجهوزية بعد يومين من يوم القص، مكتوب باسم اليوم. لو قصيتها يوم التلات بتقرا <span class="lit">جاهز يوم الخميس</span>؛ وبالإنجليزي <span class="lit">Ready on Thursday</span>.</li>
+</ul>
+
+<h2>٨. أمثلة محلولة</h2>
+<h3>المثال الأول: لوح دش</h3>
+<ol>
+<li>اكتب <span class="lit">١٢٠</span> في العرض و<span class="lit">٨٠</span> في الارتفاع. القراءات تبقى ٠٫٩٦ م² و٤٫٠٠ م و٣٠٧.</li>
+<li>اختار <span class="lit">٦ مم شفاف</span> بـ٤٨٠ للمتر المربع. السعر يبقى ٤٦١، لأن ٠٫٩٦ × ٤٨٠ = ٤٦٠٫٨٠.</li>
+<li>اختار <span class="lit">مصقول</span> بـ٩٠ للمتر الطولي. السعر يبقى ٨٢١، لأن الحرف بيضيف ٤٫٠٠ × ٩٠، يعني ٣٦٠، على الـ٤٦٠٫٨٠.</li>
+<li>دوس <span class="lit">اقص التذكرة</span>. التذكرة تقرا <span class="lit">ZGG-26-0001</span>، وبعدها ١٢٠ × ٨٠، و٨٢١، واليوم بعد يومين من النهاردة.</li>
+</ol>
+<h3>المثال التاني: لوح رف صغير</h3>
+<ol>
+<li>اكتب <span class="lit">٦٠</span> و<span class="lit">٤٠</span>. المساحة ٠٫٢٤ م² وطول الحرف ٢٫٠٠ م.</li>
+<li>سيب <span class="lit">٤ مم شفاف</span> و<span class="lit">حرف مقطوع</span>. السعر ٧٧، لأن ٠٫٢٤ × ٣٢٠ = ٧٦٫٨٠ والحرف المقطوع بيضيف صفر.</li>
+</ol>
+<h3>المثال التالت: الكسر بيعمل إيه</h3>
+<ol>
+<li>اكتب <span class="lit">١٢٠٫٥</span> في العرض و<span class="lit">٨٠</span> في الارتفاع. القراءات بتتملي، لأن الترابيزة بتقرا الكسر.</li>
+<li>دوس <span class="lit">اقص التذكرة</span>. السطر الأحمر بيقول <span class="lit">العرض لازم يكون رقم صحيح بالسنتيمتر من ١٠ لـ ٣٠٠.</span> ومفيش تذكرة بتتكتب. سنتيمترات صحيحة بس، عشان الورشة تقص على الرقم اللي في التذكرة.</li>
+</ol>
+
+<h2>٩. صفحة التذاكر</h2>
+<p>دوس <span class="lit">التذاكر</span> في الشريط اللي فوق عشان تشوف كل تذكرة قصيتها في المتصفح ده، الأحدث الأول، بأربع أعمدة: <span class="lit">التذكرة</span> و<span class="lit">المقاس</span> و<span class="lit">الزجاج</span> و<span class="lit">السعر</span>. ولو مفيش تذاكر لسه، الصفحة بتقرا <span class="lit">مفيش تذكرة مقصوصة لسه.</span></p>
+<p>التذكرة بتحفظ الزجاج اللي اخترته، فتذكرة اتقصت على ٦ مم بتفضل ٦ مم بعد ما تغيّر الترابيزة لـ٨ مم. ولو قلبت الصفحة عربي، عمود الزجاج بيتابع اللغة والكود لأ.</p>
+
+<h2>١٠. حالات تستاهل تعرفها</h2>
+<ul>
+<li><b>لو عملت ريفريش.</b> مقاسيك وزجاجك وحرفك بيفضلوا، وتذاكرك كمان. بس هما عايشين في المتصفح ده لوحده، فمتصفح تاني أو موبايل تاني أو نافذة خاصة بيبدأوا فاضيين.</li>
+<li><b>١٠ بالظبط و٣٠٠ بالظبط.</b> الاتنين مقبولين؛ ٩ و٣٠١ مرفوضين بالرسالة اللي فوق.</li>
+<li><b>خانة فاضية.</b> القراءات ومقاسات اللوح بيوروا شرطة. ولو دوست الزرار وخانة فاضية، بتشوف رسالة العرض الأول، لأن الخانة الفاضية مش رقم صحيح من ١٠ لـ ٣٠٠.</li>
+<li><b>تذكرتين بنفس المقاس.</b> الاتنين بيتكتبوا، بأكواد ورا بعض؛ الترابيزة مش بتدمجهم.</li>
+<li><b>العربي.</b> لو قلبت عربي، الصفحة تلف من اليمين للشمال، والأرقام تبقى عربية هندية، والكود يفضل <span class="lit">ZGG-26-0001</span> ورقم التليفون يفضل <span class="lit">01203151804</span>.</li>
+</ul>
+
+<h2>١١. الدليل والورشة</h2>
+<p>الصفحة دي هي الدليل اللي الزرار في فوتر الموقع بيفتحه: <span class="lit">طريقة استخدام زجاج (PDF)</span>. والفوتر فيه كمان ملاحظة الترابيزة والاسم والرقم:</p>
+<ul>
+<li>احمد عصام محمد توفيق حسن</li>
+<li>01203151804، رقم للتواصل بس</li>
+</ul>
+<p>ترابيزة نموذجية: الزجاج والأسعار والتذاكر سجلات تجريبية في المتصفح ده. مفيش حاجة بتتقص أو بتتحاسب فعلاً و01203151804 رقم للتواصل فقط.</p>
+</div>
+
+<footer>
+<p>ZUGAG · احمد عصام محمد توفيق حسن · 01203151804</p>
+<p>Sample bench: the glass, the rates and the tickets are demo records kept in this browser. Nothing is cut or charged and 01203151804 is a contact number only.</p>
+</footer>
+</div>
+</body>
+</html>
