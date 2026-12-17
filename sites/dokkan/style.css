@@ -69,4 +69,12 @@ th{font:700 10px/1 "Barlow",sans-serif;letter-spacing:.14em;text-transform:upper
 .empty{color:#6B5842;font-size:13px;padding:14px 0}
 footer{background:var(--surface);border-top:3px solid var(--text);padding:14px 20px 24px;font-size:11px;color:#6B5842}
 footer p{margin:4px 0}
-@media (max-width:720px){ .grid{grid-template-columns:1fr} main{padding:16px 12px 26px} h1{font-size:27px} }
+@media (max-width:720px){
+  .grid{grid-template-columns:1fr}
+  main{padding:16px 12px 26px}
+  h1{font-size:27px}
+  .tw{max-width:100%;overflow-x:auto}
+  table{font-size:11.5px}
+  th,td{padding:8px 5px}
+  td b{white-space:normal;word-break:break-all}
+}
