@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>TAMWEEL · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:Georgia,"Times New Roman",serif;color:#1B2A26;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #C9C2B2;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt}
+th,td{border:1px solid #C9C2B2;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#EDE8DA}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#EDE8DA;padding:0 .6mm;white-space:nowrap}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #C9A227;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#5F6E68;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>TAMWEEL · تمويل</h1><p class="k">Instalment plan · خطة تقسيط · 01203151804</p></div>
+
+<h1>How to use TAMWEEL</h1>
+<p>TAMWEEL works out what an instalment plan costs at a flat rate: the amount, the interest it carries, the payment every month and the total you end up paying. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample office. The plans and the sheets are demo records kept in this browser. No loan is made and nothing is charged. 01203151804 is a contact number only, not a number to transfer to.</p>
+<p><b>The interest here is a flat rate, not a reducing balance.</b> The share is taken from the whole amount for every year of the plan, whether the amount is paid down month by month or not. That is the way many shop instalment plans are quoted in Egypt, and it is not the same figure as an annual percentage rate on a reducing balance.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Plan</td><td>The bar, the three fields and the three figures. This is where a plan is worked out.</td></tr>
+<tr><td>Sheets</td><td>Every sheet saved in this browser, newest first, with the reference, the amount, the months, the rate, the monthly payment, the interest, the total and the day. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The bar</h2>
+<p>The pane draws one bar for the whole plan. The brass part is the amount you take and the rust part is the interest, and they are drawn to scale, so a plan at thirty per cent for three years shows a rust end nearly half the bar and a plan at no interest shows brass the whole way. Under the bar there is a tick for every month, with the first and the last drawn longer, so the months you are committing to are visible as a count and not only as a number. The line under the bar names the amount, the months and the rate.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Amount (EGP)</td><td>A whole number of EGP from 1000 to 100000.</td><td>Enter an amount in whole EGP, from 1000 to 100000.</td></tr>
+<tr><td>Months</td><td>A whole number of months from 3 to 36.</td><td>Enter a number of months from 3 to 36.</td></tr>
+<tr><td>Flat annual rate (per cent)</td><td>A whole per cent from 0 to 30. Zero is allowed and means no interest at all.</td><td>Enter a flat annual rate from 0 to 30 per cent.</td></tr>
+</table>
+<p>The figures follow as you type, and an invalid field leaves the last valid figures standing. The errors appear under their own fields when you press the button.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Every month (EGP)</td><td>The amount plus the interest, divided by the months, rounded up to the next whole EGP.</td></tr>
+<tr><td>Interest (EGP)</td><td>The amount, times the rate, times the months, over one thousand two hundred, rounded to the nearest EGP.</td></tr>
+<tr><td>Total paid (EGP)</td><td>The monthly payment times the months.</td></tr>
+</table>
+<p>The monthly payment is rounded up, so the total is a few EGP above the amount and the interest added together, and that gap is real: it is what rounding a payment up to the whole EGP costs over the plan. The page shows the total it will actually collect, not the sum it started from. A plan at no interest is the case that shows it plainly: one thousand over three months is three hundred and thirty four a month, so the total is one thousand and two.</p>
+
+<h2>5. Work out the plan and save a sheet</h2>
+<p>The button checks the three fields. If they pass it saves a sheet and shows <b>Sheet saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
+<p>A sheet keeps its reference, the amount, the months, the rate, the monthly payment, the interest, the total and the day. The reference is <code>TMW-26-0001</code>, then <code>TMW-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Amount</th><th>Months</th><th>Rate</th><th>Every month</th><th>Interest</th><th>Total paid</th></tr>
+<tr><td>20000 EGP</td><td>12</td><td>15%</td><td>1917 EGP</td><td>3000 EGP</td><td>23004 EGP</td></tr>
+<tr><td>50000 EGP</td><td>24</td><td>18%</td><td>2834 EGP</td><td>18000 EGP</td><td>68016 EGP</td></tr>
+<tr><td>100000 EGP</td><td>36</td><td>30%</td><td>5278 EGP</td><td>90000 EGP</td><td>190008 EGP</td></tr>
+<tr><td>7500 EGP</td><td>9</td><td>12%</td><td>909 EGP</td><td>675 EGP</td><td>8181 EGP</td></tr>
+<tr><td>12000 EGP</td><td>12</td><td>0%</td><td>1000 EGP</td><td>0 EGP</td><td>12000 EGP</td></tr>
+<tr><td>1000 EGP</td><td>3</td><td>0%</td><td>334 EGP</td><td>0 EGP</td><td>1002 EGP</td></tr>
+</table>
+<p>Check the first row by hand: twenty thousand at fifteen per cent for twelve months is twenty thousand times fifteen times twelve, over one thousand two hundred, which is three thousand. Twenty three thousand over twelve months is one thousand nine hundred and sixteen and two thirds, rounded up to 1917, and 1917 times twelve is 23004, four EGP above the twenty three thousand because of that rounding. The last row is the smallest plan the page allows and the clearest: one thousand over three months with no interest is three hundred and thirty three and a third, so 334, and the total is one thousand and two.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>999 or 100001 on the amount:</b> rejected with the amount error, and nothing is saved.</li>
+<li><b>2 or 37 months:</b> rejected with the months error.</li>
+<li><b>31 per cent:</b> rejected with the rate error.</li>
+<li><b>No interest at all:</b> the bar is brass the whole way and the interest figure reads zero, and the key under the bar drops the rust swatch rather than showing a colour that is not there.</li>
+<li><b>The gap between the total and the sum:</b> the total is the payment times the months, so it can be a few EGP above the amount and the interest. That is the rounding, and the page says so here rather than hiding it.</li>
+<li><b>A longer plan at the same rate:</b> the interest grows with the months, because a flat rate is charged for every year, so twenty thousand at fifteen per cent is three thousand over a year and six thousand over two.</li>
+<li><b>Sheets with none saved:</b> shows <b>No sheets yet. Work out a plan and it lands here.</b></li>
+<li><b>Delete:</b> the sheet goes at once and <b>Sheet deleted.</b> appears at the top of the Sheets tab. There is no undo.</li>
+<li><b>Reloading:</b> the sheets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, and every figure is written in Arabic-Indic digits (١٩١٧ not 1917). The three fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. References such as <code>TMW-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. The per cent sign stays a sign and the number before it is Arabic. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, كل شهر (جنيه) and الفايدة (جنيه) and الإجمالي المدفوع (جنيه), so each figure stays a clean number, and the currency is EGP in English and جنيه in Arabic.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام تمويل</h1>
+<p>تمويل بيحسب خطة التقسيط بفايدة ثابتة: المبلغ، والفايدة اللي عليه، والقسط كل شهر، والإجمالي اللي بتدفعه في الآخر. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده مكتب تجريبي. الخطط والكشوف سجلات تجريبية محفوظة في المتصفح ده. مفيش تمويل بيتم ولا فلوس بتتحصل. 01203151804 رقم للتواصل بس، مش رقم للتحويل.</p>
+<p><b>الفايدة هنا ثابتة، مش على الرصيد المتناقص.</b> النسبة بتتاخد من المبلغ كله عن كل سنة في الخطة، سواء المبلغ بيتسدد شهر بشهر ولا لأ. ودي الطريقة اللي خطط كتير في مصر بتتقال بيها، وهي مش نفس رقم المعدل السنوي على رصيد متناقص.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الخطة</td><td>الشريط وتلات خانات وتلات أرقام. هنا الخطة بتتحسب.</td></tr>
+<tr><td>الكشوف</td><td>كل كشف محفوظ في المتصفح ده، الأحدث الأول، بالرقم والمبلغ والشهور والفايدة والقسط والفايدة والإجمالي واليوم. كل واحد ينفع يتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الشريط</h2>
+<p>البانة بترسم شريط واحد للخطة كلها. الجزء النحاسي هو المبلغ اللي بتاخده والجزء الصدأ هو الفايدة، ومتقسّمين بمقياس، فخطة على تلاتين في المية لمدة تلات سنين بتوري الصدأ حوالي نص الشريط، وخطة من غير فايدة بتوري نحاسي على الطول. وتحت الشريط فيه شرطة لكل شهر، وأول واحدة وآخر واحدة أطول، فالشهور اللي بتلتزم بيها بتتشاف عدد مش رقم بس. والسطر تحت الشريط بيسموا المبلغ والشهور والفايدة.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>المبلغ (جنيه)</td><td>رقم صحيح بالجنيه من ١٠٠٠ لـ ١٠٠٠٠٠.</td><td>اكتب مبلغ بالجنيه الصحيح، من ١٠٠٠ لـ ١٠٠٠٠٠.</td></tr>
+<tr><td>الشهور</td><td>رقم صحيح من ٣ لـ ٣٦ شهر.</td><td>اكتب عدد شهور من ٣ لـ ٣٦.</td></tr>
+<tr><td>الفايدة السنوية الثابتة (في المية)</td><td>رقم صحيح في المية من ٠ لـ ٣٠. والصفر مسموح ومعناه مفيش فايدة خالص.</td><td>اكتب فايدة سنوية ثابتة من ٠ لـ ٣٠ في المية.</td></tr>
+</table>
+<p>الأرقام بتتحرك وانت بتكتب، والخانة الغلط بتسيب آخر أرقام صحيحة زي ما هي. والخطأ بيظهر تحت خانته لما تدوس على الزرار.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>كل شهر (جنيه)</td><td>المبلغ زائد الفايدة، على الشهور، مرفوع للجنيه الصحيح اللي بعده.</td></tr>
+<tr><td>الفايدة (جنيه)</td><td>المبلغ في الفايدة في الشهور، على ألف وميتين، مقرّب لأقرب جنيه.</td></tr>
+<tr><td>الإجمالي المدفوع (جنيه)</td><td>القسط في الشهور.</td></tr>
+</table>
+<p>القسط بيتقرّب لفوق، فالإجمالي بيبقى كام جنيه فوق المبلغ والفايدة مجموعين، والفرق ده حقيقي: هو تكلفة تقريب القسط للجنيه على طول الخطة. والصفحة بتوري الإجمالي اللي هيتحصّل فعلًا، مش المجموع اللي بدأت منه. والخطة من غير فايدة هي اللي بتوري ده بوضوح: ألف على تلات شهور = تلات مية وأربعة وتلاتين في الشهر، يعني الإجمالي ألف واتنين.</p>
+
+<h2>٥. احسب الخطة واحفظ كشف</h2>
+<p>الزرار بيتأكد من التلات خانات. لو عدّوا بيحفظ كشف وبيكتب <b>الكشف اتحفظ.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة اللي وقعت.</p>
+<p>الكشف بيحفظ رقمه والمبلغ والشهور والفايدة والقسط والفايدة والإجمالي واليوم. والرقم بيبقى <code>TMW-26-0001</code> وبعده <code>TMW-26-0002</code> بترتيب الحفظ؛ وحذف واحد مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>المبلغ</th><th>الشهور</th><th>الفايدة</th><th>كل شهر</th><th>الفايدة</th><th>الإجمالي المدفوع</th></tr>
+<tr><td>٢٠٠٠٠ جنيه</td><td>١٢</td><td>١٥٪</td><td>١٩١٧ جنيه</td><td>٣٠٠٠ جنيه</td><td>٢٣٠٠٤ جنيه</td></tr>
+<tr><td>٥٠٠٠٠ جنيه</td><td>٢٤</td><td>١٨٪</td><td>٢٨٣٤ جنيه</td><td>١٨٠٠٠ جنيه</td><td>٦٨٠١٦ جنيه</td></tr>
+<tr><td>١٠٠٠٠٠ جنيه</td><td>٣٦</td><td>٣٠٪</td><td>٥٢٧٨ جنيه</td><td>٩٠٠٠٠ جنيه</td><td>١٩٠٠٠٨ جنيه</td></tr>
+<tr><td>٧٥٠٠ جنيه</td><td>٩</td><td>١٢٪</td><td>٩٠٩ جنيه</td><td>٦٧٥ جنيه</td><td>٨١٨١ جنيه</td></tr>
+<tr><td>١٢٠٠٠ جنيه</td><td>١٢</td><td>٠٪</td><td>١٠٠٠ جنيه</td><td>٠ جنيه</td><td>١٢٠٠٠ جنيه</td></tr>
+<tr><td>١٠٠٠ جنيه</td><td>٣</td><td>٠٪</td><td>٣٣٤ جنيه</td><td>٠ جنيه</td><td>١٠٠٢ جنيه</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: عشرين ألف على خمستاشر في المية لمدة اتناشر شهر = عشرين ألف في خمستاشر في اتناشر، على ألف وميتين، يعني تلات آلاف. وتلاتة وعشرين ألف على اتناشر شهر = ألف وتسعمية وستاشر وتلتين، بيتقرّبوا لـ ١٩١٧، و١٩١٧ في اتناشر = ٢٣٠٠٤، أربعة جنيه فوق التلاتة وعشرين ألف بسبب التقريب ده. وآخر صف أصغر خطة بتقبلها الصفحة وأوضحها: ألف على تلات شهور من غير فايدة = تلات مية وتلاتة وتلت، يعني ٣٣٤، والإجمالي ألف واتنين.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>٩٩٩ أو ١٠٠٠٠١ في المبلغ:</b> مرفوض بخطأ المبلغ، ومفيش حاجة بتتحفظ.</li>
+<li><b>٢ أو ٣٧ شهر:</b> مرفوض بخطأ الشهور.</li>
+<li><b>٣١ في المية:</b> مرفوض بخطأ الفايدة.</li>
+<li><b>من غير فايدة خالص:</b> الشريط نحاسي على الطول ورقم الفايدة بيقرا صفر، والمفتاح تحت الشريط بيشيل مربع الصدأ بدل ما يوري لون مش موجود.</li>
+<li><b>الفرق بين الإجمالي والمجموع:</b> الإجمالي هو القسط في الشهور، فممكن يبقى كام جنيه فوق المبلغ والفايدة. ده التقريب، والصفحة بتقوله هنا بدل ما تخبيه.</li>
+<li><b>خطة أطول بنفس الفايدة:</b> الفايدة بتكبر مع الشهور، لأن الفايدة الثابتة بتتحسب عن كل سنة، فعشرين ألف على خمستاشر في المية = تلات آلاف في سنة وستة آلاف في سنتين.</li>
+<li><b>الكشوف من غير حاجة:</b> بيكتب <b>مفيش كشوف لسه. احسب خطة وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> الكشف بيروح على طول و<b>الكشف اتحذف.</b> بيظهر فوق تبويب الكشوف. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> الكشوف بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، وكل رقم بيتكتب أرقام لاتينية (1917 مش ١٩١٧). والخانات التلاتة بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. والأرقام المرجعية زي <code>TMW-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. وعلامة النسبة بتفضل علامة والرقم اللي قبلها عربي. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Every month (EGP) و Interest (EGP) و Total paid (EGP)، فكل رقم بيفضل رقم نضيف، والعملة في الإنجليزي EGP دايمًا.</p>
+</div>
+</body>
+</html>
