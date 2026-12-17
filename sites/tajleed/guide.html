@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAJLEED — how to use it</title>
+<style>
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
+:root{--ink:#2A2320;--rule:#C9BFAE;--mute:#6E6355;--leather:#8C5A3C;--paper:#FBF8F1}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"ar-digits",Georgia,"Times New Roman",serif;line-height:1.62}
+.wrap{max-width:830px;margin:0 auto;padding:34px 26px 60px}
+header{border-bottom:2px solid var(--ink);padding-bottom:13px;margin-bottom:20px}
+h1{font-size:28px;margin:0 0 4px}
+.sub{color:var(--mute);font-size:13.5px;margin:0}
+h2{font-size:18px;margin:27px 0 8px;border-bottom:1px solid var(--rule);padding-bottom:6px;color:var(--leather)}
+h3{font-size:14.5px;margin:15px 0 5px}
+p,li{font-size:14px}
+table{width:100%;border-collapse:collapse;margin:9px 0 4px;font-size:13px}
+th,td{border:1px solid var(--rule);padding:6px 8px;text-align:start;vertical-align:top}
+th{background:#F0EBDF;font-weight:600}
+code,.ref{font-family:"ar-digits",ui-monospace,Consolas,monospace;font-size:12.5px;background:#F0EBDF;padding:1px 5px;border-radius:3px}
+.ar{direction:rtl;text-align:right;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.note{background:#F0EBDF;border-inline-start:3px solid #B9C6BE;padding:10px 14px;font-size:13px;margin:11px 0}
+.split{border:0;border-top:2px solid var(--ink);margin:40px 0 22px}
+footer{margin-top:32px;border-top:1px solid var(--rule);padding-top:12px;font-size:12px;color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>TAJLEED — how to use it</h1>
+<p class="sub">Bookbindery bench · pages, signatures, cover · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804</p>
+</header>
+
+<h2>1. What this page is</h2>
+<p>TAJLEED prices a bookbinding order. You write the page count, and the block is sewn into signatures of sixteen pages. You pick a size and a cover, add foil lettering if you want it, and the bench works out the block, the cover, the foil and the total. Writing the order prints a reference and a ready date five days out. A second view keeps every order.</p>
+<p>Everything is sample data. The covers, the prices and the orders are demo records kept in this browser. Nothing is bound or charged, and 01203151804 is a contact number only.</p>
+
+<h2>2. The controls, in the order you meet them</h2>
+<table>
+<tr><th>Control</th><th>Exact label</th><th>What it does</th></tr>
+<tr><td>Language button</td><td><code>العربية</code> / <code>English</code></td><td>Switches the page between English and Arabic. In Arabic the bench turns right to left and the button reads <code>English</code>.</td></tr>
+<tr><td>Order tab</td><td><code>Order</code></td><td>The bench: pages, size, cover, foil, the stack, the price list and the button.</td></tr>
+<tr><td>Ledger tab</td><td><code>Ledger</code></td><td>Every written order, newest first: reference, pages, cover, total.</td></tr>
+<tr><td>Guide tab</td><td><code>Guide</code></td><td>Opens this document.</td></tr>
+<tr><td>Pages box</td><td>headed <code>Pages</code></td><td>A whole number of pages from 1 to 960. Everything else follows from it.</td></tr>
+<tr><td>Size row</td><td><code>A5</code> and <code>A4</code></td><td>Picks the size, and with it the rate per signature: A5 at 40, A4 at 60.</td></tr>
+<tr><td>Cover row</td><td><code>Cloth</code>, <code>Leather</code>, <code>Paper</code></td><td>Picks the cover, each carrying its own price: 120, 260 and 70.</td></tr>
+<tr><td>Foil toggle</td><td><code>Foil lettering</code></td><td>Adds 45 to the order when it is ticked.</td></tr>
+<tr><td>Signatures heading</td><td><code>Signatures</code></td><td>The count of signatures, and the stack below draws one bar per signature up to 24 bars. A count of zero prints a dash.</td></tr>
+<tr><td>Price list</td><td><code>Block</code>, <code>Cover</code>, <code>Foil</code>, <code>Total</code></td><td>The three parts and their sum. The total is the figure the order is written for.</td></tr>
+<tr><td>Write button</td><td><code>Write the order</code></td><td>Checks the page count, then stores the order and prints its reference, total, pages and ready day.</td></tr>
+<tr><td>Written block</td><td><code>Ready on</code></td><td>The last order: its reference, total, pages and the weekday it is ready, five days out.</td></tr>
+<tr><td>Ledger table</td><td><code>Reference</code>, <code>Pages</code>, <code>Cover</code>, <code>Total</code></td><td>One row per order, newest first. The cover is stored as an id and printed in the language of the moment.</td></tr>
+<tr><td>Guide link in the footer</td><td><code>How to use TAJLEED (PDF)</code></td><td>Opens this document again.</td></tr>
+<tr><td>WhatsApp link in the footer</td><td><code>WhatsApp</code></td><td>Opens a chat with 01203151804.</td></tr>
+</table>
+
+<h2>3. How the price is worked out</h2>
+<ul>
+<li><b>Signatures</b> = the page count divided by 16, rounded up. 16 pages is one signature; 17 pages is two.</li>
+<li><b>Block</b> = signatures x the size rate (A5 40, A4 60).</li>
+<li><b>Total</b> = block + cover + foil.</li>
+</ul>
+<p>So 100 pages gives 7 signatures, because 6 signatures hold 96 pages and the last four need a seventh. At A5 that is 280 for the block, 120 for a cloth cover and 0 for foil, so the order reads 400. Ticking foil lettering makes it 445.</p>
+<div class="note">The reference is built from the year and the count of written orders: <code>TJL</code>, the last two digits of the year, then a four-digit counter. It is an identifier, so it stays Latin in both languages. Collection is five days out, and the written block names that weekday.</div>
+
+<h2>4. Worked example, from an empty bench to a reference</h2>
+<ol>
+<li>Open the page. The pages box is empty, the size sits on A5, the cover on cloth, foil is off, and every figure in the price list reads 0.</li>
+<li>Write 100 in the pages box. The signatures heading reads 7, seven bars appear in the stack, the block reads 280 and the total 400.</li>
+<li>Tick <code>Foil lettering</code>. The foil line reads 45 and the total 445.</li>
+<li>Press <code>Write the order</code>. The block prints <code>TJL-26-0001</code> with 445, 100 pages and the ready weekday.</li>
+<li>Open <code>Ledger</code>. One row: <code>TJL-26-0001</code>, 100, <code>Cloth</code>, 445.</li>
+</ol>
+
+<h3>The one error the page can show</h3>
+<table>
+<tr><th>When</th><th>Message, English</th><th>Message, Arabic</th></tr>
+<tr><td>The pages box is empty, zero, or holds something that is not a whole number from 1 to 960</td><td>Pages must be a whole number from 1 to 960.</td><td>الورق لازم يكون رقم صحيح من ١ لـ ٩٦٠.</td></tr>
+</table>
+
+<h2>5. Edge cases worth knowing</h2>
+<ul>
+<li><b>Sixteen pages.</b> One signature, so the block is 40 at A5 and 60 at A4.</li>
+<li><b>Seventeen pages.</b> Two signatures, because the odd page still needs a whole one.</li>
+<li><b>Nine hundred and sixty.</b> The top: 60 signatures. 961 is refused.</li>
+<li><b>A long book.</b> The stack draws at most 24 bars; the count above it always states the true number.</li>
+<li><b>A reload.</b> The page count, size, cover and foil come back, because they are kept in this browser, and so does the ledger.</li>
+<li><b>Clearing site data.</b> The written orders go with it.</li>
+</ul>
+
+<hr class="split">
+
+<div class="ar">
+<h2>١. الصفحة دي إيه</h2>
+<p>تجليد بيحسب سعر أوردر تجليد كتب. بتكتب عدد الورق، والبلوك بيتخيط ملازم كل واحدة ستاشر ورقة. بتختار المقاس والغلاف، وتزود حروف مذهبة لو عايز، والترابيزة بتحسب البلوك والغلاف والتذهيب والإجمالي. ولما تكتب الأوردر بيطبع رقم ويوم جاهزية بعد خمس أيام. وشاشة تانية فيها كل الأوردرات.</p>
+<p>كل حاجة بيانات تجريبية. الأغلفة والأسعار والأوردرات سجلات تجريبية في المتصفح ده. مفيش حاجة بتتجليد أو بتتحاسب فعلاً و01203151804 رقم للتواصل بس.</p>
+
+<h2>٢. الأزرار بالترتيب اللي هتقابله بيه</h2>
+<table>
+<tr><th>الزرار</th><th>مكتوب عليه</th><th>بيعمل إيه</th></tr>
+<tr><td>زرار اللغة</td><td><code>العربية</code> / <code>English</code></td><td>بيقلب الصفحة بين الإنجليزي والعربي. في العربي الترابيزة بتتقلب من اليمين للشمال والزرار بيبقى مكتوب عليه <code>English</code>.</td></tr>
+<tr><td>تبويب الأوردر</td><td><code>الأوردر</code></td><td>الترابيزة: الورق والمقاس والغلاف والتذهيب والملازم وقائمة السعر والزرار.</td></tr>
+<tr><td>تبويب الدفتر</td><td><code>الدفتر</code></td><td>كل أوردر مكتوب، الأحدث الأول: الرقم والورق والغلاف والإجمالي.</td></tr>
+<tr><td>تبويب الدليل</td><td><code>دليل</code></td><td>بيفتح الورقة دي.</td></tr>
+<tr><td>خانة الورق</td><td>عنوانها <code>الورق</code></td><td>عدد صحيح من الورق من ١ لـ ٩٦٠. وكل حاجة تانية بتتبني عليه.</td></tr>
+<tr><td>سطر المقاس</td><td><code>أ٥</code> و<code>أ٤</code></td><td>بيختار المقاس، ومعه سعر الملزمة: أ٥ بـ٤٠ وأ٤ بـ٦٠.</td></tr>
+<tr><td>سطر الغلاف</td><td><code>قماش</code>، <code>جلد</code>، <code>ورق</code></td><td>بيختار الغلاف، وكل واحد بسعره: ١٢٠ و٢٦٠ و٧٠.</td></tr>
+<tr><td>زرار التذهيب</td><td><code>حروف مذهبة</code></td><td>بيزود ٤٥ على الأوردر لما يتعلّم.</td></tr>
+<tr><td>عنوان الملازم</td><td><code>الملازم</code></td><td>عدد الملازم، والرصّة تحت بترسم شريط لكل ملزمة لحد ٢٤ شريط. والعدد صفر بيطبع شرطة.</td></tr>
+<tr><td>قائمة السعر</td><td><code>البلوك</code>، <code>الغلاف</code>، <code>التذهيب</code>، <code>الإجمالي</code></td><td>التلات أجزاء ومجموعهم. والإجمالي هو الرقم اللي الأوردر بيتكتب بيه.</td></tr>
+<tr><td>زرار الكتابة</td><td><code>اكتب الأوردر</code></td><td>بيتأكد من عدد الورق، وبعدها بيحفظ الأوردر ويطبع رقمه وإجماليه وورقه ويوم جاهزيته.</td></tr>
+<tr><td>بلوك المكتوب</td><td><code>جاهز يوم</code></td><td>آخر أوردر: رقمه وإجماليه وورقه واليوم اللي بيبقى جاهز فيه، بعد خمس أيام.</td></tr>
+<tr><td>جدول الدفتر</td><td><code>الرقم</code>، <code>الورق</code>، <code>الغلاف</code>، <code>الإجمالي</code></td><td>سطر لكل أوردر، الأحدث الأول. والغلاف بيتحفظ كمعرّف وبيتطبع بلغة اللحظة.</td></tr>
+<tr><td>لينك الدليل في الفوتر</td><td><code>طريقة استخدام تجليد (PDF)</code></td><td>بيفتح الورقة دي تاني.</td></tr>
+<tr><td>لينك واتساب في الفوتر</td><td><code>WhatsApp</code></td><td>بيفتح شات مع 01203151804.</td></tr>
+</table>
+
+<h2>٣. السعر بيتحسب إزاي</h2>
+<ul>
+<li><b>الملازم</b> = عدد الورق مقسوم على ١٦ ومقرّب لفوق. ١٦ ورقة ملزمة واحدة، و١٧ ورقة ملزمتين.</li>
+<li><b>البلوك</b> = عدد الملازم × سعر المقاس (أ٥ ٤٠، أ٤ ٦٠).</li>
+<li><b>الإجمالي</b> = البلوك + الغلاف + التذهيب.</li>
+</ul>
+<p>يعني ١٠٠ ورقة بتطلع ٧ ملازم، لأن ٦ ملازم بتشيل ٩٦ ورقة والأربعة الباقيين محتاجين ملزمة سابعة. وعلى أ٥ ده ٢٨٠ للبلوك و١٢٠ لغلاف قماش و٠ للتذهيب، فالأوردر بيقول ٤٠٠. ولو علّمت حروف مذهبة بيبقى ٤٤٥.</p>
+<div class="note">الرقم بيتبني من السنة وعدد الأوردرات المكتوبة: <code>TJL</code>، وبعدها آخر رقمين من السنة، وبعدها عدّاد أربع خانات يبدأ من <code>TJL-26-0001</code>. ده مُعرّف، فبيفضل لاتيني في اللغتين. والجاهزية بعد خمس أيام، وبلوك المكتوب بيقول اليوم ده.</div>
+
+<h2>٤. مثال كامل، من ترابيزة فاضية لحد رقم</h2>
+<ol>
+<li>افتح الصفحة. خانة الورق فاضية، والمقاس على أ٥، والغلاف على قماش، والتذهيب مقفول، وكل رقم في قائمة السعر ٠.</li>
+<li>اكتب ١٠٠ في خانة الورق. عنوان الملازم بيقول ٧، وسبع شرايط بتظهر في الرصّة، والبلوك ٢٨٠ والإجمالي ٤٠٠.</li>
+<li>علّم <code>حروف مذهبة</code>. سطر التذهيب بيقول ٤٥ والإجمالي ٤٤٥.</li>
+<li>دوس <code>اكتب الأوردر</code>. البلوك بيطبع <code>TJL-26-0001</code> مع ٤٤٥ و١٠٠ ورقة ويوم الجاهزية.</li>
+<li>افتح <code>الدفتر</code>. سطر واحد: <code>TJL-26-0001</code>، ١٠٠، <code>قماش</code>، ٤٤٥.</li>
+</ol>
+
+<h3>الغلطة الوحيدة اللي الصفحة بتوريها</h3>
+<table>
+<tr><th>إمتى</th><th>الرسالة</th></tr>
+<tr><td>خانة الورق فاضية أو صفر أو فيها حاجة مش رقم صحيح من ١ لـ ٩٦٠</td><td>الورق لازم يكون رقم صحيح من ١ لـ ٩٦٠.</td></tr>
+</table>
+
+<h2>٥. حاجات تستاهل تعرفها</h2>
+<ul>
+<li><b>ستاشر ورقة.</b> ملزمة واحدة، فالبلوك ٤٠ على أ٥ و٦٠ على أ٤.</li>
+<li><b>سبعتاشر ورقة.</b> ملزمتين، لأن الورقة الزيادة محتاجة ملزمة كاملة.</li>
+<li><b>تسعمية وستين.</b> الآخر: ٦٠ ملزمة. و٩٦١ بيترفض.</li>
+<li><b>كتاب طويل.</b> الرصّة بترسم ٢٤ شريط كتير على الآخر، والعدد فوقها بيقول الرقم الحقيقي دايمًا.</li>
+<li><b>لو عملت ريفريش.</b> عدد الورق والمقاس والغلاف والتذهيب بيرجعوا، لأنهم محفوظين في المتصفح ده، والدفتر كمان.</li>
+<li><b>لو مسحت بيانات الموقع.</b> الأوردرات المكتوبة بتروح معاها.</li>
+</ul>
+
+<h2>٦. نصوص الصفحة زي ما هي</h2>
+<ul>
+<li><code>المجلدة 01203151804</code> — شريط فوق.</li>
+<li><code>مجلدة كتب</code> — تحت الاسم.</li>
+<li><code>ورق · ملازم · غلاف</code> — السطر الصغير فوق العنوان.</li>
+<li><code>اكتب عدد الورق والبلوك بيتخيط ملازم كل واحدة ستاشر ورقة. اختار المقاس والغلاف، وزود حروف مذهبة لو عايز، والسعر بيتحسب قبل ما تكتب الأوردر.</code></li>
+<li><code>مجلدة نموذجية: الأغلفة والأسعار والأوردرات سجلات تجريبية في المتصفح ده. مفيش حاجة بتتجليد أو بتتحاسب فعلاً و01203151804 رقم للتواصل بس.</code></li>
+<li><code>الترابيزة</code> — عنوان اللوحة.</li>
+<li><code>مفيش أوردر مكتوب لسه.</code> — لما يكون مفيش أوردرات.</li>
+<li><code>طريقة استخدام تجليد (PDF)</code> — لينك الفوتر.</li>
+<li><code>مجلدة نموذجية: الأغلفة والأسعار والأوردرات سجلات تجريبية في المتصفح ده. مفيش حاجة بتتجليد أو بتتحاسب فعلاً و01203151804 رقم للتواصل فقط.</code> — سطر الفوتر.</li>
+</ul>
+</div>
+
+<footer>
+<p>TAJLEED · bookbindery bench · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804 · sample records only, kept in this browser.</p>
+</footer>
+</div>
+</body>
+</html>
