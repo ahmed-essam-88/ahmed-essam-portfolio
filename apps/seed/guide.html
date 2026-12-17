@@ -81,7 +81,7 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:12px;font-si
 <li><b>Left</b> is 120 minus that sum.</li>
 </ul>
 <p>They are printed as one line at the top of the bed view: <code>Bed width: 120 cm · Used 85 cm · Left 35 cm</code>. Each packet in the list below it repeats its own width, so you can add them up yourself and get the same number.</p>
-<div class="note">The page does not stop you going over. If you add tomato, fava beans and onion sets, that is 50 + 20 + 12 = 82 cm and the line reads <code>Left 38 cm</code>; add onion sets twice over and the line will read a negative number rather than a warning. It is a demo arithmetic, not a planner with rules. The honest reading is that the bed holds 120 cm and the page shows you how far past it you are.</div>
+<div class="note">The bed refuses a packet that does not fit. With tomato, fava beans and onion sets in it, the line reads <code>Left 38 cm</code>; press <code>Add to the bed</code> on cucumber, which wants 40 cm, and the packet stays out and the message under the packets reads <code>The bed has no room for this packet. 82 + 40 cm &gt; 120 cm</code>. The numbers in that message are the used width, the packet's width and the bed's width, so the refusal explains itself. Take a packet out with <code>In the bed</code> and the room comes back.</div>
 
 <h2>5. Worked example, from an empty bed to a reference</h2>
 <ol>
@@ -108,6 +108,7 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:12px;font-si
 <li><b>Switching language.</b> The bed and the plans survive the switch; only the words change. The reference stays Latin.</li>
 <li><b>Clearing site data.</b> Everything goes: the bed, the plans and the language choice.</li>
 <li><b>Months with nothing in them.</b> In July and August almost nothing can be sown, so the list says <code>No packet is sown in this month.</code> That is correct, not a fault.</li>
+<li><b>A packet that does not fit.</b> The bed refuses it and says why, with the three widths in the message. Nothing is added, so the used and left figures do not change.</li>
 </ul>
 
 <hr class="split">
@@ -160,7 +161,7 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:12px;font-si
 <li><b>فاضي</b> هو ١٢٠ ناقص المجموع ده.</li>
 </ul>
 <p>الاتنين بيطبعوا في سطر واحد فوق في شاشة الحوض: <code>عرض الحوض: ١٢٠ سم · متاخد ٨٥ سم · فاضي ٣٥ سم</code>. وكل باكت في اللستة تحت بيكرر عرضه، فتقدر تجمعهم بنفسك وتطلع نفس الرقم.</p>
-<div class="note">الصفحة مش بتمنعك إنك تعدّي. لو ضفت طماطم وفول وبصل، يبقى ٥٠ + ٢٠ + ١٢ = ٨٢ سم والسطر بيقول <code>فاضي ٣٨ سم</code>؛ ولو زوّدت بصل تاني السطر هيوري رقم بالسالب مش تحذير. ده حساب تجريبي، مش مخطط بقواعد. القراية الأمينة إن الحوض بياخد ١٢٠ سم والصفحة بتوريك عدّيت بكام.</div>
+<div class="note">الحوض بيرفض الباكت اللي مش هيدخل. بطماطم وفول وبصل في الحوض، السطر بيقول <code>فاضي ٣٨ سم</code>؛ دوس <code>ضيف للحوض</code> على خيار، اللي عايز ٤٠ سم، والباكت بيفضل برة والرسالة تحت الباكتات بتقول <code>الحوض مفيهوش مكان للباكتة دي. ٨٢ + ٤٠ سم &gt; ١٢٠ سم</code>. الأرقام في الرسالة دي هي العرض المتاخد، وعرض الباكت، وعرض الحوض، فالرفض بيشرح نفسه. شيل باكت بـ<code>في الحوض</code> والمكان بيرجع.</div>
 
 <h2>٥. مثال كامل، من حوض فاضي لحد رقم</h2>
 <ol>
@@ -187,6 +188,7 @@ footer{margin-top:36px;border-top:1px solid var(--line);padding-top:12px;font-si
 <li><b>لو غيّرت اللغة.</b> الحوض والخطط بيفضلوا زي ما هما، الكلام بس اللي بيتغير. والرقم بيفضل لاتيني.</li>
 <li><b>لو مسحت بيانات الموقع.</b> كل حاجة بتروح: الحوض والخطط واختيار اللغة.</li>
 <li><b>شهور مفيهاش حاجة.</b> في يوليو وأغسطس تقريباً مفيش حاجة تنزل، فاللستة بتقول <code>مفيش باكت بينزل الشهر ده.</code> ده صح، مش عيب.</li>
+<li><b>باكت مش هيدخل.</b> الحوض بيرفضه وبيقول ليه، بالعرض التلاتة في الرسالة. مفيش حاجة بتتضاف، فالمتاخد والفاضي مش بيتغيروا.</li>
 </ul>
 </div>
 

@@ -26,6 +26,7 @@ const UI = {
   saved:["Bed saved","الحوض اتحفظ"],
   savedP:["The plan is below and it stays in this browser.","الخطة تحت وبيفضل في المتصفح ده."],
   none:["Nothing in the bed yet.","مفيش حاجة في الحوض لسه."],
+  nofit:["The bed has no room for this packet.","الحوض مفيهوش مكان للباكتة دي."],
   empty:["No packet is sown in this month.","مفيش باكت بينزل الشهر ده."],
   plansH:["Saved plans","الخطط المحفوظة"],
   nonePlan:["No saved plans yet.","مفيش خطط محفوظة لسه."],
@@ -74,7 +75,8 @@ function packetsPage() {
       <div class="mt"><bdi>${num(p.harvest)}</bdi> ${t("days")} · <bdi>${num(p.spaceCm)} ${esc(cm())}</bdi> ${t("space")}</div>
       ${monthStrip(p)}
       <div class="add"><button class="btn${bed.includes(p.id) ? " on" : ""}" data-add="${p.id}" type="button">${bed.includes(p.id) ? t("added") : t("add")}</button></div>
-    </div>`).join("")}</div>`;
+    </div>`).join("")}</div>
+    <div class="err" id="e_add"></div>`;
 }
 function bedPage() {
   const l = plans();
@@ -101,7 +103,17 @@ function render() {
 function bind() {
   document.querySelectorAll("[data-add]").forEach((b) => b.addEventListener("click", () => {
     const id = b.dataset.add;
-    if (bed.includes(id)) bed = bed.filter((x) => x !== id); else bed.push(id);
+    const slot = document.getElementById("e_add");
+    if (bed.includes(id)) { bed = bed.filter((x) => x !== id); }
+    else {
+      const p = pk(id);
+      if (used() + p.spaceCm > PLOT.bedWidthCm) {
+        if (slot) slot.textContent = t("nofit") + " " + num(used()) + " + " + num(p.spaceCm) + " " + cm() + " > " + num(PLOT.bedWidthCm) + " " + cm();
+        return;
+      }
+      bed.push(id);
+    }
+    if (slot) slot.textContent = "";
     localStorage.setItem("seed.bed.v1", JSON.stringify(bed));
     render();
   }));
