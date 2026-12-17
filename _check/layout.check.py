@@ -12,9 +12,27 @@ from cdp import WS
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 PORT = 9521
 BASE = "http://127.0.0.1:3999"
-SITES = "warsha karim salama najjar mahatta nomra dokkan siyana qitaa shagara marad maqha arshif maqam matbaa khiyata furn nazzar masbagha tajleed zugag tali sabgha tibaa makhzan thallaja misaha mizan dabbagh marakib hamam makharta mashgha kahroba samak shabaka mabraz ward balat hallaq".split()
-APPS = "daman safqa taqseem miqdar nawm saqaf lamba jura sandoq moun loom tadhkira till seed zahma qirsh miftah saboora sharit".split()
-ITEMS = [(s, "sites") for s in SITES] + [(a, "apps") for a in APPS]
+def _items():
+    """Derive the item list from the directory so a new item cannot be skipped.
+    An item is a batch build: index.html, guide.html and an app.js carrying the
+    Arabic digit and unit pass, which is the same signature the glass run uses."""
+    out = []
+    for kind in ("sites", "apps"):
+        d = os.path.join(ROOT, kind)
+        if not os.path.isdir(d):
+            continue
+        for name in sorted(os.listdir(d)):
+            base = os.path.join(d, name)
+            if not os.path.isfile(os.path.join(base, "index.html")):
+                continue
+            if not os.path.isfile(os.path.join(base, "guide.html")):
+                continue
+            app = os.path.join(base, "app.js")
+            if not os.path.isfile(app) or "Arabic digit and unit pass" not in open(app, encoding="utf-8").read():
+                continue
+            out.append((name, kind))
+    return out
+ITEMS = _items()
 
 DIR_JS = r"""(()=>{const bad=[];document.querySelectorAll('p,li,div,span,tr,dd,dt,b,strong,em,article,header,footer').forEach(e=>{
   const k=[...e.children];if(k.length<2||k.length>8)return;
