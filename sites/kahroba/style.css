@@ -49,3 +49,5 @@ html[dir="rtl"] body{font-family:"Segoe UI",Tahoma,Arial,sans-serif}
 html[dir="rtl"] h1,html[dir="rtl"] h2,html[dir="rtl"] .brand b{font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-weight:800;text-transform:none}
 html[dir="rtl"] .kick,html[dir="rtl"] .flab,html[dir="rtl"] .strip,html[dir="rtl"] th{font-family:"Segoe UI",Tahoma,Arial,sans-serif;letter-spacing:0}
 @media(max-width:520px){.strip{font-size:9.5px;letter-spacing:.05em;gap:8px}nav a,nav button{font-size:12px;padding:6px 9px}h1{font-size:26px}}
+
+.note{margin:12px 0 0;font-size:12.5px;line-height:1.5;color:#9FB0B8;border-inline-start:3px solid #C0392B;padding:8px 10px;background:#2B333B}

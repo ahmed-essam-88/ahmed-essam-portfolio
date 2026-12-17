@@ -25,6 +25,7 @@
       saved: 'Ticket saved.', deleted: 'Ticket deleted.',
       fnote: 'Sample workshop: the appliances, the breakers and the tickets are demo records kept in this browser. Nothing is wired and nothing is charged, and 01203151804 is a contact number only.',
       fguide: 'How to use KAHROBA (PDF)',
+      note: 'Teaching display, not an installation specification: the cable table assumes PVC insulated copper clipped direct, 30 °C, one circuit. A real installation needs a qualified electrician.',
       aLight: 'Lamps', aSocket: 'Sockets', aAc: 'Air conditioner', aHeater: 'Water heater',
       w: 'W', amps: 'A', mm2: 'mm²', del: 'Delete', unit: 'units', one: 'unit'
     },
@@ -46,6 +47,7 @@
       saved: 'التذكرة اتحفظت.', deleted: 'التذكرة اتحذفت.',
       fnote: 'ورشة تجريبية: الأجهزة والقواطع والتذاكر سجلات تجريبية محفوظة في المتصفح ده. مفيش حاجة بتتوصل ولا فلوس بتتحصل، و01203151804 رقم للتواصل بس.',
       fguide: 'إزاي تستخدم كهربا (PDF)',
+      note: 'عرض تعليمي مش مواصفة تركيب: جدول الكابلات مفترض نحاس معزول PVC ومثبّت مباشر، ٣٠ درجة، دايرة واحدة. والتركيب الحقيقي محتاج كهربائي مؤهل.',
       aLight: 'لمبات', aSocket: 'برايز', aAc: 'تكييف', aHeater: 'سخان',
       w: 'واط', amps: 'أمبير', mm2: 'مم²', del: 'حذف', unit: 'وحدة', one: 'وحدة'
     }
@@ -151,6 +153,7 @@
     el('erun').textContent = t('erun');
     el('fnote').textContent = t('fnote');
     el('fguide').textContent = t('fguide');
+    el('note').textContent = t('note');
 
     var s = '';
     for (var i = 0; i < APPLIANCES.length; i++) {

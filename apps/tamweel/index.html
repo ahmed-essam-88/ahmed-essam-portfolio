@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TAMWEEL · تمويل</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="strip"><span id="stripcontact"></span><span id="stripseason"></span></div>
+  <header class="top">
+    <a class="brand" href="#/"><b id="brandname">TAMWEEL</b><span id="brandsub">instalment plan</span></a>
+    <nav>
+      <a href="#/" id="navplan">Plan</a>
+      <a href="#/sheets" id="navsheets">Sheets</a>
+      <a href="guide.html" id="navguide">Guide</a>
+      <button type="button" id="lang">العربية</button>
+    </nav>
+  </header>
+
+  <section id="plan">
+    <p class="kick" id="kicker"></p>
+    <h1 id="h1"></h1>
+    <p class="lead" id="lead"></p>
+    <p class="sample" id="sample"></p>
+
+    <div class="pane">
+      <svg id="bar" viewBox="0 0 320 120" role="img" aria-labelledby="barlbl">
+        <title id="barlbl">Plan bar</title>
+        <g id="barg"></g>
+      </svg>
+      <p class="chip" id="chipline"></p>
+      <p class="legend" id="legend"></p>
+    </div>
+
+    <div class="card">
+      <label class="flab" for="amt" id="lamt"></label>
+      <input type="text" inputmode="numeric" id="amt" value="20000">
+      <p class="err" id="eamt" hidden></p>
+
+      <label class="flab" for="mon" id="lmon"></label>
+      <input type="text" inputmode="numeric" id="mon" value="12">
+      <p class="err" id="emon" hidden></p>
+
+      <label class="flab" for="rate" id="lrate"></label>
+      <input type="text" inputmode="numeric" id="rate" value="15">
+      <p class="err" id="erate" hidden></p>
+
+      <button type="button" class="go" id="go">Work out the plan and save a sheet</button>
+      <p class="ok" id="msg" hidden></p>
+    </div>
+
+    <div class="figs">
+      <div class="fig"><p class="flab" id="fmonthly"></p><b id="vmonthly">0</b></div>
+      <div class="fig"><p class="flab" id="finterest"></p><b id="vinterest">0</b></div>
+      <div class="fig"><p class="flab" id="ftotal"></p><b id="vtotal">0</b></div>
+    </div>
+  </section>
+
+  <section id="sheets" hidden>
+    <h2 id="th2"></h2>
+    <p class="empty" id="tempty"></p>
+    <table id="ttable" hidden>
+      <thead><tr>
+        <th id="hRef"></th><th id="hAmt"></th><th id="hMon"></th><th id="hRate"></th>
+        <th id="hMonthly"></th><th id="hInterest"></th><th id="hTotal"></th><th id="hDay"></th><th></th>
+      </tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p><span id="fname">احمد عصام محمد توفيق حسن</span> · 01203151804 · <a href="https://wa.me/201203151804" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p id="fnote"></p>
+    <p><a href="guide.html" id="fguide"></a></p>
+  </footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
