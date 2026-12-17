@@ -1,0 +1,401 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>SIYANA — complete usage guide</title>
+<style>
+@page{size:A4;margin:15mm}
+body{font:11.5px/1.6 "Helvetica Neue",Arial,sans-serif;color:#33291C;max-width:820px;margin:0 auto;padding:20px;font-variant-numeric:tabular-nums;background:#fff}
+h1{font:700 24px/1.2 Georgia,serif;margin:0 0 4px;text-transform:uppercase}
+h2{font:700 15px/1.2 Georgia,serif;margin:18px 0 6px;border-bottom:2px solid #33291C;padding-bottom:3px;page-break-after:avoid;text-transform:uppercase}
+h3{font:700 11px/1.3 "Courier New",monospace;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.12em;color:#B94A22;page-break-after:avoid}
+.k{font:700 10px/1 "Courier New",monospace;letter-spacing:.18em;text-transform:uppercase;color:#B94A22}
+ol,ul{margin:5px 0 0;padding-inline-start:18px}li{margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin-top:6px;font-size:10.5px}
+th,td{border:1px solid #C9B994;padding:4px 6px;text-align:start;vertical-align:top}
+th{background:#E7DBBF}
+code{font:600 10.5px/1.4 ui-monospace,monospace;background:#F2E9D5;padding:1px 4px}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.box{border:1px solid #C9B994;border-inline-start:5px solid #6E7F33;background:#F7F2E4;padding:8px 10px;margin:10px 0}
+.warn{border-inline-start-color:#B94A22;background:#FBEFE3}
+footer{margin-top:18px;border-top:3px double #33291C;padding-top:8px;font-size:10.5px;color:#6B5A44}
+.pb{page-break-before:always}
+</style></head><body>
+<p class="k">SIYANA · complete usage guide · version 2026-12-17</p>
+<h1>SIYANA — every control in the appliance service manual</h1>
+<p>SIYANA is written as a service manual for six household appliances. Each appliance is a chapter with a figure, a symptom table that names the likely part and its price, a parts list, and a service-interval calculator. A call-out form books a technician visit and prints a reference number, and a calls page keeps every visit in this browser with a status trail. This guide names every control in the order you meet it, gives the exact wording of every refusal, and walks two complete jobs with real numbers.</p>
+<div class="box"><b>Everything here is a demo.</b> Appliances, prices and call-outs are sample records kept in this browser. No payment is taken and no technician visits. <b>01203151804</b> is a contact number printed in the strip and the footer, not a payment target.</div>
+
+<h2>1 · The screens, in order</h2>
+<h3>1.1 The strip and the header</h3>
+<ul>
+<li>The black strip carries <b>Service line 01203151804</b> and <b>home appliance service manual</b> (<b>خط الصيانة 01203151804</b>, <b>دليل صيانة الأجهزة المنزلية</b>).</li>
+<li>The wordmark is <b>SIYANA</b> with <b>دليل صيانة الأجهزة</b> under it. It links back to the contents page.</li>
+<li>Five links: <b>Contents</b>, <b>Call-out</b>, <b>My calls</b>, <b>Notes</b>, <b>Guide</b> (<b>الفهرس</b>, <b>زيارة فني</b>, <b>زياراتي</b>, <b>ملاحظات</b>, <b>دليل</b>). The link for the page you are on gets a rust underline.</li>
+<li>The <b>العربية</b> button switches the whole site to Arabic and back to <b>English</b>. The choice is stored and survives a reload.</li>
+</ul>
+<h3>1.2 The contents page</h3>
+<ul>
+<li>A kicker line: <b>operating instructions · domestic appliances · edition 4</b>, then the headline <b>Keep the house running.</b> with <b>a service manual for six appliances</b> underneath.</li>
+<li>A lead paragraph, then the sample note in a rust-bordered box headed <b>Sample</b>.</li>
+<li>The section <b>§ Contents</b> holds six chapter cards, each with a roman numeral, the appliance name, the other language's name, and a figure line. Clicking a card opens that chapter.</li>
+<li>The six chapters in order: <b>I Washing machine</b> (غسالة أوتوماتيك), <b>II Refrigerator</b> (ثلاجة), <b>III Water heater</b> (سخان مياه), <b>IV Cooker</b> (بوتاجاز), <b>V Air conditioner</b> (مكيف), <b>VI Microwave</b> (ميكروويف).</li>
+</ul>
+<h3>1.3 A chapter page</h3>
+<ul>
+<li>The kicker reads <b>chapter II · fig. 2 — circuit and thermostat</b>. The headline is the appliance name, with <b>قسم ٢ من ستة</b> style text underneath in Arabic and the Arabic name underneath in English.</li>
+<li>A figure box: a line drawing of the appliance with the caption <b>fig. 2 — circuit and thermostat · fig. II</b>.</li>
+<li><b>1. Symptom table</b> — a paragraph, then a five-column table: <b>Symptom</b>, <b>Likely part</b>, <b>Part no.</b>, <b>Part price</b>, and a <b>Pick</b> button on each row.</li>
+<li>The estimate box under the table. Empty, it reads <b>Pick a symptom above and the estimate appears here.</b> After a pick it reads <b>Estimate for the picked symptom</b>, the part name with the total, and the three lines <b>Part</b>, <b>Labour</b>, <b>Inspection fee</b>.</li>
+<li><b>2. Parts list</b> — the same parts as a three-column price list: <b>Part no.</b>, <b>Likely part</b>, <b>Part price</b>, under the line <b>Prices in Egyptian pounds, part only. Labour is 120 EGP per visit and the inspection fee is 60 EGP.</b></li>
+<li><b>3. Service interval</b> — the paragraph, a text field labelled <b>Last service date</b> with the placeholder <b>dd/mm/yyyy</b>, the <b>Save date</b> button, and an output line.</li>
+<li>Two buttons at the foot: <b>Book a visit for this appliance</b> and <b>All chapters</b>.</li>
+</ul>
+<h3>1.4 The call-out form</h3>
+<ul>
+<li>Kicker <b>form 7 · technician call-out</b>, headline <b>Call-out form</b>, and the line <b>Fill the six fields. The reference number is printed on the confirmation and kept in this browser.</b></li>
+<li>Seven controls in two columns: <b>Appliance</b>, <b>Symptom</b>, <b>Your name</b>, <b>Phone</b>, <b>Address</b> (full width), <b>Day</b>, <b>Time slot</b>. Every one starts on <b>Choose…</b>.</li>
+<li>Each control has its own red error line under it. The buttons are <b>Send the call-out</b> and <b>All chapters</b>.</li>
+</ul>
+<h3>1.5 The confirmation</h3>
+<ul>
+<li>Kicker <b>confirmation · Reference SIY-26-0001</b>, headline <b>Call-out logged</b>, and the line <b>The reference is below. Keep it: the notes page explains what it means.</b></li>
+<li>A green box with <b>Reference</b>, the number, then the appliance, the symptom, the day and slot, and the total.</li>
+<li>Two buttons: <b>See my calls</b> and <b>Book another</b>.</li>
+</ul>
+<h3>1.6 My calls</h3>
+<ul>
+<li>Headline <b>My calls</b> and the line <b>Every call-out saved in this browser, newest first.</b></li>
+<li>With nothing saved, a dashed box reads <b>No calls yet. Book one from any chapter.</b> and a <b>Call-out form</b> button sits below it.</li>
+<li>Each call is a card: the reference and the status, the appliance and the symptom, then the day, the slot, the name, the phone and the address, then a three-step trail <b>Logged</b> → <b>Technician on the way</b> → <b>Finished</b>.</li>
+<li>Under the trail, a dashed rust box headed <b>Demo control: this only moves the status inside this browser.</b> with the <b>Move status</b> button and the <b>Cancel</b> button.</li>
+<li>A <b>Call-out form</b> button sits at the bottom of the page.</li>
+</ul>
+<h3>1.7 Notes</h3>
+<ul>
+<li>Five questions, each opening in place: <b>What is the reference number?</b>, <b>How is the total worked out?</b>, <b>Where are my dates and calls kept?</b>, <b>What if the appliance is not in the six chapters?</b>, <b>Can I cancel a call?</b>.</li>
+<li>The sample note repeats at the foot of the page.</li>
+</ul>
+
+<h2>2 · The symptom table, appliance by appliance</h2>
+<table>
+<tr><th>Chapter</th><th>Symptom</th><th>Likely part</th><th>Part no.</th><th>Part price</th><th>With labour and fee</th></tr>
+<tr><td>I Washing machine</td><td>Water will not drain</td><td>Drain pump</td><td>WM-PMP-14</td><td>260</td><td>440</td></tr>
+<tr><td>I Washing machine</td><td>Drum roars when spinning</td><td>Drum bearing set</td><td>WM-BRG-08</td><td>420</td><td>600</td></tr>
+<tr><td>I Washing machine</td><td>Machine walks across the floor</td><td>Shock absorbers</td><td>WM-ABS-22</td><td>340</td><td>520</td></tr>
+<tr><td>II Refrigerator</td><td>Fridge is not cold</td><td>Gas charge</td><td>RF-GAS-01</td><td>450</td><td>630</td></tr>
+<tr><td>II Refrigerator</td><td>Ice builds up in the freezer</td><td>Thermostat</td><td>RF-THR-31</td><td>380</td><td>560</td></tr>
+<tr><td>II Refrigerator</td><td>Water pools at the bottom</td><td>Drain hose</td><td>RF-HSE-09</td><td>120</td><td>300</td></tr>
+<tr><td>III Water heater</td><td>Water stays cold</td><td>Heating element</td><td>WH-ELM-40</td><td>300</td><td>480</td></tr>
+<tr><td>III Water heater</td><td>It trips after a minute</td><td>Safety thermostat</td><td>WH-THR-12</td><td>240</td><td>420</td></tr>
+<tr><td>III Water heater</td><td>It leaks from below</td><td>Tank gasket</td><td>WH-GSK-07</td><td>380</td><td>560</td></tr>
+<tr><td>IV Cooker</td><td>A burner will not light</td><td>Burner head</td><td>CK-BRN-05</td><td>150</td><td>330</td></tr>
+<tr><td>IV Cooker</td><td>Oven does not heat</td><td>Oven valve</td><td>CK-VLV-18</td><td>320</td><td>500</td></tr>
+<tr><td>IV Cooker</td><td>It cuts out while cooking</td><td>Thermocouple</td><td>CK-TCP-02</td><td>180</td><td>360</td></tr>
+<tr><td>V Air conditioner</td><td>It cools weakly</td><td>Refrigerant charge</td><td>AC-GAS-11</td><td>400</td><td>580</td></tr>
+<tr><td>V Air conditioner</td><td>Water sprays from the indoor unit</td><td>Condensate pump</td><td>AC-PMP-16</td><td>220</td><td>400</td></tr>
+<tr><td>V Air conditioner</td><td>It clicks and rattles</td><td>Blower blade</td><td>AC-BLD-03</td><td>190</td><td>370</td></tr>
+<tr><td>VI Microwave</td><td>It runs but does not heat</td><td>Magnetron</td><td>MW-MAG-01</td><td>520</td><td>700</td></tr>
+<tr><td>VI Microwave</td><td>The display is dead</td><td>Control board</td><td>MW-BRD-24</td><td>430</td><td>610</td></tr>
+<tr><td>VI Microwave</td><td>The plate does not turn</td><td>Turntable motor</td><td>MW-MTR-06</td><td>160</td><td>340</td></tr>
+</table>
+<p>The last column is always the part price plus <b>120</b> labour plus <b>60</b> inspection fee. Every row in the table above was read from the running site.</p>
+
+<h2>3 · The service-interval calculator</h2>
+<h3>3.1 What the field takes</h3>
+<ul>
+<li><b>Last service date</b> is a text field, not a date picker, so the wording never changes with the browser. In English the placeholder is <b>dd/mm/yyyy</b>; in Arabic it is <b>يوم/شهر/سنة</b>.</li>
+<li>Type the day, a slash, the month, a slash, the year. <code>15/01/2026</code> is the fifteenth of January 2026. Arabic-Indic digits are accepted too: <code>١٥/٠١/٢٠٢٦</code> reads as the same date.</li>
+<li>Any format other than day/month/year is refused, and so is a date that does not exist. <code>31/02/2026</code> is refused because February 2026 has 28 days.</li>
+</ul>
+<h3>3.2 What the button does</h3>
+<ul>
+<li><b>Save date</b> checks the field. If it is empty or unreadable, the output line is replaced by <b>Write a date first.</b> and nothing is saved.</li>
+<li>If the date reads, the output becomes <b>Next service due: 15/01/2027 · 29 days left</b>, then <b>every 12 months</b>, then <b>Saved in this browser.</b> in green.</li>
+<li>The date is stored under the appliance's own key, so each chapter remembers its own last service and no chapter overwrites another.</li>
+<li>The next date is the last service date plus the interval for that appliance: <b>12 months</b> for the washing machine, refrigerator, water heater, cooker and microwave, and <b>6 months</b> for the air conditioner.</li>
+<li>Month-end is handled by the calendar, not by adding 30 days: a last service on 31/01/2026 with a 12-month interval falls due on 31/01/2027, and 31/08/2026 with a 6-month interval falls due on 28/02/2027.</li>
+<li>The count reads <b>days left</b> while the date is ahead, <b>due today</b> on the day itself, and <b>days overdue</b> in rust after it.</li>
+<li>Reopening the chapter shows the saved date in the field, written day/month/year, and the saved output is recomputed fresh, so the day count is never stale.</li>
+</ul>
+<h3>3.3 The four states, with the exact text</h3>
+<table>
+<tr><th>State</th><th>Output line</th></tr>
+<tr><td>Nothing saved</td><td>every 12 months</td></tr>
+<tr><td>Saved, date ahead</td><td>Next service due: 15/01/2027 · 29 days left / every 12 months / Saved in this browser.</td></tr>
+<tr><td>Saved, date is today</td><td>Next service due: … · due today</td></tr>
+<tr><td>Saved, date behind</td><td>Next service due: … · 12 days overdue (in rust)</td></tr>
+<tr><td>Empty or unreadable field</td><td>Write a date first.</td></tr>
+</table>
+
+<h2>4 · The call-out form, field by field</h2>
+<p>Nothing is sent anywhere. The form writes one record into this browser and prints a reference. The rules below are the ones the page actually applies; each error appears in red under its own control, and the form does not submit while any of them is showing.</p>
+<table>
+<tr><th>Field</th><th>Rule</th><th>Exact error</th></tr>
+<tr><td><b>Appliance</b></td><td>One of the six chapters</td><td>Pick an appliance.</td></tr>
+<tr><td><b>Symptom</b></td><td>One of the three symptoms of the chosen appliance</td><td>Pick the symptom.</td></tr>
+<tr><td><b>Your name</b></td><td>At least 3 characters after trimming</td><td>Write your name, at least 3 letters.</td></tr>
+<tr><td><b>Phone</b></td><td>Exactly 11 digits, starting 01, third digit 0, 1, 2 or 5</td><td>Write 11 digits starting 01.</td></tr>
+<tr><td><b>Address</b></td><td>At least 10 characters after trimming</td><td>Write the address, at least 10 letters.</td></tr>
+<tr><td><b>Day</b></td><td>One of the next five days</td><td>Pick a day.</td></tr>
+<tr><td><b>Time slot</b></td><td>Morning, afternoon or evening</td><td>Pick a time slot.</td></tr>
+</table>
+<h3>4.1 How the symptom list behaves</h3>
+<ul>
+<li><b>Symptom</b> starts on <b>Choose…</b> and stays that way until an appliance is chosen.</li>
+<li>Changing <b>Appliance</b> rebuilds the symptom list from that chapter and clears any earlier symptom, so a washing-machine symptom can never be attached to a refrigerator call.</li>
+<li>Arriving from a chapter's <b>Book a visit for this appliance</b> button fills the appliance, and fills the symptom too when a symptom was picked on that chapter.</li>
+</ul>
+<h3>4.2 The day and slot lists</h3>
+<ul>
+<li><b>Day</b> offers the next five days, tomorrow first, written as the weekday and the date: <b>Sunday 20/12/2026</b>. Past days are not offered.</li>
+<li><b>Time slot</b> offers <b>Morning, 9 to 12</b>, <b>Afternoon, 12 to 4</b> and <b>Evening, 4 to 7</b> (Arabic: <b>صباحاً، ٩ لـ ١٢</b>, <b>بعد الضهر، ١٢ لـ ٤</b>, <b>بالليل، ٤ لـ ٧</b>).</li>
+</ul>
+<h3>4.3 What the confirmation contains</h3>
+<ul>
+<li>The reference is <b>SIY-</b>, the last two digits of the year, a dash, and four digits counting the calls already saved in this browser. The first call is <b>SIY-26-0001</b>, the second <b>SIY-26-0002</b>. A cancelled call keeps its number and is still counted, so two calls never share a reference.</li>
+<li>The box repeats the appliance, the symptom, the weekday and date, the slot, and the total with labour and fee.</li>
+<li>The record saved in the browser holds the reference, the appliance, the symptom index, the name, the phone, the address, the day, the slot, the status <b>new</b> and the moment it was logged.</li>
+</ul>
+
+<h2>5 · Worked example one: a refrigerator that is not cold</h2>
+<ol>
+<li>Open <b>Contents</b>, click the card <b>II Refrigerator</b>. The chapter kicker reads <b>chapter II · fig. 2 — circuit and thermostat</b>.</li>
+<li>In <b>1. Symptom table</b>, the first row is <b>Fridge is not cold</b> / <b>Gas charge</b> / <b>RF-GAS-01</b> / <b>450 EGP</b>. Click <b>Pick</b>.</li>
+<li>The estimate box becomes <b>Gas charge · 630 EGP</b>, with <b>Part: 450 · Labour: 120 · Inspection fee: 60</b>. That is 450 + 120 + 60.</li>
+<li>In <b>3. Service interval</b>, type <code>15/01/2026</code> and press <b>Save date</b>. The output reads <b>Next service due: 15/01/2027 · 29 days left</b>, <b>every 12 months</b>, <b>Saved in this browser.</b></li>
+<li>Press <b>Book a visit for this appliance</b>. The form opens with <b>Refrigerator</b> chosen and <b>Fridge is not cold</b> chosen.</li>
+<li>Type the name <b>Ahmed Essam</b>, the phone <b>01203151804</b>, and the address <b>12 شارع سعد زغلول، العطارين، الدور 3</b>. Choose <b>Sunday 20/12/2026</b> and <b>Afternoon, 12 to 4</b>.</li>
+<li>Press <b>Send the call-out</b>. The confirmation reads <b>SIY-26-0001</b>, <b>Refrigerator · Fridge is not cold</b>, <b>Sunday 20/12/2026 · Afternoon, 12 to 4</b>, <b>Total: 630 EGP</b>.</li>
+<li>Press <b>See my calls</b>. One card is listed: <b>SIY-26-0001 · Logged</b>, the trail shows <b>Logged</b> filled and the other two empty, and the demo box offers <b>Move status</b> and <b>Cancel</b>.</li>
+<li>Press <b>Move status</b> once: the card reads <b>SIY-26-0001 · Technician on the way</b> and two trail steps are filled. Press it again: <b>SIY-26-0001 · Finished</b>, all three filled, and the demo box is gone.</li>
+</ol>
+<div class="box"><b>What this example proves.</b> The estimate equals part plus 120 plus 60; the interval lands exactly twelve months on; the reference is the first of the year; and the status only moves forward, with the demo controls disappearing once a call is finished.</div>
+
+<h2>6 · Worked example two: a water heater that trips</h2>
+<ol>
+<li>Open chapter <b>III Water heater</b>. The symptom table lists <b>Water stays cold</b> / <b>Heating element</b> / <b>WH-ELM-40</b> / <b>300 EGP</b>, <b>It trips after a minute</b> / <b>Safety thermostat</b> / <b>WH-THR-12</b> / <b>240 EGP</b>, and <b>It leaks from below</b> / <b>Tank gasket</b> / <b>WH-GSK-07</b> / <b>380 EGP</b>.</li>
+<li>Pick <b>It trips after a minute</b>. The estimate reads <b>Safety thermostat · 420 EGP</b>: 240 + 120 + 60.</li>
+<li>Press <b>Book a visit for this appliance</b>. The form opens on <b>Water heater</b> with <b>It trips after a minute</b> already chosen.</li>
+<li>Press <b>Send the call-out</b> with everything empty. Seven errors appear at once, in this order: <b>Pick an appliance.</b> (not shown here, because the appliance is filled), <b>Pick the symptom.</b> (not shown, filled too), <b>Write your name, at least 3 letters.</b>, <b>Write 11 digits starting 01.</b>, <b>Write the address, at least 10 letters.</b>, <b>Pick a day.</b>, <b>Pick a time slot.</b></li>
+<li>Type the name <b>Ahmed Essam</b>, the phone <b>01203151804</b>, the address <b>١٢ شارع سعد زغلول، العطارين، الدور ٣</b>, the day <b>Monday 21/12/2026</b> and the slot <b>Morning, 9 to 12</b>.</li>
+<li>Press <b>Send the call-out</b>. The confirmation reads <b>SIY-26-0002</b>, <b>Water heater · It trips after a minute</b>, <b>Monday 21/12/2026 · Morning, 9 to 12</b>, <b>Total: 420 EGP</b>.</li>
+<li>Open <b>My calls</b>. The new card is first, above <b>SIY-26-0001</b>, because the list is newest first.</li>
+<li>On <b>SIY-26-0002</b>, press <b>Cancel</b>. The card reads <b>SIY-26-0002 · Cancelled</b>, the trail is cleared, and the demo box is gone. The reference is still shown.</li>
+<li>Book a third call: the reference is <b>SIY-26-0003</b>, not <b>SIY-26-0002</b>, because the cancelled call keeps its number.</li>
+</ol>
+
+<h2>7 · The calls page and the demo controls</h2>
+<ul>
+<li>The list is newest first. Each card carries the reference, the status, the appliance and symptom, the day, the slot, the name, the phone and the address.</li>
+<li>The three-step trail fills from the left: <b>Logged</b>, then <b>Technician on the way</b>, then <b>Finished</b>.</li>
+<li><b>Move status</b> moves a call one step forward and never back. On a call that is <b>Finished</b> or <b>Cancelled</b> the whole demo box disappears, so no button can move it again.</li>
+<li><b>Cancel</b> marks the call <b>Cancelled</b>, clears the trail and keeps the card in the list with its reference.</li>
+<li>The demo box is labelled as a demo in the page itself: <b>Demo control: this only moves the status inside this browser.</b> It writes nothing outside this browser and nothing outside this site's own record.</li>
+</ul>
+
+<h2>8 · Edge cases, and what happens</h2>
+<ul>
+<li><b>Phone with letters or spaces.</b> Refused: <b>Write 11 digits starting 01.</b> The field takes digits only in the check, so <code>0123 456 7890</code> and <code>+201203151804</code> are both refused.</li>
+<li><b>Name of two letters.</b> Refused: <b>Write your name, at least 3 letters.</b></li>
+<li><b>Address of nine letters.</b> Refused: <b>Write the address, at least 10 letters.</b></li>
+<li><b>A day that passed while the form was open.</b> The list is rebuilt from the clock each time the page is opened, so yesterday cannot be offered. If the form has been open across midnight, the day you picked is still accepted as picked; reloading the page refreshes the list.</li>
+<li><b>Two chapters, two intervals.</b> Saving a date in the washing machine chapter does not touch the refrigerator chapter; each appliance keeps its own date.</li>
+<li><b>A date in the future.</b> It is accepted and the next service is worked out from it. The manual does not police what you typed; it only refuses text it cannot read as a real date.</li>
+<li><b>Clearing site data.</b> The saved dates and every call are deleted with it. There is no account and no copy anywhere else.</li>
+<li><b>A second browser or a private window.</b> It starts with no dates and no calls: the records live in one browser only.</li>
+<li><b>The Arabic view.</b> Every label, error, placeholder, option and figure caption is Arabic, and the layout runs right to left. Codes such as <b>WM-PMP-14</b> and <b>SIY-26-0001</b> stay in Latin letters and digits because they are identifiers, and they are wrapped so right-to-left text cannot reverse them.</li>
+<li><b>A narrow screen.</b> At 390 pixels wide every table becomes a stack of cards: one field per line, each with its own small label, so no value wraps mid-word and nothing scrolls sideways.</li>
+</ul>
+
+<div class="pb"></div>
+<div class="ar">
+<p class="k">صيانة · دليل الاستخدام الكامل · إصدار ٢٠٢٦-١٢-١٧</p>
+<h1>صيانة — كل زرار في دليل صيانة الأجهزة</h1>
+<p>صيانة مكتوب على شكل دليل صيانة لست أجهزة منزلية. كل جهاز فصل فيه رسمة، وجدول أعراض بيقول القطعة المتوقعة وسعرها، ولستة قطع، وحاسبة لميعاد الصيانة. واستمارة الزيارة بتحجز زيارة فني وبتطلع رقم، وصفحة زياراتي بتحفظ كل زيارة في المتصفح ده مع مسار الحالة. الدليل ده بيسمّي كل زرار بالترتيب اللي هتقابله، وبيقول نص كل رسالة رفض بالحرف، وبيشرح شغلانتين كاملين بأرقام حقيقية.</p>
+<div class="box"><b>كل حاجة هنا نموذج.</b> الأجهزة والأسعار وطلبات الزيارة سجلات تجريبية في المتصفح ده. مفيش فلوس بتتحصل ومفيش فني بييجي. و<b>01203151804</b> رقم للتواصل مطبوع في الشريط والفوتر، مش وسيلة دفع.</div>
+
+<h2>١ · الشاشات بالترتيب</h2>
+<h3>١.١ الشريط والهيدر</h3>
+<ul>
+<li>الشريط الأسود فيه <b>خط الصيانة 01203151804</b> و<b>دليل صيانة الأجهزة المنزلية</b>.</li>
+<li>الاسم <b>SIYANA</b> وتحته <b>دليل صيانة الأجهزة</b>، وبيرجعك لصفحة الفهرس.</li>
+<li>خمس لينكات: <b>الفهرس</b>، <b>زيارة فني</b>، <b>زياراتي</b>، <b>ملاحظات</b>، <b>دليل</b>. اللينك بتاع الصفحة اللي انت فيها بياخد خط أحمر تحته.</li>
+<li>زرار <b>العربية</b> بيحوّل الموقع كله لعربي وبيرجع <b>English</b>. الاختيار بيتحفظ وبيفضل بعد ما تعمل ريفريش.</li>
+</ul>
+<h3>١.٢ صفحة الفهرس</h3>
+<ul>
+<li>سطر فوق: <b>تعليمات التشغيل · أجهزة منزلية · إصدار ٤</b>، وبعده العنوان <b>خلّي البيت شغّال.</b> وتحته <b>دليل صيانة لست أجهزة</b>.</li>
+<li>فقرة تعريف، وبعدها ملاحظة النموذج في بوكس أحمر مكتوب عليه <b>نموذج</b>.</li>
+<li>قسم <b>§ الفهرس</b> فيه ست كروت، كل كارت فيه رقم الفصل، واسم الجهاز، وسطر الرسمة. الكارت بيفتح الفصل.</li>
+<li>الفصول بالترتيب: <b>١ غسالة أوتوماتيك</b>، <b>٢ ثلاجة</b>، <b>٣ سخان مياه</b>، <b>٤ بوتاجاز</b>، <b>٥ مكيف</b>، <b>٦ ميكروويف</b>.</li>
+</ul>
+<h3>١.٣ صفحة الفصل</h3>
+<ul>
+<li>السطر العلوي: <b>فصل ٢ · شكل ٢ — الدايرة والترموستات</b>. والعنوان اسم الجهاز، وتحته <b>قسم ٢ من ستة</b>.</li>
+<li>بوكس الرسمة: رسم بالخطوط للجهاز، وتحته <b>شكل ٢ — الدايرة والترموستات</b>.</li>
+<li><b>١. جدول الأعراض</b> — فقرة، وبعدها جدول بخمس أعمدة: <b>العرض</b>، <b>القطعة المتوقعة</b>، <b>رقم القطعة</b>، <b>سعر القطعة</b>، وزرار <b>اختار</b> في كل صف.</li>
+<li>بوكس التقدير تحت الجدول. وهو فاضي مكتوب فيه <b>اختار عرض من فوق والتقدير هيظهر هنا.</b> وبعد ما تختار بيبقى <b>تقدير العرض المختار</b>، واسم القطعة مع الإجمالي، وتلات سطور: <b>القطعة</b>، <b>المصنعية</b>، <b>رسوم الكشف</b>.</li>
+<li><b>٢. لستة القطع</b> — نفس القطع في لستة أسعار بتلات أعمدة: <b>رقم القطعة</b>، <b>القطعة المتوقعة</b>، <b>سعر القطعة</b>، وتحتها سطر <b>الأسعار بالجنيه المصري، القطعة بس. المصنعية ١٢٠ جنيه للزيارة ورسوم الكشف ٦٠ جنيه.</b></li>
+<li><b>٣. ميعاد الصيانة</b> — فقرة، وخانة نص مكتوب عليها <b>تاريخ آخر صيانة</b> والـ placeholder بتاعها <b>يوم/شهر/سنة</b>، وزرار <b>سجّل التاريخ</b>، وسطر النتيجة.</li>
+<li>زرارين تحت: <b>احجز زيارة للجهاز ده</b> و<b>كل الفصول</b>.</li>
+</ul>
+<h3>١.٤ استمارة الزيارة</h3>
+<ul>
+<li>سطر فوق: <b>استمارة ٧ · زيارة فني</b>، والعنوان <b>طلب زيارة</b>، والسطر <b>املا الست خانات. رقم الطلب بيطلع في التأكيد وبيتحفظ في المتصفح ده.</b></li>
+<li>سبع خانات في عمودين: <b>الجهاز</b>، <b>العرض</b>، <b>اسمك</b>، <b>التليفون</b>، <b>العنوان</b> (بعرض الصفحة)، <b>اليوم</b>، <b>الميعاد</b>. كلهم بيبدأوا على <b>اختار…</b>.</li>
+<li>كل خانة ليها سطر خطأ أحمر تحتها. والزرارين: <b>ابعت طلب الزيارة</b> و<b>كل الفصول</b>.</li>
+</ul>
+<h3>١.٥ صفحة التأكيد</h3>
+<ul>
+<li>سطر فوق: <b>تأكيد · الرقم SIY-26-0001</b>، والعنوان <b>الزيارة اتسجلت</b>، والسطر <b>الرقم تحت. احتفظ بيه: صفحة الملاحظات بتشرح معناه.</b></li>
+<li>بوكس أخضر فيه <b>الرقم</b>، والرقم، وبعده الجهاز والعرض واليوم والميعاد والإجمالي.</li>
+<li>زرارين: <b>شوف زياراتي</b> و<b>احجز تاني</b>.</li>
+</ul>
+<h3>١.٦ زياراتي</h3>
+<ul>
+<li>العنوان <b>زياراتي</b> والسطر <b>كل زيارة محفوظة في المتصفح ده، الأحدث الأول.</b></li>
+<li>ولو مفيش حاجة محفوظة، بوكس بخط متقطع مكتوب فيه <b>مفيش زيارات لسه. احجز من أي فصل.</b> وتحته زرار <b>طلب زيارة</b>.</li>
+<li>كل زيارة كارت: الرقم والحالة، والجهاز والعرض، وبعدهم اليوم والميعاد والاسم والتليفون والعنوان، وبعدهم مسار بتلات خطوات <b>متسجل</b> ← <b>الفني في الطريق</b> ← <b>خلصت</b>.</li>
+<li>وتحت المسار بوكس أحمر بخط متقطع مكتوب فيه <b>زر تجريبي: بيحرّك الحالة جوه المتصفح ده بس.</b> ومعاه زرار <b>حرّك الحالة</b> وزرار <b>إلغاء</b>.</li>
+<li>وزرار <b>طلب زيارة</b> في آخر الصفحة.</li>
+</ul>
+<h3>١.٧ ملاحظات</h3>
+<ul>
+<li>خمس أسئلة، كل واحد بيتفتح في مكانه: <b>رقم الطلب إيه؟</b>، <b>الإجمالي بيتحسب إزاي؟</b>، <b>تواريخي وزياراتي بتتحفظ فين؟</b>، <b>لو الجهاز مش في الست فصول؟</b>، <b>أقدر ألغي زيارة؟</b>.</li>
+<li>وملاحظة النموذج بتتكرر في آخر الصفحة.</li>
+</ul>
+
+<h2>٢ · جدول الأعراض، جهاز جهاز</h2>
+<table>
+<tr><th>الفصل</th><th>العرض</th><th>القطعة المتوقعة</th><th>رقم القطعة</th><th>سعر القطعة</th><th>مع المصنعية والكشف</th></tr>
+<tr><td>١ غسالة أوتوماتيك</td><td>المياه مش بتصرف</td><td>طلمبة الطرد</td><td>WM-PMP-14</td><td>٢٦٠</td><td>٤٤٠</td></tr>
+<tr><td>١ غسالة أوتوماتيك</td><td>الحلة بتلف بصوت عالي</td><td>رولمان بلي الحلة</td><td>WM-BRG-08</td><td>٤٢٠</td><td>٦٠٠</td></tr>
+<tr><td>١ غسالة أوتوماتيك</td><td>الغسالة بترج جامد</td><td>المساعدين</td><td>WM-ABS-22</td><td>٣٤٠</td><td>٥٢٠</td></tr>
+<tr><td>٢ ثلاجة</td><td>مش بتبرد</td><td>شحنة فريون</td><td>RF-GAS-01</td><td>٤٥٠</td><td>٦٣٠</td></tr>
+<tr><td>٢ ثلاجة</td><td>التلج بيزيد في الفريزر</td><td>الترموستات</td><td>RF-THR-31</td><td>٣٨٠</td><td>٥٦٠</td></tr>
+<tr><td>٢ ثلاجة</td><td>المية بتنقط جوه</td><td>خرطوم التصريف</td><td>RF-HSE-09</td><td>١٢٠</td><td>٣٠٠</td></tr>
+<tr><td>٣ سخان مياه</td><td>المية ساقعة</td><td>الهيتر</td><td>WH-ELM-40</td><td>٣٠٠</td><td>٤٨٠</td></tr>
+<tr><td>٣ سخان مياه</td><td>بتفصل بسرعة</td><td>ترموستات أمان</td><td>WH-THR-12</td><td>٢٤٠</td><td>٤٢٠</td></tr>
+<tr><td>٣ سخان مياه</td><td>بتسرب من تحت</td><td>جاكت السخان</td><td>WH-GSK-07</td><td>٣٨٠</td><td>٥٦٠</td></tr>
+<tr><td>٤ بوتاجاز</td><td>الشعلة مش بتولع</td><td>رأس الشعلة</td><td>CK-BRN-05</td><td>١٥٠</td><td>٣٣٠</td></tr>
+<tr><td>٤ بوتاجاز</td><td>الفرن مش بيسخن</td><td>صمام الفرن</td><td>CK-VLV-18</td><td>٣٢٠</td><td>٥٠٠</td></tr>
+<tr><td>٤ بوتاجاز</td><td>الأمان بيقطع</td><td>ثرموكابل</td><td>CK-TCP-02</td><td>١٨٠</td><td>٣٦٠</td></tr>
+<tr><td>٥ مكيف</td><td>مش بتبرد كفاية</td><td>شحنة فريون</td><td>AC-GAS-11</td><td>٤٠٠</td><td>٥٨٠</td></tr>
+<tr><td>٥ مكيف</td><td>بترش مية</td><td>طلمبة التكثيف</td><td>AC-PMP-16</td><td>٢٢٠</td><td>٤٠٠</td></tr>
+<tr><td>٥ مكيف</td><td>صوت طقطقة</td><td>ريشة مكسورة</td><td>AC-BLD-03</td><td>١٩٠</td><td>٣٧٠</td></tr>
+<tr><td>٦ ميكروويف</td><td>مش بتسخن</td><td>ماجنترون</td><td>MW-MAG-01</td><td>٥٢٠</td><td>٧٠٠</td></tr>
+<tr><td>٦ ميكروويف</td><td>الشاشة مطفية</td><td>بورد كنترول</td><td>MW-BRD-24</td><td>٤٣٠</td><td>٦١٠</td></tr>
+<tr><td>٦ ميكروويف</td><td>الترن تيبل مش بيلف</td><td>موتور الدوران</td><td>MW-MTR-06</td><td>١٦٠</td><td>٣٤٠</td></tr>
+</table>
+<p>العمود الأخير دايمًا سعر القطعة زايد <b>١٢٠</b> مصنعية زايد <b>٦٠</b> كشف. وكل صف في الجدول فوق اتقرا من الموقع وهو شغال.</p>
+
+<h2>٣ · حاسبة ميعاد الصيانة</h2>
+<h3>٣.١ الخانة بتاخد إيه</h3>
+<ul>
+<li><b>تاريخ آخر صيانة</b> خانة نص، مش منتقي تاريخ، عشان الكلام ميتغيرش مع المتصفح. في الإنجليزي الـ placeholder <b>dd/mm/yyyy</b> وفي العربي <b>يوم/شهر/سنة</b>.</li>
+<li>اكتب اليوم، وبعدها سلاش، والشهر، وسلاش، والسنة. <code>15/01/2026</code> يعني ١٥ يناير ٢٠٢٦. والأرقام العربي مقبولة كمان: <code>١٥/٠١/٢٠٢٦</code> نفس التاريخ.</li>
+<li>أي شكل غير يوم/شهر/سنة بيترفض، وأي تاريخ مش موجود بيترفض. <code>31/02/2026</code> مرفوض لأن فبراير ٢٠٢٦ فيه ٢٨ يوم.</li>
+</ul>
+<h3>٣.٢ الزرار بيعمل إيه</h3>
+<ul>
+<li><b>سجّل التاريخ</b> بيقرا الخانة. لو فاضية أو مش مفهومة، سطر النتيجة بيبقى <b>اكتب تاريخ الأول.</b> ومفيش حاجة بتتحفظ.</li>
+<li>ولو التاريخ مفهوم، النتيجة بتبقى <b>الصيانة الجاية: 15/01/2027 · ٢٩ يوم فاضل</b>، وبعدها <b>كل ١٢ شهر</b>، وبعدها <b>اتسجل في المتصفح ده.</b> بالأخضر.</li>
+<li>التاريخ بيتحفظ لكل جهاز لوحده، فكل فصل بيفتكر آخر صيانة بتاعته ومفيش فصل بيمسح فصل تاني.</li>
+<li>التاريخ الجاي = آخر صيانة زايد مدة الصيانة بتاعة الجهاز: <b>١٢ شهر</b> للغسالة والثلاجة والسخان والبوتاجاز والميكروويف، و<b>٦ شهور</b> للمكيف.</li>
+<li>آخر الشهر بيتحسب بالتقويم مش بزيادة ٣٠ يوم: آخر صيانة ٣١/٠١/٢٠٢٦ بمدة ١٢ شهر تبقى ٣١/٠١/٢٠٢٧، و٣١/٠٨/٢٠٢٦ بمدة ٦ شهور تبقى ٢٨/٠٢/٢٠٢٧.</li>
+<li>العدّ بيقول <b>يوم فاضل</b> والتاريخ لسه جاي، و<b>مستحقة النهاردة</b> في نفس اليوم، و<b>يوم متأخر</b> بالأحمر بعد الميعاد.</li>
+<li>ولو رجعت للفصل تاني، الخانة بتبان فيها التاريخ المحفوظ مكتوب يوم/شهر/سنة، والنتيجة بتتحسب من جديد، فالعدّ مش بيبقى قديم.</li>
+</ul>
+<h3>٣.٣ الأربع حالات بنصها</h3>
+<table>
+<tr><th>الحالة</th><th>سطر النتيجة</th></tr>
+<tr><td>مفيش حاجة محفوظة</td><td>كل ١٢ شهر</td></tr>
+<tr><td>محفوظ والتاريخ جاي</td><td>الصيانة الجاية: 15/01/2027 · ٢٩ يوم فاضل / كل ١٢ شهر / اتسجل في المتصفح ده.</td></tr>
+<tr><td>محفوظ والتاريخ النهاردة</td><td>الصيانة الجاية: … · مستحقة النهاردة</td></tr>
+<tr><td>محفوظ والتاريخ عدّى</td><td>الصيانة الجاية: … · ١٢ يوم متأخر (بالأحمر)</td></tr>
+<tr><td>الخانة فاضية أو مش مفهومة</td><td>اكتب تاريخ الأول.</td></tr>
+</table>
+
+<h2>٤ · استمارة الزيارة، خانة خانة</h2>
+<p>مفيش حاجة بتتبعت لحتة. الاستمارة بتكتب سجل واحد في المتصفح ده وبتطبع رقم. القواعد اللي تحت هي اللي الصفحة بتطبّقها فعلًا، وكل خطأ بيظهر بالأحمر تحت خانته، والاستمارة مش بتبعت طول ما فيه خطأ ظاهر.</p>
+<table>
+<tr><th>الخانة</th><th>القاعدة</th><th>نص الخطأ</th></tr>
+<tr><td><b>الجهاز</b></td><td>واحد من الست فصول</td><td>اختار جهاز.</td></tr>
+<tr><td><b>العرض</b></td><td>واحد من التلات أعراض بتاعة الجهاز المختار</td><td>اختار العرض.</td></tr>
+<tr><td><b>اسمك</b></td><td>٣ حروف على الأقل بعد شيل المسافات</td><td>اكتب اسمك، ٣ حروف على الأقل.</td></tr>
+<tr><td><b>التليفون</b></td><td>١١ رقم بالظبط، يبدأوا بـ 01، والتالت 0 أو 1 أو 2 أو 5</td><td>اكتب ١١ رقم يبدأوا بـ 01.</td></tr>
+<tr><td><b>العنوان</b></td><td>١٠ حروف على الأقل بعد شيل المسافات</td><td>اكتب العنوان، ١٠ حروف على الأقل.</td></tr>
+<tr><td><b>اليوم</b></td><td>واحد من الخمس أيام الجاية</td><td>اختار يوم.</td></tr>
+<tr><td><b>الميعاد</b></td><td>صباحاً أو بعد الضهر أو بالليل</td><td>اختار ميعاد.</td></tr>
+</table>
+<h3>٤.١ لستة الأعراض بتتحرك إزاي</h3>
+<ul>
+<li><b>العرض</b> بيبدأ على <b>اختار…</b> وبيفضل كده لحد ما تختار جهاز.</li>
+<li>لو غيرت <b>الجهاز</b>، لستة الأعراض بتتبني من الفصل الجديد والعرض القديم بيتشال، فمستحيل عرض غسالة يتربط بزيارة ثلاجة.</li>
+<li>ولو جيت من زرار <b>احجز زيارة للجهاز ده</b>، الجهاز بيتحط جاهز، والعرض كمان لو كنت مختار عرض في الفصل.</li>
+</ul>
+<h3>٤.٢ لستة اليوم والميعاد</h3>
+<ul>
+<li><b>اليوم</b> بيعرض الخمس أيام الجاية، بكره الأول، مكتوب فيهم اسم اليوم والتاريخ: <b>الاثنين 21/12/2026</b>. الأيام اللي عدّت مش معروضة.</li>
+<li><b>الميعاد</b> بيعرض <b>صباحاً، ٩ لـ ١٢</b> و<b>بعد الضهر، ١٢ لـ ٤</b> و<b>بالليل، ٤ لـ ٧</b>.</li>
+</ul>
+<h3>٤.٣ التأكيد فيه إيه</h3>
+<ul>
+<li>الرقم بيتكوّن من <b>SIY-</b>، وآخر رقمين من السنة، وشرطة، وأربع أرقام بعدد الزيارات المحفوظة في المتصفح ده. أول زيارة <b>SIY-26-0001</b>، والتانية <b>SIY-26-0002</b>. والزيارة الملغية بتحتفظ برقمها وبتتحسب، فمستحيل زيارتين ياخدوا نفس الرقم.</li>
+<li>البوكس بيكرر الجهاز والعرض واليوم والتاريخ والميعاد والإجمالي مع المصنعية والكشف.</li>
+<li>السجل المحفوظ في المتصفح فيه الرقم والجهاز ورقم العرض والاسم والتليفون والعنوان واليوم والميعاد والحالة <b>متسجل</b> ولحظة التسجيل.</li>
+</ul>
+
+<h2>٥ · مثال كامل أول: ثلاجة مش بتبرد</h2>
+<ol>
+<li>افتح <b>الفهرس</b> واضغط كارت <b>٢ ثلاجة</b>. السطر العلوي بيبقى <b>فصل ٢ · شكل ٢ — الدايرة والترموستات</b>.</li>
+<li>في <b>١. جدول الأعراض</b>، أول صف <b>مش بتبرد</b> / <b>شحنة فريون</b> / <b>RF-GAS-01</b> / <b>٤٥٠ ج.م</b>. اضغط <b>اختار</b>.</li>
+<li>بوكس التقدير بيبقى <b>شحنة فريون · ٦٣٠ ج.م</b>، وفيه <b>القطعة: ٤٥٠ · المصنعية: ١٢٠ · رسوم الكشف: ٦٠</b>. يعني ٤٥٠ + ١٢٠ + ٦٠.</li>
+<li>في <b>٣. ميعاد الصيانة</b> اكتب <code>15/01/2026</code> واضغط <b>سجّل التاريخ</b>. النتيجة: <b>الصيانة الجاية: 15/01/2027 · ٢٩ يوم فاضل</b>، <b>كل ١٢ شهر</b>، <b>اتسجل في المتصفح ده.</b></li>
+<li>اضغط <b>احجز زيارة للجهاز ده</b>. الاستمارة بتفتح والجهاز <b>ثلاجة</b> والعرض <b>مش بتبرد</b> مختارين.</li>
+<li>اكتب الاسم <b>احمد عصام</b>، والتليفون <b>01203151804</b>، والعنوان <b>١٢ شارع سعد زغلول، العطارين، الدور ٣</b>. واختار <b>الأحد 20/12/2026</b> و<b>بعد الضهر، ١٢ لـ ٤</b>.</li>
+<li>اضغط <b>ابعت طلب الزيارة</b>. التأكيد بيقول <b>SIY-26-0001</b>، <b>ثلاجة · مش بتبرد</b>، <b>الأحد 20/12/2026 · بعد الضهر، ١٢ لـ ٤</b>، <b>الإجمالي: ٦٣٠ ج.م</b>.</li>
+<li>اضغط <b>شوف زياراتي</b>. كارت واحد في اللستة: <b>SIY-26-0001 · متسجل</b>، والمسار فيه <b>متسجل</b> مليان والباقي فاضي، وبوكس التجربة فيه <b>حرّك الحالة</b> و<b>إلغاء</b>.</li>
+<li>اضغط <b>حرّك الحالة</b> مرة: الكارت بيبقى <b>SIY-26-0001 · الفني في الطريق</b> وخطوتين مليانين. اضغطها تاني: <b>SIY-26-0001 · خلصت</b>، والتلات خطوات مليانين، وبوكس التجربة بيختفي.</li>
+</ol>
+<div class="box"><b>المثال ده بيثبت إيه.</b> إن التقدير = القطعة + ١٢٠ + ٦٠، وإن الميعاد بيطلع بعد ١٢ شهر بالظبط، وإن الرقم أول واحد في السنة، وإن الحالة بتمشي لقدام بس، وأزرار التجربة بتختفي لما الزيارة تخلص.</div>
+
+<h2>٦ · مثال كامل تاني: سخان بيفصل</h2>
+<ol>
+<li>افتح فصل <b>٣ سخان مياه</b>. جدول الأعراض فيه <b>المية ساقعة</b> / <b>الهيتر</b> / <b>WH-ELM-40</b> / <b>٣٠٠ ج.م</b>، و<b>بتفصل بسرعة</b> / <b>ترموستات أمان</b> / <b>WH-THR-12</b> / <b>٢٤٠ ج.م</b>، و<b>بتسرب من تحت</b> / <b>جاكت السخان</b> / <b>WH-GSK-07</b> / <b>٣٨٠ ج.م</b>.</li>
+<li>اختار <b>بتفصل بسرعة</b>. التقدير بيبقى <b>ترموستات أمان · ٤٢٠ ج.م</b>: ٢٤٠ + ١٢٠ + ٦٠.</li>
+<li>اضغط <b>احجز زيارة للجهاز ده</b>. الاستمارة بتفتح على <b>سخان مياه</b> والعرض <b>بتفصل بسرعة</b> مختار.</li>
+<li>اضغط <b>ابعت طلب الزيارة</b> وكل حاجة فاضية. خمس أخطاء بيظهروا مرة واحدة: <b>اكتب اسمك، ٣ حروف على الأقل.</b>، <b>اكتب ١١ رقم يبدأوا بـ 01.</b>، <b>اكتب العنوان، ١٠ حروف على الأقل.</b>، <b>اختار يوم.</b>، <b>اختار ميعاد.</b> (وخطأي الجهاز والعرض مش ظاهرين لأنهم مليانين).</li>
+<li>اكتب الاسم <b>احمد عصام</b>، والتليفون <b>01203151804</b>، والعنوان <b>١٢ شارع سعد زغلول، العطارين، الدور ٣</b>، واليوم <b>الاثنين 21/12/2026</b>، والميعاد <b>صباحاً، ٩ لـ ١٢</b>.</li>
+<li>اضغط <b>ابعت طلب الزيارة</b>. التأكيد بيقول <b>SIY-26-0002</b>، <b>سخان مياه · بتفصل بسرعة</b>، <b>الاثنين 21/12/2026 · صباحاً، ٩ لـ ١٢</b>، <b>الإجمالي: ٤٢٠ ج.م</b>.</li>
+<li>افتح <b>زياراتي</b>. الكارت الجديد فوق <b>SIY-26-0001</b>، لأن اللستة الأحدث الأول.</li>
+<li>على <b>SIY-26-0002</b> اضغط <b>إلغاء</b>. الكارت بيبقى <b>SIY-26-0002 · ملغي</b>، والمسار بيتفضى، وبوكس التجربة بيختفي. والرقم لسه ظاهر.</li>
+<li>احجز زيارة تالتة: الرقم بيبقى <b>SIY-26-0003</b> مش <b>SIY-26-0002</b>، لأن الزيارة الملغية بتحتفظ برقمها.</li>
+</ol>
+
+<h2>٧ · صفحة زياراتي وأزرار التجربة</h2>
+<ul>
+<li>اللستة الأحدث الأول. كل كارت فيه الرقم والحالة والجهاز والعرض واليوم والميعاد والاسم والتليفون والعنوان.</li>
+<li>المسار بيتقفل من الأول: <b>متسجل</b>، وبعده <b>الفني في الطريق</b>، وبعده <b>خلصت</b>.</li>
+<li><b>حرّك الحالة</b> بيمشي الزيارة خطوة لقدام ومستحيل يرجعها لورا. وعلى زيارة <b>خلصت</b> أو <b>ملغي</b> بوكس التجربة كله بيختفي، فمفيش زرار يقدر يحركها تاني.</li>
+<li><b>إلغاء</b> بيحوّل الزيارة لـ <b>ملغي</b>، وبيفضي المسار، وبيسيب الكارت في اللستة برقمه.</li>
+<li>بوكس التجربة مكتوب عليه إنه تجربة جوه الصفحة نفسها: <b>زر تجريبي: بيحرّك الحالة جوه المتصفح ده بس.</b> ومش بيكتب حاجة بره المتصفح ولا بره سجل الموقع نفسه.</li>
+</ul>
+
+<h2>٨ · الحالات الغريبة، وبيحصل فيها إيه</h2>
+<ul>
+<li><b>تليفون فيه حروف أو مسافات.</b> مرفوض: <b>اكتب ١١ رقم يبدأوا بـ 01.</b> والفحص بيقبل أرقام بس، فـ <code>0123 456 7890</code> و<code>+201203151804</code> مرفوضين.</li>
+<li><b>اسم حرفين.</b> مرفوض: <b>اكتب اسمك، ٣ حروف على الأقل.</b></li>
+<li><b>عنوان ٩ حروف.</b> مرفوض: <b>اكتب العنوان، ١٠ حروف على الأقل.</b></li>
+<li><b>يوم عدّى والاستمارة مفتوحة.</b> اللستة بتتبني من الساعة كل مرة الصفحة تتفتح، فمستحيل يتعرض يوم عدّى. ولو الاستمارة فضلت مفتوحة بعد نص الليل، اليوم اللي اخترته بيتقبل زي ما هو؛ والريفريش بيجدّد اللستة.</li>
+<li><b>فصلين وفترتين.</b> تسجيل تاريخ في فصل الغسالة مش بيلمس فصل الثلاجة؛ كل جهاز ليه تاريخه.</li>
+<li><b>تاريخ في المستقبل.</b> بيتقبل والصيانة الجاية بتتحسب منه. الدليل مش بيراقب اللي كتبته؛ هو بس بيرفض الكلام اللي مش بيتقري كتاريخ حقيقي.</li>
+<li><b>مسح بيانات الموقع.</b> التواريخ المحفوظة وكل الزيارات بيتشالوا معاها. مفيش حساب ومفيش نسخة في أي حتة تانية.</li>
+<li><b>متصفح تاني أو نافذة خاصة.</b> بيبدأ من غير تواريخ ومن غير زيارات: السجلات عايشة في متصفح واحد بس.</li>
+<li><b>الواجهة العربية.</b> كل ليبل وخطأ وplaceholder واختيار وتعليق رسمة بالعربي، والصفحة بتمشي من اليمين للشمال. والأكواد زي <b>WM-PMP-14</b> و<b>SIY-26-0001</b> بتفضل بحروف وأرقام لاتينية لأنها معرّفات، وملفوفة بحيث النص العربي ميقدرش يقلبها.</li>
+<li><b>شاشة ضيقة.</b> على عرض ٣٩٠ بكسل كل جدول بيتحول لكروت متراكبة: خانة في كل سطر، وكل واحدة ليها ليبل صغير بتاعها، فمفيش قيمة بتتقطع في نصها ومفيش سكرول أفقي.</li>
+</ul>
+</div>
+<footer>
+<p><b>صيانة / SIYANA</b> · <bdi dir="rtl">احمد عصام محمد توفيق حسن</bdi> · 01203151804 · <a href="https://wa.me/201203151804">WhatsApp</a></p>
+<p>Sample manual: every appliance, price and call-out on this site is a demo record kept in the browser. No payment is taken, no technician visits, and 01203151804 is a contact number only.</p>
+</footer>
+</body></html>
