@@ -34,7 +34,7 @@ footer{margin-top:32px;border-top:1px solid var(--line);padding-top:12px;font-si
 </header>
 
 <h2>1. What this page is</h2>
-<p>QIRSH is the front of a change machine for a shop counter. You write the bill total and the cash handed over; the machine rounds the total to the nearest quarter pound, works out the change, and breaks the change into the notes and coins the counter keeps. When the figures are right one button prints a receipt with a reference.</p>
+<p>QIRSH is the front of a change machine for a shop counter. You write the bill total and the cash handed over; the machine rounds the total to the nearest quarter EGP, works out the change, and breaks the change into the notes and coins the counter keeps. When the figures are right one button prints a receipt with a reference.</p>
 <p>Everything is sample data. The amounts and the receipts are demo records kept in this browser. Nothing is charged and 01203151804 is a contact number only.</p>
 
 <h2>2. The controls, in the order you meet them</h2>
@@ -44,9 +44,9 @@ footer{margin-top:32px;border-top:1px solid var(--line);padding-top:12px;font-si
 <tr><td>Change tab</td><td><code>Change</code></td><td>The machine: the two amount fields, the two readouts, the coin rows and the print button.</td></tr>
 <tr><td>Receipts tab</td><td><code>Receipts</code></td><td>Every receipt printed in this browser, newest first, in a table.</td></tr>
 <tr><td>Guide tab</td><td><code>Guide</code></td><td>Opens this document.</td></tr>
-<tr><td>Bill total field</td><td><code>Bill total</code></td><td>The bill, in pounds and piastres. Any number from 1 to 5000.</td></tr>
+<tr><td>Bill total field</td><td><code>Bill total</code></td><td>The bill, in EGP and piastres. Any number from 1 to 5000.</td></tr>
 <tr><td>Cash given field</td><td><code>Cash given</code></td><td>The cash handed over. It must be at least the rounded total.</td></tr>
-<tr><td>Rounded total readout</td><td><code>Rounded total</code></td><td>The bill rounded to the nearest quarter pound. It updates as you type.</td></tr>
+<tr><td>Rounded total readout</td><td><code>Rounded total</code></td><td>The bill rounded to the nearest quarter EGP. It updates as you type.</td></tr>
 <tr><td>Change readout</td><td><code>Change</code></td><td>The cash minus the rounded total, to two decimals.</td></tr>
 <tr><td>Print button</td><td><code>Print the receipt</code></td><td>Checks both fields, then stores the receipt and prints its reference.</td></tr>
 <tr><td>Guide link in the footer</td><td><code>How to use QIRSH (PDF)</code></td><td>Opens this document again.</td></tr>
@@ -81,7 +81,7 @@ footer{margin-top:32px;border-top:1px solid var(--line);padding-top:12px;font-si
 <li>Press it again and you get <code>QRS-26-0002</code>. Every press is a new receipt.</li>
 <li>Open <code>Receipts</code>. The table lists both, newest first, with the total, the cash and the change.</li>
 </ol>
-<p>The two readouts and the receipt line draw the pounds at full size and the piastres smaller and raised, with the decimal mark between them, so 137.50 cannot be read as 13750 on a phone. The number itself is still an ordinary amount with two decimals; only the drawing changes.</p>
+<p>The two readouts and the receipt line draw the EGP figure at full size and the piastres smaller and raised, with the decimal mark between them, so 137.50 cannot be read as 13750 on a phone. The number itself is still an ordinary amount with two decimals; only the drawing changes.</p>
 <p>The reference is built from the year and the count of stored receipts: <code>QRS</code>, the last two digits of the year, then a four-digit counter from <code>0001</code>. It is an identifier, so it stays Latin in both languages. The receipt stores the rounded total, not the raw bill, so the total on the receipt and the change on the receipt always add up.</p>
 
 <h3>The two errors the page can show</h3>

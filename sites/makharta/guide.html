@@ -72,7 +72,7 @@ code{font-family:"Courier New",monospace;font-size:9pt;background:#F1EFE8;paddin
 <tr><td>Brass</td><td>60 × 300 mm</td><td>0.3</td><td>2</td><td>320 rpm</td><td>7</td><td>49 EGP</td></tr>
 <tr><td>Steel</td><td>120 × 250 mm</td><td>0.15</td><td>5</td><td>70 rpm</td><td>120</td><td>600 EGP</td></tr>
 </table>
-<p>Check the first row by hand: a 50 mm shaft in steel turns at 1000 times 25 divided by pi times 50, which is 159, rounded to 160. One pass of 200 mm at 0.2 mm a turn is 200 divided by 32, which is 6.25 minutes, and three of those is 18.75, so 19 minutes. At five pounds a minute that is 95. The last row is the slow one: a 120 mm shaft in steel turns at only 70 rpm, so a pass takes 23.81 minutes and five passes is 119.05, which rounds up to 120 minutes.</p>
+<p>Check the first row by hand: a 50 mm shaft in steel turns at 1000 times 25 divided by pi times 50, which is 159, rounded to 160. One pass of 200 mm at 0.2 mm a turn is 200 divided by 32, which is 6.25 minutes, and three of those is 18.75, so 19 minutes. At five EGP a minute that is 95. The last row is the slow one: a 120 mm shaft in steel turns at only 70 rpm, so a pass takes 23.81 minutes and five passes is 119.05, which rounds up to 120 minutes.</p>
 
 <h2>7. Edge cases</h2>
 <ul>
@@ -80,8 +80,8 @@ code{font-family:"Courier New",monospace;font-size:9pt;background:#F1EFE8;paddin
 <li><b>9 or 501 in the length:</b> the same, with the length error.</li>
 <li><b>50.5 in the diameter:</b> rejected, because both sizes are whole millimetres.</li>
 <li><b>Six passes on a 20 mm shaft:</b> six passes take 12 mm off, which would leave 8 mm, under the 10 mm floor, so the passes error appears instead of a ticket.</li>
-<li><b>The smallest shaft:</b> 20 mm in steel with one pass leaves 18 mm and runs at 400 rpm; a 10 mm length at 0.1 is 0.25 minutes, which rounds up to 1 minute and 5 pounds.</li>
-<li><b>The slowest job:</b> 200 mm in steel turns at 40 rpm, so 500 mm at 0.1 is 125 minutes a pass and six passes is 750 minutes, which is 3,750 pounds. The page writes it as 750 minutes and 3750, with no thousands separator, so it never sits beside a decimal.</li>
+<li><b>The smallest shaft:</b> 20 mm in steel with one pass leaves 18 mm and runs at 400 rpm; a 10 mm length at 0.1 is 0.25 minutes, which rounds up to 1 minute and 5 EGP.</li>
+<li><b>The slowest job:</b> 200 mm in steel turns at 40 rpm, so 500 mm at 0.1 is 125 minutes a pass and six passes is 750 minutes, which is 3,750 EGP. The page writes it as 750 minutes and 3750, with no thousands separator, so it never sits beside a decimal.</li>
 <li><b>Tickets with none saved:</b> shows <b>No tickets yet. Turn a shaft on the Bench and it lands here.</b></li>
 <li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Tickets tab. There is no undo.</li>
 <li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>

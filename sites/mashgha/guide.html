@@ -53,7 +53,7 @@ code{font-family:"Courier New",monospace;font-size:9pt;background:#F3EBDD;paddin
 <tr><th>Figure</th><th>How it is worked out</th></tr>
 <tr><td>Stitches</td><td>The motif's stitch count at ten centimetres, multiplied by the width over ten, squared. Twice the width is four times the stitches, because the thread fills an area.</td></tr>
 <tr><td>Stitching time (min)</td><td>The stitches divided by seven hundred a minute, rounded up to the whole minute.</td></tr>
-<tr><td>Price (EGP)</td><td>The stitches in hundreds, rounded up, times the first thread's rate, plus twenty pounds for every colour after the first.</td></tr>
+<tr><td>Price (EGP)</td><td>The stitches in hundreds, rounded up, times the first thread's rate, plus 20 EGP for every colour after the first.</td></tr>
 </table>
 <p>The width enters twice, which is why the price climbs so fast: a leaf at twenty centimetres costs four times the same leaf at ten, not twice.</p>
 
@@ -70,7 +70,7 @@ code{font-family:"Courier New",monospace;font-size:9pt;background:#F3EBDD;paddin
 <tr><td>Border</td><td>30 cm</td><td>Gold, Red, Indigo</td><td>28800</td><td>42</td><td>5224 EGP</td></tr>
 <tr><td>Leaf</td><td>5 cm</td><td>Red</td><td>600</td><td>1</td><td>72 EGP</td></tr>
 </table>
-<p>Check the first row by hand: a leaf is 2400 stitches at ten centimetres, so at ten it stays 2400, and 2400 divided by 700 is 3.43, which rounds up to 4 minutes. Two thousand four hundred is twenty four hundreds at 12 pounds, which is 288. The second row doubles the width, so the stitches go up four times to 9600, the minutes to 14 and the price to 1152. The third row starts on Indigo, so the rate is 15 and not 12, and the second colour adds 20: forty one hundreds at 15 is 615, plus 20, is 635.</p>
+<p>Check the first row by hand: a leaf is 2400 stitches at ten centimetres, so at ten it stays 2400, and 2400 divided by 700 is 3.43, which rounds up to 4 minutes. Two thousand four hundred is twenty four hundreds at 12 EGP, which is 288. The second row doubles the width, so the stitches go up four times to 9600, the minutes to 14 and the price to 1152. The third row starts on Indigo, so the rate is 15 and not 12, and the second colour adds 20: forty one hundreds at 15 is 615, plus 20, is 635.</p>
 
 <h2>7. Edge cases</h2>
 <ul>
@@ -78,8 +78,8 @@ code{font-family:"Courier New",monospace;font-size:9pt;background:#F3EBDD;paddin
 <li><b>10.5 in the width:</b> rejected, because the width is whole centimetres.</li>
 <li><b>Removing the last thread:</b> the button does nothing, because a ticket always needs one thread to stitch in. Choose another colour first, then remove the one you do not want.</li>
 <li><b>Changing the first thread:</b> the rate follows the first thread in the list, so removing Red leaves Indigo or Gold as the first and the price goes up.</li>
-<li><b>The largest job:</b> a border at 30 cm is 28800 stitches, 42 minutes and 5224 pounds with three threads. The page writes 28800 and 5224 with no thousands separator, so no figure ever sits beside a decimal.</li>
-<li><b>The smallest job:</b> a leaf at 5 cm is 600 stitches, 1 minute and 72 pounds.</li>
+<li><b>The largest job:</b> a border at 30 cm is 28800 stitches, 42 minutes and 5224 EGP with three threads. The page writes 28800 and 5224 with no thousands separator, so no figure ever sits beside a decimal.</li>
+<li><b>The smallest job:</b> a leaf at 5 cm is 600 stitches, 1 minute and 72 EGP.</li>
 <li><b>Tickets with none saved:</b> shows <b>No tickets yet. Stitch a motif on the Hoop and it lands here.</b></li>
 <li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Tickets tab. There is no undo.</li>
 <li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>

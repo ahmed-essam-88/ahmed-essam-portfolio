@@ -101,9 +101,16 @@ def main():
                 continue
             end = html.find("<footer", m.end())
             seg = html[m.end(): end if end > 0 else len(html)]
+            # identifiers, phone numbers, codes and English columns are exempt (main's rule):
+            # a hit is a defect only when a quantity or a price is written in Latin inside Arabic prose.
+            seg = re.sub(r"<code[^>]*>(?:(?!</code>).)*?</code>",
+                         lambda mo: mo.group(0) if re.search(r"[\u0600-\u06ff]", mo.group(0)) else " ", seg, flags=re.S)
+            seg = re.sub(r"<(td|th)[^>]*>(?:(?!</t[dh]>).)*?</t[dh]>",
+                         lambda mo: mo.group(0) if re.search(r"[\u0600-\u06ff]", mo.group(0)) else " ", seg, flags=re.S)
             seg = re.sub(r"<[^>]*>", " ", seg)
             seg = re.sub(r"01[0-9]{9}", " ", seg)      # the phone is an identifier
             seg = re.sub(r"\b01\b\.?", " ", seg)      # the two digits in the phone-format message
+            seg = re.sub(r"[A-Za-z0-9]+(?:[-._][A-Za-z0-9]+)+", " ", seg)   # a reference series such as NZR-26-0001
             for tok in re.split(r"\s+", seg):
                 if not re.search(r"[0-9]", tok):
                     continue
