@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>JUR'A — complete usage guide</title>
+<style>
+@page{size:A4;margin:15mm}
+body{font:11.5px/1.6 "Archivo","Segoe UI",Arial,sans-serif;color:#0E2B4A;max-width:820px;margin:0 auto;padding:20px;font-variant-numeric:tabular-nums}
+h1{font:700 23px/1.2 "Space Mono",ui-monospace,monospace;margin:0 0 4px}
+h2{font:700 14px/1.2 "Space Mono",ui-monospace,monospace;margin:18px 0 6px;border-bottom:2px solid #0E2B4A;padding-bottom:3px;page-break-after:avoid}
+h3{font:700 10.5px/1.3 "Space Mono",ui-monospace,monospace;margin:12px 0 4px;text-transform:uppercase;letter-spacing:.1em;color:#1D6FA5;page-break-after:avoid}
+.k{font:700 10px/1 "Space Mono",ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:#1D6FA5}
+ol,ul{margin:5px 0 0;padding-inline-start:18px}li{margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin-top:6px;font-size:10.5px}
+th,td{border:1px solid #B9CFE0;padding:4px 6px;text-align:start;vertical-align:top}
+th{background:#E7F0F7}
+code{font:600 10.5px/1.4 ui-monospace,monospace;background:#E7F0F7;padding:1px 4px}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.box{border:1px solid #B9CFE0;border-inline-start:5px solid #1D6FA5;background:#F4F9FD;padding:8px 10px;margin:10px 0}
+footer{margin-top:18px;border-top:2px solid #0E2B4A;padding-top:8px;font-size:10.5px;color:#4A6B87}
+.pb{page-break-before:always}
+</style></head><body>
+<p class="k">JUR'A · complete usage guide · version 2026-12-17</p>
+<h1>JUR'A — every control in the dose plan</h1>
+<p>JUR'A keeps a plan of medicines for the day: each medicine shows how many doses it needs, one button per dose, and a line counting what you have taken. The plan resets itself every morning. This guide names every control, states the exact arithmetic behind the counters and the day count, gives the one message the app can show, and walks the plan from its sample state through ticking, adding and removing.</p>
+<div class="box"><b>This is a demo, not medical advice.</b> The medicines and doses are sample records kept on this device. Nothing is sent anywhere and no reminder is delivered. Follow the prescription you were given. <b>01203151804</b> is a contact number printed in the strip and footer.</div>
+
+<h2>1 · The screen, top to bottom</h2>
+<h3>1.1 The strip and the header</h3>
+<ul>
+<li><b>Contact 01203151804</b> and <b>the dose plan</b> (<b>للتواصل 01203151804</b>, <b>خطة الجرعات</b>).</li>
+<li><b>JUR'A</b> with <b>جرعة</b>, then <b>Guide</b> (<b>دليل</b>) and the language button.</li>
+</ul>
+<h3>1.2 The heading</h3>
+<ul>
+<li><b>Doses for</b> followed by today's date written out in full, for example <b>Thursday 17 December</b>.</li>
+<li>Under it a line with the day's progress and the instruction: <b>1 of 4 taken · Tick each dose as you take it. The plan resets on its own every morning.</b></li>
+</ul>
+<h3>1.3 A medicine card</h3>
+<ul>
+<li>The medicine name, and a meta line: <b>3 per day · 7 days · started 2026-12-16</b>, with <b>· finished</b> added once the course has run out.</li>
+<li>One button per dose: <b>Dose 1</b>, <b>Dose 2</b>, <b>Dose 3</b>. A dose you have ticked turns solid blue.</li>
+<li>A line under the buttons: <b>1 of 3 taken · today</b>.</li>
+<li>A small <b>×</b> at the top corner that removes the medicine.</li>
+<li>The card is drawn as a schematic box with corner ticks, on a blueprint grid.</li>
+</ul>
+<h3>1.4 The add form</h3>
+<ul>
+<li><b>Add a medicine</b> with four fields: <b>Medicine</b>, <b>Doses per day</b> (1 to 4), <b>For how many days</b> (3, 7, 10, 14 or 30) and <b>Started on</b>, which defaults to today.</li>
+<li>The <b>Add to the plan</b> button, and one line under it for the app's only message.</li>
+</ul>
+<h3>1.5 The footer</h3>
+<p>The owner's name, <b>01203151804</b>, <b>WhatsApp</b>, the sample and not-medical-advice note, <b>How to use JUR'A (PDF)</b> and <b>Offline · Arabic and English</b>.</p>
+
+<h2>2 · First run, step by step</h2>
+<ol>
+<li><b>Open the app.</b> Two medicines are on the plan: Amoxicillin 500 with 3 doses a day for 7 days started yesterday, and Vitamin D with 1 dose a day for 30 days started six days ago. Every dose starts unticked, because the plan resets each morning.</li>
+<li><b>Read the counters.</b> The heading reads <b>0 of 4 taken</b>, because 3 doses plus 1 dose is four for today.</li>
+<li><b>Tick a dose.</b> Press <b>Dose 1</b> on the Amoxicillin card. It turns solid blue, its own line reads <b>1 of 3 taken · today</b>, and the heading becomes <b>1 of 4 taken</b>.</li>
+<li><b>Untick it.</b> Press the same button again and it clears; the counters go back to <b>0 of 4</b>.</li>
+<li><b>Add a medicine.</b> Type <code>Iron 65</code>, choose <b>2</b> doses a day and <b>7</b> days, leave the start date at today, and press <b>Add to the plan</b>. A third card appears with two dose buttons and the heading becomes <b>0 of 6 taken</b>.</li>
+<li><b>Try an empty name.</b> Press <b>Add to the plan</b> with the name empty or only spaces: <b>Type the medicine name.</b> appears and nothing is added.</li>
+<li><b>Remove a medicine.</b> Press the <b>×</b> on any card: it disappears at once and the counters drop by its doses.</li>
+<li><b>Switch the language.</b> Press <b>العربية</b>: the sample names, the counters, the cards, the add form and the footer switch, and the page flips to right to left.</li>
+</ol>
+
+<h2>3 · How the counters and the day count work</h2>
+<ul>
+<li><b>Day number</b> = today minus the start date, plus one. A course that started today is on day 1.</li>
+<li>A course is <b>finished</b> when its day number passes the number of days; its card then says <b>finished</b> and its dose buttons are disabled, so they cannot be ticked.</li>
+<li>Finished courses drop out of both counters: the heading counts only doses that can still be taken today.</li>
+<li>The heading's left number is the doses ticked today across all live courses; the right number is the doses those courses require today.</li>
+<li>Each card's own line counts only that medicine.</li>
+<li>Ticking is remembered for today only: the first time the app is opened on a new date, every tick is cleared and the plan starts empty again.</li>
+<li>Doses per day is fixed when the medicine is added; it is not spread across times of day, so a three-dose course shows three identical buttons.</li>
+</ul>
+
+<h2>4 · Field reference</h2>
+<table>
+<tr><th>Field</th><th>Default</th><th>What to type</th><th>When empty or wrong</th></tr>
+<tr><td>Medicine</td><td>empty, example <b>Amoxicillin 500</b></td><td>Up to 40 characters</td><td>Required. Empty or spaces shows <b>Type the medicine name.</b> and adds nothing.</td></tr>
+<tr><td>Doses per day</td><td>2</td><td>1, 2, 3 or 4 from the menu</td><td>Always filled; the menu cannot be emptied.</td></tr>
+<tr><td>For how many days</td><td>7</td><td>3, 7, 10, 14 or 30 from the menu</td><td>Always filled.</td></tr>
+<tr><td>Started on</td><td>today</td><td>A date</td><td>Optional; empty falls back to today. A past date makes the course further along and can finish it at once.</td></tr>
+</table>
+
+<h2>5 · What each control does</h2>
+<table>
+<tr><th>Control</th><th>The exact result</th></tr>
+<tr><td>A dose button</td><td>Ticks or unticks that dose for today, saves it, updates the card's line and the heading, and turns the button solid blue while ticked.</td></tr>
+<tr><td><b>Add to the plan</b></td><td>Adds the medicine with the chosen doses, days and start date, all doses unticked, and updates both counters.</td></tr>
+<tr><td>The <b>×</b> on a card</td><td>Removes that medicine and its ticks at once, with no question and no undo.</td></tr>
+<tr><td>The language button</td><td>Switches every label, the sample medicine names, the date, the counters, the cards, the form and the page direction. The language is remembered.</td></tr>
+</table>
+
+<h2>6 · A complete example with real numbers</h2>
+<table>
+<tr><th>Step</th><th>What you do</th><th>What you see</th></tr>
+<tr><td>1</td><td>Open the app</td><td>0 of 4 taken; Amoxicillin 3 per day for 7 days started yesterday, Vitamin D 1 per day for 30 days started six days ago</td></tr>
+<tr><td>2</td><td>Tick Dose 1 and Dose 2 on Amoxicillin</td><td>Card line <b>2 of 3 taken · today</b>, heading <b>2 of 4 taken</b></td></tr>
+<tr><td>3</td><td>Tick Vitamin D's only dose</td><td>Heading <b>3 of 4 taken</b></td></tr>
+<tr><td>4</td><td>Add <code>Iron 65</code> with 2 doses for 7 days starting today</td><td>Third card with two buttons, heading <b>3 of 6 taken</b></td></tr>
+<tr><td>5</td><td>Add <code>Old antibiotic</code> with 1 dose for 3 days starting ten days ago</td><td>The card appears already <b>finished</b>, its dose button disabled, and the heading stays <b>3 of 6 taken</b> because finished courses are not counted</td></tr>
+<tr><td>6</td><td>Remove Iron 65 with the <b>×</b></td><td>Heading <b>3 of 4 taken</b> again</td></tr>
+<tr><td>7</td><td>Come back the next morning</td><td>Every tick is cleared and the heading reads <b>0 of 4 taken</b></td></tr>
+</table>
+
+<h2>7 · Edge cases and what JUR'A does</h2>
+<table>
+<tr><th>Situation</th><th>What happens</th></tr>
+<tr><td>A course that ends today</td><td>Still live: its doses can be ticked until the day number passes the length.</td></tr>
+<tr><td>A course that ended yesterday</td><td>Marked <b>finished</b>, its buttons disabled, and it is left out of the counters.</td></tr>
+<tr><td>A start date in the future</td><td>The day number is zero or negative, so the course is treated as not finished yet and its doses can be ticked.</td></tr>
+<tr><td>Ticking more doses than the plan allows</td><td>Not possible: there are exactly as many buttons as doses per day.</td></tr>
+<tr><td>Two medicines with the same name</td><td>Both are kept as separate cards.</td></tr>
+<tr><td>Closing the app and returning the same day</td><td>Ticks and medicines are still there.</td></tr>
+<tr><td>Returning on a later day</td><td>Ticks are cleared; the medicines stay.</td></tr>
+<tr><td>Clearing browser data</td><td>The plan returns to the two sample medicines, unticked.</td></tr>
+<tr><td>A different device</td><td>A separate plan; nothing syncs, and no reminder is sent anywhere.</td></tr>
+</table>
+
+<h2>8 · Arabic and English</h2>
+<p>The language button switches the whole app: the strip, the heading and its date, the counters, the card lines, the sample medicine names, the add form and its example, the one message, the footer and the page direction. Names you typed stay as you typed them, and dates keep the year-month-day form.</p>
+
+<div class="pb"></div>
+<p class="k ar">جرعة · دليل الاستخدام الكامل · ٢٠٢٦-١٢-١٧</p>
+<h1 class="ar">جرعة — كل عنصر في خطة الجرعات</h1>
+<div class="ar">
+<p>جرعة بتحفظ خطة أدوية اليوم: كل دواء بيوري كام جرعة محتاج، وزرار لكل جرعة، وسطر بيعد اللي اتاخد. والخطة بتبدأ من جديد كل صباح لوحدها. الدليل ده بيسمي كل عنصر، ويدي الحساب اللي ورا العدّادات وعدّاد الأيام، والرسالة الوحيدة اللي التطبيق بيظهرها، ويمشي الخطة من حالتها النموذجية لتعليم وإضافة وشيل.</p>
+<div class="box"><b>ده نموذج، مش نصيحة طبية.</b> الأدوية والجرعات سجلات تجريبية على الجهاز ده. مفيش حاجة بتتبعت في أي مكان ومفيش تنبيه بيوصل. اتبع الروشتة اللي اتكتبت لك. و<b>01203151804</b> رقم تواصل مطبوع في الشريط والفوتر.</div>
+
+<h2>١ · الشاشة من فوق لتحت</h2>
+<h3>١.١ الشريط والهيدر</h3>
+<ul>
+<li><b>للتواصل 01203151804</b> و<b>خطة الجرعات</b>.</li>
+<li><b>JUR'A</b> ومعاها <b>جرعة</b>، وبعدهم <b>دليل</b> وزرار اللغة.</li>
+</ul>
+<h3>١.٢ العنوان</h3>
+<ul>
+<li><b>جرعات </b> وبعدها تاريخ النهاردة مكتوب بالكامل، مثلًا <b>الخميس ١٧ ديسمبر</b>.</li>
+<li>وتحته سطر فيه تقدّم اليوم والتعليمات: <b>1 من 4 اتاخدت · علّم كل جرعة وإنت بتاخدها. والخطة بتبدأ من جديد لوحدها كل صباح.</b></li>
+</ul>
+<h3>١.٣ كارت الدواء</h3>
+<ul>
+<li>اسم الدواء، وسطر بيانات: <b>3 في اليوم · 7 أيام · بدأت 2026-12-16</b>، وبيتضاف <b>· خلصت</b> لما الكورس يخلص.</li>
+<li>زرار لكل جرعة: <b>جرعة 1</b> و<b>جرعة 2</b> و<b>جرعة 3</b>. والجرعة اللي علّمتها بتتحول أزرق متين.</li>
+<li>سطر تحت الأزرار: <b>1 من 3 اتاخدت · النهاردة</b>.</li>
+<li>علامة <b>×</b> صغيرة في ركن الكارت بتشيل الدواء.</li>
+<li>الكارت مرسوم كصندوق هندسي بعلامات أركان، على شبكة مخطط.</li>
+</ul>
+<h3>١.٤ فورم الإضافة</h3>
+<ul>
+<li><b>ضيف دواء</b> بأربع خانات: <b>الدواء</b>، و<b>جرعات في اليوم</b> (١ لـ٤)، و<b>لكام يوم</b> (٣ أو ٧ أو ١٠ أو ١٤ أو ٣٠)، و<b>بدأت في</b> والنهاردة افتراضيًا.</li>
+<li>زرار <b>ضيف للخطة</b>، وسطر تحته للرسالة الوحيدة في التطبيق.</li>
+</ul>
+<h3>١.٥ الفوتر</h3>
+<p>اسم صاحب العمل، و<b>01203151804</b>، و<b>WhatsApp</b>، وملاحظة النموذج وإنه مش نصيحة طبية، و<b>طريقة استخدام جرعة (PDF)</b>، و<b>بدون إنترنت · عربي وإنجليزي</b>.</p>
+
+<h2>٢ · أول تشغيل، خطوة بخطوة</h2>
+<ol>
+<li><b>افتح التطبيق.</b> دوايين على الخطة: أموكسيسيلين ٥٠٠ بـ٣ جرعات في اليوم لمدة ٧ أيام بدأ إمبارح، وفيتامين د بجرعة واحدة في اليوم لمدة ٣٠ يوم بدأ قبل ست أيام. وكل الجرعات بتبدأ غير معلّمة، لأن الخطة بتتصفّر كل صباح.</li>
+<li><b>اقرا العدّادات.</b> العنوان بيقرا <b>0 من 4 اتاخدت</b>، لأن ٣ جرعات زائد جرعة واحدة = أربعة النهاردة.</li>
+<li><b>علّم جرعة.</b> اضغط <b>جرعة 1</b> على كارت الأموكسيسيلين. تتحول أزرق متين، وسطرها يقرا <b>1 من 3 اتاخدت · النهاردة</b>، والعنوان يبقى <b>1 من 4 اتاخدت</b>.</li>
+<li><b>شيل التعليم.</b> اضغط نفس الزرار تاني ويرجع فاضي؛ والعدّادات ترجع <b>0 من 4</b>.</li>
+<li><b>ضيف دواء.</b> اكتب <code>حديد ٦٥</code>، واختار <b>2</b> جرعة في اليوم و<b>7</b> أيام، وسيب تاريخ البداية النهاردة، واضغط <b>ضيف للخطة</b>. كارت تالت يظهر بزرارين جرعة والعنوان يبقى <b>0 من 6 اتاخدت</b>.</li>
+<li><b>جرب اسم فاضي.</b> اضغط <b>ضيف للخطة</b> والاسم فاضي أو مسافات: <b>اكتب اسم الدواء.</b> تظهر ومفيش حاجة بتتضاف.</li>
+<li><b>شيل دواء.</b> اضغط <b>×</b> على أي كارت: يختفي فورًا والعدّادات تنزل بجرعاته.</li>
+<li><b>غيّر اللغة.</b> اضغط <b>English</b>: أسماء النموذج والعدّادات والكروت وفورم الإضافة والفوتر بيتقلبوا، والصفحة تتحول للشمال ليمين.</li>
+</ol>
+
+<h2>٣ · العدّادات وعدّاد الأيام بيتحسبوا إزاي</h2>
+<ul>
+<li><b>رقم اليوم</b> = النهاردة ناقص تاريخ البداية، زائد واحد. فالكورس اللي بدأ النهاردة في يومه الأول.</li>
+<li>الكورس <b>خلص</b> لما رقم اليوم يعدّي عدد الأيام؛ وساعتها الكارت بيقول <b>خلصت</b> وأزرار جرعاته بتتعطّل، فمش ممكن تتعلّم.</li>
+<li>الكورسات اللي خلصت بتطلع من العدّادين: العنوان بيعد بس الجرعات اللي لسه ممكن تتاخد النهاردة.</li>
+<li>الرقم الشمال في العنوان هو الجرعات المعلّمة النهاردة في كل الكورسات الشغالة؛ والرقم اليمين هو الجرعات المطلوبة النهاردة في نفس الكورسات.</li>
+<li>سطر كل كارت بيعد الدواء ده لوحده.</li>
+<li>التعليم بيتحفظ للنهاردة بس: أول مرة التطبيق يتفتح في يوم جديد، كل التعليم بيتشال والخطة تبدأ فاضية تاني.</li>
+<li>عدد الجرعات في اليوم بيتحدد وقت إضافة الدواء؛ ومش بيتوزع على أوقات اليوم، فكورس بـ٣ جرعات بيوري تلات أزرار زي بعض.</li>
+</ul>
+
+<h2>٤ · مرجع الخانات</h2>
+<table>
+<tr><th>الخانة</th><th>الافتراضي</th><th>تكتب إيه</th><th>لو فاضية أو غلط</th></tr>
+<tr><td>الدواء</td><td>فاضية، ومثالها <b>أموكسيسيلين ٥٠٠</b></td><td>لحد ٤٠ حرف</td><td>مطلوب. وفاضية أو مسافات بتظهر <b>اكتب اسم الدواء.</b> ومفيش حاجة بتتضاف.</td></tr>
+<tr><td>جرعات في اليوم</td><td>2</td><td>١ أو ٢ أو ٣ أو ٤ من القائمة</td><td>دايمًا مليانة؛ القائمة مش ممكن تتفضى.</td></tr>
+<tr><td>لكام يوم</td><td>7</td><td>٣ أو ٧ أو ١٠ أو ١٤ أو ٣٠ من القائمة</td><td>دايمًا مليانة.</td></tr>
+<tr><td>بدأت في</td><td>النهاردة</td><td>تاريخ</td><td>اختيارية؛ وفاضية بترجع للنهاردة. والتاريخ اللي فات بيقدّم الكورس وممكن يخلصه على طول.</td></tr>
+</table>
+
+<h2>٥ · كل عنصر بيعمل إيه</h2>
+<table>
+<tr><th>العنصر</th><th>النتيجة بالظبط</th></tr>
+<tr><td>زرار الجرعة</td><td>بيعلّم أو يشيل تعليم الجرعة للنهاردة، ويحفظ، ويحدّث سطر الكارت والعنوان، وبيبقى أزرق متين وهو معلّم.</td></tr>
+<tr><td><b>ضيف للخطة</b></td><td>بيضيف الدواء بالجرعات والأيام وتاريخ البداية المختارين، وكل جرعاته غير معلّمة، ويحدّث العدّادين.</td></tr>
+<tr><td><b>×</b> على الكارت</td><td>بيشيل الدواء وتعليماته فورًا، بدون سؤال وبدون رجوع.</td></tr>
+<tr><td>زرار اللغة</td><td>بيقلب كل المسميات وأسماء أدوية النموذج والتاريخ والعدّادات والكروت والفورم واتجاه الصفحة. واللغة بتتحفظ.</td></tr>
+</table>
+
+<h2>٦ · مثال كامل بأرقام حقيقية</h2>
+<table>
+<tr><th>الخطوة</th><th>تعمل إيه</th><th>تشوف إيه</th></tr>
+<tr><td>١</td><td>تفتح التطبيق</td><td>0 من 4 اتاخدت؛ أموكسيسيلين ٣ في اليوم لمدة ٧ أيام بدأ إمبارح، وفيتامين د جرعة في اليوم لمدة ٣٠ يوم بدأ قبل ست أيام</td></tr>
+<tr><td>٢</td><td>تعلّم جرعة 1 وجرعة 2 على الأموكسيسيلين</td><td>سطر الكارت <b>2 من 3 اتاخدت · النهاردة</b>، والعنوان <b>2 من 4 اتاخدت</b></td></tr>
+<tr><td>٣</td><td>تعلّم جرعة فيتامين د الوحيدة</td><td>العنوان <b>3 من 4 اتاخدت</b></td></tr>
+<tr><td>٤</td><td>تضيف <code>حديد ٦٥</code> بـ٢ جرعة لمدة ٧ أيام تبدأ النهاردة</td><td>كارت تالت بزرارين، والعنوان <b>3 من 6 اتاخدت</b></td></tr>
+<tr><td>٥</td><td>تضيف <code>مضاد حيوي قديم</code> بجرعة واحدة لمدة ٣ أيام بدأ قبل عشرة أيام</td><td>الكارت بيظهر <b>خلصت</b> على طول، وزرار جرعته معطّل، والعنوان يفضل <b>3 من 6 اتاخدت</b> لأن الكورسات الخلصت مش بتتعد</td></tr>
+<tr><td>٦</td><td>تشيل حديد ٦٥ بـ<b>×</b></td><td>العنوان يرجع <b>3 من 4 اتاخدت</b></td></tr>
+<tr><td>٧</td><td>ترجع الصبح التاني</td><td>كل التعليم بيتشال والعنوان يقرا <b>0 من 4 اتاخدت</b></td></tr>
+</table>
+
+<h2>٧ · الحالات الاستثنائية وجرعة بيعمل إيه</h2>
+<table>
+<tr><th>الحالة</th><th>بيحصل إيه</th></tr>
+<tr><td>كورس بيخلص النهاردة</td><td>لسه شغال: جرعاته ممكن تتعلّم لحد ما رقم اليوم يعدّي طول الكورس.</td></tr>
+<tr><td>كورس خلص إمبارح</td><td>بيتعلّم <b>خلصت</b>، وأزرّته بتتعطّل، وبيطلع من العدّادين.</td></tr>
+<tr><td>تاريخ بداية في المستقبل</td><td>رقم اليوم صفر أو سالب، فالكورس بيتعامل كإنه لسه مخلصش وجرعاته ممكن تتعلّم.</td></tr>
+<tr><td>تعليم جرعات أكتر من المسموح</td><td>مش ممكن: فيه أزرار بعدد الجرعات في اليوم بالظبط.</td></tr>
+<tr><td>دوايين بنفس الاسم</td><td>الاتنين بيفضلوا ككروت منفصلة.</td></tr>
+<tr><td>قفل التطبيق والرجوع في نفس اليوم</td><td>التعليم والأدوية لسه موجودين.</td></tr>
+<tr><td>الرجوع في يوم تاني</td><td>التعليم بيتشال؛ والأدوية بتفضل.</td></tr>
+<tr><td>مسح بيانات المتصفح</td><td>الخطة ترجع للدوايين النموذجيين، غير معلّمين.</td></tr>
+<tr><td>جهاز تاني</td><td>خطة منفصلة؛ مفيش مزامنة ومفيش تنبيه بيتبعت في أي مكان.</td></tr>
+</table>
+
+<h2>٨ · العربي والإنجليزي</h2>
+<p>زرار اللغة بيقلب التطبيق كله: الشريط والعنوان وتاريخه والعدّادات وسطور الكروت وأسماء أدوية النموذج وفورم الإضافة ومثاله والرسالة الوحيدة والفوتر واتجاه الصفحة. والأسماء اللي كتبتها بتفضل زي ما كتبتها، والتواريخ بتفضل بصيغة سنة-شهر-يوم.</p>
+
+<footer>
+<p><b>احمد عصام محمد توفيق حسن</b> · 01203151804 · WhatsApp</p>
+<p>جرعة قطعة بورتفوليو: تطبيق ساكن، وسجلاته على الجهاز ده، بدون قاعدة بيانات وبدون إرسال وبدون تحليلات، ومش بديل عن الروشتة. النسخة الإنجليزية في النصف الأول بنفس مستوى التفصيل.</p>
+</footer>
+</div>
+</body></html>

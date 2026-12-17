@@ -1,0 +1,52 @@
+:root{--bg:#0E2B4A;--surface:#123A61;--text:#E8F1FA;--blue:#6FC3FF;--amber:#FFC24B;--line:#2A5A86;--mute:#93B4CE}
+*{box-sizing:border-box}
+html,body{margin:0}
+body{
+  background:var(--bg);color:var(--text);
+  font-family:"Archivo","Segoe UI",Arial,sans-serif;font-variant-numeric:tabular-nums;
+  background-image:linear-gradient(rgba(111,195,255,.10) 1px,transparent 1px),linear-gradient(90deg,rgba(111,195,255,.10) 1px,transparent 1px);
+  background-size:26px 26px;
+}
+a{color:var(--blue);text-decoration:none}
+.strip{display:flex;gap:8px;justify-content:center;padding:8px 12px;font:600 10px/1 "Space Mono",ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--mute)}
+.strip .sep{color:var(--amber)}
+.top{display:flex;gap:12px;align-items:center;justify-content:space-between;padding:14px 18px;border-bottom:1px solid var(--line);background:rgba(14,43,74,.85)}
+.brand{display:flex;align-items:baseline;gap:10px;color:var(--text)}
+.brand b{font:700 22px/1 "Space Mono",ui-monospace,monospace;letter-spacing:.1em}
+.brand span{font-size:12px;color:var(--mute)}
+.top nav{display:flex;gap:14px;align-items:center;font:600 11px/1 "Space Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase}
+.top nav a{color:var(--text)}
+#lang{font:700 11px/1 "Space Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;background:var(--amber);color:#20180A;border:0;padding:9px 12px;cursor:pointer}
+main{max-width:760px;margin:0 auto;padding:20px 16px 30px}
+h1{font:700 20px/1.25 "Space Mono",ui-monospace,monospace;margin:0 0 6px;letter-spacing:.02em}
+h1 span{color:var(--blue)}
+.sub{color:var(--mute);font-size:12px;margin:0 0 16px}
+.med{position:relative;border:1px solid var(--line);background:var(--surface);padding:14px 14px 12px;margin-bottom:14px}
+.med:before,.med:after{content:"";position:absolute;width:8px;height:8px;border:1px solid var(--blue)}
+.med:before{top:-1px;left:-1px;border-right:0;border-bottom:0}
+.med:after{bottom:-1px;right:-1px;border-left:0;border-top:0}
+.med h2{font:700 14px/1.3 "Space Mono",ui-monospace,monospace;margin:0 0 2px;letter-spacing:.02em}
+.med .meta{font-size:11px;color:var(--mute);margin:0 0 10px;letter-spacing:.04em}
+.doses{display:flex;gap:8px;flex-wrap:wrap}
+.dose{
+  font:700 12px/1 "Space Mono",ui-monospace,monospace;letter-spacing:.06em;
+  background:transparent;color:var(--text);border:1px solid var(--line);padding:10px 12px;cursor:pointer;
+  transition:background .25s,border-color .25s,color .25s;
+}
+.dose.on{background:var(--blue);border-color:var(--blue);color:#07223A}
+.dose:disabled{opacity:.4;cursor:not-allowed}
+.med .prog{font:700 10px/1 "Space Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--amber);margin-top:10px}
+.med .kill{position:absolute;top:10px;inset-inline-end:10px;background:transparent;border:0;color:var(--mute);font-size:16px;cursor:pointer}
+.med .kill:hover{color:var(--amber)}
+.empty{color:var(--mute);font-size:12px;padding:12px 0}
+form.add{border:1px dashed var(--line);padding:14px;margin-top:18px}
+form.add h2{font:700 12px/1 "Space Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);margin:0 0 12px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:block;font:600 10px/1 "Space Mono",ui-monospace,monospace;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+label input,label select{display:block;width:100%;margin-top:6px;padding:10px;background:#0A2340;color:var(--text);border:1px solid var(--line);font:400 14px/1.2 "Archivo",sans-serif}
+label input:focus,label select:focus{outline:0;border-color:var(--blue)}
+button.submit{margin-top:14px;font:700 12px/1 "Space Mono",ui-monospace,monospace;letter-spacing:.14em;text-transform:uppercase;background:var(--blue);color:#07223A;border:0;padding:12px 16px;cursor:pointer}
+.msg{color:var(--amber);font:700 11px/1.5 "Space Mono",ui-monospace,monospace;margin-top:10px;min-height:14px}
+footer{border-top:1px solid var(--line);padding:14px 16px 24px;font-size:11px;color:var(--mute)}
+footer p{margin:4px 0}
+@media (max-width:620px){ .grid{grid-template-columns:1fr} main{padding:16px 12px 26px} }
