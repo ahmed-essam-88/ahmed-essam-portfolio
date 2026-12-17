@@ -26,7 +26,7 @@ p{margin:0 0 10px}
 .lead{font-size:16px;max-width:66ch;color:#3A4046}
 .sample{border:1px solid var(--hair);border-inline-start:4px solid var(--orange);background:var(--fill);padding:9px 12px;margin:12px 0;font-size:13.5px}
 /* drawing */
-.stage{display:grid;grid-template-columns:1fr 320px;gap:18px;align-items:start;margin-top:8px}
+.stage{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:18px;align-items:start;margin-top:8px}
 @media(max-width:900px){.stage{grid-template-columns:1fr}}
 .draw{border:1px solid var(--hair);background:
   linear-gradient(to right,rgba(201,205,210,.45) 1px,transparent 1px) 0 0/32px 32px,
@@ -96,6 +96,9 @@ footer p{margin:0 0 6px}
 footer a,footer a:visited{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px;border-bottom:0;padding-bottom:0}
 @media(max-width:620px){
   main{padding:16px 12px 30px}
+  .stage>div{min-width:0}
+  .draw{overflow-x:auto}
+  .draw svg{min-width:660px}
   h1{font-size:26px}
   .panel{position:static}
   .form{grid-template-columns:1fr}
