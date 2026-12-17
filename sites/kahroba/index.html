@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>KAHROBA · كهربا</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="strip"><span id="stripcontact"></span><span id="stripseason"></span></div>
+  <header class="top">
+    <a class="brand" href="#/"><b id="brandname">KAHROBA</b><span id="brandsub">load board</span></a>
+    <nav>
+      <a href="#/" id="navbench">Board</a>
+      <a href="#/tickets" id="navtickets">Tickets</a>
+      <a href="guide.html" id="navguide">Guide</a>
+      <button type="button" id="lang">العربية</button>
+    </nav>
+  </header>
+
+  <section id="bench">
+    <p class="kick" id="kicker"></p>
+    <h1 id="h1"></h1>
+    <p class="lead" id="lead"></p>
+    <p class="sample" id="sample"></p>
+
+    <div class="pane">
+      <svg id="draw" viewBox="0 0 320 116" role="img" aria-labelledby="drawlbl">
+        <title id="drawlbl">Board</title>
+        <rect x="8" y="10" width="304" height="86" rx="4" fill="#2B333B" stroke="#4A555F" stroke-width="2"/>
+        <g id="brg"></g>
+      </svg>
+      <p class="chip" id="chipline"></p>
+    </div>
+
+    <div class="card">
+      <p class="flab" id="lapp"></p>
+      <div id="appl" class="appl"></div>
+
+      <label class="flab" for="run" id="lrun"></label>
+      <input type="text" inputmode="numeric" id="run" value="20">
+      <p class="err" id="erun" hidden></p>
+
+      <button type="button" class="go" id="go">Check the board and save a ticket</button>
+      <p class="ok" id="msg" hidden></p>
+    </div>
+
+    <div class="figs">
+      <div class="fig"><p class="flab" id="famp"></p><b id="vamp">0</b></div>
+      <div class="fig"><p class="flab" id="fbr"></p><b id="vbr">0</b></div>
+      <div class="fig"><p class="flab" id="fdrop"></p><b id="vdrop">0</b></div>
+    </div>
+  </section>
+
+  <section id="tickets" hidden>
+    <h2 id="th2"></h2>
+    <p class="empty" id="tempty"></p>
+    <table id="ttable" hidden>
+      <thead><tr>
+        <th id="hRef"></th><th id="hLoad"></th><th id="hAmp"></th><th id="hBr"></th>
+        <th id="hCable"></th><th id="hDrop"></th><th id="hDay"></th><th></th>
+      </tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p><span id="fname">احمد عصام محمد توفيق حسن</span> · 01203151804 · <a href="https://wa.me/201203151804" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p id="fnote"></p>
+    <p><a href="guide.html" id="fguide"></a></p>
+  </footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

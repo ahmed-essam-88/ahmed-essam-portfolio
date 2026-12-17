@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>KAHROBA · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Trebuchet MS",Arial,sans-serif;color:#1F262C;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #B9C2C9;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt}
+th,td{border:1px solid #B9C2C9;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#EEF2F4}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#EEF2F4;padding:0 .6mm}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #2FA36B;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#5F6B73;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>KAHROBA · كهربا</h1><p class="k">Load board · لوحة أحمال · 01203151804</p></div>
+
+<h1>How to use KAHROBA</h1>
+<p>KAHROBA checks what a distribution board can carry. You put the appliances on the board and give the length of the run, and the page gives the current, the breaker that has to sit above it and the voltage drop at the far end. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample workshop. The appliances, the breakers and the tickets are demo records kept in this browser. Nothing is wired and nothing is charged. 01203151804 is a contact number only, not a number to transfer to.</p>
+
+<h2>1. The two tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Board</td><td>The board drawing, the four appliance rows, the run length and the three figures. This is where a board is checked.</td></tr>
+<tr><td>Tickets</td><td>Every ticket saved in this browser, newest first, with the reference, the load, the current, the breaker, the cable, the drop and the day. Each one can be deleted.</td></tr>
+</table>
+<p>Guide opens this document. The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The board</h2>
+<p>The pane is a consumer unit seen from the front: nine breakers in a row, 6, 10, 16, 20, 25, 32, 40, 50 and 63 amps. The one the load needs is filled green and its toggle stands up; every other toggle lies flat. Under the board one line names the load in watts and the cable the breaker takes, and it shows a dash instead of a cable when the load is past the largest breaker.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Lamps</td><td>0 to 20, at 12 W each.</td><td>None. The steppers stop at the ends.</td></tr>
+<tr><td>Sockets</td><td>0 to 20, at 200 W each.</td><td>None.</td></tr>
+<tr><td>Air conditioner</td><td>0 to 20, at 1200 W each.</td><td>None.</td></tr>
+<tr><td>Water heater</td><td>0 to 20, at 2000 W each.</td><td>None.</td></tr>
+<tr><td>Run length (m)</td><td>A whole number of metres from 5 to 50.</td><td>Enter a run length in whole metres, from 5 to 50.</td></tr>
+</table>
+<p>The run length follows as you type. With no appliance at all the page still shows the figures for zero, and the button refuses with <b>Put at least one appliance on the board.</b></p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Current (A)</td><td>The whole load in watts divided by two hundred and thirty volts, to one decimal.</td></tr>
+<tr><td>Breaker (A)</td><td>The first breaker on the board at or above that current: 6, 10, 16, 20, 25, 32, 40, 50 or 63.</td></tr>
+<tr><td>Voltage drop (%)</td><td>Two times the run, times the current, times nought point nought one seven five for copper, divided by the cable size in square millimetres, as a share of the volts, to one decimal.</td></tr>
+</table>
+<p>The breaker sets the cable: 1.5 mm² for 6 and 10, 2.5 for 16, 4 for 20, 6 for 25, 10 for 32 and 40, 16 for 50 and 25 for 63. The drop is why a long run on a big load is the case that fails an inspection, even when the breaker is right.</p>
+
+<h2>5. Check the board and save a ticket</h2>
+<p>The button checks the run and the load. If they pass it saves a ticket and shows <b>Ticket saved.</b>; if not, nothing is saved and the reason appears under the run length.</p>
+<p>A ticket keeps its reference, the appliances as counts, the run, the load, the current, the breaker, the cable, the drop and the day it was checked. The reference is <code>KRB-26-0001</code>, then <code>KRB-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Board</th><th>Lamps + sockets + air + heaters</th><th>Run</th><th>Load</th><th>Current</th><th>Breaker</th><th>Cable</th><th>Drop</th></tr>
+<tr><td>Lamps, sockets, air conditioner</td><td>6 + 4 + 2 + 0</td><td>20 m</td><td>3272 W</td><td>14.2 A</td><td>16 A</td><td>2.5 mm²</td><td>1.7%</td></tr>
+<tr><td>Two air conditioners and two heaters</td><td>0 + 0 + 2 + 2</td><td>15 m</td><td>6400 W</td><td>27.8 A</td><td>32 A</td><td>10 mm²</td><td>0.6%</td></tr>
+<tr><td>One lamp on its own</td><td>1 + 0 + 0 + 0</td><td>5 m</td><td>12 W</td><td>0.1 A</td><td>6 A</td><td>1.5 mm²</td><td>0.0%</td></tr>
+<tr><td>Six water heaters</td><td>0 + 0 + 0 + 6</td><td>40 m</td><td>12000 W</td><td>52.2 A</td><td>63 A</td><td>25 mm²</td><td>1.3%</td></tr>
+<tr><td>Six air conditioners</td><td>0 + 0 + 6 + 0</td><td>30 m</td><td>7200 W</td><td>31.3 A</td><td>32 A</td><td>10 mm²</td><td>1.4%</td></tr>
+</table>
+<p>Check the first row by hand: six lamps at 12 is 72, four sockets at 200 is 800, two air conditioners at 2400, so 3272 watts. Over 230 volts that is 14.2 amps, so the breaker is the 16 and the cable is 2.5. Two times twenty metres, times 14.2, times 0.0175 is 9.97, over 2.5 is 3.99, over 230 is 1.7 per cent. The second row is the same sum on a heavier board: 6400 watts is 27.8 amps, so the 32 and 10 mm², and the drop falls to 0.6 because the cable is four times the size.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>4 or 51 in the run:</b> the error appears and nothing is saved.</li>
+<li><b>12.5 in the run:</b> rejected, because the run is whole metres.</li>
+<li><b>No appliance at all:</b> the figures read zero, and the button says <b>Put at least one appliance on the board.</b></li>
+<li><b>Past 63 amps:</b> six water heaters are 12000 watts, which is 52.2 amps and still fits the 63; twenty water heaters are 40000 watts, which is 174 amps, and the page refuses with <b>That load is over 63 amps, and the board has no breaker that size.</b>, shows a dash for the breaker, the cable and the drop, and saves nothing.</li>
+<li><b>The smallest board:</b> one lamp is 12 watts, 0.1 amps, the 6 amp breaker, 1.5 mm², and a drop of 0.0 per cent even on the longest run.</li>
+<li><b>A long run on a big load:</b> six heaters on a forty metre run is 1.3 per cent, which is over the one per cent most boards are checked against, so the page shows the number rather than judging it.</li>
+<li><b>Tickets with none saved:</b> shows <b>No tickets yet. Check a board and it lands here.</b></li>
+<li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Tickets tab. There is no undo.</li>
+<li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, and every figure is written in Arabic-Indic digits (٣٢٧٢ not 3272). References such as <code>KRB-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. A decimal uses the Arabic separator, ١٤٫٢, and the drop carries the Arabic percent sign, ٪١٫٧. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, التيار (أمبير) وهبوط الجهد (٪), so each figure stays a clean number.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام كهربا</h1>
+<p>كهربا بيتأكد من الحمل اللي لوحة التوزيع تقدر تشيله. بتحط الأجهزة على اللوحة وتدي طول المسافة، والصفحة بتطلع التيار، والقاطع اللي لازم يقعد فوقه، وهبوط الجهد في آخر السلك. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده ورشة تجريبية. الأجهزة والقواطع والتذاكر سجلات تجريبية محفوظة في المتصفح ده. مفيش حاجة بتتوصل ولا فلوس بتتحصل. 01203151804 رقم للتواصل بس، مش رقم للتحويل.</p>
+
+<h2>١. التبويبين</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>اللوحة</td><td>رسم اللوحة وأربع صفوف أجهزة وطول المسافة والتلات أرقام. هنا اللوحة بتتأكد.</td></tr>
+<tr><td>التذاكر</td><td>كل تذكرة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والحمل والتيار والقاطع والكابل والهبوط واليوم. كل واحدة ينفع تتحذف.</td></tr>
+</table>
+<p>الدليل بيفتح المستند ده. وآخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. اللوحة</h2>
+<p>البانة لوحة توزيع من قدام: تسع قواطع في صف، ٦ و١٠ و١٦ و٢٠ و٢٥ و٣٢ و٤٠ و٥٠ و٦٣ أمبير. واللي الحمل محتاجه بيتلوّن أخضر ومفتاحه بيقف واقف، والباقي مفتاحه راقد. وتحت اللوحة سطر واحد بيسموا الحمل بالواط والكابل اللي القاطع بيثبّته، وبيظهر شرطة بدل الكابل لما الحمل يعدي أكبر قاطع.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>لمبات</td><td>من ٠ لـ ٢٠، كل واحدة ١٢ واط.</td><td>مفيش. الزراير بتقف عند الآخر.</td></tr>
+<tr><td>برايز</td><td>من ٠ لـ ٢٠، كل واحدة ٢٠٠ واط.</td><td>مفيش.</td></tr>
+<tr><td>تكييف</td><td>من ٠ لـ ٢٠، كل واحد ١٢٠٠ واط.</td><td>مفيش.</td></tr>
+<tr><td>سخان</td><td>من ٠ لـ ٢٠، كل واحد ٢٠٠٠ واط.</td><td>مفيش.</td></tr>
+<tr><td>طول المسافة (م)</td><td>رقم صحيح بالمتر من ٥ لـ ٥٠.</td><td>اكتب طول مسافة بالمتر الصحيح، من ٥ لـ ٥٠.</td></tr>
+</table>
+<p>طول المسافة بيتحرك وانت بتكتب. ولو مفيش أي جهاز، الأرقام بتفضل صفر، والزرار بيرفض بـ <b>حط جهاز واحد على الأقل على اللوحة.</b></p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>التيار (أمبير)</td><td>الحمل كله بالواط مقسوم على مية وتلاتين وميتين فولت، برقم واحد بعد الفاصلة.</td></tr>
+<tr><td>القاطع (أمبير)</td><td>أول قاطع في اللوحة عند التيار ده أو فوقه: ٦ أو ١٠ أو ١٦ أو ٢٠ أو ٢٥ أو ٣٢ أو ٤٠ أو ٥٠ أو ٦٣.</td></tr>
+<tr><td>هبوط الجهد (٪)</td><td>اتنين في المسافة، في التيار، في صفر فاصلة صفر واحد سبعة خمسة للنحاس، على مقاس الكابل بالمليمتر المربع، كنسبة من الفولت، برقم واحد بعد الفاصلة.</td></tr>
+</table>
+<p>القاطع هو اللي بيثبّت الكابل: ١٫٥ مم² للـ ٦ والـ ١٠، و٢٫٥ للـ ١٦، و٤ للـ ٢٠، و٦ للـ ٢٥، و١٠ للـ ٣٢ والـ ٤٠، و١٦ للـ ٥٠، و٢٥ للـ ٦٣. والهبوط هو السبب إن المسافة الطويلة على حمل كبير هي الحالة اللي بتفشل في الفحص، حتى لو القاطع مظبوط.</p>
+
+<h2>٥. اتأكد من اللوحة واحفظ التذكرة</h2>
+<p>الزرار بيتأكد من المسافة والحمل. لو عدّوا بيحفظ تذكرة وبيكتب <b>التذكرة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والسبب بيظهر تحت طول المسافة.</p>
+<p>التذكرة بتحفظ رقمها والأجهزة كأعداد والمسافة والحمل والتيار والقاطع والكابل والهبوط ويوم الفحص. والرقم بيبقى <code>KRB-26-0001</code> وبعده <code>KRB-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>اللوحة</th><th>لمبات + برايز + تكييف + سخانات</th><th>المسافة</th><th>الحمل</th><th>التيار</th><th>القاطع</th><th>الكابل</th><th>الهبوط</th></tr>
+<tr><td>لمبات وبرايز وتكييف</td><td>٦ + ٤ + ٢ + ٠</td><td>٢٠ م</td><td>٣٢٧٢ واط</td><td>١٤٫٢ أمبير</td><td>١٦ أمبير</td><td>٢٫٥ مم²</td><td>٪١٫٧</td></tr>
+<tr><td>تكييفين وسخانين</td><td>٠ + ٠ + ٢ + ٢</td><td>١٥ م</td><td>٦٤٠٠ واط</td><td>٢٧٫٨ أمبير</td><td>٣٢ أمبير</td><td>١٠ مم²</td><td>٪٠٫٦</td></tr>
+<tr><td>لمبة لوحدها</td><td>١ + ٠ + ٠ + ٠</td><td>٥ م</td><td>١٢ واط</td><td>٠٫١ أمبير</td><td>٦ أمبير</td><td>١٫٥ مم²</td><td>٪٠٫٠</td></tr>
+<tr><td>ست سخانات</td><td>٠ + ٠ + ٠ + ٦</td><td>٤٠ م</td><td>١٢٠٠٠ واط</td><td>٥٢٫٢ أمبير</td><td>٦٣ أمبير</td><td>٢٥ مم²</td><td>٪١٫٣</td></tr>
+<tr><td>ست تكييفات</td><td>٠ + ٠ + ٦ + ٠</td><td>٣٠ م</td><td>٧٢٠٠ واط</td><td>٣١٫٣ أمبير</td><td>٣٢ أمبير</td><td>١٠ مم²</td><td>٪١٫٤</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: ست لمبات على ١٢ = ٧٢، وأربع برايز على ٢٠٠ = ٨٠٠، وتكييفين على ٢٤٠٠، يبقى ٣٢٧٢ واط. وعلى ٢٣٠ فولت يبقى ١٤٫٢ أمبير، فالقاطع ١٦ والكابل ٢٫٥. واتنين في عشرين متر، في ١٤٫٢، في ٠٫٠١٧٥ = ٩٫٩٧، على ٢٫٥ = ٣٫٩٩، على ٢٣٠ = ١٫٧ في المية. والصف التاني نفس الحسبة على لوحة أتقل: ٦٤٠٠ واط = ٢٧٫٨ أمبير، فالقاطع ٣٢ والكابل ١٠ مم²، والهبوط بينزل لـ ٠٫٦ لأن الكابل أربع أضعاف.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>٤ أو ٥١ في المسافة:</b> الخطأ بيظهر ومفيش حاجة بتتحفظ.</li>
+<li><b>١٢٫٥ في المسافة:</b> مرفوض، لأن المسافة متر صحيح.</li>
+<li><b>مفيش أي جهاز:</b> الأرقام بتقرا صفر، والزرار بيقول <b>حط جهاز واحد على الأقل على اللوحة.</b></li>
+<li><b>أكتر من ٦٣ أمبير:</b> ست سخانات = ١٢٠٠٠ واط، يعني ٥٢٫٢ أمبير ولسه داخل في الـ ٦٣؛ وعشرين سخان = ٤٠٠٠٠ واط، يعني ١٧٤ أمبير، والصفحة بترفض بـ <b>الحمل ده أكبر من ٦٣ أمبير، ومفيش قاطع بالمقاس ده في اللوحة.</b>، وبتظهر شرطة مكان القاطع والكابل والهبوط، ومفيش حاجة بتتحفظ.</li>
+<li><b>أصغر لوحة:</b> لمبة واحدة = ١٢ واط، و٠٫١ أمبير، وقاطع ٦، وكابل ١٫٥ مم²، وهبوط ٠٫٠ في المية حتى على أطول مسافة.</li>
+<li><b>مسافة طويلة على حمل كبير:</b> ست سخانات على أربعين متر = ١٫٣ في المية، وده فوق الواحد في المية اللي معظم اللوحات بتتفحص عليه، فالصفحة بتعرض الرقم ومش بتحكم.</li>
+<li><b>التذاكر من غير حاجة:</b> بيكتب <b>مفيش تذاكر لسه. اتأكد من لوحة وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> التذكرة بتروح على طول و<b>التذكرة اتحذفت.</b> بيظهر فوق تبويب التذاكر. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التذاكر بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، وكل رقم بيتكتب أرقام لاتينية (3272 مش ٣٢٧٢). والأرقام المرجعية زي <code>KRB-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. والكسر العشري بيستخدم الفاصلة اللاتينية، 14.2، والهبوط بيتكتب بعلامة النسبة اللاتينية. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، التيار (أمبير) وهبوط الجهد (٪)، فالرقم نفسه بيفضل نضيف.</p>
+</div>
+</body>
+</html>
