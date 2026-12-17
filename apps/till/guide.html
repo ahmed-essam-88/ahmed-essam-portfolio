@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en" dir="ltr"><head><meta charset="utf-8"><title>TILL — complete usage guide</title>
+<style>
+@page{size:A4;margin:15mm}
+body{font:11px/1.6 ui-monospace,Consolas,monospace;color:#232323;max-width:520px;margin:0 auto;padding:20px;background:#FBF9F4;font-variant-numeric:tabular-nums}
+h1{font:700 19px/1.25 ui-monospace,monospace;margin:0 0 4px}
+h2{font:700 10px/1.2 ui-monospace,monospace;margin:18px 0 7px;border-bottom:1px dashed #D8D4C8;padding-bottom:4px;text-transform:uppercase;letter-spacing:.14em;page-break-after:avoid}
+h3{font:700 9.5px/1.3 ui-monospace,monospace;margin:11px 0 3px;text-transform:uppercase;letter-spacing:.1em;color:#6B6A63;page-break-after:avoid}
+.k{font:700 9px/1 ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:#6B6A63}
+ol,ul{margin:4px 0 0;padding-inline-start:16px}li{margin-bottom:3px}
+table{width:100%;border-collapse:collapse;margin-top:5px;font-size:10px}
+th,td{border:1px solid #D8D4C8;padding:3px 5px;text-align:start;vertical-align:top}
+th{background:#EFEDE6;font-weight:700;font-size:9px;letter-spacing:.05em;text-transform:uppercase}
+code{font-weight:600;background:#EFEDE6;padding:1px 3px}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,sans-serif}
+.box{border:1px dashed #D8D4C8;border-inline-start:3px solid #232323;background:#F4F2EC;padding:7px 9px;margin:9px 0}
+footer{margin-top:16px;border-top:1px dashed #D8D4C8;padding-top:7px;font-size:10px;color:#6B6A63}
+.pb{page-break-before:always}
+a{text-decoration:underline;text-underline-offset:3px}
+</style></head><body>
+<p class="k">TILL · complete usage guide · version 2026-12-17</p>
+<h1>TILL — the end of day cash-up</h1>
+<p>TILL is a till slip that runs in one page: count each note and coin, and the slip adds the drawer up, compares it with the float you opened with, prints the difference, and keeps a closed slip with a reference. This guide names every control in the order you meet it, prints every message the page can show in both languages, shows which numbers come from which constants, and works one cash-up from an empty drawer to a printed slip.</p>
+<div class="box"><b>Everything here is a demo.</b> The counts and the slips are sample records kept in this browser. No money moves, nothing is banked, and <b>01203151804</b> is a contact number printed in the footer.</div>
+
+<h2>1 · The screens, in order</h2>
+<h3>1.1 The paper and the header</h3>
+<ul>
+<li>The page is one narrow slip of paper with torn edges top and bottom.</li>
+<li>The wordmark <b>TILL</b> sits beside <b>تقفيل الكاشير</b> and returns to the cash-up.</li>
+<li>Three links: <b>Cash up</b>, <b>Slips</b>, <b>Guide</b> (<b>التقفيل</b>, <b>القيود</b>, <b>دليل</b>). The open one is underlined.</li>
+<li>The language button reads <b>العربية</b> in English and <b>English</b> in Arabic.</li>
+</ul>
+<h3>1.2 The head block</h3>
+<ul>
+<li>Kicker <b>count · total · difference</b>, headline <b>Count the drawer, print the slip.</b>, then a lead paragraph and the sample note in a dashed box.</li>
+</ul>
+<h3>1.3 In the drawer</h3>
+<ul>
+<li>Headline <b>In the drawer</b>, note <b>How many of each. Leave the ones you have none of at zero.</b></li>
+<li>Seven rows, one per denomination: <b>200 EGP</b>, <b>100</b>, <b>50</b>, <b>20</b>, <b>10</b>, <b>5</b>, <b>1</b>. Each row is the denomination, a count box, and the line value on the trailing edge.</li>
+<li>Typing a count updates the line value and the total as you type; an empty box counts as zero.</li>
+</ul>
+<h3>1.4 Counted, float and difference</h3>
+<ul>
+<li>The line <b>Counted</b> carries the drawer total in bold between two rules.</li>
+<li>Field <b>Float at opening</b> holds the money you started the day with. It arrives filled with the default float and accepts any number, zero included.</li>
+<li>Line <b>Difference</b> prints one of three words with the amount: <b>Even</b>, <b>Over</b> in green, or <b>Short</b> in red.</li>
+</ul>
+<h3>1.5 Closing the day</h3>
+<ul>
+<li>Headline <b>Close the day</b>, then <b>Who counted</b> and the button <b>Print the slip</b>.</li>
+<li>On success the slip prints its reference under the button, for example <b>TIL-26-0001</b>, and the counts clear for the next day.</li>
+<li>The closed slip joins <b>Your slips</b>, newest first, with the reference, who counted, the date and time, the counted total, the float and the difference.</li>
+</ul>
+<h3>1.6 The footer</h3>
+<ul>
+<li><b>احمد عصام محمد توفيق حسن</b>, <b>01203151804</b>, and a <b>WhatsApp</b> link to <code>wa.me/201203151804</code>.</li>
+<li>The sample note again, and the link <b>How to use TILL (PDF)</b> to this file.</li>
+</ul>
+
+<h2>2 · Which numbers come from which constants</h2>
+<table>
+<tr><th>Constant</th><th>Value</th><th>What the page says with it</th></tr>
+<tr><td>Denominations</td><td>200, 100, 50, 20, 10, 5, 1</td><td>The seven rows, and every line value</td></tr>
+<tr><td>Opening float</td><td>500</td><td>The number already in the float field</td></tr>
+<tr><td>Currency</td><td>EGP / جنيه</td><td>Every amount on the slip</td></tr>
+</table>
+<p>The drawer total is the sum of each denomination times its count. The difference is the total minus the float, so a positive difference is money over and a negative one is money short. A closed slip stores the three figures as they were at the moment it was printed, so later counting never rewrites an old slip.</p>
+
+<h2>3 · Every message the page can print</h2>
+<table>
+<tr><th>Where</th><th>English</th><th>Arabic</th></tr>
+<tr><td>Name fails</td><td>Write the name, at least 3 letters.</td><td class="ar">اكتب الاسم، ٣ حروف على الأقل.</td></tr>
+<tr><td>Nothing counted</td><td>Count at least one note or coin before closing.</td><td class="ar">عدّ ورقة أو عملة واحدة على الأقل قبل ما تقفل.</td></tr>
+<tr><td>Float fails</td><td>Write the float as a number, zero or more.</td><td class="ar">اكتب العهدة رقم، صفر أو أكتر.</td></tr>
+<tr><td>Slip printed</td><td>TIL-26-0001</td><td class="ar">TIL-26-0001</td></tr>
+<tr><td>No slips</td><td>No slips yet.</td><td class="ar">مفيش قيود لسه.</td></tr>
+</table>
+<p>Nothing on this page uses a form element the browser validates, so no validation bubble can appear in either language.</p>
+
+<h2>4 · Worked example: a drawer three notes over</h2>
+<ol>
+<li>Open the cash-up. Every count box is empty, <b>Counted</b> reads 0 EGP, and <b>Difference</b> reads <b>Short · 500 EGP</b>, because the float field arrives at 500 and nothing is counted yet.</li>
+<li>Type <b>3</b> in the 100 row. Its line value reads 300 EGP and <b>Counted</b> reads 300 EGP.</li>
+<li>Type <b>2</b> in the 50 row. Its line reads 100 EGP, <b>Counted</b> reads 400 EGP, and <b>Difference</b> still reads <b>Short · 100 EGP</b>.</li>
+<li>Change <b>Float at opening</b> to <b>300</b>. <b>Difference</b> turns green and reads <b>Over · 100 EGP</b>, which is 400 counted against 300 float.</li>
+<li>Press <b>Print the slip</b> with the name empty. The line under the button reads <b>Write the name, at least 3 letters.</b> and nothing is printed.</li>
+<li>Type the name and press again. The slip prints <b>TIL-26-0001</b>, the counts clear to zero, and <b>Your slips</b> lists one line: the reference, the name, the date and time, <b>Counted 400 EGP</b>, <b>Float 300 EGP</b> and <b>Difference 100 EGP</b>.</li>
+<li>Press <b>Print the slip</b> again with everything empty. The line reads <b>Count at least one note or coin before closing.</b> and no second slip is made, because a day with nothing counted is not a cash-up.</li>
+</ol>
+
+<h2>5 · Edge cases and the phone</h2>
+<ul>
+<li>An empty count box counts as zero, so clearing a box reduces the total without leaving a gap in the arithmetic.</li>
+<li>The float accepts zero, which is the right answer for a drawer that opened empty.</li>
+<li>Printing a slip clears the counts but keeps the name, so a second slip on the same evening needs one field only.</li>
+<li>Clearing site data empties the slip list and resets the reference to 0001. There is no account and no copy anywhere else.</li>
+<li>Switching language keeps the counts, the float and the slips, because all three live in the browser.</li>
+<li>At 390 pixels the slip keeps its narrow column, the seven rows stay on one line each, and nothing scrolls sideways.</li>
+<li>In the Arabic view every amount is in Arabic-Indic digits with the word <b>جنيه</b>, while the reference (TIL-26-0001), the phone number, the brand and the PDF label stay in Latin letters.</li>
+</ul>
+<div class="pb"></div>
+<div class="ar">
+<p class="k">تقفيل الكاشير · دليل الاستخدام الكامل · نسخة ٢٠٢٦-١٢-١٧</p>
+<h1>تقفيل الكاشير — قيد آخر اليوم</h1>
+<p>تقفيل الكاشير قيد شغال في صفحة واحدة: بتعدّ كل ورقة وعملة، والقيد بيجمع الدرج، ويقارنه بالعهدة اللي بدأت بيها، ويطبع الفرق، وبيحفظ قيد مقفول برقم. والدليل ده بيسمّي كل زرار بالترتيب اللي هتقابله بيه، وبيطبع كل رسالة الصفحة ممكن توريها في اللغتين، وبيوري أنهي رقم جاي من أنهي ثابت، وبيعمل تقفيل واحد من درج فاضي لحد قيد مطبوع.</p>
+<div class="box"><b>كل اللي هنا نموذج.</b> العدّات والقيود سجلات تجريبية في المتصفح ده. مفيش فلوس بتتحرك، ومفيش حاجة بتتورد البنك، و<b>01203151804</b> رقم تواصل مطبوع في الفوتر.</div>
+
+<h2>١ · الشاشات بالترتيب</h2>
+<h3>١.١ الورقة والهيدر</h3>
+<ul>
+<li>الصفحة قيد ورق ضيق بحواف مقطوعة فوق وتحت.</li>
+<li>اسم <b>TILL</b> وجنبه <b>تقفيل الكاشير</b> وبيرجّعك للتقفيل.</li>
+<li>تلات لينكات: <b>التقفيل</b>، <b>القيود</b>، <b>دليل</b>. والمفتوح منهم تحته خط.</li>
+<li>زرار اللغة مكتوب فيه <b>العربية</b> في الإنجليزي و<b>English</b> في العربي.</li>
+</ul>
+<h3>١.٢ بلوك المقدمة</h3>
+<ul>
+<li>سطر صغير <b>عدّ · إجمالي · فرق</b>، وبعده العنوان <b>عدّ الدرج، واطبع القيد.</b>، وبعده مقدمة ونوتة النموذج في بوكس بخط متقطع.</li>
+</ul>
+<h3>١.٣ في الدرج</h3>
+<ul>
+<li>عنوان <b>في الدرج</b>، ونوتة <b>كام من كل فئة. سيب اللي مش عندك منه صفر.</b></li>
+<li>سبع سطور، سطر لكل فئة: <b>٢٠٠ جنيه</b>، <b>١٠٠</b>، <b>٥٠</b>، <b>٢٠</b>، <b>١٠</b>، <b>٥</b>، <b>١</b>. وكل سطر فيه الفئة وخانة عدّ وقيمة السطر عند الحرف الآخر.</li>
+<li>كتابة العدد بتحدّث قيمة السطر والإجمالي وإنت بتكتب؛ والخانة الفاضية بتتحسب صفر.</li>
+</ul>
+<h3>١.٤ المعدود والعهدة والفرق</h3>
+<ul>
+<li>سطر <b>المعدود</b> شايل إجمالي الدرج بالعريض بين خطين.</li>
+<li>خانة <b>العهدة أول اليوم</b> فيها الفلوس اللي بدأت بيها اليوم، وجاية معمولة بالعهدة الافتراضية وبتقبل أي رقم، حتى الصفر.</li>
+<li>سطر <b>الفرق</b> بيطبع واحدة من تلات كلمات بالمبلغ: <b>مظبوط</b>، أو <b>زيادة</b> بالأخضر، أو <b>عجز</b> بالأحمر.</li>
+</ul>
+<h3>١.٥ اقفل اليوم</h3>
+<ul>
+<li>عنوان <b>اقفل اليوم</b>، وبعده <b>مين عدّ</b> وزرار <b>اطبع القيد</b>.</li>
+<li>ولو نجح، القيد بيطبع رقمه تحت الزرار، مثلاً <b>TIL-26-0001</b>، والعدّات بتفضى لليوم اللي بعده.</li>
+<li>والقيد المقفول بينضم لـ<b>قيودك</b>، الأحدث الأول، بالرقم والاسم والتاريخ والوقت وإجمالي المعدود والعهدة والفرق.</li>
+</ul>
+<h3>١.٦ الفوتر</h3>
+<ul>
+<li><b>احمد عصام محمد توفيق حسن</b>، و<b>01203151804</b>، ولينك <b>WhatsApp</b> على <code>wa.me/201203151804</code>.</li>
+<li>نوتة النموذج تاني، ولينك <b>طريقة استخدام تقفيل الكاشير (PDF)</b> على الملف ده.</li>
+</ul>
+
+<h2>٢ · أنهي رقم جاي من أنهي ثابت</h2>
+<p><b>الفئات</b> ٢٠٠ و١٠٠ و٥٠ و٢٠ و١٠ و٥ و١، وهي السطور السبعة وكل قيمة سطر. و<b>العهدة الافتراضية</b> ٥٠٠، وهي الرقم الموجود في خانة العهدة من الأول. و<b>العملة</b> جنيه، وهي في كل مبلغ على القيد.</p>
+<p>وإجمالي الدرج هو مجموع كل فئة × عددها. والفرق هو الإجمالي ناقص العهدة، فالفرق الموجب فلوس زيادة والسالب عجز. والقيد المقفول بيحفظ التلات أرقام زي ما كانوا في لحظة الطباعة، فالعدّ بعد كده عمره ما بيغيّر قيد قديم.</p>
+
+<h2>٣ · كل رسالة الصفحة ممكن توريها</h2>
+<p>لو الاسم فشل: <b>اكتب الاسم، ٣ حروف على الأقل.</b> ولو مفيش حاجة متعدّة: <b>عدّ ورقة أو عملة واحدة على الأقل قبل ما تقفل.</b> ولو العهدة فشلت: <b>اكتب العهدة رقم، صفر أو أكتر.</b> ولما القيد يتطبع: <b>TIL-26-0001</b>. ومن غير قيود: <b>مفيش قيود لسه.</b></p>
+<p>الصفحة مش بتستخدم أي عنصر فورم بيتفحص من المتصفح، فمفيش فقاعة تحقق تطلع في أي لغة.</p>
+
+<h2>٤ · مثال شغّال: درج زيادة تلات ورقات</h2>
+<ol>
+<li>افتح التقفيل. كل خانات العدّ فاضية، و<b>المعدود</b> بيقرا ٠ جنيه، و<b>الفرق</b> بيقرا <b>عجز · ٥٠٠ جنيه</b>، لأن خانة العهدة جاية بـ٥٠٠ ومفيش حاجة متعدّة.</li>
+<li>اكتب <b>٣</b> في سطر الـ١٠٠. قيمة السطر بتقرا ٣٠٠ جنيه و<b>المعدود</b> بيقرا ٣٠٠ جنيه.</li>
+<li>اكتب <b>٢</b> في سطر الـ٥٠. السطر بيقرا ١٠٠ جنيه، و<b>المعدود</b> بيقرا ٤٠٠ جنيه، و<b>الفرق</b> لسه <b>عجز · ١٠٠ جنيه</b>.</li>
+<li>غيّر <b>العهدة أول اليوم</b> لـ<b>٣٠٠</b>. <b>الفرق</b> بيبقى أخضر وبيقرا <b>زيادة · ١٠٠ جنيه</b>، وهو ٤٠٠ معدود على ٣٠٠ عهدة.</li>
+<li>دوس <b>اطبع القيد</b> والاسم فاضي. السطر اللي تحت الزرار بيقرا <b>اكتب الاسم، ٣ حروف على الأقل.</b> ومفيش حاجة بتتطبع.</li>
+<li>اكتب الاسم ودوس تاني. القيد بيطبع <b>TIL-26-0001</b>، والعدّات بتفضى لصفر، و<b>قيودك</b> بقت فيها سطر واحد: الرقم والاسم والتاريخ والوقت، و<b>المعدود ٤٠٠ جنيه</b>، و<b>العهدة ٣٠٠ جنيه</b>، و<b>الفرق ١٠٠ جنيه</b>.</li>
+<li>دوس <b>اطبع القيد</b> تاني وكل حاجة فاضية. السطر بيقرا <b>عدّ ورقة أو عملة واحدة على الأقل قبل ما تقفل.</b> ومفيش قيد تاني بيتعمل، لأن يوم مفيش فيه حاجة متعدّة مش تقفيل.</li>
+</ol>
+
+<h2>٥ · الحالات الطرفية والموبايل</h2>
+<ul>
+<li>خانة العدّ الفاضية بتتحسب صفر، فتفضية خانة بتقلل الإجمالي من غير ما تسيب فراغ في الحساب.</li>
+<li>العهدة بتقبل صفر، وده الصح لدرج بدأ فاضي.</li>
+<li>طباعة القيد بتفضي العدّات وبتسيب الاسم، فقيد تاني في نفس الليلة محتاج خانة واحدة بس.</li>
+<li>مسح بيانات الموقع بيفضّي لستة القيود ويرجّع الرقم لـ٠٠٠١. مفيش حساب ومفيش نسخة في أي حتة تانية.</li>
+<li>تغيير اللغة بيحتفظ بالعدّات والعهدة والقيود، لأن التلاتة عايشين في المتصفح.</li>
+<li>على ٣٩٠ بكسل القيد بيحتفظ بعموده الضيق، والسطور السبعة بتفضل سطر لكل واحدة، ومفيش زحلقة جانب.</li>
+<li>في العرض العربي كل مبلغ بالأرقام العربي مع كلمة <b>جنيه</b>، والرقم المسلسل (TIL-26-0001) ورقم التليفون والبراند ولافتة الـPDF بيفضلوا حروف لاتيني.</li>
+</ul>
+</div>
+<footer>TILL · تقفيل الكاشير · احمد عصام محمد توفيق حسن · 01203151804 · built 2026-12-17 · static HTML, CSS and JavaScript, no build step, no network calls.</footer>
+</body></html>
