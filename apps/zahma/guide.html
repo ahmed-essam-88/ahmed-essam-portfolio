@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ZAHMA — how to use it</title>
+<style>
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
+:root{--ink:#12130F;--line:#C9C4AC;--soft:#5C5A4C;--amber:#B07A16;--olive:#5C6849;--paper:#F6F3E7}
+*{box-sizing:border-box}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"ar-digits",Georgia,"Times New Roman",serif;line-height:1.6}
+.wrap{max-width:830px;margin:0 auto;padding:34px 26px 60px}
+header{border-bottom:2px solid var(--ink);padding-bottom:13px;margin-bottom:20px}
+h1{font-size:28px;margin:0 0 4px}
+.sub{color:var(--soft);font-size:13.5px;margin:0}
+h2{font-size:18px;margin:27px 0 8px;border-bottom:1px solid var(--line);padding-bottom:6px;color:var(--olive)}
+h3{font-size:14.5px;margin:15px 0 5px}
+p,li{font-size:14px}
+table{width:100%;border-collapse:collapse;margin:9px 0 4px;font-size:13px}
+th,td{border:1px solid var(--line);padding:6px 8px;text-align:start;vertical-align:top}
+th{background:#EAE6D4;font-weight:600}
+code,.ref{font-family:"ar-digits",ui-monospace,Consolas,monospace;font-size:12.5px;background:#EAE6D4;padding:1px 5px;border-radius:3px}
+.ar{direction:rtl;text-align:right;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.note{background:#EDE9D6;border-inline-start:3px solid var(--amber);padding:10px 14px;font-size:13px;margin:11px 0}
+.split{border:0;border-top:2px solid var(--ink);margin:40px 0 22px}
+footer{margin-top:32px;border-top:1px solid var(--line);padding-top:12px;font-size:12px;color:var(--soft)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>ZAHMA — how to use it</h1>
+<p class="sub">Hall queue board · service, people ahead, counters · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804</p>
+</header>
+
+<h2>1. What this page is</h2>
+<p>ZAHMA is a queue board for a service hall. You pick a service, say how many people are ahead of you and how many counters are open, and the board works out the wait for every service at once. When the figures are right you take a number and the page writes a ticket with a reference you can watch.</p>
+<p>Everything is sample data. The services, the counters and the tickets are demo records kept in this browser. Nothing is booked and 01203151804 is a contact number only.</p>
+
+<h2>2. The controls, in the order you meet them</h2>
+<table>
+<tr><th>Control</th><th>Exact label</th><th>What it does</th></tr>
+<tr><td>Language button</td><td><code>العربية</code> / <code>English</code></td><td>Switches the page between English and Arabic. In Arabic the board turns right to left and the button reads <code>English</code>.</td></tr>
+<tr><td>Board tab</td><td><code>Board</code></td><td>The board view: four service rows, the picker, the two fields and the button.</td></tr>
+<tr><td>Ticket tab</td><td><code>Ticket</code></td><td>Every number taken in this browser, newest first, in a table.</td></tr>
+<tr><td>Guide tab</td><td><code>Guide</code></td><td>Opens this document.</td></tr>
+<tr><td>Service row</td><td><code>Papers</code>, <code>Cashier</code>, <code>Repairs</code>, <code>Permits</code></td><td>Pressing a row selects that service, the same as pressing its chip. The selected row is lit.</td></tr>
+<tr><td>Service chips</td><td>the same four names</td><td>Selects the service. Under the chips the page prints that service's note.</td></tr>
+<tr><td>People ahead field</td><td><code>People ahead</code></td><td>How many people are in front of you. Whole numbers 0 to 60.</td></tr>
+<tr><td>Counters field</td><td><code>Counters open</code></td><td>How many counters are serving. 1 to 6.</td></tr>
+<tr><td>Take button</td><td><code>Take a number</code></td><td>Checks both fields, then writes the ticket and prints its reference.</td></tr>
+<tr><td>Guide link in the footer</td><td><code>How to use ZAHMA (PDF)</code></td><td>Opens this document again.</td></tr>
+<tr><td>WhatsApp link in the footer</td><td><code>WhatsApp</code></td><td>Opens a chat with 01203151804.</td></tr>
+</table>
+
+<h2>3. How the wait is worked out</h2>
+<p>Two steps, both from the same constants the page uses:</p>
+<ul>
+<li>Rounds = the people ahead divided by the counters open, rounded up. With 6 ahead and 2 counters that is 3 rounds.</li>
+<li>Wait = rounds times the service's own minutes. Papers 6, Cashier 3, Repairs 9, Permits 7.</li>
+</ul>
+<table>
+<tr><th>Service</th><th>Minutes per person</th><th>Note printed under the chips</th></tr>
+<tr><td>Papers</td><td>6</td><td>Forms, stamps and signatures.</td></tr>
+<tr><td>Cashier</td><td>3</td><td>Payments and receipts only.</td></tr>
+<tr><td>Repairs</td><td>9</td><td>A technician looks at the device.</td></tr>
+<tr><td>Permits</td><td>7</td><td>New permits and renewals.</td></tr>
+</table>
+<p>With 6 ahead and 2 counters the board reads Papers 18 min, Cashier 9 min, Repairs 27 min, Permits 21 min. Change the people ahead to 0 and every row reads 0 min, because nobody is in front of you.</p>
+
+<h2>4. Worked example, from an empty page to a number</h2>
+<ol>
+<li>Open the page. Papers is selected, 6 people are ahead, 2 counters are open, and the four rows read 18, 9, 27 and 21 minutes.</li>
+<li>Type 0 in <code>People ahead</code>. Every row reads 0 min as you type, and each changed row turns once like a flap.</li>
+<li>Press the <code>Repairs</code> chip. The note under the chips reads A technician looks at the device.</li>
+<li>Press <code>Take a number</code>. The ticket block prints <code>ZHM-26-0001</code> and under it the line Repairs · 0 min · 2 Counters open.</li>
+<li>Press it again and you get <code>ZHM-26-0002</code>. Every press is a new ticket.</li>
+<li>Open <code>Ticket</code>. The table lists both, newest first, with the service, the people ahead, the counters and the wait.</li>
+</ol>
+<p>The reference is built from the year and the count of stored tickets: <code>ZHM</code>, the last two digits of the year, then a four-digit counter from <code>0001</code>. It is an identifier, so it stays Latin in both languages.</p>
+
+<h3>The two errors the page can show</h3>
+<table>
+<tr><th>When</th><th>Message, English</th><th>Message, Arabic</th></tr>
+<tr><td>People ahead below 0, above 60, or empty</td><td>Write how many people are ahead, from 0 to 60.</td><td>اكتب قدامك كام واحد، من ٠ لـ ٦٠.</td></tr>
+<tr><td>Counters open below 1 or above 6</td><td>Counters open must be 1 to 6.</td><td>الشبابيك الفاتحة لازم تكون من ١ لـ ٦.</td></tr>
+</table>
+<p>Both fields take Arabic-Indic digits in the Arabic view and Latin digits in the English one, and either kind is read correctly whichever view you are in.</p>
+
+<h2>5. Edge cases worth knowing</h2>
+<ul>
+<li><b>Nobody ahead.</b> Every service reads 0 min, and the ticket still records the counters you had open.</li>
+<li><b>More counters than people.</b> 3 ahead with 6 counters is one round, so the wait is one round of that service's minutes, not a fraction.</li>
+<li><b>Rounding up.</b> 7 ahead with 2 counters is 4 rounds, because 3.5 rounds cannot happen.</li>
+<li><b>A reload.</b> The service, the people ahead, the counters and the last ticket come back, because all of it is kept in this browser.</li>
+<li><b>Switching language.</b> The figures stay the same and the reference stays Latin; only the words change.</li>
+<li><b>Clearing site data.</b> The tickets go with it.</li>
+</ul>
+
+<hr class="split">
+
+<div class="ar">
+<h2>١. الصفحة دي إيه</h2>
+<p>زحمة لوحة انتظار لقاعة خدمات. بتختار الخدمة، وبتقول قدامك كام واحد وكام شباك فاتح، واللوحة بتحسب الانتظار لكل الخدمات مرة واحدة. ولما الأرقام تبقى مظبوطة بتاخد رقم والصفحة بتكتبلك تذكرة برقم تتابعه.</p>
+<p>كل حاجة بيانات تجريبية. الخدمات والشبابيك والتذاكر سجلات تجريبية في المتصفح ده. مفيش حاجة محجوزة و01203151804 رقم للتواصل بس.</p>
+
+<h2>٢. الأزرار بالترتيب اللي هتقابله بيه</h2>
+<table>
+<tr><th>الزرار</th><th>مكتوب عليه</th><th>بيعمل إيه</th></tr>
+<tr><td>زرار اللغة</td><td><code>العربية</code> / <code>English</code></td><td>بيقلب الصفحة بين الإنجليزي والعربي. في العربي اللوحة بتتقلب من اليمين للشمال والزرار بيبقى مكتوب عليه <code>English</code>.</td></tr>
+<tr><td>تبويب اللوحة</td><td><code>اللوحة</code></td><td>شاشة اللوحة: أربع سطور خدمات، والاختيار، والخانتين، والزرار.</td></tr>
+<tr><td>تبويب التذكرة</td><td><code>التذكرة</code></td><td>كل رقم اتاخد في المتصفح ده، الأحدث الأول، في جدول.</td></tr>
+<tr><td>تبويب الدليل</td><td><code>دليل</code></td><td>بيفتح الورقة دي.</td></tr>
+<tr><td>سطر الخدمة</td><td><code>أوراق</code>، <code>خزينة</code>، <code>إصلاح</code>، <code>تصاريح</code></td><td>الدوس على السطر بيختار الخدمة، زي زرارها بالظبط. والسطر المختار بيتلوّن.</td></tr>
+<tr><td>أزرار الخدمات</td><td>نفس الأربع أسماء</td><td>بتختار الخدمة. وتحت الأزرار الصفحة بتطبع ملاحظة الخدمة دي.</td></tr>
+<tr><td>خانة قدامك</td><td><code>قدامك</code></td><td>قدامك كام واحد. أرقام صحيحة من ٠ لـ ٦٠.</td></tr>
+<tr><td>خانة الشبابيك</td><td><code>شبابيك فاتحة</code></td><td>كام شباك بيخدم. من ١ لـ ٦.</td></tr>
+<tr><td>زرار الرقم</td><td><code>خد رقم</code></td><td>بيتأكد من الخانتين، وبعدها بيكتب التذكرة ويطبع رقمها.</td></tr>
+<tr><td>لينك الدليل في الفوتر</td><td><code>طريقة استخدام زحمة (PDF)</code></td><td>بيفتح الورقة دي تاني.</td></tr>
+<tr><td>لينك واتساب في الفوتر</td><td><code>WhatsApp</code></td><td>بيفتح شات مع 01203151804.</td></tr>
+</table>
+
+<h2>٣. الانتظار بيتحسب إزاي</h2>
+<p>خطوتين، والاتنين من نفس الثوابت اللي الصفحة بتستخدمها:</p>
+<ul>
+<li>عدد الأدوار = اللي قدامك مقسوم على الشبابيك الفاتحة، مقرّب لفوق. بـ٦ قدامك و٢ شباك يبقى ٣ أدوار.</li>
+<li>الانتظار = الأدوار في دقايق الخدمة نفسها. أوراق ٦، خزينة ٣، إصلاح ٩، تصاريح ٧.</li>
+</ul>
+<table>
+<tr><th>الخدمة</th><th>دقايق الواحد</th><th>الملاحظة اللي تحت الأزرار</th></tr>
+<tr><td>أوراق</td><td>٦</td><td>استمارات وأختام وتوقيعات.</td></tr>
+<tr><td>خزينة</td><td>٣</td><td>دفع وإيصالات بس.</td></tr>
+<tr><td>إصلاح</td><td>٩</td><td>فني بيبص على الجهاز.</td></tr>
+<tr><td>تصاريح</td><td>٧</td><td>تصاريح جديدة وتجديد.</td></tr>
+</table>
+<p>بـ٦ قدامك و٢ شباك اللوحة بتقول أوراق ١٨ دقيقة، خزينة ٩ دقايق، إصلاح ٢٧ دقيقة، تصاريح ٢١ دقيقة. ولو خليت اللي قدامك ٠ كل السطور بتقول ٠ دقيقة، لأن مفيش حد قدامك.</p>
+
+<h2>٤. مثال كامل، من صفحة فاضية لحد رقم</h2>
+<ol>
+<li>افتح الصفحة. أوراق مختارة، وقدامك ٦، و٢ شبابيك فاتحة، والأربع سطور بتقول ١٨ و٩ و٢٧ و٢١ دقيقة.</li>
+<li>اكتب ٠ في <code>قدامك</code>. كل سطر بيبقى ٠ دقيقة وانت بتكتب، وكل سطر بيتغير بيلف مرة زي الفلاب.</li>
+<li>دوس زرار <code>إصلاح</code>. الملاحظة تحت الأزرار بتقول فني بيبص على الجهاز.</li>
+<li>دوس <code>خد رقم</code>. بلوك التذكرة بيطبع <code>ZHM-26-0001</code> وتحته سطر إصلاح · ٠ دقيقة · ٢ شبابيك فاتحة.</li>
+<li>دوس تاني وهتاخد <code>ZHM-26-0002</code>. كل دوسة تذكرة جديدة.</li>
+<li>افتح <code>التذكرة</code>. الجدول بيسرد الاتنين، الأحدث الأول، بالخدمة واللي قدامك والشبابيك والانتظار.</li>
+</ol>
+<p>الرقم بيتبني من السنة وعدد التذاكر المحفوظة: <code>ZHM</code>، وبعدها آخر رقمين من السنة، وبعدها عدّاد أربع خانات من <code>0001</code>. ده مُعرّف، فبيفضل لاتيني في اللغتين.</p>
+
+<h3>الغلطتين اللي الصفحة بتوريهم</h3>
+<table>
+<tr><th>إمتى</th><th>الرسالة بالإنجليزي</th><th>الرسالة بالعربي</th></tr>
+<tr><td>قدامك أقل من ٠ أو أكتر من ٦٠ أو فاضية</td><td>Write how many people are ahead, from 0 to 60.</td><td>اكتب قدامك كام واحد، من ٠ لـ ٦٠.</td></tr>
+<tr><td>الشبابيك الفاتحة أقل من ١ أو أكتر من ٦</td><td>Counters open must be 1 to 6.</td><td>الشبابيك الفاتحة لازم تكون من ١ لـ ٦.</td></tr>
+</table>
+<p>الخانتين بيقبلوا أرقام عربية-هندية في الشاشة العربية وأرقام لاتينية في الإنجليزية، والاتنين بيتقروا صح في أي شاشة.</p>
+
+<h2>٥. حاجات تستاهل تعرفها</h2>
+<ul>
+<li><b>مفيش حد قدامك.</b> كل خدمة بتقول ٠ دقيقة، والتذكرة برضه بتسجل الشبابيك اللي كانت فاتحة.</li>
+<li><b>شبابيك أكتر من الناس.</b> ٣ قدامك و٦ شبابيك يبقى دور واحد، فالانتظار دقايق الخدمة مرة واحدة، مش جزء منها.</li>
+<li><b>التقريب لفوق.</b> ٧ قدامك و٢ شباك يبقى ٤ أدوار، لأن تلات أدوار ونص مش ممكن.</li>
+<li><b>لو عملت ريفريش.</b> الخدمة واللي قدامك والشبابيك وآخر تذكرة بيرجعوا، لأن كل ده محفوظ في المتصفح ده.</li>
+<li><b>لو غيّرت اللغة.</b> الأرقام بيفضلوا زي ما هما والرقم بيفضل لاتيني؛ الكلام بس اللي بيتغير.</li>
+<li><b>لو مسحت بيانات الموقع.</b> التذاكر بتروح معاها.</li>
+</ul>
+</div>
+
+<footer>
+<p>ZAHMA · hall queue board · <span class="ref">احمد عصام محمد توفيق حسن</span> · 01203151804 · sample records only, kept in this browser.</p>
+</footer>
+</div>
+</body>
+</html>
