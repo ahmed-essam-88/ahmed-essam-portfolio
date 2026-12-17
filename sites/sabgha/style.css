@@ -35,6 +35,12 @@ html[dir="rtl"] .sub2{font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif
 .row label,.row .lb{font-size:14px;min-width:120px;color:var(--mute)}
 .row input[type=text]{font:inherit;font-size:16px;width:110px;padding:8px 10px;border:1px solid var(--line);border-radius:2px;background:#fff;color:var(--ink)}
 .rate{font-family:"ar-digits",ui-monospace,monospace;font-size:12.5px;color:var(--mute)}
+.row.share{display:grid;grid-template-columns:120px 110px 1fr;gap:10px;align-items:center}
+.row.share label{min-width:0}
+.row.share input{width:110px}
+.row.share .rate-head{font-size:11.5px;color:var(--mute);font-family:"ar-digits",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;padding-bottom:2px;border-bottom:1px solid var(--line)}
+html[dir="rtl"] .row.share .rate-head{font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif;letter-spacing:0;text-transform:none;font-size:13px}
+@media (max-width:560px){.row.share{grid-template-columns:1fr 92px 1fr}.row.share input{width:92px}}
 .ticket{margin:14px 0 0;padding:0;border-top:2px solid var(--indigo);max-width:440px}
 .ticket div{display:flex;justify-content:space-between;gap:14px;padding:8px 0;border-bottom:1px solid var(--line)}
 .ticket dt{font-size:14px;color:var(--mute);margin:0}

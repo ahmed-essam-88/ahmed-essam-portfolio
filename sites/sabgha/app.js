@@ -14,6 +14,7 @@ const UI = {
   fWeight: ["Weight (kg)", "الوزن (كجم)"],
   sharesH: ["Shares of a hundred", "نسب من المية"],
   sumL: ["Total", "المجموع"],
+  rateH: ["Rate (EGP/kg)", "سعر الكيلو (جنيه)"],
   gramsH: ["Grams in the vat", "الجرامات في الحوض"],
   priceH: ["Price (EGP)", "السعر (جنيه)"],
   g: ["g", "جم"], kg: ["kg", "كجم"], egp: ["EGP", "جنيه"],
@@ -41,9 +42,16 @@ let mix = (() => {
 })();
 const sum = () => DYES.reduce((a, d) => a + (mix.p[d.id] || 0), 0);
 const grams = (d) => Math.round(mix.kg * 1000 * (mix.p[d.id] || 0) / 100);
+/* Dyes mix the way pigments do: each colour absorbs light, the absorptions add,
+   and the dominant dye is weighted harder than its share so a 60-part indigo
+   still reads as indigo rather than as the mud an even average gives. */
 const blend = () => {
-  const s = sum() || 1;
-  return DYES.reduce((acc, d) => { const w = (mix.p[d.id] || 0) / s; return [acc[0] + d.rgb[0] * w, acc[1] + d.rgb[1] * w, acc[2] + d.rgb[2] * w]; }, [0, 0, 0]).map((v) => Math.round(v));
+  const raw = DYES.map((d) => Math.pow(mix.p[d.id] || 0, 2));
+  const tot = raw.reduce((a, b) => a + b, 0) || 1;
+  return [0, 1, 2].map((ch) => {
+    const absorb = DYES.reduce((acc, d, k) => acc + (raw[k] / tot) * (1 - d.rgb[ch] / 255), 0);
+    return Math.round(255 * Math.min(1, Math.max(0, 1 - absorb)));
+  });
 };
 const dyeCost = () => DYES.reduce((a, d) => a + (grams(d) / 1000) * d.perKg, 0);
 const price = () => Math.round(mix.kg * SHOP.rate + dyeCost());
@@ -67,7 +75,8 @@ function mixPage() {
   <div class="bench">
     <div class="row"><label for="kg">${t("fWeight")}</label><input id="kg" type="text" inputmode="numeric" autocomplete="off" value="${mix.kg ? FMT.digits(String(mix.kg), lang) : ""}"></div>
     <h3 class="sub2">${t("sharesH")}</h3>
-    ${DYES.map((d) => `<div class="row"><label for="p_${d.id}">${esc(L(d))}</label><input id="p_${d.id}" type="text" inputmode="numeric" autocomplete="off" value="${mix.p[d.id] ? FMT.digits(String(mix.p[d.id]), lang) : ""}" data-share="${d.id}"><span class="rate">${money(d.perKg)}</span></div>`).join("")}
+    <div class="row share head"><span class="lb"></span><span class="ph"></span><span class="rate-head">${t("rateH")}</span></div>
+    ${DYES.map((d) => `<div class="row share"><label for="p_${d.id}">${esc(L(d))}</label><input id="p_${d.id}" type="text" inputmode="numeric" autocomplete="off" value="${mix.p[d.id] ? FMT.digits(String(mix.p[d.id]), lang) : ""}" data-share="${d.id}"><span class="rate">${money(d.perKg)}</span></div>`).join("")}
   </div>
   <dl class="ticket">
     <div><dt>${t("sumL")}</dt><dd><span data-sum>${sum() ? FMT.int(sum(), lang) : "—"}</span></dd></div>
