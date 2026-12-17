@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TARJIH · ترجيح</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="strip"><span id="stripcontact"></span><span id="stripseason"></span></div>
+  <header class="top">
+    <a class="brand" href="#/"><b id="brandname">TARJIH</b><span id="brandsub">two offers weighed</span></a>
+    <nav>
+      <a href="#/" id="navweigh">Weigh</a>
+      <a href="#/tickets" id="navtickets">Tickets</a>
+      <a href="guide.html" id="navguide">Guide</a>
+      <button type="button" id="lang">العربية</button>
+    </nav>
+  </header>
+
+  <section id="weighview">
+    <p class="kick" id="kicker"></p>
+    <h1 id="h1"></h1>
+    <p class="lead" id="lead"></p>
+    <p class="sample" id="sample"></p>
+
+    <div class="pane">
+      <svg id="beam" viewBox="0 0 320 170" role="img" aria-labelledby="beamlbl">
+        <title id="beamlbl">Balance beam</title>
+        <g id="beamg"></g>
+      </svg>
+      <p class="who" id="wholine"></p>
+      <p class="chip" id="chipline"></p>
+    </div>
+
+    <div class="card">
+      <label class="flab" for="pa" id="lpa"></label>
+      <input type="text" inputmode="numeric" id="pa" value="30">
+      <p class="err" id="epa" hidden></p>
+
+      <label class="flab" for="sa" id="lsa"></label>
+      <input type="text" inputmode="numeric" id="sa" value="1000">
+      <p class="err" id="esa" hidden></p>
+
+      <label class="flab" for="pb" id="lpb"></label>
+      <input type="text" inputmode="numeric" id="pb" value="25">
+      <p class="err" id="epb" hidden></p>
+
+      <label class="flab" for="sb" id="lsb"></label>
+      <input type="text" inputmode="numeric" id="sb" value="800">
+      <p class="err" id="esb" hidden></p>
+
+      <button type="button" class="go" id="go">Weigh the two offers and save a ticket</button>
+      <p class="ok" id="msg" hidden></p>
+    </div>
+
+    <div class="figs">
+      <div class="fig"><p class="flab" id="fpa"></p><b id="vpa">0</b></div>
+      <div class="fig"><p class="flab" id="fpb"></p><b id="vpb">0</b></div>
+      <div class="fig"><p class="flab" id="fcheap"></p><b id="vcheap">0</b></div>
+    </div>
+  </section>
+
+  <section id="tickets" hidden>
+    <h2 id="th2"></h2>
+    <p class="empty" id="tempty"></p>
+    <table id="ttable" hidden>
+      <thead><tr>
+        <th id="hRef"></th><th id="hA"></th><th id="hB"></th><th id="hPA"></th><th id="hPB"></th><th id="hCheap"></th><th id="hDay"></th><th></th>
+      </tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p><span id="fname">احمد عصام محمد توفيق حسن</span> · 01203151804 · <a href="https://wa.me/201203151804" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p id="fnote"></p>
+    <p><a href="guide.html" id="fguide"></a></p>
+  </footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>

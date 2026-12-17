@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>TARJIH · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Palatino Linotype","Book Antiqua",Georgia,serif;color:#22201C;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #C8BEA9;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt}
+th,td{border:1px solid #C8BEA9;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#EDE6D6}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#EDE6D6;padding:0 .6mm;white-space:nowrap}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #B08A4A;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#6B6250;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>TARJIH · ترجيح</h1><p class="k">Two offers weighed · ميزان عرضين · 01203151804</p></div>
+
+<h1>How to use TARJIH</h1>
+<p>TARJIH weighs two offers against each other. You give each offer its price and its size in grams, and the page works out what each costs for every hundred grams, tilts a balance beam by the gap between them and names the cheaper one. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample pair. The pairs and the tickets are demo records kept in this browser. Nothing is sent. 01203151804 is a contact number only, not a number to order on.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Weigh</td><td>The beam, the four fields and the three figures. This is where two offers are compared.</td></tr>
+<tr><td>Tickets</td><td>Every ticket saved in this browser, newest first, with the reference, both offers, both prices for a hundred grams, the cheaper one and the day. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The beam</h2>
+<p>The beam sits on a bronze pivot with a pan hanging from each end. The cheaper offer's pan rides up and the dearer one sinks, and the tilt grows with the gap between the two unit prices, up to twelve degrees so a huge gap never flips a pan over the pivot. A level beam means the two offers cost the same for the same weight. Each pan is labelled A or B and coloured: sage for the cheaper, brick for the dearer. When the two are level both pans are brick, because neither one wins.</p>
+<p>In Arabic the pans swap sides: A hangs on the right and B on the left, so the beam reads the way the language does, and the tilt follows the pans.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Offer A price (EGP)</td><td>A whole number of EGP from 1 to 9999.</td><td>Enter a price from 1 to 9999 EGP.</td></tr>
+<tr><td>Offer A size (grams)</td><td>A whole number of grams from 1 to 10000.</td><td>Enter a size from 1 to 10000 grams.</td></tr>
+<tr><td>Offer B price (EGP)</td><td>A whole number of EGP from 1 to 9999.</td><td>Enter a price from 1 to 9999 EGP.</td></tr>
+<tr><td>Offer B size (grams)</td><td>A whole number of grams from 1 to 10000.</td><td>Enter a size from 1 to 10000 grams.</td></tr>
+</table>
+<p>The beam and the figures follow as you type, and a field that is out of range leaves the last valid figures standing. The errors appear under their own fields when you press the button, one at a time, in the order A price, A size, B price, B size.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>A for 100 g (EGP)</td><td>A's price divided by A's size, times a hundred, to two decimals.</td></tr>
+<tr><td>B for 100 g (EGP)</td><td>The same for B.</td></tr>
+<tr><td>Cheaper</td><td>A, B or same. Same means the two prices for a hundred grams are equal to the piastre.</td></tr>
+</table>
+<p>The line under the beam says which one is cheaper and by how much for every hundred grams, so a small gap and a large one are told apart even when the beam looks flat.</p>
+
+<h2>5. Weigh the two offers and save a ticket</h2>
+<p>The button checks the four fields. If they pass it saves a ticket and shows <b>Ticket saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
+<p>A ticket keeps its reference, both prices and sizes, both unit prices, the cheaper one and the day. The reference is <code>TRJ-26-0001</code>, then <code>TRJ-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Offer A</th><th>Offer B</th><th>A a 100 g</th><th>B a 100 g</th><th>Cheaper</th></tr>
+<tr><td>30 EGP for 1000 g</td><td>25 EGP for 800 g</td><td>3.00</td><td>3.13</td><td>A by 0.13</td></tr>
+<tr><td>45 EGP for 900 g</td><td>60 EGP for 1500 g</td><td>5.00</td><td>4.00</td><td>B by 1.00</td></tr>
+<tr><td>12 EGP for 250 g</td><td>40 EGP for 1000 g</td><td>4.80</td><td>4.00</td><td>B by 0.80</td></tr>
+<tr><td>10 EGP for 500 g</td><td>10 EGP for 500 g</td><td>2.00</td><td>2.00</td><td>same</td></tr>
+<tr><td>100 EGP for 1000 g</td><td>100 EGP for 1000 g</td><td>10.00</td><td>10.00</td><td>same</td></tr>
+<tr><td>1 EGP for 10000 g</td><td>9999 EGP for 1 g</td><td>0.01</td><td>999900.00</td><td>A by 999899.99</td></tr>
+</table>
+<p>Check the first row by hand: 30 EGP for a thousand grams is 3 EGP for a hundred, and 25 for eight hundred is 3.13 for a hundred, so A is cheaper by 13 piastres for every hundred grams. The second row looks like the bigger pack but is not: 60 for 1500 g is 4 EGP a hundred against A's 5, so B wins by 1 EGP.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>Two identical offers:</b> the beam is level, the figure reads same, and both pans are brick.</li>
+<li><b>A gap of one piastre:</b> the beam still tilts, with a floor of two degrees, so a real difference is never drawn flat.</li>
+<li><b>A very large gap:</b> the tilt is clamped at twelve degrees and the pans never swing past the pivot.</li>
+<li><b>1 gram against 10000 grams:</b> allowed, and the price for a hundred grams can run into six figures. It is written with no thousands separator, so it never collides with a decimal point.</li>
+<li><b>A price of 0 or 10000 EGP:</b> rejected with the price error.</li>
+<li><b>A size of 0 or 10001 grams:</b> rejected with the size error.</li>
+<li><b>Tickets with none saved:</b> shows <b>No tickets yet. Weigh a pair and it lands here.</b></li>
+<li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Tickets tab. There is no undo.</li>
+<li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, the pans swap sides so A hangs on the right, and every figure is written in Arabic-Indic digits (٩ not 9). The four fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. Money is written with the raised Arabic decimal separator, so 3.13 reads ٣٫١٣, and the unit lives in the label, سعر العرض أ (جنيه), so the figure stays clean. Where a sentence names money it says جنيه. The pans keep the letters A and B because they are the offers' names. References such as <code>TRJ-26-0001</code> and the phone number stay Latin and read left to right. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦).</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام ترجيح</h1>
+<p>ترجيح بيوزن عرضين على بعض. بتدي كل عرض سعره وحجمه بالجرام، والصفحة بتحسب كل واحد بكام لكل مية جرام، وبتميّل ميزان على قد الفرق بينهم، وبتقول مين الأرخص. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده زوج تجريبي. الأزواج والتذاكر سجلات تجريبية محفوظة في المتصفح ده. مفيش حاجة بتتبعت. 01203151804 رقم للتواصل بس، مش رقم تطلب بيه.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الميزان</td><td>الميزان والأربع خانات والتلات أرقام. هنا العرضين بيتقارنوا.</td></tr>
+<tr><td>التذاكر</td><td>كل تذكرة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والعرضين وسعر المية جرام في كل واحد والأرخص واليوم. كل واحدة ينفع تتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الميزان</h2>
+<p>الميزان قاعد على محور نحاسي وكل طرف منه معلّق عليه طبق. وطبق الأرخص بيطلع لفوق والغالي بينزل، والميل بيكبر مع الفرق بين سعر المية جرام في الاتنين، لحد اتناشر درجة عشان فرق كبير ما يقلبش الطبق على المحور. والميزان المستوي معناه العرضين بنفس السعر لنفس الوزن. وكل طبق مكتوب عليه أ أو ب وملوّن: أخضر للي أرخص، وطيني للغالي. ولما الاتنين يتساووا الطبقين بيكونوا طينيين، لأن مفيش حد كسب.</p>
+<p>وفي الإنجليزي الطبقين بيتبدلوا: أ بيبقى على الشمال وب على اليمين، فالميزان بيتقري في اتجاه اللغة، والميل بيمشي مع الطبقين.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>سعر العرض أ (جنيه)</td><td>عدد جنيهات صحيح من ١ لـ ٩٩٩٩.</td><td>اكتب سعر من ١ لـ ٩٩٩٩ جنيه.</td></tr>
+<tr><td>حجم العرض أ (جرام)</td><td>عدد جرامات صحيح من ١ لـ ١٠٠٠٠.</td><td>اكتب حجم من ١ لـ ١٠٠٠٠ جرام.</td></tr>
+<tr><td>سعر العرض ب (جنيه)</td><td>عدد جنيهات صحيح من ١ لـ ٩٩٩٩.</td><td>اكتب سعر من ١ لـ ٩٩٩٩ جنيه.</td></tr>
+<tr><td>حجم العرض ب (جرام)</td><td>عدد جرامات صحيح من ١ لـ ١٠٠٠٠.</td><td>اكتب حجم من ١ لـ ١٠٠٠٠ جرام.</td></tr>
+</table>
+<p>الميزان والأرقام بيتحركوا وانت بتكتب، والخانة اللي برة المدى بتسيب آخر أرقام صحيحة زي ما هي. والخطأ بيظهر تحت خانته لما تدوس على الزرار، واحد كل مرة، بترتيب سعر أ، حجم أ، سعر ب، حجم ب.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>أ لكل ١٠٠ جم (جنيه)</td><td>سعر أ على حجم أ، في مية، برقمين عشريين.</td></tr>
+<tr><td>ب لكل ١٠٠ جم (جنيه)</td><td>نفس الحساب لب.</td></tr>
+<tr><td>الأرخص</td><td>أ أو ب أو زي بعض. وزي بعض معناها إن سعر المية جرام في الاتنين متساوي بالجنيه.</td></tr>
+</table>
+<p>والسطر اللي تحت الميزان بيقول مين الأرخص وقد إيه لكل مية جرام، فالفرق الصغير والكبير بيتفرقوا حتى لو الميزان باين مستوي.</p>
+
+<h2>٥. وزّن العرضين واحفظ تذكرة</h2>
+<p>الزرار بيتأكد من الأربع خانات. لو عدّوا بيحفظ تذكرة وبيكتب <b>التذكرة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة اللي وقعت.</p>
+<p>التذكرة بتحفظ رقمها والسعرين والحجمين وسعر المية جرام في الاتنين والأرخص واليوم. والرقم بيبقى <code>TRJ-26-0001</code> وبعده <code>TRJ-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>العرض أ</th><th>العرض ب</th><th>أ لكل ١٠٠ جم</th><th>ب لكل ١٠٠ جم</th><th>الأرخص</th></tr>
+<tr><td>٣٠ جنيه لـ ١٠٠٠ جم</td><td>٢٥ جنيه لـ ٨٠٠ جم</td><td>٣٫٠٠</td><td>٣٫١٣</td><td>أ بفرق ٠٫١٣</td></tr>
+<tr><td>٤٥ جنيه لـ ٩٠٠ جم</td><td>٦٠ جنيه لـ ١٥٠٠ جم</td><td>٥٫٠٠</td><td>٤٫٠٠</td><td>ب بفرق ١٫٠٠</td></tr>
+<tr><td>١٢ جنيه لـ ٢٥٠ جم</td><td>٤٠ جنيه لـ ١٠٠٠ جم</td><td>٤٫٨٠</td><td>٤٫٠٠</td><td>ب بفرق ٠٫٨٠</td></tr>
+<tr><td>١٠ جنيه لـ ٥٠٠ جم</td><td>١٠ جنيه لـ ٥٠٠ جم</td><td>٢٫٠٠</td><td>٢٫٠٠</td><td>زي بعض</td></tr>
+<tr><td>١٠٠ جنيه لـ ١٠٠٠ جم</td><td>١٠٠ جنيه لـ ١٠٠٠ جم</td><td>١٠٫٠٠</td><td>١٠٫٠٠</td><td>زي بعض</td></tr>
+<tr><td>١ جنيه لـ ١٠٠٠٠ جم</td><td>٩٩٩٩ جنيه لـ ١ جم</td><td>٠٫٠١</td><td>٩٩٩٩٠٠٫٠٠</td><td>أ بفرق ٩٩٩٨٩٩٫٩٩</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: ٣٠ جنيه على ألف جرام يعني ٣ جنيه لكل مية، و٢٥ على تمانمية يعني ٣٫١٣ لكل مية، فأ أرخص بـ ١٣ قرش لكل مية جرام. والصف التاني شكله الكيسة الكبيرة بس مش كده: ٦٠ على ١٥٠٠ جم يعني ٤ جنيه لكل مية مقابل ٥ عند أ، فب بيكسب بجنيه.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>عرضين متطابقين:</b> الميزان مستوي، والرقم بيقرا زي بعض، والطبقين طينيين.</li>
+<li><b>فرق قرش واحد:</b> الميزان بيمايل برضه، بأرضية درجتين، فالفرق الحقيقي عمره ما بيترسم مستوي.</li>
+<li><b>فرق كبير جداً:</b> الميل بيتحدد باتناشر درجة والطبقين عمرهم ما بيعدّوا المحور.</li>
+<li><b>١ جرام مقابل ١٠٠٠٠ جرام:</b> مقبول، وسعر المية جرام ممكن يوصل ست أرقام. وبيتكتب من غير فاصل آلاف، فمستحيل يتلخبط مع العلامة العشرية.</li>
+<li><b>سعر ٠ أو ١٠٠٠٠ جنيه:</b> مرفوض بخطأ السعر.</li>
+<li><b>حجم ٠ أو ١٠٠٠١ جرام:</b> مرفوض بخطأ الحجم.</li>
+<li><b>التذاكر من غير حاجة:</b> بيكتب <b>مفيش تذاكر لسه. وزّن زوج وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> التذكرة بتروح على طول و<b>التذكرة اتحذفت.</b> بيظهر فوق تبويب التذاكر. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التذاكر بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، والطبقين بيتبدلوا فأ بيبقى على الشمال، وكل رقم بيتكتب أرقام لاتينية (9 مش ٩). والأربع خانات بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. والفلوس بتتكتب بالعلامة العشرية العادية، فبتتقري 3.13، والوحدة في اللافتة، Offer A price (EGP)، فالرقم بيفضل نضيف. وأي جملة بتسمّي فلوس بتقول EGP. والطبقين بيفضلوا بالحروف A وB لأنها أسماء العرضين. والأرقام المرجعية زي <code>TRJ-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026).</p>
+</div>
+</body>
+</html>
