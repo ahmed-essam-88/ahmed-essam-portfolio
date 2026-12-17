@@ -36,10 +36,10 @@ const okMark = (v) => Number.isFinite(v) && v >= 0 && v <= CLASS.maxMark && Math
 /* Averages print with the decimal mark given room, so 17.3 cannot read as 173. */
 const avgHtml = (n) => {
   const v = Math.round(Number(n) * 10) / 10;
+  if (lang !== "ar") return FMT.dec(v, "en", 1);
   const whole = Math.floor(v);
   const part = String(Math.round((v - whole) * 10));
-  const sep = lang === "ar" ? "٫" : ".";
-  return `${FMT.int(whole, lang)}<span class="sep">${sep}</span>${FMT.digits(part, lang)}`;
+  return `${FMT.int(whole, lang)}<span class="sep">٫</span>${FMT.digits(part, lang)}`;
 };
 function sheetPage() {
   const last = sheets().slice(-1)[0];
