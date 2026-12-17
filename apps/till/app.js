@@ -50,7 +50,7 @@ function applyLang() {
 }
 function denRows() {
   return TILL.notes.map((v) => `<div class="den"><span class="v">${esc(money(v))}</span>
-    <input inputmode="numeric" data-den="${v}" value="${counts[v] ? esc(String(counts[v])) : ""}" placeholder="0">
+    <input inputmode="numeric" data-den="${v}" value="${counts[v] ? esc(String(counts[v])) : ""}" placeholder="${lang === "ar" ? "٠" : "0"}">
     <span class="lv">${esc(money(v * (Number(counts[v]) || 0)))}</span></div>`).join("");
 }
 function countPage() {
