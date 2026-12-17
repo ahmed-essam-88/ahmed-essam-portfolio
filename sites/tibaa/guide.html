@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How to use TIBAA · طريقة استخدام طباعة</title>
+<style>
+@font-face{font-family:"ar-digits";src:url("../../assets/fonts/ar-digits.ttf") format("truetype");unicode-range:U+0660-0669;font-display:swap}
+:root{--night:#131C2E;--blue:#2F6F9F;--paper:#F2F6F8;--amber:#E0A64B;--card:#1B2740;--line:#2C3A55;--mute:#93A3BC}
+*{box-sizing:border-box}
+body{margin:0;background:#F7FAFC;color:#16202F;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif;line-height:1.6;font-size:15px}
+.page{max-width:820px;margin:0 auto;padding:0 26px 46px}
+.strip{display:flex;justify-content:space-between;gap:10px;padding:10px 26px;border-bottom:1px solid #D6DEE8;font-family:"ar-digits",ui-monospace,monospace;font-size:11px;letter-spacing:.15em;text-transform:uppercase;color:#5D6B80}
+h1{font-size:30px;margin:26px 0 6px;line-height:1.2;font-family:"ar-digits","Helvetica Neue",Arial,sans-serif}
+.rtl h1{font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif;font-weight:700}
+h2{font-size:19px;margin:30px 0 8px;padding-top:12px;border-top:2px solid var(--blue)}
+h3{font-size:14px;margin:20px 0 6px;font-family:"ar-digits",ui-monospace,monospace;letter-spacing:.1em;text-transform:uppercase;color:#5D6B80}
+p,li{margin:0 0 9px}
+ul,ol{margin:0 0 10px;padding-inline-start:22px}
+.sub{color:#5D6B80;font-size:14px;margin:0 0 18px}
+.sample{background:#EAF1F7;border-inline-start:3px solid var(--amber);padding:11px 14px;font-size:13.5px;color:#3C4A5E;margin:0 0 20px}
+code,.lit{font-family:"ar-digits",ui-monospace,monospace;background:#EAF1F7;border:1px solid #D6DEE8;border-radius:2px;padding:1px 5px;font-size:13px}
+table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:14px}
+th,td{border-bottom:1px solid #D6DEE8;padding:8px 10px;text-align:start;vertical-align:top}
+th{font-family:"ar-digits",ui-monospace,monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:#5D6B80}
+.err{color:#A33}
+.rtl{direction:rtl;text-align:start}
+.rtl h3,.rtl th{letter-spacing:0;text-transform:none;font-size:13px;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
+.split{border-top:2px solid var(--amber);margin:40px 0 0;padding-top:18px}
+footer{margin-top:34px;padding-top:14px;border-top:1px solid #D6DEE8;font-size:12.5px;color:#5D6B80}
+bdi{font-style:normal}
+@media print{body{background:#fff}}
+</style>
+</head>
+<body>
+<div class="strip"><span>TIBAA · night darkroom</span><span>01203151804</span></div>
+<div class="page">
+
+<h1>How to use TIBAA</h1>
+<p class="sub">A night darkroom: copies, an exposure in seconds and a paper, turned into the minutes at each bath, the price, and a ticket for the queue.</p>
+<div class="sample">Sample darkroom: the papers, the rates and the queue are demo records kept in this browser. Nothing is printed or charged and 01203151804 is a contact number only.</div>
+
+<h2>1. What is on the screen</h2>
+<p>The print page is four things, top to bottom:</p>
+<ul>
+<li><b>The strip.</b> Four frames in a row, <span class="lit">Expose</span>, <span class="lit">Develop</span>, <span class="lit">Stop</span> and <span class="lit">Fix</span>, each with the seconds it takes on the right. The exposure frame is the one that changes with your figure and it is outlined while it is live.</li>
+<li><b>The beam.</b> A thin bar under the strip that fills as the exposure gets longer, so 5 seconds is a sliver and 120 seconds fills it.</li>
+<li><b>The bench.</b> <span class="lit">Copies</span>, <span class="lit">Exposure (seconds)</span>, the <span class="lit">Paper</span> choices with their rates, and the head <span class="lit">Rate (EGP)</span> over those rates.</li>
+<li><b>The ticket.</b> <span class="lit">Total time</span> and <span class="lit">Price (EGP)</span>, then <span class="lit">Start the print</span>, then the last ticket you started.</li>
+</ul>
+<p>The top bar carries <span class="lit">Print</span>, <span class="lit">Queue</span> and <span class="lit">Guide</span>, and the <span class="lit">العربية</span> button that turns the whole page into Arabic, right to left. Your language, your copies, your exposure and your paper are remembered next time you open the page.</p>
+
+<h2>2. The copies</h2>
+<p>Type how many prints you want, a whole number from 1 to 60. Press <span class="lit">Start the print</span> with anything else and the line under the ticket reads, in red:</p>
+<p class="err">Copies must be a whole number from 1 to 60.</p>
+
+<h2>3. The exposure</h2>
+<p>Type the exposure in seconds, a whole number from 5 to 120. Press the button with anything else and the line reads:</p>
+<p class="err">Exposure must be a whole number of seconds from 5 to 120.</p>
+<p>The copies are checked first, so with both wrong you see the copies message, fix it, press again, and then see the exposure message. Nothing is saved while a message shows, and the message clears when a ticket is started successfully. With either figure out of range the total time and the price stay a dash, not a zero.</p>
+
+<h2>4. The paper, and what each one costs</h2>
+<table>
+<thead><tr><th>Choice on screen</th><th>Rate (EGP) per print</th></tr></thead>
+<tbody>
+<tr><td>A4 sheet</td><td>18</td></tr>
+<tr><td>A3 sheet</td><td>32</td></tr>
+<tr><td>10 × 15 print</td><td>9</td></tr>
+</tbody></table>
+<p>One paper is always on, and <span class="lit">A4 sheet</span> is on when you first open the page. The rate is per print, so the price is the copies times the rate.</p>
+
+<h2>5. The four baths</h2>
+<p>The seconds on the strip are what the sheet spends in each bath for one print:</p>
+<ul>
+<li><b>Expose.</b> Your figure, from 5 to 120 seconds.</li>
+<li><b>Develop.</b> 90 seconds, always.</li>
+<li><b>Stop.</b> 30 seconds, always.</li>
+<li><b>Fix.</b> 120 seconds, always.</li>
+</ul>
+<p><span class="lit">Total time</span> is those four added up, in whole minutes rounded up: 20 seconds of exposure is 260 seconds in all, which reads 5 min. That is the time for one print, not for the whole queue.</p>
+
+<h2>6. The price</h2>
+<p>The price is the copies times the paper's rate, with no decimals, because the darkroom quotes whole pounds. Ten A4 sheets at 18 is 180.</p>
+
+<h2>7. Starting the print</h2>
+<p>Press <span class="lit">Start the print</span> and, with both figures valid, the darkroom writes a ticket and shows it under the button: the reference, then the paper, the copies, the price and the time it is ready by.</p>
+<ul>
+<li>The reference is the darkroom prefix, the year and a four-digit counter: the first ticket of the year is <span class="lit">PRN-26-0001</span>, the second <span class="lit">PRN-26-0002</span>.</li>
+<li>The reference stays in Latin letters and digits in both languages. It is an identifier, not a sentence.</li>
+<li>The ready time is the clock time: the total minutes for one print times the copies, plus fifteen minutes for handling. Ten A4 sheets at a 20 second exposure are 5 min each, so 50 minutes of work plus 15, and a ticket started at 22:00 reads <span class="lit">Ready by 23:05</span>.</li>
+</ul>
+
+<h2>8. Worked examples</h2>
+<h3>Example one: ten A4 sheets</h3>
+<ol>
+<li>Type <span class="lit">10</span> in copies and <span class="lit">20</span> in exposure. The strip reads 20 s, 90 s, 30 s and 120 s, the total reads 5 min, and the price reads 180.</li>
+<li>Press <span class="lit">Start the print</span>. The ticket reads <span class="lit">PRN-26-0001</span>, then A4 sheet · 10 · 180 · the clock time.</li>
+</ol>
+<h3>Example two: two A3 sheets with a long exposure</h3>
+<ol>
+<li>Type <span class="lit">2</span> and <span class="lit">90</span>, then choose <span class="lit">A3 sheet</span>. The exposure frame reads 90 s, the total reads 6 min, because 90 + 90 + 30 + 120 is 330 seconds, and the price reads 64.</li>
+<li>The beam is three quarters across, because 90 of 120 seconds is three quarters of the longest exposure.</li>
+</ol>
+<h3>Example three: a decimal</h3>
+<ol>
+<li>Type <span class="lit">10.5</span> in copies. The readouts fill, because the bench can read a decimal.</li>
+<li>Press <span class="lit">Start the print</span>. The red line reads <span class="lit">Copies must be a whole number from 1 to 60.</span> and no ticket is written.</li>
+</ol>
+
+<h2>9. The queue page</h2>
+<p>Press <span class="lit">Queue</span> to see every ticket started in this browser, newest first, with four columns: <span class="lit">Ticket</span>, <span class="lit">Paper</span>, <span class="lit">Copies</span> and <span class="lit">Price (EGP)</span>. On a phone each row becomes its own card with the column names beside the values. With no tickets the page reads <span class="lit">Nothing in the queue yet.</span></p>
+<p>A ticket keeps the paper it was started on, so an A4 ticket still says A4 after you have switched the bench to A3. Switch to Arabic and the paper column follows the language while the reference does not.</p>
+
+<h2>10. Edge cases worth knowing</h2>
+<ul>
+<li><b>A reload.</b> Your copies, exposure and paper survive it, and so do your tickets. They live in this browser only, so another browser or a private window starts empty.</li>
+<li><b>Exactly 1 and exactly 60 copies.</b> Both accepted; 0 and 61 refused with the copies message. Exactly 5 and exactly 120 seconds are accepted; 4 and 121 refused with the exposure message.</li>
+<li><b>Nothing typed at all.</b> The strip shows a dash for the exposure, the total and the price show a dash, and the beam is empty.</li>
+<li><b>Two tickets the same size.</b> Both written, with consecutive references; the darkroom does not merge them.</li>
+<li><b>A long queue.</b> The ready time is worked out per ticket, so two tickets started a minute apart can carry ready times far apart if their exposures differ.</li>
+<li><b>Arabic.</b> The page turns right to left, the numbers become Arabic-Indic, the reference stays <span class="lit">PRN-26-0001</span>, the paper <span class="lit">A4</span> stays Latin and the phone number stays <span class="lit">01203151804</span>.</li>
+</ul>
+
+<h2>11. This guide, and the darkroom</h2>
+<p>This page is what the footer button opens: <span class="lit">How to use TIBAA (PDF)</span>. The footer also carries the name and the number:</p>
+<ul>
+<li>احمد عصام محمد توفيق حسن</li>
+<li>01203151804, a contact number only</li>
+</ul>
+<p>Sample darkroom: the papers, the rates and the queue are demo records kept in this browser. Nothing is printed or charged and 01203151804 is a contact number only.</p>
+
+<div class="split rtl" dir="rtl">
+<h1>طريقة استخدام طباعة</h1>
+<p class="sub">دارك روم بالليل: عدد وتعريض بالثواني وورق، بيتحولوا لدقايق عند كل حوض، وسعر، وتذكرة في الطابور.</p>
+<div class="sample">دارك روم نموذجي: الورق والأسعار والطابور سجلات تجريبية في المتصفح ده. مفيش حاجة بتتطبع أو بتتحاسب فعلاً و01203151804 رقم للتواصل بس.</div>
+
+<h2>١. اللي على الشاشة</h2>
+<p>صفحة الطباعة أربع حاجات، من فوق لتحت:</p>
+<ul>
+<li><b>الشريط.</b> أربع كادرات في صف: <span class="lit">التعريض</span> و<span class="lit">التحميض</span> و<span class="lit">الإيقاف</span> و<span class="lit">التثبيت</span>، وكل واحدة جنبها ثوانيها. كادر التعريض هو اللي بيتغير برقمك وبيتحدد بإطار وهو شغال.</li>
+<li><b>الشعاع.</b> شريط رفيع تحت الشريط بيتملي كل ما التعريض يطول، فـ٥ ثواني شريحة صغيرة و١٢٠ ثانية تملّيه.</li>
+<li><b>الترابيزة.</b> <span class="lit">العدد</span> و<span class="lit">التعريض (ثانية)</span> واختيارات <span class="lit">الورق</span> بأسعارها، وعنوان <span class="lit">السعر (جنيه)</span> فوق الأسعار دي.</li>
+<li><b>التذكرة.</b> <span class="lit">الوقت الكلي</span> و<span class="lit">السعر (جنيه)</span>، وبعدهم <span class="lit">ابدأ الطباعة</span>، وبعده آخر تذكرة بدأتها.</li>
+</ul>
+<p>الشريط اللي فوق فيه <span class="lit">الطباعة</span> و<span class="lit">الطابور</span> و<span class="lit">دليل</span>، وزرار <span class="lit">العربية</span> اللي بيقلب الصفحة كلها عربي ومن اليمين للشمال. لغتك وعددك وتعريضك وورقك بيتحفظوا لما تفتح الصفحة تاني.</p>
+
+<h2>٢. العدد</h2>
+<p>اكتب عدد الطبعات اللي عايزها، رقم صحيح من ١ لـ ٦٠. دوس <span class="lit">ابدأ الطباعة</span> بأي حاجة تانية والسطر اللي تحت التذكرة بيقول، بالأحمر:</p>
+<p class="err">العدد لازم يكون رقم صحيح من ١ لـ ٦٠.</p>
+
+<h2>٣. التعريض</h2>
+<p>اكتب التعريض بالثواني، رقم صحيح من ٥ لـ ١٢٠. دوس الزرار بأي حاجة تانية والسطر بيقول:</p>
+<p class="err">التعريض لازم يكون رقم صحيح بالثواني من ٥ لـ ١٢٠.</p>
+<p>العدد بيتفحص الأول، فلو الاتنين غلط بتشوف رسالة العدد، تصلحها، تدوس تاني، فتشوف رسالة التعريض. مفيش حاجة بتتحفظ وانت شايف رسالة، والرسالة بتتمسح أول ما تذكرة تبدأ بنجاح. ولو رقم منهم بره المدى، الوقت الكلي والسعر بيفضلوا شرطة مش صفر.</p>
+
+<h2>٤. الورق، وسعر كل نوع</h2>
+<table>
+<thead><tr><th>الاختيار على الشاشة</th><th>السعر (جنيه) للطبعة</th></tr></thead>
+<tbody>
+<tr><td>ورقة A4</td><td>١٨</td></tr>
+<tr><td>ورقة A3</td><td>٣٢</td></tr>
+<tr><td>طبعة ١٠ × ١٥</td><td>٩</td></tr>
+</tbody></table>
+<p>دائماً فيه ورق شغال، و<span class="lit">ورقة A4</span> شغالة أول مرة تفتح الصفحة. السعر للطبعة، فالسعر هو العدد في السعر.</p>
+
+<h2>٥. الأربع أحواض</h2>
+<p>الثواني اللي على الشريط هي اللي الورقة بتقضيها في كل حوض للطبعة الواحدة:</p>
+<ul>
+<li><b>التعريض.</b> رقمك، من ٥ لـ ١٢٠ ثانية.</li>
+<li><b>التحميض.</b> ٩٠ ثانية، دايماً.</li>
+<li><b>الإيقاف.</b> ٣٠ ثانية، دايماً.</li>
+<li><b>التثبيت.</b> ١٢٠ ثانية، دايماً.</li>
+</ul>
+<p><span class="lit">الوقت الكلي</span> هو الأربعة مجمّعين، بدقايق كاملة مقرّبة لفوق: ٢٠ ثانية تعريض = ٢٦٠ ثانية بالإجمالي، يعني ٥ دقيقة. ده وقت الطبعة الواحدة، مش الطابور كله.</p>
+
+<h2>٦. السعر</h2>
+<p>السعر هو العدد في سعر الورق، من غير كسور، لأن الدارك روم بيسعّر بالجنيه الصحيح. عشرة ورقات A4 بـ١٨ يعني ١٨٠.</p>
+
+<h2>٧. بدء الطباعة</h2>
+<p>دوس <span class="lit">ابدأ الطباعة</span> والرقمين صحيحين، الدارك روم بيكتب تذكرة ويوريها تحت الزرار: الكود، وبعده الورق والعدد والسعر والوقت اللي تبقى جاهزة فيه.</p>
+<ul>
+<li>الكود هو بادئة الدارك روم والسنة وعداد بأربع أرقام: أول تذكرة في السنة <span class="lit">PRN-26-0001</span>، والتانية <span class="lit">PRN-26-0002</span>.</li>
+<li>الكود بيفضل بحروف وأرقام لاتينية في اللغتين. ده معرّف، مش جملة.</li>
+<li>وقت الجهوزية هو وقت الساعة: دقايق الطبعة الواحدة في العدد، زايد ربع ساعة للمناولة. عشرة ورقات A4 بتعريض ٢٠ ثانية يعني ٥ دقايق للطبعة، ف٥٠ دقيقة شغل زايد ١٥، وتذكرة اتبدأت الساعة ٢٢:٠٠ بتقرا <span class="lit">جاهز الساعة ٢٣:٠٥</span>.</li>
+</ul>
+
+<h2>٨. أمثلة محلولة</h2>
+<h3>المثال الأول: عشرة ورقات A4</h3>
+<ol>
+<li>اكتب <span class="lit">١٠</span> في العدد و<span class="lit">٢٠</span> في التعريض. الشريط يقرا ٢٠ ث و٩٠ ث و٣٠ ث و١٢٠ ث، والوقت الكلي يقرا ٥ دقيقة، والسعر يقرا ١٨٠.</li>
+<li>دوس <span class="lit">ابدأ الطباعة</span>. التذكرة تقرا <span class="lit">PRN-26-0001</span>، وبعدها ورقة A4 · ١٠ · ١٨٠ · وقت الساعة.</li>
+</ol>
+<h3>المثال التاني: ورقتين A3 بتعريض طويل</h3>
+<ol>
+<li>اكتب <span class="lit">٢</span> و<span class="lit">٩٠</span>، وبعدهم اختار <span class="lit">ورقة A3</span>. كادر التعريض يقرا ٩٠ ث، والوقت الكلي يقرا ٦ دقايق، لأن ٩٠ + ٩٠ + ٣٠ + ١٢٠ = ٣٣٠ ثانية، والسعر يقرا ٦٤.</li>
+<li>الشعاع على تلات ترباع العرض، لأن ٩٠ من ١٢٠ ثانية هي تلات ترباع أطول تعريض.</li>
+</ol>
+<h3>المثال التالت: كسر</h3>
+<ol>
+<li>اكتب <span class="lit">١٠٫٥</span> في العدد. القراءات بتتملي، لأن الترابيزة بتقرا الكسر.</li>
+<li>دوس <span class="lit">ابدأ الطباعة</span>. السطر الأحمر بيقول <span class="lit">العدد لازم يكون رقم صحيح من ١ لـ ٦٠.</span> ومفيش تذكرة بتتكتب.</li>
+</ol>
+
+<h2>٩. صفحة الطابور</h2>
+<p>دوس <span class="lit">الطابور</span> عشان تشوف كل تذكرة بدأتها في المتصفح ده، الأحدث الأول، بأربع أعمدة: <span class="lit">التذكرة</span> و<span class="lit">الورق</span> و<span class="lit">العدد</span> و<span class="lit">السعر (جنيه)</span>. وعلى الموبايل كل صف بيبقى كارت لوحده وأسماء الأعمدة جنب القيم. ولو مفيش تذاكر، الصفحة بتقرا <span class="lit">مفيش حاجة في الطابور لسه.</span></p>
+<p>التذكرة بتحفظ الورق اللي اتبدأت بيه، فتذكرة A4 بتفضل A4 بعد ما تغيّر الترابيزة لـA3. ولو قلبت عربي، عمود الورق بيتابع اللغة والكود لأ.</p>
+
+<h2>١٠. حالات تستاهل تعرفها</h2>
+<ul>
+<li><b>لو عملت ريفريش.</b> عددك وتعريضك وورقك بيفضلوا، وتذاكرك كمان. بس هما عايشين في المتصفح ده لوحده، فمتصفح تاني أو نافذة خاصة بيبدأوا فاضيين.</li>
+<li><b>١ بالظبط و٦٠ بالظبط عدد.</b> الاتنين مقبولين؛ ٠ و٦١ مرفوضين برسالة العدد. و٥ بالظبط و١٢٠ بالظبط ثانية مقبولين؛ ٤ و١٢١ مرفوضين برسالة التعريض.</li>
+<li><b>مفيش حاجة مكتوبة خالص.</b> الشريط بيوري شرطة للتعريض، والوقت الكلي والسعر بيوروا شرطة، والشعاع فاضي.</li>
+<li><b>تذكرتين بنفس المقاس.</b> الاتنين بيتكتبوا، بأكواد ورا بعض؛ الدارك روم مش بيدمجهم.</li>
+<li><b>طابور طويل.</b> وقت الجهوزية بيتحسب لكل تذكرة لوحدها، فتذكرتين اتبدأوا بدقيقة فرق ممكن يبقى وقت جهوزيتهم بعيد لو تعريضهم مختلف.</li>
+<li><b>العربي.</b> الصفحة تلف من اليمين للشمال، والأرقام تبقى عربية هندية، والكود يفضل <span class="lit">PRN-26-0001</span>، والورق <span class="lit">A4</span> يفضل لاتيني، ورقم التليفون يفضل <span class="lit">01203151804</span>.</li>
+</ul>
+
+<h2>١١. الدليل والدارك روم</h2>
+<p>الصفحة دي هي اللي زرار الفوتر بيفتحه: <span class="lit">طريقة استخدام طباعة (PDF)</span>. والفوتر فيه كمان الاسم والرقم:</p>
+<ul>
+<li>احمد عصام محمد توفيق حسن</li>
+<li>01203151804، رقم للتواصل بس</li>
+</ul>
+<p>دارك روم نموذجي: الورق والأسعار والطابور سجلات تجريبية في المتصفح ده. مفيش حاجة بتتطبع أو بتتحاسب فعلاً و01203151804 رقم للتواصل فقط.</p>
+</div>
+
+<footer>
+<p>TIBAA · احمد عصام محمد توفيق حسن · 01203151804</p>
+<p>Sample darkroom: the papers, the rates and the queue are demo records kept in this browser. Nothing is printed or charged and 01203151804 is a contact number only.</p>
+</footer>
+</div>
+</body>
+</html>
