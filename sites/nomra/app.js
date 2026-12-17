@@ -250,7 +250,7 @@ render();
   var UNITS = [[/\bEGP\b/g, "جنيه"], [/\bLE\b/g, "جنيه"], [/cm\b/g, "سم"], [/\bmm\b/g, "مم"],
     [/\bm²/g, "م²"], [/\bm2\b/g, "م²"], [/\bkm\b/g, "كم"], [/\bkg\b/g, "كجم"], [/\bml\b/g, "مل"],
     [/\blitres?\b/gi, "لتر"], [/\bliters?\b/gi, "لتر"], [/\bGB\b/g, "جيجا"], [/\bMB\b/g, "ميجا"]];
-  var KEEP = /(\b01[0-9]{9}\b|\b[A-Z]{2,4}[-.][0-9A-Z][0-9A-Z.\-]*\b|\b[A-Z]{2,4}\b)/g;
+  var KEEP = /(\b01[0-9]{9}\b|\b[A-Z]{1,4}[-.][0-9A-Z][0-9A-Z.\-]*\b|\b[A-Z]{2,4}\b)/g;
   var AR = function (s) { return s.replace(/[0-9]/g, function (d) { return "٠١٢٣٤٥٦٧٨٩"[+d]; }); };
   function convert(s) {
     var out = "", last = 0, m;
@@ -270,7 +270,7 @@ render();
       var n;
       while ((n = w.nextNode())) {
         var el = n.parentElement;
-        if (!el || el.closest("code,.ref,.acc,[data-latin],script,style,option,select,input,textarea")) continue;
+        if (!el || el.closest("code,.ref,.acc,.num,[data-latin],script,style,option,select,input,textarea")) continue;
         var s = n.nodeValue, o = s;
         for (var i = 0; i < UNITS.length; i++) s = s.replace(UNITS[i][0], UNITS[i][1]);
         s = convert(s);
