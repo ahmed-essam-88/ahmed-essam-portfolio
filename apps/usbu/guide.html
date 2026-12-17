@@ -1,0 +1,159 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>USBU · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Trebuchet MS",Helvetica,Arial,sans-serif;color:#2B1F2D;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #C9B8C9;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt}
+th,td{border:1px solid #C9B8C9;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#EFE3EC}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#EFE3EC;padding:0 .6mm;white-space:nowrap}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #D9A441;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#6E5C6E;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>USBU · أسبوع</h1><p class="k">Week of hours · ساعات الأسبوع · 01203151804</p></div>
+
+<h1>How to use USBU</h1>
+<p>USBU draws a week of hours as seven columns and works out the total, the average a day and the busiest day. You type the hours you worked each day from Saturday to Friday, and the page draws each day against a fixed sixteen-hour top so the columns compare, puts a dashed line at the average, and colours the busiest day gold. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample week. The weeks and the tickets are demo records kept in this browser. Nothing is sent. 01203151804 is a contact number only, not a number to report hours on.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Week</td><td>The chart, the seven fields and the three figures. This is where a week is worked out.</td></tr>
+<tr><td>Tickets</td><td>Every ticket saved in this browser, newest first, with the reference, the seven hours, the total, the average, the busiest day and the day. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The chart</h2>
+<p>Seven columns, one per day, from Saturday on the left to Friday on the right. Each column is drawn against a top of sixteen hours, so a day of eight hours is exactly half the height of the chart and two days can be compared by eye. The number over each day name is the hours you typed, and the busiest day's column is gold. The dashed line across the chart is the average a day, so you can see which days sit above the week's average and which below.</p>
+<p>In Arabic the columns run from Saturday on the right to Friday on the left, so the week reads the way the language does, and the numbers and the average line move with them.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Saturday, Sunday, Monday, Tuesday, Wednesday, Thursday, Friday</td><td>Each a whole number of hours from 0 to 16. A day with nothing worked is 0.</td><td>Enter hours from 0 to 16 for every day.</td></tr>
+</table>
+<p>The chart and the figures follow as you type. When you press the button, every one of the seven fields is checked, and if any of them is out of range nothing is saved and the single error line appears under the seven fields.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Hours in the week</td><td>The seven days added together.</td></tr>
+<tr><td>Average a day</td><td>The total divided by seven, to one decimal. The day count is always seven, even when some days are zero.</td></tr>
+<tr><td>Busiest day</td><td>The day with the most hours, by name. When two or more days tie, the first in week order wins, so a tie between Saturday and Wednesday reads Saturday.</td></tr>
+</table>
+<p>A week of no hours at all reads 0 in the total, 0 in the average and <b>no hours yet</b> in place of a day name, and no column is gold.</p>
+
+<h2>5. Work out the week and save a ticket</h2>
+<p>The button checks the seven fields. If they pass it saves a ticket and shows <b>Ticket saved.</b>; if not, nothing is saved and the error line appears.</p>
+<p>A ticket keeps its reference, the seven hours in week order, the total, the average and the busiest day. The reference is <code>USB-26-0001</code>, then <code>USB-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Week (Sat to Fri)</th><th>Total</th><th>Average</th><th>Busiest</th></tr>
+<tr><td>8, 8, 8, 8, 8, 4, 0</td><td>44</td><td>6.3</td><td>Saturday, 8 hours</td></tr>
+<tr><td>9, 9, 0, 0, 0, 0, 0</td><td>18</td><td>2.6</td><td>Saturday, 9 hours</td></tr>
+<tr><td>1, 2, 3, 4, 5, 6, 7</td><td>28</td><td>4</td><td>Friday, 7 hours</td></tr>
+<tr><td>0, 16, 0, 16, 0, 16, 0</td><td>48</td><td>6.9</td><td>Sunday, 16 hours</td></tr>
+<tr><td>16, 16, 16, 16, 16, 16, 16</td><td>112</td><td>16</td><td>Saturday, 16 hours</td></tr>
+<tr><td>0, 0, 0, 0, 0, 0, 0</td><td>0</td><td>0</td><td>no hours yet</td></tr>
+</table>
+<p>Check the first row by hand: five days of eight is forty, plus four is forty four, and forty four over seven is six and a bit, which reads 6.3. Five days tie at eight hours, so the tie goes to the first of them in week order, Saturday. The fourth row is forty eight over seven, which is 6.9, and the tie at sixteen goes to Sunday because Saturday is zero.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>A day of 0:</b> allowed, and it draws a hairline at the baseline so the day is still there to read.</li>
+<li><b>Every day 16:</b> the columns reach the top of the chart and the average line sits exactly on the top.</li>
+<li><b>Every day 0:</b> no column is gold, the busiest figure reads <b>no hours yet</b>, and the ticket can still be saved.</li>
+<li><b>17 hours or 1-:</b> rejected. The top of the chart is sixteen hours a day, and the button refuses anything above it.</li>
+<li><b>A tie for the busiest:</b> the first day in week order wins, always Saturday first and Friday last.</li>
+<li><b>A decimal average:</b> one decimal only, written 6.3 in English and ٦٫٣ in Arabic; a whole average writes no decimal at all.</li>
+<li><b>Tickets with none saved:</b> shows <b>No tickets yet. Work out a week and it lands here.</b></li>
+<li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Tickets tab. There is no undo.</li>
+<li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, the seven columns run from Saturday on the right to Friday on the left, and every figure is written in Arabic-Indic digits (٩ not 9). The seven fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. The average uses the raised Arabic decimal separator, so 6.3 reads ٦٫٣. References such as <code>USB-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, ساعات الأسبوع and المتوسط في اليوم, so each figure stays clean, and the busiest figure is a day name rather than a number.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام أسبوع</h1>
+<p>أسبوع بيرسم أسبوع من الساعات على سبع أعمدة ويحسب الإجمالي والمتوسط في اليوم وأكتر يوم مشغول. بتكتب ساعات شغلك كل يوم من السبت للجمعة، والصفحة بترسم كل يوم على قمة ١٦ ساعة عشان الأعمدة تتقارن، وبتحط خط متقطع على المتوسط، وبتلوّن أكتر يوم مشغول بالذهبي. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده أسبوع تجريبي. الأسابيع والتذاكر سجلات تجريبية محفوظة في المتصفح ده. مفيش حاجة بتتبعت. 01203151804 رقم للتواصل بس، مش رقم تبلّغ بيه بساعاتك.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الأسبوع</td><td>الرسم والسبع خانات والتلات أرقام. هنا الأسبوع بيتحسب.</td></tr>
+<tr><td>التذاكر</td><td>كل تذكرة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والسبع ساعات والإجمالي والمتوسط وأكتر يوم مشغول واليوم. كل واحدة ينفع تتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الرسم</h2>
+<p>سبع أعمدة، عمود لكل يوم، من السبت على اليمين للجمعة على الشمال. وكل عمود مرسوم على قمة ١٦ ساعة، فاليوم اللي فيه ٨ ساعات بيطلع نص ارتفاع الرسم بالظبط، وتقدر تقارن يومين بعينك. والرقم فوق اسم كل يوم هو الساعات اللي كتبتها، وعمود أكتر يوم مشغول بالذهبي. والخط المتقطع اللي على الرسم هو المتوسط في اليوم، فبتشوف الأيام اللي فوق متوسط الأسبوع واللي تحته.</p>
+<p>وفي الإنجليزي الأعمدة بتمشي من السبت على الشمال للجمعة على اليمين، فالأسبوع بيتقري في اتجاه اللغة، والأرقام وخط المتوسط بيتحركوا معاه.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>السبت، الأحد، الاثنين، الثلاثاء، الأربعاء، الخميس، الجمعة</td><td>كل يوم عدد ساعات صحيح من ٠ لـ ١٦. واليوم اللي مفيش فيه شغل بيبقى ٠.</td><td>اكتب ساعات من ٠ لـ ١٦ لكل يوم.</td></tr>
+</table>
+<p>الرسم والأرقام بيتحركوا وانت بتكتب. ولما تدوس على الزرار، السبع خانات كلهم بيتأكدوا، ولو واحدة برة المدى مفيش حاجة بتتحفظ وسطر الخطأ الواحد بيظهر تحت السبع خانات.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>ساعات الأسبوع</td><td>السبع أيام متجمّعين.</td></tr>
+<tr><td>المتوسط في اليوم</td><td>الإجمالي على سبعة، برقم عشري واحد. وعدد الأيام سبعة دايمًا، حتى لو فيه أيام بصفر.</td></tr>
+<tr><td>أكتر يوم مشغول</td><td>اليوم اللي فيه أكتر ساعات، بالاسم. ولما يومين أو أكتر يتساووا، الأول في ترتيب الأسبوع بيكسب، فالتساوي بين السبت والأربع بيقرا السبت.</td></tr>
+</table>
+<p>أسبوع من غير أي ساعات بيقرا ٠ في الإجمالي، و٠ في المتوسط، و<b>مفيش ساعات لسه</b> بدل اسم اليوم، ومفيش عمود بالذهبي.</p>
+
+<h2>٥. احسب الأسبوع واحفظ تذكرة</h2>
+<p>الزرار بيتأكد من السبع خانات. لو عدّوا بيحفظ تذكرة وبيكتب <b>التذكرة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ وسطر الخطأ بيظهر.</p>
+<p>التذكرة بتحفظ رقمها والسبع ساعات بترتيب الأسبوع والإجمالي والمتوسط وأكتر يوم مشغول. والرقم بيبقى <code>USB-26-0001</code> وبعده <code>USB-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>الأسبوع (السبت للجمعة)</th><th>الإجمالي</th><th>المتوسط</th><th>المشغول</th></tr>
+<tr><td>٨، ٨، ٨، ٨، ٨، ٤، ٠</td><td>٤٤</td><td>٦٫٣</td><td>السبت، ٨ ساعات</td></tr>
+<tr><td>٩، ٩، ٠، ٠، ٠، ٠، ٠</td><td>١٨</td><td>٢٫٦</td><td>السبت، ٩ ساعات</td></tr>
+<tr><td>١، ٢، ٣، ٤، ٥، ٦، ٧</td><td>٢٨</td><td>٤</td><td>الجمعة، ٧ ساعات</td></tr>
+<tr><td>٠، ١٦، ٠، ١٦، ٠، ١٦، ٠</td><td>٤٨</td><td>٦٫٩</td><td>الأحد، ١٦ ساعة</td></tr>
+<tr><td>١٦، ١٦، ١٦، ١٦، ١٦، ١٦، ١٦</td><td>١١٢</td><td>١٦</td><td>السبت، ١٦ ساعة</td></tr>
+<tr><td>٠، ٠، ٠، ٠، ٠، ٠، ٠</td><td>٠</td><td>٠</td><td>مفيش ساعات لسه</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: خمس أيام بتمانين ساعة يعني أربعين، وزائد أربعة يبقى أربعة وأربعين، وأربعة وأربعين على سبعة يعني ستة وكسر، وبيقرا ٦٫٣. وخمس أيام متساويين على تمانية ساعات، فالتساوي بيروح لأولهم في ترتيب الأسبوع، السبت. والصف الرابع تمانية وأربعين على سبعة، يعني ٦٫٩، والتساوي على ١٦ بيروح للأحد لأن السبت صفر.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>يوم بصفر:</b> مقبول، وبيرسم خط رفيع على القاعدة عشان اليوم يفضل ظاهر.</li>
+<li><b>كل يوم ١٦:</b> الأعمدة بتوصل لقمة الرسم وخط المتوسط بيقف على القمة بالظبط.</li>
+<li><b>كل يوم ٠:</b> مفيش عمود بالذهبي، ورقم المشغول بيقرا <b>مفيش ساعات لسه</b>، والتذكرة برضه بتتحفظ.</li>
+<li><b>١٧ ساعة أو ١-:</b> مرفوض. قمة الرسم ١٦ ساعة في اليوم، والزرار بيرفض أي حاجة فوقها.</li>
+<li><b>تساوي في المشغول:</b> أول يوم في ترتيب الأسبوع بيكسب، السبت الأول والجمعة الآخر دايمًا.</li>
+<li><b>متوسط بكسر:</b> رقم عشري واحد بس، بيتكتب 6.3 في الإنجليزي و٦٫٣ في العربي؛ والمتوسط الصحيح بيتكتب من غير كسر خالص.</li>
+<li><b>التذاكر من غير حاجة:</b> بيكتب <b>مفيش تذاكر لسه. احسب أسبوع وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> التذكرة بتروح على طول و<b>التذكرة اتحذفت.</b> بيظهر فوق تبويب التذاكر. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التذاكر بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، والسبع أعمدة بتمشي من السبت على الشمال للجمعة على اليمين، وكل رقم بيتكتب أرقام لاتينية (9 مش ٩). والسبع خانات بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. والمتوسط بياخد النقطة العادية، فبيتقري 6.3. والأرقام المرجعية زي <code>USB-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Hours in the week و Average a day، فكل رقم بيفضل رقم نضيف، ورقم المشغول اسم يوم مش رقم.</p>
+</div>
+</body>
+</html>
