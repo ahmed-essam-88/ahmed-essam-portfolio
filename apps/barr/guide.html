@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>BARR · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Courier New",monospace;color:#22201D;font-size:10pt;line-height:1.55;margin:0}
+h1{font-family:"Arial Black",Arial,sans-serif;font-size:18pt;margin:0 0 2mm;text-transform:uppercase}
+h2{font-family:"Arial Black",Arial,sans-serif;font-size:11.5pt;margin:6mm 0 2mm;border-bottom:2px solid #22201D;padding-bottom:1mm;text-transform:uppercase}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9pt}
+th,td{border:1px solid #22201D;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#E9E4DA}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#E9E4DA;padding:0 .6mm;white-space:nowrap}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.ar h1,.ar h2{font-family:"Segoe UI",Tahoma,Arial,sans-serif;font-weight:800}
+.hd{border-bottom:4px solid #22201D;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#5E5A52;font-size:8.5pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>BARR · بار</h1><p class="k">Plate loader · تحميل الأثقال · 01203151804</p></div>
+
+<h1>How to use BARR</h1>
+<p>BARR loads a barbell from the plates that fit on one side. You give the weight you want, the weight of the bar and the smallest plate you own, and it works out what goes on each side, draws the bar with those plates on it, and tells you whether the bar can make that weight exactly. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample load. The sheets are demo records kept in this browser only. Nothing is sent. 01203151804 is a contact number only, not a number to call a coach on.</p>
+
+<h2>1. The three tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Load</td><td>The bar drawing, the three fields and the three figures. This is where a load is worked out.</td></tr>
+<tr><td>Sheets</td><td>Every sheet saved in this browser, newest first, with the reference, the target, the bar, the smallest plate, the plates each side, the weight each side, the total on the bar and the day. Each one can be deleted.</td></tr>
+<tr><td>Guide</td><td>This document.</td></tr>
+</table>
+<p>The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The bar</h2>
+<p>The drawing is a side-on barbell: a grey bar, a dark collar on each side, and the plates stacked outward from each collar. A plate is as tall as its weight, so a 25 kg plate stands tall and a 1.25 kg plate is a thin disc. Red plates are 25 and 20 kg, yellow are 15 and 10 kg, grey are 5, 2.5 and 1.25 kg. Both sides always carry the same plates, because a bar loaded unevenly is not a load.</p>
+<p>In Arabic the drawing mirrors: the same plates sit on the other side of the screen, so the bar reads right to left.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Target weight (kg)</td><td>A weight from 20 to 500 kg, whole or with one or two decimals (100, 102.5, 61.25).</td><td>Enter a target from 20 to 500 kg.</td></tr>
+<tr><td>Bar (kg)</td><td>A bar from 5 to 25 kg, whole kilos.</td><td>Enter a bar from 5 to 25 kg.</td></tr>
+<tr><td>Smallest plate (kg)</td><td>1.25, 2.5 or 5. Those are the three smallest plates the page knows.</td><td>Enter a smallest plate of 1.25, 2.5 or 5 kg.</td></tr>
+</table>
+<p>One more rule ties two fields together: the target has to be heavier than the bar. If it is not, the page says <b>The target has to be heavier than the bar.</b> under the target field, because a bar with no plates on it still weighs the bar.</p>
+<p>The drawing and the figures follow as you type, and a field that is out of range leaves the last valid load standing. The errors appear under their own fields when you press the button, one at a time, in the order target, bar, smallest plate, and then the target-against-bar rule.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Per side (kg)</td><td>Half of the target minus the bar. A 100 kg target on a 20 kg bar is 80 kg of plates, 40 kg a side.</td></tr>
+<tr><td>Plates each side</td><td>How many plates that 40 kg took, counting every plate on one side.</td></tr>
+<tr><td>Total on the bar (kg)</td><td>The bar plus twice what actually went on one side. This is the weight you really lift, and it is the target only when the plates reach it exactly.</td></tr>
+</table>
+<p>The chip under the drawing says the bar, the smallest plate and either <b>exact load</b> or <b>short by</b> and the gap. The line above it lists the plates on one side in the order they go on, heaviest first.</p>
+
+<h2>5. How the plates are chosen</h2>
+<p>The page takes the heaviest plate it knows that still fits, puts as many of it as fit, then moves to the next plate down, and stops at your smallest plate. Nothing smaller than the smallest plate you typed is ever used, which is why a 61 kg target on a 20 kg bar with a 2.5 kg smallest plate comes out short: 20.5 kg a side is one 20 kg plate and half a kilo left over, and there is no plate small enough to take that half kilo.</p>
+
+<h2>6. Load the bar and save a sheet</h2>
+<p>The button checks the three fields and the target-against-bar rule. If they pass it saves a sheet and shows <b>Sheet saved.</b>; if not, nothing is saved and the error appears under the field that failed.</p>
+<p>A sheet keeps its reference, the target, the bar, the smallest plate, the plates per side, the weight per side, the total on the bar and the day. The reference is <code>BRR-26-0001</code>, then <code>BRR-26-0002</code>, in the order they were saved; deleting one does not renumber the rest. The plates are stored as weights and counts, not as a written phrase, so the same sheet reads correctly in English and in Arabic.</p>
+
+<h2>7. Worked examples</h2>
+<table>
+<tr><th>Target</th><th>Bar</th><th>Smallest</th><th>Per side</th><th>Plates each side</th><th>Count</th><th>Total</th></tr>
+<tr><td>100</td><td>20</td><td>1.25</td><td>40</td><td>25 + 15</td><td>2</td><td>100</td></tr>
+<tr><td>102.5</td><td>20</td><td>1.25</td><td>41.25</td><td>25 + 15 + 1.25</td><td>3</td><td>102.5</td></tr>
+<tr><td>61</td><td>20</td><td>2.5</td><td>20.5</td><td>20</td><td>1</td><td>60, short by 1</td></tr>
+<tr><td>45</td><td>15</td><td>5</td><td>15</td><td>15</td><td>1</td><td>45</td></tr>
+<tr><td>20</td><td>20</td><td>1.25</td><td>0</td><td>none</td><td>0</td><td>20</td></tr>
+<tr><td>500</td><td>25</td><td>1.25</td><td>237.5</td><td>25 nine times, then 10, then 2.5</td><td>11</td><td>500</td></tr>
+</table>
+<p>Check the second row by hand: 102.5 minus 20 is 82.5 kg of plates, 41.25 a side, which is a 25, a 15 and a 1.25. The third row is the short case: 61 minus 20 is 41, 20.5 a side, a 20 kg plate fits and the half kilo does not, so the bar carries 60 and the page says short by 1. The last row is a 237.5 kg side: nine 25s make 225, a 10 makes 235 and a 2.5 makes 237.5, eleven plates a side.</p>
+
+<h2>8. Edge cases</h2>
+<ul>
+<li><b>Target equal to the bar:</b> allowed. The bar carries no plates, the plates each side read 0 and the total is the bar.</li>
+<li><b>Target lighter than the bar:</b> refused, with the rule written under the target field.</li>
+<li><b>A weight the plates cannot reach:</b> allowed, and the page loads what it can, says short by the gap and shows the real total. It never rounds the weight up to something you did not ask for.</li>
+<li><b>Half a kilo:</b> a target ending in .5 on a bar that ends in a whole number leaves a quarter of a kilo a side, which no plate takes unless you own a 0.25 kg plate; the page does not know one.</li>
+<li><b>A big smallest plate:</b> with 5 kg as the smallest, a 22.5 kg target on a 20 kg bar leaves 1.25 kg a side and no plate to take it, so the load is short by 2.5 kg.</li>
+<li><b>Decimal entry:</b> 102.5 and 102,5 and the Arabic form ١٠٢٫٥ are all read the same way.</li>
+<li><b>Sheets with none saved:</b> shows <b>No sheets yet. Load a bar and it lands here.</b></li>
+<li><b>Delete:</b> the sheet goes at once and <b>Sheet deleted.</b> appears at the top of the Sheets tab. There is no undo.</li>
+<li><b>Reloading:</b> the sheets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>9. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, the bar mirrors, and every figure is written in Arabic-Indic digits (٩ not 9). A decimal point becomes the raised Arabic separator, so 1.25 reads ١٫٢٥ and 237.5 reads ٢٣٧٫٥. The three fields write their own numbers in Arabic-Indic digits until you type in them, and after that they keep exactly what you typed. References such as <code>BRR-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal never sits beside a thousands figure, and no weight on this page reaches a thousand kilos. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, في كل ناحية and الوزن على البار, so each figure stays clean.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام بار</h1>
+<p>بار بيحمّل البار من الأطباق اللي بتدخل في ناحية واحدة. بتدي الوزن اللي عايزه ووزن البار وأصغر طبق عندك، وهو بيحسب اللي يتحط في كل ناحية، ويرسم البار بالأطباق عليه، ويقول لو البار يقدر يوصل الوزن ده بالظبط. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>دي تحميلة تجريبية. الكروت سجلات تجريبية محفوظة في المتصفح ده بس. مفيش حاجة بتتبعت. 01203151804 رقم للتواصل بس، مش رقم تتصل بيه على كوتش.</p>
+
+<h2>١. التلات تبويبات</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>التحميل</td><td>رسم البار والتلات خانات والتلات أرقام. هنا التحميلة بتتحسب.</td></tr>
+<tr><td>الكروت</td><td>كل كارت محفوظ في المتصفح ده، الأحدث الأول، بالرقم والوزن المطلوب والبار وأصغر طبق وأطباق كل ناحية والوزن في الناحية والوزن على البار واليوم. كل واحد ينفع يتحذف.</td></tr>
+<tr><td>الدليل</td><td>المستند ده.</td></tr>
+</table>
+<p>آخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. البار</h2>
+<p>الرسم بار من الجنب: عمود رمادي، وقفلة غامقة على كل ناحية، والأطباق متكدسة برة كل قفلة. والطبق طوله على قد وزنه، فطبق ٢٥ كجم طويل وطبق ١٫٢٥ كجم قرص رفيع. الأطباق الحمرا ٢٥ و٢٠ كجم، والصفرا ١٥ و١٠ كجم، والرمادية ٥ و٢٫٥ و١٫٢٥ كجم. والناحيتين دايمًا فيهم نفس الأطباق، لأن بار محمّل بالعرض مش تحميلة.</p>
+<p>وفي الإنجليزي الرسم بيتقلب: نفس الأطباق بتقعد على الناحية التانية من الشاشة، فالبار بيتقري من الشمال لليمين.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>الوزن المطلوب (كجم)</td><td>وزن من ٢٠ لـ ٥٠٠ كجم، صحيح أو بعلامة عشرية واحدة أو اتنين (١٠٠، ١٠٢٫٥، ٦١٫٢٥).</td><td>اكتب وزن من ٢٠ لـ ٥٠٠ كجم.</td></tr>
+<tr><td>البار (كجم)</td><td>بار من ٥ لـ ٢٥ كجم، بكيلو صحيح.</td><td>اكتب وزن البار من ٥ لـ ٢٥ كجم.</td></tr>
+<tr><td>أصغر طبق (كجم)</td><td>١٫٢٥ أو ٢٫٥ أو ٥. دول أصغر تلات أطباق الصفحة بتعرفهم.</td><td>اكتب أصغر طبق ١٫٢٥ أو ٢٫٥ أو ٥ كجم.</td></tr>
+</table>
+<p>وفي قاعدة تانية بتربط خانتين: الوزن المطلوب لازم يبقى أتقل من البار. ولو مش أتقل، الصفحة بتقول <b>الوزن لازم يبقى أتقل من البار.</b> تحت خانة الوزن، لأن البار من غير أطباق لسه وزنه وزن البار.</p>
+<p>الرسم والأرقام بيتحركوا وانت بتكتب، والخانة اللي برة المدى بتسيب آخر تحميلة صحيحة زي ما هي. والخطأ بيظهر تحت خانته لما تدوس على الزرار، واحد كل مرة، بترتيب الوزن، البار، أصغر طبق، وبعدهم قاعدة الوزن مع البار.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>في كل ناحية (كجم)</td><td>نص الوزن المطلوب ناقص البار. وزن ١٠٠ كجم على بار ٢٠ كجم يعني ٨٠ كجم أطباق، ٤٠ كجم في الناحية.</td></tr>
+<tr><td>أطباق كل ناحية</td><td>الـ ٤٠ كجم خدوا كام طبق، بعد كل طبق في ناحية واحدة.</td></tr>
+<tr><td>الوزن على البار (كجم)</td><td>البار زايد مرتين اللي دخل في ناحية واحدة. ده الوزن اللي بتشيله فعلًا، وهو الوزن المطلوب بس لما الأطباق توصل له بالظبط.</td></tr>
+</table>
+<p>والسطر اللي تحت الرسم بيقول البار وأصغر طبق، وبعده إما <b>الوزن مظبوط</b> أو <b>ناقص</b> والفرق. والسطر اللي فوقه بيسرد أطباق ناحية واحدة بترتيب ما بتتحط، الأتقل الأول.</p>
+
+<h2>٥. الأطباق بتتختار إزاي</h2>
+<p>الصفحة بتاخد أتقل طبق تعرفه ولسه بيدخل، وبتحط منه قد ما يدخل، وبعدها بتنزل للطبق اللي تحته، وبتقف عند أصغر طبق انت كتبته. ومفيش طبق أصغر من أصغر طبق كتبته بيتحسب، وعشان كده وزن ٦١ كجم على بار ٢٠ كجم وأصغر طبق ٢٫٥ كجم بيطلع ناقص: ٢٠٫٥ كجم في الناحية يعني طبق ٢٠ ونص كيلو فاضل، ومفيش طبق صغير كفاية ياخد النص كيلو ده.</p>
+
+<h2>٦. حمّل البار واحفظ كارت</h2>
+<p>الزرار بيتأكد من التلات خانات وقاعدة الوزن مع البار. لو عدّوا بيحفظ كارت وبيكتب <b>الكارت اتحفظ.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الخانة اللي وقعت.</p>
+<p>الكارت بيحفظ رقمه والوزن المطلوب والبار وأصغر طبق وأطباق كل ناحية والوزن في الناحية والوزن على البار واليوم. والرقم بيبقى <code>BRR-26-0001</code> وبعده <code>BRR-26-0002</code> بترتيب الحفظ؛ وحذف واحد مبيرقّمش الباقي من جديد. والأطباق بتتحفظ كأوزان وأعداد، مش كجملة مكتوبة، فالكارت الواحد بيتقري صح بالإنجليزي والعربي.</p>
+
+<h2>٧. أمثلة محلولة</h2>
+<table>
+<tr><th>المطلوب</th><th>البار</th><th>أصغر طبق</th><th>في الناحية</th><th>أطباق كل ناحية</th><th>العدد</th><th>الوزن</th></tr>
+<tr><td>١٠٠</td><td>٢٠</td><td>١٫٢٥</td><td>٤٠</td><td>٢٥ + ١٥</td><td>٢</td><td>١٠٠</td></tr>
+<tr><td>١٠٢٫٥</td><td>٢٠</td><td>١٫٢٥</td><td>٤١٫٢٥</td><td>٢٥ + ١٥ + ١٫٢٥</td><td>٣</td><td>١٠٢٫٥</td></tr>
+<tr><td>٦١</td><td>٢٠</td><td>٢٫٥</td><td>٢٠٫٥</td><td>٢٠</td><td>١</td><td>٦٠، ناقص ١</td></tr>
+<tr><td>٤٥</td><td>١٥</td><td>٥</td><td>١٥</td><td>١٥</td><td>١</td><td>٤٥</td></tr>
+<tr><td>٢٠</td><td>٢٠</td><td>١٫٢٥</td><td>٠</td><td>مفيش</td><td>٠</td><td>٢٠</td></tr>
+<tr><td>٥٠٠</td><td>٢٥</td><td>١٫٢٥</td><td>٢٣٧٫٥</td><td>٢٥ تسع مرات، وبعدها ١٠، وبعدها ٢٫٥</td><td>١١</td><td>٥٠٠</td></tr>
+</table>
+<p>اتأكد من الصف التاني بإيدك: ١٠٢٫٥ ناقص ٢٠ يعني ٨٢٫٥ كجم أطباق، ٤١٫٢٥ في الناحية، وده ٢٥ و١٥ و١٫٢٥. والصف التالت حالة النقص: ٦١ ناقص ٢٠ يعني ٤١، ٢٠٫٥ في الناحية، طبق ٢٠ بيدخل والنص كيلو ميدخلش، فالبار بيشيل ٦٠ والصفحة بتقول ناقص ١. وآخر صف ناحية ٢٣٧٫٥ كجم: تسع ٢٥ بيعملوا ٢٢٥، و١٠ بيعملوا ٢٣٥، و٢٫٥ بيعملوا ٢٣٧٫٥، حداشر طبق في الناحية.</p>
+
+<h2>٨. حالات الحدود</h2>
+<ul>
+<li><b>الوزن يساوي البار:</b> مقبول. البار من غير أطباق، وأطباق كل ناحية ٠، والوزن هو البار.</li>
+<li><b>الوزن أخف من البار:</b> مرفوض، والقاعدة بتتكتب تحت خانة الوزن.</li>
+<li><b>وزن الأطباق مش بتوصله:</b> مقبول، والصفحة بتحمّل اللي تقدر عليه، وتقول ناقص كام، وبتوري الوزن الحقيقي. ومبتقرّبش الوزن لفوق لحاجة انت مطلبتها.</li>
+<li><b>نص كيلو:</b> وزن بعلامة .٥ على بار بكيلو صحيح بيسيب ربع كيلو في الناحية، ومفيش طبق بياخده إلا لو عندك طبق ٠٫٢٥ كجم؛ والصفحة مبتعرفش واحد.</li>
+<li><b>أصغر طبق كبير:</b> بأصغر طبق ٥ كجم، وزن ٢٢٫٥ كجم على بار ٢٠ كجم بيسيب ١٫٢٥ كجم في الناحية ومفيش طبق ياخدها، فالتحميلة ناقصة ٢٫٥ كجم.</li>
+<li><b>كتابة العلامة العشرية:</b> ١٠٢٫٥ و102.5 و102,5 كلهم بيتقروا بنفس الطريقة.</li>
+<li><b>الكروت من غير حاجة:</b> بيكتب <b>مفيش كروت لسه. حمّل بار وهتلاقيه هنا.</b></li>
+<li><b>الحذف:</b> الكارت بيروح على طول و<b>الكارت اتحذف.</b> بيظهر فوق تبويب الكروت. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> الكروت بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٩. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، والبار بيتقلب، وكل رقم بيتكتب أرقام لاتينية (9 مش ٩). والعلامة العشرية بتبقى نقطة على السطر، فـ ١٫٢٥ بتتكتب 1.25 و٢٣٧٫٥ بتتكتب 237.5. والتلات خانات بيكتبوا أرقامهم بالعربي لحد ما تكتب فيهم، وبعدها بيفضلوا زي ما كتبت بالحرف. والأرقام المرجعية زي <code>BRR-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف، ومفيش وزن في الصفحة بيوصل لألف كيلو. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، Per side و Total on the bar، فكل رقم بيفضل رقم نضيف.</p>
+</div>
+</body>
+</html>
