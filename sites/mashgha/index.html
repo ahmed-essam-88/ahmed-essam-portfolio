@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MASHGHA · مشغل</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="strip"><span id="stripcontact"></span><span id="stripseason"></span></div>
+  <header class="top">
+    <a class="brand" href="#/"><b id="brandname">MASHGHA</b><span id="brandsub">embroidery workshop</span></a>
+    <nav>
+      <a href="#/" id="navbench">Hoop</a>
+      <a href="#/tickets" id="navtickets">Tickets</a>
+      <a href="guide.html" id="navguide">Guide</a>
+      <button type="button" id="lang">العربية</button>
+    </nav>
+  </header>
+
+  <section id="bench">
+    <p class="kick" id="kicker"></p>
+    <h1 id="h1"></h1>
+    <p class="lead" id="lead"></p>
+    <p class="sample" id="sample"></p>
+
+    <div class="pane">
+      <svg id="draw" viewBox="0 0 320 200" role="img" aria-labelledby="drawlbl">
+        <title id="drawlbl">Hoop</title>
+        <circle id="hoop" cx="160" cy="100" r="70" fill="#F3E7D3" stroke="#B08A5A" stroke-width="10"/>
+        <circle id="cloth" cx="160" cy="100" r="65" fill="#FAF7F0" stroke="#D9C8AE" stroke-width="1"/>
+        <g id="stitchg"></g>
+      </svg>
+      <p class="chip" id="chipmat"></p>
+    </div>
+
+    <div class="card">
+      <p class="flab" id="lmotif"></p>
+      <div class="chips" id="motifs"></div>
+
+      <label class="flab" for="wid" id="lwid"></label>
+      <input type="text" inputmode="numeric" id="wid" value="10">
+      <p class="err" id="ewid" hidden></p>
+
+      <p class="flab" id="lthreads"></p>
+      <div class="chips" id="threads"></div>
+
+      <button type="button" class="go" id="go">Stitch it and save a ticket</button>
+      <p class="ok" id="msg" hidden></p>
+    </div>
+
+    <div class="figs">
+      <div class="fig"><p class="flab" id="fst"></p><b id="vst">0</b></div>
+      <div class="fig"><p class="flab" id="fmins"></p><b id="vmins">0</b></div>
+      <div class="fig"><p class="flab" id="fprice"></p><b id="vprice">0</b></div>
+    </div>
+  </section>
+
+  <section id="tickets" hidden>
+    <h2 id="th2"></h2>
+    <p class="empty" id="tempty"></p>
+    <table id="ttable" hidden>
+      <thead><tr>
+        <th id="hRef"></th><th id="hMotif"></th><th id="hWid"></th><th id="hSt"></th>
+        <th id="hCol"></th><th id="hMin"></th><th id="hPrice"></th><th id="hDay"></th><th></th>
+      </tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p><span id="fname">احمد عصام محمد توفيق حسن</span> · 01203151804 · <a href="https://wa.me/201203151804" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p id="fnote"></p>
+    <p><a href="guide.html" id="fguide"></a></p>
+  </footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

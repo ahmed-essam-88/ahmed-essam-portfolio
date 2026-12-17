@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>MASHGHA · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:Georgia,"Times New Roman",serif;color:#2A2622;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #DED5C6;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt;font-family:"Trebuchet MS",Arial,sans-serif}
+th,td{border:1px solid #D9D0C0;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#F3EBDD}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#F3EBDD;padding:0 .6mm}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #B08A5A;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#77706A;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>MASHGHA · مشغل</h1><p class="k">Embroidery workshop · مشغل تطريز · 01203151804</p></div>
+
+<h1>How to use MASHGHA</h1>
+<p>MASHGHA turns a motif, a width and a set of threads into three numbers: the stitches, the minutes at the machine and the price. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample studio. The motifs, the threads and the job tickets are demo records kept in this browser. Nothing is stitched and nothing is charged. 01203151804 is a contact number only, not a number to transfer to.</p>
+
+<h2>1. The two tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Hoop</td><td>The hoop drawing, the three controls and the three figures. This is where a motif is stitched.</td></tr>
+<tr><td>Tickets</td><td>Every ticket saved in this browser, newest first, with the reference, the motif, the width, the stitches, the threads, the minutes, the price and the day. Each one can be deleted.</td></tr>
+</table>
+<p>Guide opens this document. The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The hoop</h2>
+<p>The pane is an embroidery hoop seen from above: a wooden ring, the cloth inside it, and the motif stitched in crosses of the first thread you chose. The shape of the stitching follows the motif you picked, a leaf is an oval of crosses, a star has five points, and a border runs as a ring around the edge of the cloth. The hoop and the motif both grow with the width you type, so a five centimetre motif sits in a small hoop and a thirty centimetre one fills the pane. Under the hoop one line names the motif, the width and how many threads you have chosen.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Motif</td><td>Leaf (2400 stitches at ten centimetres), Star (1800), Border (3200).</td><td>None. One is always chosen.</td></tr>
+<tr><td>Width (cm)</td><td>A whole number of centimetres from 5 to 30.</td><td>Enter a width in whole centimetres, from 5 to 30.</td></tr>
+<tr><td>Threads</td><td>Red at 12 EGP for every hundred stitches, Indigo at 15, Gold at 18. One or more, and the first one you choose is the one the rate comes from; every colour after the first adds 20 EGP.</td><td>None. The last thread cannot be removed, so there is always one.</td></tr>
+</table>
+<p>The width follows as you type: the hoop, the stitching and the three figures change with every valid number, and an invalid one leaves the last valid figures standing. The error appears under the field when you press the button.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Stitches</td><td>The motif's stitch count at ten centimetres, multiplied by the width over ten, squared. Twice the width is four times the stitches, because the thread fills an area.</td></tr>
+<tr><td>Stitching time (min)</td><td>The stitches divided by seven hundred a minute, rounded up to the whole minute.</td></tr>
+<tr><td>Price (EGP)</td><td>The stitches in hundreds, rounded up, times the first thread's rate, plus twenty pounds for every colour after the first.</td></tr>
+</table>
+<p>The width enters twice, which is why the price climbs so fast: a leaf at twenty centimetres costs four times the same leaf at ten, not twice.</p>
+
+<h2>5. Stitch it and save a ticket</h2>
+<p>The button checks the width. If it passes it saves a ticket and shows <b>Ticket saved.</b>; if not, nothing is saved and the error appears under the width.</p>
+<p>A ticket keeps its reference, the motif, the width, the stitches, the threads chosen, the minutes, the price and the day it was booked. The reference is <code>EMB-26-0001</code>, then <code>EMB-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Motif</th><th>Width</th><th>Threads</th><th>Stitches</th><th>Minutes</th><th>Price</th></tr>
+<tr><td>Leaf</td><td>10 cm</td><td>Red</td><td>2400</td><td>4</td><td>288 EGP</td></tr>
+<tr><td>Leaf</td><td>20 cm</td><td>Red</td><td>9600</td><td>14</td><td>1152 EGP</td></tr>
+<tr><td>Star</td><td>15 cm</td><td>Indigo, then Red</td><td>4050</td><td>6</td><td>635 EGP</td></tr>
+<tr><td>Border</td><td>30 cm</td><td>Gold, Red, Indigo</td><td>28800</td><td>42</td><td>5224 EGP</td></tr>
+<tr><td>Leaf</td><td>5 cm</td><td>Red</td><td>600</td><td>1</td><td>72 EGP</td></tr>
+</table>
+<p>Check the first row by hand: a leaf is 2400 stitches at ten centimetres, so at ten it stays 2400, and 2400 divided by 700 is 3.43, which rounds up to 4 minutes. Two thousand four hundred is twenty four hundreds at 12 pounds, which is 288. The second row doubles the width, so the stitches go up four times to 9600, the minutes to 14 and the price to 1152. The third row starts on Indigo, so the rate is 15 and not 12, and the second colour adds 20: forty one hundreds at 15 is 615, plus 20, is 635.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>4 or 31 in the width:</b> the error appears and nothing is saved.</li>
+<li><b>10.5 in the width:</b> rejected, because the width is whole centimetres.</li>
+<li><b>Removing the last thread:</b> the button does nothing, because a ticket always needs one thread to stitch in. Choose another colour first, then remove the one you do not want.</li>
+<li><b>Changing the first thread:</b> the rate follows the first thread in the list, so removing Red leaves Indigo or Gold as the first and the price goes up.</li>
+<li><b>The largest job:</b> a border at 30 cm is 28800 stitches, 42 minutes and 5224 pounds with three threads. The page writes 28800 and 5224 with no thousands separator, so no figure ever sits beside a decimal.</li>
+<li><b>The smallest job:</b> a leaf at 5 cm is 600 stitches, 1 minute and 72 pounds.</li>
+<li><b>Tickets with none saved:</b> shows <b>No tickets yet. Stitch a motif on the Hoop and it lands here.</b></li>
+<li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Tickets tab. There is no undo.</li>
+<li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, and every figure is written in Arabic-Indic digits (٢٤٠٠ not 2400). References such as <code>EMB-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. No figure carries a thousands separator, so a decimal can never sit beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, وقت التطريز (دقيقة) and السعر (جنيه), so each figure stays a clean number, and the thread count reads خيط واحد when there is one thread and ٢ خيوط when there are two.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام مشغل</h1>
+<p>مشغل بيحوّل موتيف وعرض ومجموعة خيوط لتلات أرقام: الغرز، والدقايق على الماكينة، والسعر. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده مشغل تجريبي. الموتيفات والخيوط وتذاكر الشغل سجلات تجريبية محفوظة في المتصفح ده. مفيش حاجة بتتطرّز ولا فلوس بتتحصل. 01203151804 رقم للتواصل بس، مش رقم للتحويل.</p>
+
+<h2>١. التبويبين</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الطارة</td><td>رسم الطارة والتلات كنترولات والتلات أرقام. هنا الموتيف بيتطرّز.</td></tr>
+<tr><td>التذاكر</td><td>كل تذكرة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والموتيف والعرض والغرز والخيوط والدقايق والسعر واليوم. كل واحدة ينفع تتحذف.</td></tr>
+</table>
+<p>الدليل بيفتح المستند ده. وآخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الطارة</h2>
+<p>البانة طارة تطريز من فوق: حلقة خشب، والقماش جواها، والموتيف متطرّز غرز على شكل إكسات بلون أول خيط اخترته. وشكل الغرز بيمشي مع الموتيف اللي اخترته: الورقة بيضاوية من الإكسات، والنجمة ليها خمسة أطراف، والشريط بيلف كحلقة على حرف القماش. والطارة والموتيف بيكبروا مع العرض اللي بتكتبه، فموتيف خمسة سنتيمتر بيقعد في طارة صغيرة وموتيف تلاتين بيملا البانة. وتحت الطارة سطر واحد بيسموا الموتيف والعرض وعدد الخيوط اللي اخترتها.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>الموتيف</td><td>ورقة (٢٤٠٠ غرزة على عشرة سنتيمتر)، نجمة (١٨٠٠)، شريط (٣٢٠٠).</td><td>مفيش. فيه واحد مختار دايمًا.</td></tr>
+<tr><td>العرض (سم)</td><td>رقم صحيح بالسنتيمتر من ٥ لـ ٣٠.</td><td>اكتب عرض بالسنتيمتر الصحيح، من ٥ لـ ٣٠.</td></tr>
+<tr><td>الخيوط</td><td>أحمر بـ ١٢ جنيه لكل مية غرزة، كحلي بـ ١٥، ذهبي بـ ١٨. واحد أو أكتر، وأول واحد تختاره هو اللي السعر بيجي منه؛ وكل لون بعد الأول بيزود ٢٠ جنيه.</td><td>مفيش. آخر خيط مينفعش يتشال، فدايمًا فيه واحد.</td></tr>
+</table>
+<p>العرض بيتحرك وانت بتكتب: الطارة والغرز والتلات أرقام بيتغيروا مع كل رقم صحيح، والرقم الغلط بيسيب آخر أرقام صحيحة زي ما هي. والخطأ بيظهر تحت الحقل لما تدوس على الزرار.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>عدد الغرز</td><td>غرز الموتيف على عشرة سنتيمتر، مضروبة في العرض على عشرة، تربيع. ضعف العرض أربع أضعاف الغرز، لأن الخيط بيملا مساحة.</td></tr>
+<tr><td>وقت التطريز (دقيقة)</td><td>الغرز مقسومة على سبعمية في الدقيقة، مرفوعة للدقيقة الكاملة.</td></tr>
+<tr><td>السعر (جنيه)</td><td>الغرز بالميات، مرفوعة، في سعر أول خيط، وزائد عشرين جنيه لكل لون بعد الأول.</td></tr>
+</table>
+<p>العرض بيدخل مرتين، عشان كده السعر بيطلع بسرعة: ورقة على عشرين سنتيمتر بتتكلف أربع أضعاف الورقة على عشرة، مش الضعف.</p>
+
+<h2>٥. طرّز واحفظ التذكرة</h2>
+<p>الزرار بيتأكد من العرض. لو عدّى بيحفظ تذكرة وبيكتب <b>التذكرة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت العرض.</p>
+<p>التذكرة بتحفظ رقمها والموتيف والعرض والغرز والخيوط المختارة والدقايق والسعر ويوم الحجز. والرقم بيبقى <code>EMB-26-0001</code> وبعده <code>EMB-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>الموتيف</th><th>العرض</th><th>الخيوط</th><th>الغرز</th><th>الدقايق</th><th>السعر</th></tr>
+<tr><td>ورقة</td><td>١٠ سم</td><td>أحمر</td><td>٢٤٠٠</td><td>٤</td><td>٢٨٨ جنيه</td></tr>
+<tr><td>ورقة</td><td>٢٠ سم</td><td>أحمر</td><td>٩٦٠٠</td><td>١٤</td><td>١١٥٢ جنيه</td></tr>
+<tr><td>نجمة</td><td>١٥ سم</td><td>كحلي، وبعده أحمر</td><td>٤٠٥٠</td><td>٦</td><td>٦٣٥ جنيه</td></tr>
+<tr><td>شريط</td><td>٣٠ سم</td><td>ذهبي، أحمر، كحلي</td><td>٢٨٨٠٠</td><td>٤٢</td><td>٥٢٢٤ جنيه</td></tr>
+<tr><td>ورقة</td><td>٥ سم</td><td>أحمر</td><td>٦٠٠</td><td>١</td><td>٧٢ جنيه</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: الورقة ٢٤٠٠ غرزة على عشرة سنتيمتر، فعلى عشرة بتفضل ٢٤٠٠، و٢٤٠٠ على ٧٠٠ = ٣٫٤٣، بتقرّب لـ ٤ دقايق. و٢٤٠٠ هي أربعة وعشرين مية على ١٢ جنيه، يعني ٢٨٨. والصف التاني ضعف العرض، فالغرز بتبقى أربع أضعاف ٩٦٠٠، والدقايق ١٤، والسعر ١١٥٢. والصف التالت بيبدأ بالكحلي، فالسعر على ١٥ مش ١٢، واللون التاني بيزود ٢٠: واحد وأربعين مية على ١٥ = ٦١٥، زائد ٢٠ = ٦٣٥.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>٤ أو ٣١ في العرض:</b> الخطأ بيظهر ومفيش حاجة بتتحفظ.</li>
+<li><b>١٠٫٥ في العرض:</b> مرفوض، لأن العرض سنتيمتر صحيح.</li>
+<li><b>شيل آخر خيط:</b> الزرار مش بيعمل حاجة، لأن التذكرة دايمًا محتاجة خيط تتطرّز بيه. اختار لون تاني الأول، وبعدين شيل اللي مش عايزه.</li>
+<li><b>تغيير أول خيط:</b> السعر بيمشي مع أول خيط في الليستة، فلو شلت الأحمر يبقى الكحلي أو الذهبي هو الأول والسعر بيطلع.</li>
+<li><b>أكبر شغل:</b> شريط على ٣٠ سم = ٢٨٨٠٠ غرزة، و٤٢ دقيقة، و٥٢٢٤ جنيه بتلات خيوط. الصفحة بتكتب ٢٨٨٠٠ و٥٢٢٤ من غير فاصل آلاف، فمفيش رقم بيقف جنب رقم عشري.</li>
+<li><b>أصغر شغل:</b> ورقة على ٥ سم = ٦٠٠ غرزة، ودقيقة واحدة، و٧٢ جنيه.</li>
+<li><b>التذاكر من غير حاجة:</b> بيكتب <b>مفيش تذاكر لسه. طرّز موتيف من الطارة وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> التذكرة بتروح على طول و<b>التذكرة اتحذفت.</b> بيظهر فوق تبويب التذاكر. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التذاكر بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، وكل رقم بيتكتب أرقام لاتينية (2400 مش ٢٤٠٠). والأرقام المرجعية زي <code>EMB-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، وقت التطريز (دقيقة) والسعر (جنيه)، فالرقم نفسه بيفضل نضيف، وعدد الخيوط بيتقري one thread لما يبقى واحد و2 threads لما يبقوا اتنين.</p>
+</div>
+</body>
+</html>
