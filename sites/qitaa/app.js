@@ -102,18 +102,31 @@ function applyLang() {
   });
 }
 function drawSVG() {
-  const s = 'stroke="#23282D" stroke-width="2.5" fill="none" stroke-linecap="round"';
+  const s = 'stroke="#23282D" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"';
+  const thin = 'stroke="#23282D" stroke-width="1.6" fill="none" stroke-linecap="round"';
   const body = `
-    <circle cx="200" cy="372" r="72" ${s}/><circle cx="200" cy="372" r="14" ${s}/>
-    <circle cx="700" cy="372" r="72" ${s}/><circle cx="700" cy="372" r="14" ${s}/>
-    <path d="M200 372 L470 300 L700 372" ${s}/>
-    <path d="M430 300 L470 232 L560 214 L640 226" ${s}/>
-    <path d="M560 214 C600 200 660 200 700 214" ${s}/>
-    <path d="M700 214 L742 226" ${s}/>
-    <path d="M742 226 L756 200" ${s}/>
-    <path d="M300 330 L392 300" ${s}/>
-    <path d="M392 300 L392 236" ${s}/>
-    <path d="M356 236 L430 236" ${s}/>`;
+    <circle cx="212" cy="380" r="66" ${s}/><circle cx="212" cy="380" r="12" ${s}/>
+    <circle cx="688" cy="380" r="66" ${s}/><circle cx="688" cy="380" r="12" ${s}/>
+    <path d="M300 330 L455 330" ${s}/>
+    <path d="M455 330 L470 286" ${s}/>
+    <path d="M470 286 L520 268" ${s}/>
+    <path d="M520 268 L620 268" ${s}/>
+    <path d="M620 268 L688 380" ${s}/>
+    <path d="M620 268 L660 250" ${s}/>
+    <path d="M660 250 L700 226" ${s}/>
+    <path d="M700 226 L742 236" ${s}/>
+    <path d="M742 236 L756 214" ${s}/>
+    <path d="M726 200 L776 220" ${s}/>
+    <path d="M660 268 C660 224 700 210 742 214" ${thin}/>
+    <path d="M560 268 C560 232 600 218 640 220" ${s}/>
+    <rect x="380" y="238" width="170" height="22" rx="11" ${s}/>
+    <path d="M300 330 L296 268 L360 250" ${s}/>
+    <rect x="140" y="238" width="118" height="62" rx="6" ${s}/>
+    <path d="M150 268 L250 268M150 292 L250 292" ${thin}/>
+    <path d="M258 300 L300 330" ${s}/>
+    <path d="M258 268 L296 268" ${s}/>
+    <path d="M470 330 L520 330 L540 268" ${thin}/>
+    <path d="M212 314 L212 300 M688 314 L688 300" ${thin}/>`;
   const hot = PARTS.map((p) => {
     const dim = group !== "all" && p.g !== group ? " dim" : "";
     const on = sel === p.id ? " on" : "";
