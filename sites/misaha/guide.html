@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>MISAHA · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Helvetica Neue",Arial,sans-serif;color:#1F1F1D;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #D8D6CD;padding-bottom:1mm}
+h3{font-size:11pt;margin:4mm 0 1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt}
+th,td{border:1px solid #C9C6BB;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#F3F2EC}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#F3F2EC;padding:0 .6mm}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #2B2B2B;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#6A665C;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>MISAHA · مساحة</h1><p class="k">Setting-out office · مكتب توقيع · 01203151804</p></div>
+
+<h1>How to use MISAHA</h1>
+<p>MISAHA sets out a rectangular plot from two sides. You type the width and the depth, the page draws the plot to scale and works out the area, the perimeter and the diagonal, and you save a ticket for the set-out. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample office. The packages, the rates and the tickets are demo records kept in this browser. No site is measured, no one is sent out and nothing is charged. 01203151804 is a contact number only, not a number to transfer to.</p>
+
+<h2>1. The two tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Plan</td><td>The drawing, the three inputs, the package, and the five figures. This is where you set out a plot.</td></tr>
+<tr><td>Sites</td><td>Every ticket you have saved in this browser, newest first. Each one can be deleted.</td></tr>
+</table>
+<p>Guide opens this document. The button at the end of the tab row switches the whole page between English and العربية; the language is kept while you move between tabs, and the direction of the page flips with it.</p>
+
+<h2>2. The drawing</h2>
+<p>The plan pane draws the plot as a rectangle with the width along the bottom and the depth up the side, both labelled in metres with the number you typed. A dashed orange line runs corner to corner, labelled <b>diagonal check</b> with its length: that line is what the tape is checked against on site. A north arrow sits in the top-left corner and turns as you change the bearing, so the plot is drawn the way it sits on the ground. The drawing redraws on every keystroke, so the shape follows the numbers.</p>
+
+<h2>3. The inputs</h2>
+<table>
+<tr><th>Field</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Width (m)</td><td>A whole number of metres from 5 to 200. No decimals, no units.</td><td>Enter a width in whole metres, from 5 to 200.</td></tr>
+<tr><td>Depth (m)</td><td>A whole number of metres from 5 to 200.</td><td>Enter a depth in whole metres, from 5 to 200.</td></tr>
+<tr><td>Bearing (°)</td><td>A whole number from 0 to 359. It turns the north arrow; it does not change any figure.</td><td>Enter a bearing from 0 to 359.</td></tr>
+<tr><td>Package</td><td>Plot set-out at 25 EGP/m², Villa set-out at 40 EGP/m², Level check at 15 EGP/m². The rate is shown in the option itself.</td><td>Choose a package. (A package is always selected, so this cannot appear.)</td></tr>
+</table>
+<p>The error appears under its own field and clears as soon as the value is valid. While a side is invalid the drawing keeps the last valid shape and the figures keep the last valid numbers; they never show a half-typed value.</p>
+
+<h2>4. The five figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Area</td><td>width × depth, in m².</td></tr>
+<tr><td>Perimeter</td><td>2 × (width + depth), in m.</td></tr>
+<tr><td>Diagonal</td><td>The square root of width² + depth², to one decimal place, in m. The decimal is set smaller and raised so the whole metres read first.</td></tr>
+<tr><td>Price (EGP)</td><td>area × the rate of the chosen package, in whole pounds.</td></tr>
+<tr><td>Rate (EGP/m²)</td><td>The rate of the chosen package, repeated beside the price so the figure is never a bare number.</td></tr>
+</table>
+<p>The price is the area times the rate, so changing the package changes only the price and the rate, never the geometry.</p>
+
+<h2>5. Set out and save ticket</h2>
+<p>The button validates the three fields. If all three pass, it saves a ticket and shows the line <b>Ticket saved.</b> If any field fails, nothing is saved and the error appears under that field.</p>
+<p>A ticket keeps its reference, the two sides, the bearing, the package, the area, the perimeter, the diagonal, the price and the date it was issued. The reference is <code>SIT-26-0001</code>, then <code>SIT-26-0002</code>, and so on in the order the tickets were saved; deleting a ticket does not renumber the rest. The price on a ticket is the price at the moment it was saved, so changing a rate later never rewrites an old ticket.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Width</th><th>Depth</th><th>Package</th><th>Area</th><th>Perimeter</th><th>Diagonal</th><th>Price (EGP)</th></tr>
+<tr><td>40</td><td>25</td><td>Plot set-out, 25</td><td>1,000 m²</td><td>130 m</td><td>47.2 m</td><td>25,000</td></tr>
+<tr><td>12</td><td>8</td><td>Villa set-out, 40</td><td>96 m²</td><td>40 m</td><td>14.4 m</td><td>3,840</td></tr>
+<tr><td>5</td><td>5</td><td>Level check, 15</td><td>25 m²</td><td>20 m</td><td>7.1 m</td><td>375</td></tr>
+<tr><td>200</td><td>200</td><td>Plot set-out, 25</td><td>40,000 m²</td><td>800 m</td><td>282.8 m</td><td>1,000,000</td></tr>
+</table>
+<p>Check the first row by hand: 40 × 25 is 1,000 m², 2 × (40 + 25) is 130 m, the square root of 1,600 + 625 is 47.17, which shows as 47.2, and 1,000 × 25 is 25,000. The last row is the largest plot the fields allow, and it is also the largest price: 1,000,000 EGP.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>4 or 201, or 4.5, in a side:</b> the field error appears and the button saves nothing. The smallest plot is 5 × 5 at 25 m² and the largest is 200 × 200 at 40,000 m².</li>
+<li><b>A square plot:</b> width and depth equal still works, and the diagonal is the side times 1.4142, so 5 × 5 gives 7.1 m.</li>
+<li><b>Bearing 360:</b> rejected, because 359 is the last accepted value. 0 and 359 both draw, and they point almost the same way.</li>
+<li><b>An empty side:</b> counts as invalid, and the same error appears.</li>
+<li><b>Sites with no tickets:</b> the tab shows <b>No tickets yet. Set out a plot on the Plan tab and it lands here.</b></li>
+<li><b>Delete:</b> the ticket goes at once and the line <b>Ticket deleted.</b> appears at the top of the tab. There is no undo, and the numbers of the other tickets do not change.</li>
+<li><b>Reloading the page:</b> the tickets stay, because they are kept in this browser. Clearing the browser's site data removes them, and they are not backed up anywhere.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The button at the end of the tab row turns the page into العربية: the direction flips, the labels are Arabic, and every number is written in Arabic-Indic digits (٤٠ not 40). References such as <code>SIT-26-0001</code> and the degree sign stay in Latin letters and digits and read left to right, because they are identifiers. The price label carries the unit in Arabic as <b>السعر (جنيه)</b> and the rate as <b>الفئة (جنيه/م²)</b>, so the figure itself stays a clean number.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام مساحة</h1>
+<p>مساحة بتوقّع قطعة مستطيلة من ضلعين. بتكتب العرض والعمق، والصفحة بترسم القطعة بمقياس وبتطلع المساحة والمحيط والوتر، وبتتحفظ تذكرة للتوقيع. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده مكتب تجريبي. الباقات والأسعار والتذاكر سجلات تجريبية محفوظة في المتصفح ده. مفيش قطعة بتتقاس ولا حد بيتبعت ولا فلوس بتتحول. 01203151804 رقم للتواصل بس، مش رقم للتحويل.</p>
+
+<h2>١. التبويبين</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>المخطط</td><td>الرسم والمدخلات التلاتة والباقة والخمس أرقام. هنا بتوقّع القطعة.</td></tr>
+<tr><td>التذاكر</td><td>كل تذكرة حفظتها في المتصفح ده، الأحدث الأول. كل واحدة ينفع تتحذف.</td></tr>
+</table>
+<p>الدليل بيفتح المستند ده. والزرار اللي في آخر صف التبويبات بيقلب الصفحة كلها بين English والعربية، واللغة بتفضل معاك وانت بتنقل بين التبويبات، واتجاه الصفحة بيتقلب معاها.</p>
+
+<h2>٢. الرسم</h2>
+<p>لوحة المخطط بترسم القطعة مستطيل، العرض تحت والعمق على الجنب، والاتنين مكتوب عليهم بالمتر بالرقم اللي كتبته. وخط برتقالي متقطّع بيمشي من ركن لركن، ومكتوب عليه <b>تأكيد الوتر</b> وطوله: الخط ده هو اللي الشريط بيتقاس عليه في الموقع. وسهم الشمال في الركن العلوي الشمال وبيلف لما تغيّر الاتجاه، فالقطعة بتترسم زي ما هي على الأرض. الرسم بيتحدث مع كل حرف، فالشكل بيتبع الأرقام.</p>
+
+<h2>٣. المدخلات</h2>
+<table>
+<tr><th>الحقل</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>العرض (م)</td><td>رقم صحيح بالمتر من ٥ لـ ٢٠٠. مفيش كسور ومفيش وحدات.</td><td>اكتب عرض بالمتر الصحيح، من ٥ لـ ٢٠٠.</td></tr>
+<tr><td>العمق (م)</td><td>رقم صحيح بالمتر من ٥ لـ ٢٠٠.</td><td>اكتب عمق بالمتر الصحيح، من ٥ لـ ٢٠٠.</td></tr>
+<tr><td>الاتجاه (°)</td><td>رقم صحيح من ٠ لـ ٣٥٩. بيلف سهم الشمال، ومبيغيّرش أي رقم.</td><td>اكتب اتجاه من ٠ لـ ٣٥٩.</td></tr>
+<tr><td>الباقة</td><td>توقيع قطعة بـ ٢٥ جنيه/م²، توقيع فيلا بـ ٤٠ جنيه/م²، مراجعة منسوب بـ ١٥ جنيه/م². الفئة مكتوبة في الاختيار نفسه.</td><td>اختر باقة. (فيه باقة مختارة دايمًا، فالخطأ ده مش بيظهر.)</td></tr>
+</table>
+<p>الخطأ بيظهر تحت حقله وبيتشال أول ما القيمة تبقى صح. وطول ما فيه ضلع غلط، الرسم بيفضل على آخر شكل صحيح والأرقام على آخر قيم صحيحة؛ مش بيعرضوا قيمة نصها مكتوب.</p>
+
+<h2>٤. الخمس أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>المساحة</td><td>العرض × العمق، بالمتر المربع.</td></tr>
+<tr><td>المحيط</td><td>٢ × (العرض + العمق)، بالمتر.</td></tr>
+<tr><td>الوتر</td><td>جذر (العرض² + العمق²)، لرقم واحد بعد الفاصلة، بالمتر. الكسر مكتوب أصغر ومرفوع فوق، فيبقى المتر الصحيح هو اللي بيتقري الأول.</td></tr>
+<tr><td>السعر (جنيه)</td><td>المساحة × فئة الباقة المختارة، بالجنيه الصحيح.</td></tr>
+<tr><td>الفئة (جنيه/م²)</td><td>فئة الباقة المختارة، مكرّرة جانب السعر عشان الرقم ميبقاش رقم سايح لوحده.</td></tr>
+</table>
+<p>السعر هو المساحة في الفئة، فتغيير الباقة بيغيّر السعر والفئة بس، ومش بيغيّر الرسم ولا المساحة ولا المحيط ولا الوتر.</p>
+
+<h2>٥. وقّع واحفظ التذكرة</h2>
+<p>الزرار بيتأكد من التلات حقول. لو التلاتة عدّوا، بيحفظ تذكرة وبيكتب <b>التذكرة اتحفظت.</b> ولو فيه حقل غلط، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الحقل.</p>
+<p>التذكرة بتحفظ رقمها والضلعين والاتجاه والباقة والمساحة والمحيط والوتر والسعر وتاريخ الإصدار. الرقم بيبقى <code>SIT-26-0001</code> وبعده <code>SIT-26-0002</code> وكده بترتيب الحفظ؛ وحذف تذكرة مبيرقّمش الباقي من جديد. والسعر في التذكرة هو السعر وقت الحفظ، فتغيير فئة بعدين مبيبصمش على تذكرة قديمة.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>العرض</th><th>العمق</th><th>الباقة</th><th>المساحة</th><th>المحيط</th><th>الوتر</th><th>السعر (جنيه)</th></tr>
+<tr><td>٤٠</td><td>٢٥</td><td>توقيع قطعة، ٢٥</td><td>١٬٠٠٠ م²</td><td>١٣٠ م</td><td>٤٧٫٢ م</td><td>٢٥٬٠٠٠</td></tr>
+<tr><td>١٢</td><td>٨</td><td>توقيع فيلا، ٤٠</td><td>٩٦ م²</td><td>٤٠ م</td><td>١٤٫٤ م</td><td>٣٬٨٤٠</td></tr>
+<tr><td>٥</td><td>٥</td><td>مراجعة منسوب، ١٥</td><td>٢٥ م²</td><td>٢٠ م</td><td>٧٫١ م</td><td>٣٧٥</td></tr>
+<tr><td>٢٠٠</td><td>٢٠٠</td><td>توقيع قطعة، ٢٥</td><td>٤٠٬٠٠٠ م²</td><td>٨٠٠ م</td><td>٢٨٢٫٨ م</td><td>١٬٠٠٠٬٠٠٠</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: ٤٠ × ٢٥ = ١٬٠٠٠ م²، و٢ × (٤٠ + ٢٥) = ١٣٠ م، وجذر (١٬٦٠٠ + ٦٢٥) = ٤٧٫١٧ وبيظهر ٤٧٫٢، و١٬٠٠٠ × ٢٥ = ٢٥٬٠٠٠. والصف الأخير هو أكبر قطعة بتقبلها الحقول، وهو كمان أكبر سعر: ١٬٠٠٠٬٠٠٠ جنيه.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>٤ أو ٢٠١ أو ٤٫٥ في ضلع:</b> خطأ الحقل بيظهر والزرار مبيحفظش. أصغر قطعة ٥ × ٥ = ٢٥ م² وأكبر واحدة ٢٠٠ × ٢٠٠ = ٤٠٬٠٠٠ م².</li>
+<li><b>قطعة مربعة:</b> العرض يساوي العمق شغال عادي، والوتر بيبقى الضلع × ١٫٤١٤٢، فـ ٥ × ٥ بتدي ٧٫١ م.</li>
+<li><b>اتجاه ٣٦٠:</b> مرفوض، لأن ٣٥٩ هو آخر قيمة مقبولة. ٠ و٣٥٩ الاتنين بيرسموا وبيشاوروا على نفس الاتجاه تقريبًا.</li>
+<li><b>ضلع فاضي:</b> بيتحسب غلط، ونفس الخطأ بيظهر.</li>
+<li><b>تبويب التذاكر من غير تذاكر:</b> بيكتب <b>مفيش تذاكر لسه. وقّع قطعة من تبويب المخطط وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> التذكرة بتروح على طول وسطر <b>التذكرة اتحذفت.</b> بيظهر فوق التبويب. مفيش رجوع، وأرقام التذاكر التانية مبتتغيرش.</li>
+<li><b>إعادة تحميل الصفحة:</b> التذاكر بتفضل، لأنها محفوظة في المتصفح ده. ومسح بيانات الموقع من المتصفح بيشيلها، ومفيش نسخة احتياطية في أي مكان.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>الزرار اللي في آخر صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، واللافتات بتبقى إنجليزي، وكل رقم بيتكتب أرقام لاتينية (40 مش ٤٠). والأرقام المرجعية زي <code>SIT-26-0001</code> وعلامة الدرجة بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. ولافتة السعر شايلة الوحدة إنجليزي <b>Price (EGP)</b> والفئة <b>Rate (EGP/m²)</b>، فالرقم نفسه بيفضل نضيف.</p>
+</div>
+</body>
+</html>
