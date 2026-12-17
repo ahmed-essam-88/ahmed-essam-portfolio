@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>SAMAK · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Trebuchet MS",Arial,sans-serif;color:#1E3A3F;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #CFC9BA;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt}
+th,td{border:1px solid #CFC9BA;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#E9E5DA}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#E9E5DA;padding:0 .6mm}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #1E3A3F;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#6E7A7C;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>SAMAK · سمك</h1><p class="k">Fish counter · كاونتر سمك · 01203151804</p></div>
+
+<h1>How to use SAMAK</h1>
+<p>SAMAK is a fish counter. A fish is weighed whole, the cleaning takes a share of that weight away, and the page gives the net kilos you pay for and the price at the counter's rate. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample shop. The fish, the cleanings and the tickets are demo records kept in this browser. Nothing is sold and nothing is charged. 01203151804 is a contact number only, not a number to transfer to.</p>
+
+<h2>1. The two tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Counter</td><td>The fish, the cleaning chips, the weight and the three figures. This is where a fish is weighed.</td></tr>
+<tr><td>Tickets</td><td>Every ticket saved in this browser, newest first, with the reference, the cleaning, the weight, the net, the rate, the price and the day. Each one can be deleted.</td></tr>
+</table>
+<p>Guide opens this document. The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The fish</h2>
+<p>The pane draws the fish from the side on the tray, and the fish grows with the weight you type, so one kilo is a small fish and twenty is a long one. The grey band across the top of the body is the share the cleaning takes away: nothing at all for whole, eight per cent for scaled, and forty five per cent for fillet. The chip under the pane names the cleaning, the weight and the net it leaves.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Cleaning</td><td>Whole keeps 100 per cent of the weight at 180 EGP a kilo, Scaled keeps 92 per cent at 210, Fillet keeps 55 per cent at 320.</td><td>None. One is always chosen.</td></tr>
+<tr><td>Weight (kg)</td><td>A whole number of kilos from 1 to 20.</td><td>Enter a weight in whole kilos, from 1 to 20.</td></tr>
+</table>
+<p>The weight follows as you type: the fish, the chip and the three figures change with every valid number, and an invalid one leaves the last valid figures standing. The error appears under the weight when you press the button.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Net weight (kg)</td><td>The weight times the cleaning's share, to one decimal.</td></tr>
+<tr><td>Price (EGP)</td><td>The net weight, as printed, times the rate a kilo. The price is charged on the rounded net, not on the weight before rounding.</td></tr>
+<tr><td>Rate a kilo (EGP)</td><td>The cleaning's own rate: 180 whole, 210 scaled, 320 fillet.</td></tr>
+</table>
+<p>The rounding matters on fillet: three kilos at fifty five per cent is 1.65, the page prints 1.7, and the price is 1.7 times 320, which is 544, not 528.</p>
+
+<h2>5. Weigh it and save a ticket</h2>
+<p>The button checks the weight. If it passes it saves a ticket and shows <b>Ticket saved.</b>; if not, nothing is saved and the error appears under the weight.</p>
+<p>A ticket keeps its reference, the cleaning, the weight, the net, the rate, the price and the day. The reference is <code>SMK-26-0001</code>, then <code>SMK-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Weight</th><th>Cleaning</th><th>Rate a kilo</th><th>Net</th><th>Price</th></tr>
+<tr><td>3 kg</td><td>Whole</td><td>180 EGP</td><td>3 kg</td><td>540 EGP</td></tr>
+<tr><td>3 kg</td><td>Fillet</td><td>320 EGP</td><td>1.7 kg</td><td>544 EGP</td></tr>
+<tr><td>2 kg</td><td>Scaled</td><td>210 EGP</td><td>1.8 kg</td><td>378 EGP</td></tr>
+<tr><td>10 kg</td><td>Fillet</td><td>320 EGP</td><td>5.5 kg</td><td>1760 EGP</td></tr>
+<tr><td>7 kg</td><td>Fillet</td><td>320 EGP</td><td>3.9 kg</td><td>1248 EGP</td></tr>
+<tr><td>20 kg</td><td>Scaled</td><td>210 EGP</td><td>18.4 kg</td><td>3864 EGP</td></tr>
+</table>
+<p>Check the first fillet row by hand: three kilos at fifty five per cent is 1.65, printed as 1.7, and 1.7 times 320 is 544. The whole row is the plain case, three kilos at 180 is 540, and the scaled row on two kilos is 1.84, printed as 1.8, and 1.8 times 210 is 378.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>0 or 21 in the weight:</b> the error appears and nothing is saved.</li>
+<li><b>3.5 in the weight:</b> rejected, because the weight is whole kilos.</li>
+<li><b>Whole cleaning:</b> the net is the weight itself and no band is drawn on the fish, because nothing is taken away.</li>
+<li><b>One kilo:</b> whole is 1 kilo and 180 pounds; fillet is 0.6 kilos and 192.</li>
+<li><b>Twenty kilos:</b> scaled is 18.4 kilos and 3864 pounds; fillet is 11 kilos and 3520. The page writes 3864 with no thousands separator, so no figure ever sits beside a decimal.</li>
+<li><b>Half a kilo of rounding:</b> seven kilos fillet is 3.85, which the page rounds to 3.9 and prices at 1248, so the rounding goes up on the half rather than down.</li>
+<li><b>Tickets with none saved:</b> shows <b>No tickets yet. Weigh a fish at the counter and it lands here.</b></li>
+<li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Tickets tab. There is no undo.</li>
+<li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, and every figure is written in Arabic-Indic digits (٥٤٠ not 540). References such as <code>SMK-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. The net uses the Arabic decimal separator, ١٫٧, and the share on each cleaning chip is spelled out in words, ١٠٠ بالميّة, so the sign never sits against a digit and reads as a nought. No figure carries a thousands separator, so a decimal never sits beside a thousands figure. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, الصافي (كجم) والسعر (جنيه) وسعر الكيلو (جنيه), so each figure stays a clean number.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام سمك</h1>
+<p>سمك كاونتر سمك. السمكة بتتوزن كاملة، والتنضيف بياخد نسبة من الوزن ده، والصفحة بتطلع الصافي اللي بتدفع عليه والسعر على سعر الكاونتر. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده محل تجريبي. السمك والتنضيفات والتذاكر سجلات تجريبية محفوظة في المتصفح ده. مفيش سمك بيتباع ولا فلوس بتتحصل. 01203151804 رقم للتواصل بس، مش رقم للتحويل.</p>
+
+<h2>١. التبويبين</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الكاونتر</td><td>السمكة وشيبس التنضيف والوزن والتلات أرقام. هنا السمكة بتتوزن.</td></tr>
+<tr><td>التذاكر</td><td>كل تذكرة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والتنضيف والوزن والصافي وسعر الكيلو والسعر واليوم. كل واحدة ينفع تتحذف.</td></tr>
+</table>
+<p>الدليل بيفتح المستند ده. وآخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. السمكة</h2>
+<p>البانة بترسم السمكة من الجنب على الصينية، والسمكة بتكبر مع الوزن اللي بتكتبه، فالكيلو سمكة صغيرة والعشرين سمكة طويلة. والشريط الرمادي فوق الجسم هو النسبة اللي التنضيف بياخدها: مفيش حاجة خالص في الكاملة، وتمانية في المية في المقشّرة، وخمسة وأربعين في المية في الفيلية. والشيب تحت البانة بيسموا التنضيف والوزن والصافي اللي بيفضل.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>التنضيف</td><td>كاملة بتسيب ١٠٠ بالميّة من الوزن على ١٨٠ جنيه الكيلو، ومقشّرة بتسيب ٩٢ بالميّة على ٢١٠، وفيليه بتسيب ٥٥ بالميّة على ٣٢٠.</td><td>مفيش. فيه واحد مختار دايمًا.</td></tr>
+<tr><td>الوزن (كجم)</td><td>رقم صحيح بالكيلو من ١ لـ ٢٠.</td><td>اكتب وزن بالكيلو الصحيح، من ١ لـ ٢٠.</td></tr>
+</table>
+<p>الوزن بيتحرك وانت بتكتب: السمكة والشيب والتلات أرقام بيتغيروا مع كل رقم صحيح، والرقم الغلط بيسيب آخر أرقام صحيحة زي ما هي. والخطأ بيظهر تحت الوزن لما تدوس على الزرار.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>الصافي (كجم)</td><td>الوزن في نسبة التنضيف، برقم واحد بعد الفاصلة.</td></tr>
+<tr><td>السعر (جنيه)</td><td>الصافي زي ما هو مكتوب، في سعر الكيلو. السعر بيتحسب على الصافي بعد التقريب، مش على الوزن قبل التقريب.</td></tr>
+<tr><td>سعر الكيلو (جنيه)</td><td>سعر التنضيف نفسه: ١٨٠ كاملة، ٢١٠ مقشّرة، ٣٢٠ فيليه.</td></tr>
+</table>
+<p>التقريب بيفرق في الفيلية: تلات كيلو على خمسة وخمسين في المية = ١٫٦٥، والصفحة بتكتب ١٫٧، والسعر ١٫٧ في ٣٢٠ = ٥٤٤، مش ٥٢٨.</p>
+
+<h2>٥. وزّن واحفظ التذكرة</h2>
+<p>الزرار بيتأكد من الوزن. لو عدّى بيحفظ تذكرة وبيكتب <b>التذكرة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الوزن.</p>
+<p>التذكرة بتحفظ رقمها والتنضيف والوزن والصافي وسعر الكيلو والسعر واليوم. والرقم بيبقى <code>SMK-26-0001</code> وبعده <code>SMK-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>الوزن</th><th>التنضيف</th><th>سعر الكيلو</th><th>الصافي</th><th>السعر</th></tr>
+<tr><td>٣ كجم</td><td>كاملة</td><td>١٨٠ جنيه</td><td>٣ كجم</td><td>٥٤٠ جنيه</td></tr>
+<tr><td>٣ كجم</td><td>فيلية</td><td>٣٢٠ جنيه</td><td>١٫٧ كجم</td><td>٥٤٤ جنيه</td></tr>
+<tr><td>٢ كجم</td><td>مقشّرة</td><td>٢١٠ جنيه</td><td>١٫٨ كجم</td><td>٣٧٨ جنيه</td></tr>
+<tr><td>١٠ كجم</td><td>فيلية</td><td>٣٢٠ جنيه</td><td>٥٫٥ كجم</td><td>١٧٦٠ جنيه</td></tr>
+<tr><td>٧ كجم</td><td>فيلية</td><td>٣٢٠ جنيه</td><td>٣٫٩ كجم</td><td>١٢٤٨ جنيه</td></tr>
+<tr><td>٢٠ كجم</td><td>مقشّرة</td><td>٢١٠ جنيه</td><td>١٨٫٤ كجم</td><td>٣٨٦٤ جنيه</td></tr>
+</table>
+<p>اتأكد من أول صف فيليه بإيدك: تلات كيلو على خمسة وخمسين في المية = ١٫٦٥، بتتكتب ١٫٧، و١٫٧ في ٣٢٠ = ٥٤٤. وصف الكاملة هو الحالة العادية، تلاتة على ١٨٠ = ٥٤٠، وصف المقشّرة على كيلوين = ١٫٨٤، بتتكتب ١٫٨، و١٫٨ في ٢١٠ = ٣٧٨.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>٠ أو ٢١ في الوزن:</b> الخطأ بيظهر ومفيش حاجة بتتحفظ.</li>
+<li><b>٣٫٥ في الوزن:</b> مرفوض، لأن الوزن كيلو صحيح.</li>
+<li><b>تنضيف كاملة:</b> الصافي هو الوزن نفسه، ومفيش شريط بيت رسم على السمكة، لأن مفيش حاجة بتتشال.</li>
+<li><b>كيلو واحد:</b> كاملة = كيلو و١٨٠ جنيه؛ فيليه = ٠٫٦ كيلو و١٩٢ جنيه.</li>
+<li><b>عشرين كيلو:</b> مقشّرة = ١٨٫٤ كيلو و٣٨٦٤ جنيه؛ فيليه = ١١ كيلو و٣٥٢٠. الصفحة بتكتب ٣٨٦٤ من غير فاصل آلاف، فمفيش رقم بيقف جنب رقم عشري.</li>
+<li><b>نص كيلو في التقريب:</b> سبع كيلو فيليه = ٣٫٨٥، والصفحة بتقرّبها ٣٫٩ وبتحسبها ١٢٤٨، يعني التقريب بيطلع فوق على النص مش تحت.</li>
+<li><b>التذاكر من غير حاجة:</b> بيكتب <b>مفيش تذاكر لسه. وزّن سمكة من الكاونتر وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> التذكرة بتروح على طول و<b>التذكرة اتحذفت.</b> بيظهر فوق تبويب التذاكر. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التذاكر بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، وكل رقم بيتكتب أرقام لاتينية (540 مش ٥٤٠). والأرقام المرجعية زي <code>SMK-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. والصافي بيستخدم الفاصلة اللاتينية، 1.7، ونسبة كل تنضيف بتتكتب بعلامة النسبة اللاتينية بعد مسافة، 100 %. ومفيش رقم شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، الصافي (كجم) والسعر (جنيه) وسعر الكيلو (جنيه)، فالرقم نفسه بيفضل نضيف.</p>
+</div>
+</body>
+</html>
