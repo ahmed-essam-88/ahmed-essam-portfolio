@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAKHARTA · مخرطة</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <div class="strip"><span id="stripcontact"></span><span id="stripseason"></span></div>
+  <header class="top">
+    <a class="brand" href="#/"><b id="brandname">MAKHARTA</b><span id="brandsub">turning shop</span></a>
+    <nav>
+      <a href="#/" id="navbench">Bench</a>
+      <a href="#/tickets" id="navtickets">Tickets</a>
+      <a href="guide.html" id="navguide">Guide</a>
+      <button type="button" id="lang">العربية</button>
+    </nav>
+  </header>
+
+  <section id="bench">
+    <p class="kick" id="kicker"></p>
+    <h1 id="h1"></h1>
+    <p class="lead" id="lead"></p>
+    <p class="sample" id="sample"></p>
+
+    <div class="pane">
+      <svg id="draw" viewBox="0 0 320 130" role="img" aria-labelledby="drawlbl">
+        <title id="drawlbl">Shaft</title>
+        <line x1="14" y1="98" x2="306" y2="98" class="bed"/>
+        <g id="shaftg"></g>
+        <g id="toolg"></g>
+      </svg>
+      <p class="chip" id="chipmat"></p>
+    </div>
+
+    <div class="card">
+      <p class="flab" id="lmat"></p>
+      <div class="chips" id="mats"></div>
+
+      <label class="flab" for="dia" id="ldia"></label>
+      <input type="text" inputmode="numeric" id="dia" value="50">
+      <p class="err" id="edia" hidden></p>
+
+      <label class="flab" for="len" id="llen"></label>
+      <input type="text" inputmode="numeric" id="len" value="200">
+      <p class="err" id="elen" hidden></p>
+
+      <p class="flab" id="lfeed"></p>
+      <div class="chips" id="feeds"></div>
+
+      <p class="flab" id="lpass"></p>
+      <div class="chips" id="passes"></div>
+
+      <button type="button" class="go" id="go">Turn the shaft and save a ticket</button>
+      <p class="ok" id="msg" hidden></p>
+    </div>
+
+    <div class="figs">
+      <div class="fig"><p class="flab" id="frpm"></p><b id="vrpm">0</b></div>
+      <div class="fig"><p class="flab" id="fmins"></p><b id="vmins">0</b></div>
+      <div class="fig"><p class="flab" id="fprice"></p><b id="vprice">0</b></div>
+    </div>
+  </section>
+
+  <section id="tickets" hidden>
+    <h2 id="th2"></h2>
+    <p class="empty" id="tempty"></p>
+    <table id="ttable" hidden>
+      <thead><tr>
+        <th id="hRef"></th><th id="hMat"></th><th id="hSize"></th><th id="hFeed"></th>
+        <th id="hPass"></th><th id="hRpm"></th><th id="hMin"></th><th id="hPrice"></th><th id="hDay"></th><th></th>
+      </tr></thead>
+      <tbody id="tbody"></tbody>
+    </table>
+  </section>
+
+  <footer>
+    <p><span id="fname">احمد عصام محمد توفيق حسن</span> · 01203151804 · <a href="https://wa.me/201203151804" target="_blank" rel="noopener">WhatsApp</a></p>
+    <p id="fnote"></p>
+    <p><a href="guide.html" id="fguide"></a></p>
+  </footer>
+</div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

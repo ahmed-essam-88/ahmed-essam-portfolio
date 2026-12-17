@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>MAKHARTA · How to use · دليل الاستخدام</title>
+<style>
+@page{size:A4;margin:16mm 15mm}
+body{font-family:"Trebuchet MS",Arial,sans-serif;color:#2B2F33;font-size:10.5pt;line-height:1.5;margin:0}
+h1{font-size:20pt;margin:0 0 2mm}
+h2{font-size:12.5pt;margin:6mm 0 2mm;border-bottom:1px solid #D5D2C8;padding-bottom:1mm}
+p{margin:0 0 2mm}
+ul,ol{margin:0 0 2mm;padding-inline-start:5mm}
+li{margin:0 0 1mm}
+table{width:100%;border-collapse:collapse;margin:0 0 3mm;font-size:9.5pt}
+th,td{border:1px solid #C9C6BC;padding:1.2mm 2mm;text-align:start;vertical-align:top}
+th{background:#F1EFE8}
+code{font-family:"Courier New",monospace;font-size:9pt;background:#F1EFE8;padding:0 .6mm}
+.ar{direction:rtl;text-align:right;font-family:"Segoe UI",Tahoma,Arial,sans-serif}
+.hd{border-bottom:2px solid #2B2F33;padding-bottom:2mm;margin-bottom:4mm}
+.k{color:#6C7176;font-size:9pt}
+.pb{page-break-before:always}
+</style>
+</head>
+<body>
+<div class="hd"><h1>MAKHARTA · مخرطة</h1><p class="k">Turning shop · ورشة خراطة · 01203151804</p></div>
+
+<h1>How to use MAKHARTA</h1>
+<p>MAKHARTA turns a shaft on a lathe into three numbers: the spindle speed, the minutes the cut takes, and the price. You give the metal, the diameter, the length, the feed and the number of passes, and the page gives the rest. Everything runs in the browser and nothing is sent anywhere.</p>
+<p>This is a sample works. The metals, the speeds and the job tickets are demo records kept in this browser. No shaft is cut and nothing is charged. 01203151804 is a contact number only, not a number to transfer to.</p>
+
+<h2>1. The two tabs</h2>
+<table>
+<tr><th>Tab</th><th>What it is for</th></tr>
+<tr><td>Bench</td><td>The drawing, the five controls and the three figures. This is where a shaft is turned.</td></tr>
+<tr><td>Tickets</td><td>Every ticket saved in this browser, newest first, with the reference, the metal, the two sizes, the feed, the passes, the spindle speed, the minutes, the price and the day. Each one can be deleted.</td></tr>
+</table>
+<p>Guide opens this document. The last button in the tab row switches between English and العربية and flips the direction; the choice is kept when you come back.</p>
+
+<h2>2. The drawing</h2>
+<p>The pane shows the shaft from the side, lying on the bed. The tall left part is the stock at its starting diameter. Each pass takes one step off the right hand end, so the number of steps is the number of passes and the last step, the finished diameter, is filled in yellow. The dark block above the first step is the tool post, and the dashed lines are the coolant. The taller the stock, the bigger the diameter you typed: the drawing is scaled so 20 mm is a thin bar and 200 mm is a tall one. Under the pane one line names the metal, the spindle speed and the passes you have chosen.</p>
+
+<h2>3. The controls</h2>
+<table>
+<tr><th>Control</th><th>Accepts</th><th>Exact error when it does not</th></tr>
+<tr><td>Material</td><td>Steel (cutting speed 25 m/min, 5 EGP a minute), Aluminium (90 m/min, 6 EGP), Brass (60 m/min, 7 EGP).</td><td>None. One is always chosen.</td></tr>
+<tr><td>Diameter (mm)</td><td>A whole number of millimetres from 20 to 200.</td><td>Enter a diameter in whole millimetres, from 20 to 200.</td></tr>
+<tr><td>Length (mm)</td><td>A whole number of millimetres from 10 to 500.</td><td>Enter a length in whole millimetres, from 10 to 500.</td></tr>
+<tr><td>Feed (mm per rev)</td><td>0.1, 0.15, 0.2, 0.3 or 0.4 millimetres for every turn of the spindle.</td><td>None. One is always chosen.</td></tr>
+<tr><td>Passes</td><td>1 to 6. Every pass takes 2 mm off the diameter, one millimetre each side.</td><td>That is too many passes for this diameter: the finished diameter has to stay at least 10 mm.</td></tr>
+</table>
+<p>The two typed fields follow as you type: the figures and the drawing change with every valid number you enter, and an invalid one leaves the last valid figures standing. The two errors appear under their own field and clear when the value is valid.</p>
+
+<h2>4. The three figures</h2>
+<table>
+<tr><th>Figure</th><th>How it is worked out</th></tr>
+<tr><td>Spindle speed (rpm)</td><td>The cutting speed times a thousand, divided by pi times the diameter, rounded to the nearest ten and never under 30. A 50 mm shaft in steel runs at 160 rpm; the same shaft in aluminium runs at 570.</td></tr>
+<tr><td>Cutting time (min)</td><td>One pass runs the whole length at the feed for every turn, so one pass is the length divided by the feed and the spindle speed. The job is that times the passes, rounded up to the whole minute.</td></tr>
+<tr><td>Price (EGP)</td><td>The minutes times the metal's rate a minute: 5 for steel, 6 for aluminium, 7 for brass.</td></tr>
+</table>
+<p>The diameter only enters through the spindle speed, and the speed is what the minutes divide by, which is why a bigger shaft is both slower and longer to cut.</p>
+
+<h2>5. Turn the shaft and save a ticket</h2>
+<p>The button checks the two typed numbers and the finished diameter. If they pass it saves a ticket and shows <b>Ticket saved.</b>; if not, nothing is saved and the error appears under the field.</p>
+<p>A ticket keeps its reference, the metal, the diameter and the length, the feed, the passes, the spindle speed, the minutes, the price and the day it was turned. The reference is <code>LAT-26-0001</code>, then <code>LAT-26-0002</code>, in the order they were saved; deleting one does not renumber the rest.</p>
+
+<h2>6. Worked examples</h2>
+<table>
+<tr><th>Metal</th><th>Diameter × length</th><th>Feed</th><th>Passes</th><th>Spindle</th><th>Minutes</th><th>Price</th></tr>
+<tr><td>Steel</td><td>50 × 200 mm</td><td>0.2</td><td>3</td><td>160 rpm</td><td>19</td><td>95 EGP</td></tr>
+<tr><td>Steel</td><td>20 × 100 mm</td><td>0.1</td><td>4</td><td>400 rpm</td><td>10</td><td>50 EGP</td></tr>
+<tr><td>Aluminium</td><td>200 × 500 mm</td><td>0.4</td><td>6</td><td>140 rpm</td><td>54</td><td>324 EGP</td></tr>
+<tr><td>Brass</td><td>60 × 300 mm</td><td>0.3</td><td>2</td><td>320 rpm</td><td>7</td><td>49 EGP</td></tr>
+<tr><td>Steel</td><td>120 × 250 mm</td><td>0.15</td><td>5</td><td>70 rpm</td><td>120</td><td>600 EGP</td></tr>
+</table>
+<p>Check the first row by hand: a 50 mm shaft in steel turns at 1000 times 25 divided by pi times 50, which is 159, rounded to 160. One pass of 200 mm at 0.2 mm a turn is 200 divided by 32, which is 6.25 minutes, and three of those is 18.75, so 19 minutes. At five pounds a minute that is 95. The last row is the slow one: a 120 mm shaft in steel turns at only 70 rpm, so a pass takes 23.81 minutes and five passes is 119.05, which rounds up to 120 minutes.</p>
+
+<h2>7. Edge cases</h2>
+<ul>
+<li><b>19 or 201 in the diameter:</b> the diameter error appears and nothing is saved.</li>
+<li><b>9 or 501 in the length:</b> the same, with the length error.</li>
+<li><b>50.5 in the diameter:</b> rejected, because both sizes are whole millimetres.</li>
+<li><b>Six passes on a 20 mm shaft:</b> six passes take 12 mm off, which would leave 8 mm, under the 10 mm floor, so the passes error appears instead of a ticket.</li>
+<li><b>The smallest shaft:</b> 20 mm in steel with one pass leaves 18 mm and runs at 400 rpm; a 10 mm length at 0.1 is 0.25 minutes, which rounds up to 1 minute and 5 pounds.</li>
+<li><b>The slowest job:</b> 200 mm in steel turns at 40 rpm, so 500 mm at 0.1 is 125 minutes a pass and six passes is 750 minutes, which is 3,750 pounds. The page writes it as 750 minutes and 3750, with no thousands separator, so it never sits beside a decimal.</li>
+<li><b>Tickets with none saved:</b> shows <b>No tickets yet. Turn a shaft on the Bench and it lands here.</b></li>
+<li><b>Delete:</b> the ticket goes at once and <b>Ticket deleted.</b> appears at the top of the Tickets tab. There is no undo.</li>
+<li><b>Reloading:</b> the tickets stay, because they are kept in this browser; clearing the site data removes them and there is no backup.</li>
+</ul>
+
+<h2>8. Reading it in Arabic</h2>
+<p>The last button in the tab row turns the page into العربية: the direction flips, every label is Arabic, and every figure is written in Arabic-Indic digits (١٦٠ not 160). References such as <code>LAT-26-0001</code> and the phone number stay Latin and read left to right, because they are identifiers. The feed chips use the Arabic decimal separator, ٠٫٢, and no figure on the page carries a thousands separator, so a decimal and a thousands figure can never sit side by side. A day is written day, month name and year (١٧ ديسمبر ٢٠٢٦). The labels carry their units, سرعة الدوران (لفة/دقيقة) and السعر (جنيه), so each figure stays a clean number.</p>
+
+<div class="pb ar" dir="rtl">
+<h1>دليل استخدام مخرطة</h1>
+<p>مخرطة بتحوّل شافت على الماكينة لتلات أرقام: سرعة الدوران، والدقايق اللي القلامة بتاخدها، والسعر. بتدي الخامة والقطر والطول والتغذية وعدد القلامات، والصفحة بتطلع الباقي. كل حاجة بتشتغل في المتصفح ومفيش حاجة بتتبعت لأي مكان.</p>
+<p>ده ورشة تجريبية. المعادن والسرعات وتذاكر الشغل سجلات تجريبية محفوظة في المتصفح ده. مفيش شافت بيتخرط ولا فلوس بتتحصل. 01203151804 رقم للتواصل بس، مش رقم للتحويل.</p>
+
+<h2>١. التبويبين</h2>
+<table>
+<tr><th>التبويب</th><th>بيتعمل بيه إيه</th></tr>
+<tr><td>الماكينة</td><td>الرسم والخمس كنترولات والتلات أرقام. هنا الشافت بيتخرط.</td></tr>
+<tr><td>التذاكر</td><td>كل تذكرة محفوظة في المتصفح ده، الأحدث الأول، بالرقم والخامة والمقاسين والتغذية والقلامات وسرعة الدوران والدقايق والسعر واليوم. كل واحدة ينفع تتحذف.</td></tr>
+</table>
+<p>الدليل بيفتح المستند ده. وآخر زرار في صف التبويبات بيقلب الصفحة بين English والعربية وبيقلب الاتجاه، والاختيار بيفضل لما ترجع.</p>
+
+<h2>٢. الرسم</h2>
+<p>البانة بتبيّن الشافت من الجنب وهو راقد على الفرش. الجزء الشمال الطويل هو الخامة بقطرها الأصلي. وكل قلامة بتاخد خطوة من ناحية اليمين، فعدد الخطوات هو عدد القلامات، وآخر خطوة، القطر النهائي، ملوّنة أصفر. والمربع الغامق فوق أول خطوة هو قلم المخرطة، والخطوط المتقطّعة هي سايل التبريد. وكل ما القطر يكبر الشافت يبقى أطول: الرسم متقاس على إن ٢٠ مم شريط رفيع و٢٠٠ مم شريط عالي. وتحت البانة سطر واحد بيسموا الخامة وسرعة الدوران وعدد القلامات اللي اخترتها.</p>
+
+<h2>٣. الكنترولات</h2>
+<table>
+<tr><th>الكنترول</th><th>بيقبل إيه</th><th>نص الخطأ بالحرف لما ميقبلش</th></tr>
+<tr><td>الخامة</td><td>صلب (سرعة قطع ٢٥ م/دقيقة، ٥ جنيه للدقيقة)، ألومنيوم (٩٠ م/دقيقة، ٦ جنيه)، نحاس (٦٠ م/دقيقة، ٧ جنيه).</td><td>مفيش. فيه واحدة مختارة دايمًا.</td></tr>
+<tr><td>القطر (مم)</td><td>رقم صحيح بالمليمتر من ٢٠ لـ ٢٠٠.</td><td>اكتب قطر بالمليمتر الصحيح، من ٢٠ لـ ٢٠٠.</td></tr>
+<tr><td>الطول (مم)</td><td>رقم صحيح بالمليمتر من ١٠ لـ ٥٠٠.</td><td>اكتب طول بالمليمتر الصحيح، من ١٠ لـ ٥٠٠.</td></tr>
+<tr><td>التغذية (مم/لفة)</td><td>٠٫١ أو ٠٫١٥ أو ٠٫٢ أو ٠٫٣ أو ٠٫٤ مليمتر لكل لفة.</td><td>مفيش. فيه واحدة مختارة دايمًا.</td></tr>
+<tr><td>عدد القلامات</td><td>من ١ لـ ٦. كل قلامة بتشيل ٢ مم من القطر، مليمتر من كل ناحية.</td><td>القلامات كتير على القطر ده: القطر النهائي لازم يفضل ١٠ مم على الأقل.</td></tr>
+</table>
+<p>الخانتين المكتوبين بيتحركوا وانت بتكتب: الأرقام والرسم بيتغيروا مع كل رقم صحيح بتدخله، والرقم الغلط بيسيب آخر أرقام صحيحة زي ما هي. والخطأين بيظهروا تحت حقلهم وبيتشالوا أول ما القيمة تبقى صح.</p>
+
+<h2>٤. التلات أرقام</h2>
+<table>
+<tr><th>الرقم</th><th>بيتحسب إزاي</th></tr>
+<tr><td>سرعة الدوران (لفة/دقيقة)</td><td>سرعة القطع في ألف، مقسومة على باي في القطر، ومقرّبة لأقرب عشرة ومش أقل من ٣٠. شافت ٥٠ مم في الصلب بيلف على ١٦٠، ونفس الشافت في الألومنيوم بيلف على ٥٧٠.</td></tr>
+<tr><td>وقت الخراطة (دقيقة)</td><td>القلامة الواحدة بتمشي الطول كله على التغذية لكل لفة، فالقلامة هي الطول مقسوم على التغذية وسرعة الدوران. والشغل هو ده في عدد القلامات، مرفوع للدقيقة الكاملة.</td></tr>
+<tr><td>السعر (جنيه)</td><td>الدقايق في سعر دقيقة الخامة: ٥ للصلب، ٦ للألومنيوم، ٧ للنحاس.</td></tr>
+</table>
+<p>القطر بيدخل بس من باب سرعة الدوران، والسرعة هي اللي الدقايق بتتقسم عليها، عشان كده الشافت الأكبر بيلف أبطأ وبياخد وقت أطول.</p>
+
+<h2>٥. اخرط الشافت واحفظ التذكرة</h2>
+<p>الزرار بيتأكد من الرقمين المكتوبين والقطر النهائي. لو عدّوا بيحفظ تذكرة وبيكتب <b>التذكرة اتحفظت.</b>؛ ولو لأ، مفيش حاجة بتتحفظ والخطأ بيظهر تحت الحقل.</p>
+<p>التذكرة بتحفظ رقمها والخامة والقطر والطول والتغذية والقلامات وسرعة الدوران والدقايق والسعر ويوم الخراطة. والرقم بيبقى <code>LAT-26-0001</code> وبعده <code>LAT-26-0002</code> بترتيب الحفظ؛ وحذف واحدة مبيرقّمش الباقي من جديد.</p>
+
+<h2>٦. أمثلة محلولة</h2>
+<table>
+<tr><th>الخامة</th><th>القطر × الطول</th><th>التغذية</th><th>القلامات</th><th>الدوران</th><th>الدقايق</th><th>السعر</th></tr>
+<tr><td>صلب</td><td>٥٠ × ٢٠٠ مم</td><td>٠٫٢</td><td>٣</td><td>١٦٠ لفة/دقيقة</td><td>١٩</td><td>٩٥ جنيه</td></tr>
+<tr><td>صلب</td><td>٢٠ × ١٠٠ مم</td><td>٠٫١</td><td>٤</td><td>٤٠٠ لفة/دقيقة</td><td>١٠</td><td>٥٠ جنيه</td></tr>
+<tr><td>ألومنيوم</td><td>٢٠٠ × ٥٠٠ مم</td><td>٠٫٤</td><td>٦</td><td>١٤٠ لفة/دقيقة</td><td>٥٤</td><td>٣٢٤ جنيه</td></tr>
+<tr><td>نحاس</td><td>٦٠ × ٣٠٠ مم</td><td>٠٫٣</td><td>٢</td><td>٣٢٠ لفة/دقيقة</td><td>٧</td><td>٤٩ جنيه</td></tr>
+<tr><td>صلب</td><td>١٢٠ × ٢٥٠ مم</td><td>٠٫١٥</td><td>٥</td><td>٧٠ لفة/دقيقة</td><td>١٢٠</td><td>٦٠٠ جنيه</td></tr>
+</table>
+<p>اتأكد من الصف الأول بإيدك: شافت ٥٠ مم في الصلب بيلف على ١٠٠٠ في ٢٥ مقسومة على باي في ٥٠، يعني ١٥٩، بتقرّب ١٦٠. والقلامة الواحدة ٢٠٠ مم على ٠٫٢ مم للفة = ٢٠٠ على ٣٢ = ٦٫٢٥ دقيقة، وتلاتة منهم ١٨٫٧٥، يعني ١٩ دقيقة. وعلى ٥ جنيه للدقيقة يبقى ٩٥. والصف الأخير هو البطيء: شافت ١٢٠ مم في الصلب بيلف على ٧٠ لفة بس، فالقلامة بتاخد ٢٣٫٨١ دقيقة وخمس قلامات ١١٩٫٠٥، بتقرّب لـ ١٢٠ دقيقة.</p>
+
+<h2>٧. حالات الحدود</h2>
+<ul>
+<li><b>١٩ أو ٢٠١ في القطر:</b> خطأ القطر بيظهر ومفيش حاجة بتتحفظ.</li>
+<li><b>٩ أو ٥٠١ في الطول:</b> نفس الحكاية، بخطأ الطول.</li>
+<li><b>٥٠٫٥ في القطر:</b> مرفوض، لأن المقاسين مليمتر صحيح.</li>
+<li><b>ست قلامات على شافت ٢٠ مم:</b> الست قلامات بيشيلوا ١٢ مم، فبيفضل ٨ مم، أقل من حد الـ ١٠، فبيظهر خطأ القلامات بدل ما تتحفظ تذكرة.</li>
+<li><b>أصغر شافت:</b> ٢٠ مم في الصلب بقلامة واحدة بيفضل ١٨ مم وبيلف على ٤٠٠؛ وطول ١٠ مم على ٠٫١ = ٠٫٢٥ دقيقة، بتقرّب لدقيقة واحدة و٥ جنيه.</li>
+<li><b>أبطأ شغل:</b> ٢٠٠ مم في الصلب بيلف على ٤٠ لفة، فـ ٥٠٠ مم على ٠٫١ = ١٢٥ دقيقة للقلامة، وست قلامات ٧٥٠ دقيقة، يعني ٣٧٥٠ جنيه. الصفحة بتكتبها ٧٥٠ دقيقة و٣٧٥٠، من غير فاصل آلاف، عشان عمرها ما تقف جنب رقم عشري.</li>
+<li><b>التذاكر من غير حاجة:</b> بيكتب <b>مفيش تذاكر لسه. اخرط شافت من الماكينة وهتلاقيها هنا.</b></li>
+<li><b>الحذف:</b> التذكرة بتروح على طول و<b>التذكرة اتحذفت.</b> بيظهر فوق تبويب التذاكر. مفيش رجوع.</li>
+<li><b>إعادة التحميل:</b> التذاكر بتفضل، لأنها محفوظة في المتصفح ده؛ ومسح بيانات الموقع بيشيلها ومفيش نسخة احتياطية.</li>
+</ul>
+
+<h2>٨. القراءة بالإنجليزي</h2>
+<p>آخر زرار في صف التبويبات بيرجّع الصفحة إنجليزي: الاتجاه بيتقلب، وكل لافتة إنجليزي، وكل رقم بيتكتب أرقام لاتينية (160 مش ١٦٠). والأرقام المرجعية زي <code>LAT-26-0001</code> ورقم التليفون بتفضل لاتينية وبتتقري من الشمال لليمين لأنها معرّفات. وشيبس التغذية بتستخدم الفاصلة العشرية اللاتينية، 0.2، ومفيش رقم في الصفحة شايل فاصل آلاف، فمستحيل رقم عشري يقف جنب رقم بالآلاف. واليوم بيتكتب يوم وشهر وسنة (17 December 2026). واللافتات شايلة وحداتها، سرعة الدوران (لفة/دقيقة) والسعر (جنيه)، فالرقم نفسه بيفضل نضيف.</p>
+</div>
+</body>
+</html>
