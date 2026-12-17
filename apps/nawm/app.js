@@ -45,7 +45,7 @@ function results() {
   for (let i = 4; i <= 7; i++) {
     const mins = i * 90;
     const at = mode === "bed" ? minutes + fallAsleep + mins : minutes - mins - fallAsleep;
-    out.push({ at: fmt(at), cycles: i, hours: (mins / 60).toFixed(1) });
+    out.push({ at: fmt(at), cycles: i, hours: mins / 60 });
   }
   return mode === "bed" ? out.reverse() : out;
 }
@@ -93,7 +93,7 @@ function render() {
     </div>
     <div class="list">
       <p class="k" style="margin-top:16px">${mode === "bed" ? t("wakes") : t("bedtimes")}</p>
-      ${rows.map((r) => `<div class="row"><b>${r.at}</b><span>${r.cycles} ${t("cycles")} · ${r.hours} ${t("hours")}</span></div>`).join("")}
+      ${rows.map((r) => `<div class="row"><b>${r.at}</b><span>${r.cycles} ${t("cycles")} · ${FMT.dec(r.hours, lang, 1)} ${t("hours")}</span></div>`).join("")}
     </div>
     <p class="note">${t("note")}</p>
     <div class="wheelbox">${wheelSvg()}</div>
@@ -158,7 +158,7 @@ render();
         if (!el || el.closest("code,.ref,.acc,.num,[data-latin],script,style,option,select,input,textarea")) continue;
         var s = n.nodeValue, o = s;
         for (var i = 0; i < UNITS.length; i++) s = s.replace(UNITS[i][0], UNITS[i][1]);
-        s = convert(s);
+        s = s.replace(/\s*·\s*/g, "، "); s = convert(s);
         if (s !== o) n.nodeValue = s;
       }
     } catch (e) {}

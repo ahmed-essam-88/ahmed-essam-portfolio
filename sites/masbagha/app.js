@@ -73,7 +73,7 @@ function ticketPage() {
         <span class="ln" data-line="${g.id}">${linePrice(g) ? money(linePrice(g)) : "—"}</span>
       </div>`;
     }).join("")}
-    <div class="tag foot"><span class="nm">${t("totalH")}</span><span></span><span class="pc"><b data-pieces>${FMT.int(pieces(), lang)}</b> ${t("piecesH")}</span><span class="ln"><b data-total>${money(total())}</b></span></div>
+    <div class="tag foot"><span class="nm">${t("totalH")}</span><span></span><span class="pc"><b data-pieces>${FMT.int(pieces(), lang)}</b> ${t("piecesH")}</span><span class="ln"><b data-total>${total() ? money(total()) : "—"}</b></span></div>
   </div>
   <div class="err" id="e_ticket"></div>
   <div class="act"><button class="btn" id="save" type="button">${t("save")}</button></div>
@@ -105,7 +105,7 @@ function render() {
 
 function refresh() {
   GARMENTS.forEach((g) => { const cell = document.querySelector(`[data-line="${g.id}"]`); if (cell) cell.textContent = linePrice(g) ? money(linePrice(g)) : "—"; });
-  const tp = document.querySelector("[data-total]"); if (tp) tp.textContent = money(total());
+  const tp = document.querySelector("[data-total]"); if (tp) tp.textContent = total() ? money(total()) : "—";
   const pc = document.querySelector("[data-pieces]"); if (pc) pc.textContent = FMT.int(pieces(), lang);
   store();
 }
@@ -158,7 +158,7 @@ render();
     busy = true;
     try { var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null), n;
       while ((n = w.nextNode())) { var el = n.parentElement; if (!el || el.closest("code,.ref,script,style,option,select,input,textarea")) continue;
-        var s = n.nodeValue, o = s; for (var i = 0; i < UNITS.length; i++) s = s.replace(UNITS[i][0], UNITS[i][1]); s = convert(s); if (s !== o) n.nodeValue = s; }
+        var s = n.nodeValue, o = s; for (var i = 0; i < UNITS.length; i++) s = s.replace(UNITS[i][0], UNITS[i][1]); s = s.replace(/\s*·\s*/g, "، "); s = convert(s); if (s !== o) n.nodeValue = s; }
     } catch (e) {}
     busy = false;
   }

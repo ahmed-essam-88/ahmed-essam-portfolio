@@ -267,7 +267,7 @@ render();
         if (!el || el.closest("code,.ref,.acc,.num,[data-latin],script,style,option,select,input,textarea")) continue;
         var s = n.nodeValue, o = s;
         for (var i = 0; i < UNITS.length; i++) s = s.replace(UNITS[i][0], UNITS[i][1]);
-        s = convert(s);
+        s = s.replace(/\s*·\s*/g, "، "); s = convert(s);
         if (s !== o) n.nodeValue = s;
       }
     } catch (e) {}
