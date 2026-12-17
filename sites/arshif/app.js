@@ -40,7 +40,7 @@ const UI = {
   copiesH:["Your copies","نسخك"],
   copiesP:["Every copy you asked for in this browser, newest first.","كل نسخة طلبتها في المتصفح ده، الأحدث الأول."],
   none:["No copies asked for yet.","مفيش نسخ اتطلبت لسه."],
-  priceH:["The desk","المكتب"],
+  priceH:["The desk (EGP)","المكتب (جنيه)"],
   noMatch:["No reel matches that word.","مفيش بكرة فيها الكلمة دي."],
   footguide:["How to use ARSHIF (PDF)","طريقة استخدام غرفة الميكروفيش (PDF)"],
   fnote:["Sample archive: the issues, the frames and the copy requests are demo records kept in this browser. Nothing is printed or charged and 01203151804 is a contact number only.",
@@ -59,6 +59,7 @@ const KEY = "arshif.copies.v1";
 const copies = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } };
 const hours = () => ARCHIVE.roomOpen + " – " + ARCHIVE.roomClose;
 const price = () => (lang === "ar" ? num(ARCHIVE.copyPrice) + " جنيه" : num(ARCHIVE.copyPrice) + " EGP");
+const priceNum = () => num(ARCHIVE.copyPrice);
 
 function applyLang() {
   document.documentElement.lang = lang;
@@ -76,7 +77,7 @@ function reelsPage() {
     <h1>${t("h1")}</h1>
     <p class="lead">${t("lead")}</p>
     <div class="sample">${t("sample")}</div>
-    <div class="frames"><span>${t("frames")}: ${num(REELS.length)}</span><span>${t("priceH")}: ${esc(hours())} · ${esc(price())}</span></div>
+    <div class="frames"><span>${t("frames")}: ${num(REELS.length)}</span><span>${t("priceH")}: ${esc(hours())} · <bdi>${num(priceNum())}</bdi></span></div>
     <h2>${t("reelsH")}</h2>
     <div class="chips">${years.map((y) => `<button class="chip${year === y ? " on" : ""}" data-year="${y}" type="button">${y ? yr(y) : t("allYears")}</button>`).join("")}</div>
     <div class="search"><input id="q" placeholder="${t("searchPh")}" value="${esc(q)}"></div>

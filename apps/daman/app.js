@@ -19,13 +19,13 @@ const L = {
   lblshop: ["Shop", "المحل"],
   lblbought: ["Bought on", "تاريخ الشراء"],
   lblmonths: ["Warranty months", "شهور الضمان"],
-  lblprice: ["Price EGP", "السعر بالجنيه"],
+  lblprice: ["Price (EGP)", "السعر (جنيه)"],
   lblnote: ["Note", "ملاحظة"],
   statitems: ["items tracked", "حاجات متسجلة"],
   statitems1: ["item tracked", "حاجة متسجلة"],
   statactive: ["In warranty", "في الضمان"],
   statsoon: ["Ending within 60 days", "هتخلص في ٦٠ يوم"],
-  statpaid: ["Total paid", "إجمالي المدفوع"],
+  statpaid: ["Total paid (EGP)", "إجمالي المدفوع (جنيه)"],
   days: ["days left", "يوم باقي"],
   expiredd: ["expired", "منتهي"],
   nowarranty: ["no warranty", "بدون ضمان"],
@@ -37,7 +37,7 @@ const L = {
   bought: ["Bought", "اتشرى"],
   ends: ["Warranty ends", "الضمان بينتهي"],
   shop: ["Shop", "المحل"],
-  price: ["Price", "السعر"],
+  price: ["Price (EGP)", "السعر (جنيه)"],
   service: ["Service log", "سجل الصيانة"],
   addservice: ["Add a service visit", "ضيف زيارة صيانة"],
   del: ["Delete", "امسح"],
@@ -132,7 +132,7 @@ function renderStats(list) {
     [list.length, t(list.length === 1 ? "statitems1" : "statitems")],
     [active, t("statactive")],
     [soon, t("statsoon")],
-    [FMT.int(paid, lang) + (lang === "ar" ? " جنيه" : " EGP"), t("statpaid")]
+    [FMT.int(paid, lang), t("statpaid")]
   ].map(([v, k]) => `<div class="stat"><b>${v}</b><span>${k}</span></div>`).join("");
 }
 
@@ -151,7 +151,7 @@ function renderList() {
     return `<article class="item">
       <div>
         <h3>${esc(i.name)} <span class="pill ${st}">${statusText(st)}</span></h3>
-        <p class="meta">${catName(i.cat)} · ${t("shop")}: ${esc(i.shop || "—")} · ${t("bought")}: ${esc(dmy(i.bought))}${endDate(i) ? " · " + t("ends") + ": " + dmy(endDate(i)) : ""} · ${FMT.int(i.price, lang)} ${lang === "ar" ? "جنيه" : "EGP"}</p>
+        <p class="meta">${catName(i.cat)} · ${t("shop")}: ${esc(i.shop || "—")} · ${t("bought")}: ${esc(dmy(i.bought))}${endDate(i) ? " · " + t("ends") + ": " + dmy(endDate(i)) : ""} · ${FMT.int(i.price, lang)}</p>
         ${i.note ? `<p class="meta">${esc(i.note)}</p>` : ""}
         <div class="log">
           <h4>${t("service")}</h4>

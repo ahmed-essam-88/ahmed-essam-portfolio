@@ -17,7 +17,7 @@ const UI = {
   pickPrompt:["No part picked yet. Tap a number on the drawing, or use the list under it.",
               "مفيش قطعة مختارة لسه. دوس على رقم على الرسمة، أو استخدم اللستة اللي تحتها."],
   fCode:["Code","الكود"],
-  fPrice:["Price","السعر"],
+  fPrice:["Price (EGP)","السعر (جنيه)"],
   fStock:["In stock","المتوفر"],
   fModels:["Fits","بيركب على"],
   fNote:["Note","ملاحظة"],
@@ -28,7 +28,7 @@ const UI = {
   colNo:["#","#"],
   colName:["Part","القطعة"],
   colCode:["Code","الكود"],
-  colPrice:["Price","السعر"],
+  colPrice:["Price (EGP)","السعر (جنيه)"],
   colStock:["Stock","المتوفر"],
   colAdd:["",""],
   add:["Add","ضيف"],
@@ -144,7 +144,7 @@ function panel() {
     <div class="nm">${esc(L(p))}</div>
     <div class="code">${esc(p.code)} · ${esc(groupName(p.g))}</div>
     <dl>
-      <dt>${t("fPrice")}</dt><dd><bdi>${money(p.price)} ${lang === "ar" ? "ج.م" : "EGP"}</bdi></dd>
+      <dt>${t("fPrice")}</dt><dd><bdi>${money(p.price)}</bdi></dd>
       <dt>${t("fStock")}</dt><dd>${stock}</dd>
       <dt>${t("fModels")}</dt><dd>${esc(p.models.join(", "))}</dd>
       <dt>${t("fNote")}</dt><dd>${esc(L(p.note))}</dd>
@@ -179,7 +179,7 @@ function listBlock() {
   }).join("");
   const total = l.reduce((a, x) => a + part(x.id).price * x.q, 0);
   return `<div class="basket"><h2>${t("listH")}</h2>
-    <table><tbody>${rows}</tbody><tfoot><tr><td colspan="2">${t("total")}</td><td class="num"><bdi>${money(total)} ${lang === "ar" ? "ج.م" : "EGP"}</bdi></td><td></td></tr></tfoot></table>
+    <table><tbody>${rows}</tbody><tfoot><tr><td colspan="2">${t("total")}</td><td class="num"><bdi>${money(total)}</bdi></td><td></td></tr></tfoot></table>
     <div class="btnrow"><button class="btn ghost" data-clear="1" type="button">${t("clear")}</button><button class="btn" data-send="1" type="button">${t("send")}</button></div></div>`;
 }
 function requestForm() {
@@ -242,7 +242,7 @@ function listPage() {
   return `<p class="kicker">${t("navlist")}</p><h1>${t("listH")}</h1>
     <div class="tw" style="overflow-x:auto"><table class="parts"><thead><tr><th>${t("colNo")}</th><th>${t("colName")}</th><th>${t("colQty")}</th><th>${t("colSum")}</th></tr></thead>
     <tbody>${rows}</tbody></table></div>
-    <p class="note" style="margin-top:10px">${t("total")}: <bdi>${money(total)} ${lang === "ar" ? "ج.م" : "EGP"}</bdi></p>
+    <p class="note" style="margin-top:10px">${t("total")}: <bdi>${money(total)}</bdi></p>
     ${requestForm()}`;
 }
 function mark(id) { const a = document.getElementById(id); if (a) a.classList.add("on"); }
@@ -295,7 +295,7 @@ function bind() {
     localStorage.setItem(KEYREQ, JSON.stringify(list));
     saveBasket([]);
     document.getElementById("app").innerHTML = `<p class="kicker">${t("ref")} ${esc(ref)}</p><h1>${t("doneH")}</h1><p class="lead">${t("doneP")}</p>
-      <div class="done"><div class="ref">${esc(ref)}</div><p class="note" style="margin:8px 0 0">${t("total")}: <bdi>${money(list[list.length - 1].total)} ${lang === "ar" ? "ج.م" : "EGP"}</bdi></p></div>
+      <div class="done"><div class="ref">${esc(ref)}</div><p class="note" style="margin:8px 0 0">${t("total")}: <bdi>${money(list[list.length - 1].total)}</bdi></p></div>
       <div class="btnrow"><a class="btn" href="#/">${t("again")}</a></div>`;
     window.scrollTo(0, 0);
   });

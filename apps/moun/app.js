@@ -32,7 +32,7 @@ const UI = {
   fQty:["How many","كام"],
   fQtyPh:["2","٢"],
   fUnit:["Unit","الوحدة"],
-  fPrice:["Price each","سعر الواحدة"],
+  fPrice:["Price each (EGP)","سعر الواحدة (جنيه)"],
   fPricePh:["32","٣٢"],
   fExp:["Goes off on","بيخلص في"],
   fExpPh:["dd/mm/yyyy","يوم/شهر/سنة"],

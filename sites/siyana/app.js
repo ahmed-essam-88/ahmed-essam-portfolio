@@ -29,7 +29,7 @@ const UI = {
   colSym:["Symptom","العرض"],
   colPart:["Likely part","القطعة المتوقعة"],
   colPartNo:["Part no.","رقم القطعة"],
-  colPrice:["Part price","سعر القطعة"],
+  colPrice:["Part price (EGP)","سعر القطعة (جنيه)"],
   colPick:["",""],
   partsH:["Parts list","لستة القطع"],
   partsP:["Prices in Egyptian pounds, part only. Labour is 120 EGP per visit and the inspection fee is 60 EGP.",
@@ -192,13 +192,13 @@ function chapter(id) {
     <td data-label="${t("colSym")}"><b>${esc(L(s))}</b></td>
     <td data-label="${t("colPart")}">${esc(lang === "ar" ? s.partAr : s.part)}</td>
     <td data-label="${t("colPartNo")}" class="num">${esc(s.partNo)}</td>
-    <td data-label="${t("colPrice")}" class="num"><bdi>${money(s.price)} ${lang === "ar" ? "ج.م" : "EGP"}</bdi></td>
+    <td data-label="${t("colPrice")}" class="num"><bdi>${money(s.price)}</bdi></td>
     <td data-label="" class="acts"><button class="btn ghost pick" data-app="${a.id}" data-i="${i}" type="button">${lang === "ar" ? "اختار" : "Pick"}</button></td>
   </tr>`).join("");
   const parts = a.symptoms.map((s) => `<tr>
     <td data-label="${t("colPartNo")}" class="num">${esc(s.partNo)}</td>
     <td data-label="${t("colPart")}">${esc(lang === "ar" ? s.partAr : s.part)}</td>
-    <td data-label="${t("colPrice")}" class="num"><bdi>${money(s.price)} ${lang === "ar" ? "ج.م" : "EGP"}</bdi></td>
+    <td data-label="${t("colPrice")}" class="num"><bdi>${money(s.price)}</bdi></td>
   </tr>`).join("");
   const svc = svcMap()[a.id] || "";
   return `<div class="page">
@@ -231,7 +231,7 @@ function verdict(a, i) {
   if (i < 0 || !a.symptoms[i]) return `<div class="hd">${lang === "ar" ? "تقدير" : "estimate"}</div><div>${t("estNone")}</div>`;
   const s = a.symptoms[i], total = s.price + LABOUR + CALLOUT;
   return `<div class="hd">${t("estH")}</div>
-    <div class="big">${esc(lang === "ar" ? s.partAr : s.part)} · <bdi>${money(total)} ${lang === "ar" ? "ج.م" : "EGP"}</bdi></div>
+    <div class="big">${esc(lang === "ar" ? s.partAr : s.part)} · <bdi>${money(total)}</bdi></div>
     <div>${t("estPart")}: <bdi>${money(s.price)}</bdi> · ${t("estLabour")}: <bdi>${money(LABOUR)}</bdi> · ${t("estCallout")}: <bdi>${money(CALLOUT)}</bdi></div>`;
 }
 function intervalOut(a, val) {
@@ -299,7 +299,7 @@ function confirmation(call) {
     <p class="lead">${t("doneP")}</p>
     <div class="verdict"><div class="hd">${t("ref")}</div><div class="big num">${esc(call.ref)}</div>
       <div style="margin-top:8px">${esc(L(a))} · ${esc(L(s))}<br>${esc(dayName(parse(call.day)))} ${dmy(parse(call.day))} · ${esc(L(SLOTS.find((x) => x.id === call.slot)))}<br>
-      ${t("estTotal")}: <bdi>${money(s.price + LABOUR + CALLOUT)} ${lang === "ar" ? "ج.م" : "EGP"}</bdi></div></div>
+      ${t("estTotal")}: <bdi>${money(s.price + LABOUR + CALLOUT)}</bdi></div></div>
     <div class="btnrow"><a class="btn" href="#/calls">${t("goCalls")}</a><a class="btn ghost" href="#/book">${t("again")}</a></div>
   </div>`;
 }

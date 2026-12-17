@@ -16,7 +16,7 @@ const UI = {
           "اختار الصيانة واقطع تذكرة. التذكرة بتحمل رقمها وسعرها ومدة الشغل، وبتتحرك في الطابور لحد ما توصل للشباك."],
   sample: ["Sample counter: demo tickets only, no payment, 01203151804 is a contact number.", "شباك نموذجي: تذاكر تجريبية بس، مفيش دفع، و01203151804 رقم للتواصل."],
   take: ["Take this ticket", "خد التذكرة دي"],
-  from: ["EGP", "جنيه"],
+  from: ["Price (EGP)", "السعر (جنيه)"],
   formH: ["The next ticket", "التذكرة الجاية"],
   device: ["Device model", "موديل الجهاز"],
   devicePh: ["Redmi Note 12", "ريدمي نوت ١٢"],
@@ -107,7 +107,7 @@ function renderTake(app, id) {
   app.innerHTML = `
     <a class="btn ghost" href="#/">${t("back")}</a>
     <h1 style="margin-top:16px">${t("formH")}</h1>
-    <p class="lead">${esc(s[lang].name)} · ${money(s.price)} ${t("from")} · ${lang === "ar" ? esc(s.turnAr) : esc(s.turn)}</p>
+    <p class="lead">${esc(s[lang].name)} · ${money(s.price)} · ${lang === "ar" ? esc(s.turnAr) : esc(s.turn)}</p>
     <form id="f" class="ticketform">
       <div class="grid">
         <label>${t("device")}<input name="device" required maxlength="60" placeholder="${t("devicePh")}"></label>
@@ -133,7 +133,7 @@ function renderTake(app, id) {
     document.getElementById("out").innerHTML = `<div class="big">
       <p class="k">${t("issued")}</p>
       <p class="num">${num(seq)}</p>
-      <p class="who">${esc(s[lang].name)} · ${esc(String(f.get("device")).slice(0, 60))} · ${money(s.price)} ${t("from")}</p>
+      <p class="who">${esc(s[lang].name)} · ${esc(String(f.get("device")).slice(0, 60))} · ${money(s.price)}</p>
       <p class="who">${t("queueAhead")}: <b>${ahead}</b></p>
       <p class="note" style="text-align:start;margin-top:12px">${t("sample")}</p>
       <p><a class="btn ghost" href="#/queue">${t("seeQueue")}</a></p>

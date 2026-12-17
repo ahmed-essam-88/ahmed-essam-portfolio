@@ -17,13 +17,13 @@ const UI = {
   paintS: ["Wall area, coats and the coverage on the tin.", "مساحة الحيطة وعدد الأوجه والتغطية اللي على العلبة."],
   length: ["Length (m)", "الطول (م)"], height: ["Height (m)", "الارتفاع (م)"],
   coats: ["Coats", "عدد الأوجه"], coverage: ["Coverage (m² per litre)", "التغطية (م² للتر)"],
-  priceL: ["Price per litre", "سعر اللتر"],
+  priceL: ["Price per litre (EGP)", "سعر اللتر (جنيه)"],
   litres: ["litres needed", "لتر مطلوب"], cans: ["Buy 4-litre tins", "علب ٤ لتر"],
   tilesH: ["How many tiles", "السيراميك بكام"],
   tilesS: ["Room size, tile size, and the wastage you are willing to carry.", "مقاس الأوضة ومقاس البلاطة والهالك اللي تقدر تشيله."],
   roomL: ["Room length (m)", "طول الأوضة (م)"], roomW: ["Room width (m)", "عرض الأوضة (م)"],
   tileCm: ["Tile size (cm)", "مقاس البلاطة (سم)"], waste: ["Wastage %", "الهالك %"],
-  priceTile: ["Price per tile", "سعر البلاطة"],
+  priceTile: ["Price per tile (EGP)", "سعر البلاطة (جنيه)"],
   tilesUnit: ["tiles", "بلاطة"], area: ["area (m²)", "المساحة (م²)"], boxes: ["boxes of 10", "كراتين ١٠"],
   thick: ["Thickness (cm)", "السُمك (سم)"],
   priceM3: ["Price per m³", "سعر المتر المكعب"],
@@ -31,7 +31,7 @@ const UI = {
   sand: ["sand (m³)", "رمل (م³)"], gravel: ["gravel (m³)", "سن (م³)"],
   wallL: ["Wall length (m)", "طول الحيطة (م)"], wallH: ["Wall height (m)", "ارتفاع الحيطة (م)"],
   blockCm: ["Block size (cm, like 40x20)", "مقاس البلوك (سم، زي 40x20)"],
-  priceBlock: ["Price per block", "سعر البلوكة"],
+  priceBlock: ["Price per block (EGP)", "سعر البلوكة (جنيه)"],
   blockCount: ["blocks", "بلوكة"], mortar: ["mortar bags", "شكاوي مونة"],
   cost: ["Cost estimate", "تقدير التكلفة"],
   sample: ["Estimates only: check with your supplier before ordering.", "تقديرات بس: راجع المورد قبل ما تطلب."],
@@ -77,14 +77,14 @@ function compute(kind, v) {
     const area = v.length * v.height;
     const litres = (area * v.coats) / (v.coverage || 1);
     return { big: num(litres), unit: t("litres"),
-      lines: [[t("area"), num(area) + " m²"], [t("cans"), Math.ceil(litres / 4)], [t("cost"), money(litres * v.priceL) + " EGP"]] };
+      lines: [[t("area"), num(area) + " m²"], [t("cans"), Math.ceil(litres / 4)], [t("cost"), money(litres * v.priceL)]] };
   }
   if (kind === "tiles") {
     const area = v.roomL * v.roomW;
     const tileM2 = (v.tileCm / 100) * (v.tileCm / 100);
     const tiles = Math.ceil((area / tileM2) * (1 + v.waste / 100));
     return { big: tiles, unit: t("tilesUnit"),
-      lines: [[t("area"), num(area) + " m²"], [t("boxes"), Math.ceil(tiles / 10)], [t("cost"), money(tiles * v.priceTile) + " EGP"]] };
+      lines: [[t("area"), num(area) + " m²"], [t("boxes"), Math.ceil(tiles / 10)], [t("cost"), money(tiles * v.priceTile)]] };
   }
   if (kind === "concrete") {
     const vol = v.roomL * v.roomW * (v.thick / 100);

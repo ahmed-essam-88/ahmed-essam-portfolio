@@ -22,7 +22,7 @@ const UI = {
   yours: ["Yours", "كراسيك"],
   choose: ["Choose your seats", "اختار كراسيك"],
   selected: ["seats selected", "كرسي مختار"],
-  total: ["Total", "الإجمالي"],
+  total: ["Total (EGP)", "الإجمالي (جنيه)"],
   perSeat: ["per seat, EGP 90", "للكرسي ٩٠ جنيه"],
   name: ["Your name", "اسمك"],
   phone: ["Phone", "التليفون"],
@@ -117,8 +117,8 @@ function renderFilm(app, id) {
       <h2>${esc(f[lang].title)}</h2>
       <p class="lead">${esc(f[lang].blurb)}</p>
       <p class="row" style="font:600 12px/1.6 ui-monospace,monospace;color:#a89d8b">
-        <span>${f.mins} ${t("runtime")}</span><span>·</span><span>${f.rating}</span><span>·</span>
-        <span>${t("lang")}: ${esc(f.lang)}</span><span>·</span><span>${t("subs")}: ${esc(f.subs)}</span>
+        <span>${f.mins} ${t("runtime")}</span><span></span><span>${f.rating}</span><span></span>
+        <span>${t("lang")}: ${esc(f.lang)}</span><span></span><span>${t("subs")}: ${esc(f.subs)}</span>
       </p>
       <h3 style="margin:26px 0 0;font-size:16px">${t("showtimes")}</h3>
       <div class="chips">${f.times.map((tm) => `<a class="chip" href="#/seats/${f.id}/${tm.replace(":", "")}">${tm}</a>`).join("")}</div>
@@ -146,7 +146,7 @@ function renderSeats(app, id, timeRaw) {
       <div class="seats">${rowsHtml}</div>
       <div class="legend"><span>■ ${t("available")}</span><span style="color:#5b5245">■ ${t("taken")}</span><span style="color:var(--mustard)">■ ${t("yours")}</span></div>
       <div class="ticket">
-        <p class="row"><b id="count">0</b> <span>${t("selected")}</span> · <span>${t("total")}: <b id="total">0</b> EGP</span></p>
+        <p class="row"><b id="count">0</b> <span>${t("selected")}</span> · <span>${t("total")}: <b id="total">0</b></span></p>
         <div class="row" style="margin-top:12px">
           <input id="bname" maxlength="50" placeholder="${t("name")}" style="max-width:220px">
           <input id="bphone" maxlength="20" inputmode="tel" placeholder="${t("phone")}" style="max-width:180px">
@@ -185,7 +185,7 @@ function renderSeats(app, id, timeRaw) {
         <p class="k" style="color:var(--mustard);font:700 10px/1 ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase">${t("ticket")}</p>
         <p class="code">${code}</p>
         <p>${esc(f[lang].title)} · ${time} · ${t("seatsLabel")}: <b>${seatSort(picked).join(", ")}</b></p>
-        <p style="color:#a89d8b">${picked.length} × ${PRICE} = ${picked.length * PRICE} EGP · ${t("sample")}</p>
+        <p style="color:#a89d8b">${picked.length} × ${PRICE} = ${picked.length * PRICE} · ${t("sample")}</p>
         <a class="btn ghost" href="#/bookings">${t("mytickets")}</a>
       </div>`;
     picked = []; upd();
@@ -199,7 +199,7 @@ function renderBookings(app) {
       <h2>${t("mytickets")}</h2>
       <p class="lead">${t("mylead")}</p>
       ${list.length ? `<div class="tw"><table><thead><tr><th>${t("code")}</th><th>${t("film")}</th><th>${t("when")}</th><th>${t("seatsLabel")}</th><th>${t("total")}</th></tr></thead><tbody>
-        ${list.map((b) => `<tr><td data-label="${t("code")}"><b>${esc(b.code)}</b></td><td data-label="${t("film")}">${esc((film(b.film) || {})[lang]?.title || b.film)}</td><td data-label="${t("when")}">${esc(b.time)}</td><td data-label="${t("seatsLabel")}">${esc(b.seats.join(", "))}</td><td data-label="${t("total")}">${b.total} EGP</td></tr>`).join("")}
+        ${list.map((b) => `<tr><td data-label="${t("code")}"><b>${esc(b.code)}</b></td><td data-label="${t("film")}">${esc((film(b.film) || {})[lang]?.title || b.film)}</td><td data-label="${t("when")}">${esc(b.time)}</td><td data-label="${t("seatsLabel")}">${esc(b.seats.join(", "))}</td><td data-label="${t("total")}">${b.total}</td></tr>`).join("")}
       </tbody></table></div>` : `<p class="empty">${t("none")}</p>`}
     </section>`;
 }

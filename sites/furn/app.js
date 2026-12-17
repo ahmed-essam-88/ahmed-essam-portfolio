@@ -14,13 +14,13 @@ const UI = {
   orderH: ["The order", "الأوردر"],
   loavesH: ["Loaves", "عدد الأرغفة"],
   weightH: ["Weight", "الوزن"],
-  priceH: ["Price", "السعر"],
+  priceH: ["Price (EGP)", "السعر (جنيه)"],
   kg: ["kg", "كجم"],
   egp: ["EGP", "جنيه"],
   bagsH: ["Bags", "أكياس"],
   go: ["Write the order", "اكتب الأوردر"],
   none: ["No order yet. Write one and it stays in this browser.", "مفيش أوردر لسه. اكتب واحد وهيفضل في المتصفح ده."],
-  thref: ["Order", "الأوردر"], thbread: ["Bread", "العيش"], thcount: ["Loaves", "أرغفة"], thweight: ["Weight", "الوزن"], thprice: ["Price", "السعر"],
+  thref: ["Order", "الأوردر"], thbread: ["Bread", "العيش"], thcount: ["Loaves", "أرغفة"], thweight: ["Weight", "الوزن"], thprice: ["Price (EGP)", "السعر (جنيه)"],
   errLoaves: ["Write a number of loaves from 1 to 200.", "اكتب عدد أرغفة من ١ لـ ٢٠٠."],
   footguide: ["How to use FURN (PDF)", "طريقة استخدام فرن (PDF)"],
   fnote: ["Sample bakery: the breads, the hours and the orders are demo records kept in this browser. Nothing is ordered and 01203151804 is a contact number only.",
@@ -54,20 +54,20 @@ function boardPage() {
     <label class="field"><span>${t("loavesH")}</span><input id="loaves" type="text" inputmode="numeric" autocomplete="off" value="${lang === "ar" ? FMT.digits(String(loaves), "ar") : loaves}"></label>
     <div class="facts">
       <div><span>${t("weightH")}</span><b>${FMT.dec(weightKg(loaves), lang, 1)} ${t("kg")}</b></div>
-      <div><span>${t("priceH")}</span><b>${num(priceOf(loaves))} ${t("egp")}</b></div>
+      <div><span>${t("priceH")}</span><b>${num(priceOf(loaves))}</b></div>
       <div><span>${t("bagsH")}</span><b>${num(bags(loaves))}</b></div>
     </div>
   </div>
   <div class="err" id="e_form"></div>
   <div class="act"><button class="btn" id="write" type="button">${t("go")}</button></div>
-  ${last ? `<div class="out"><div class="ref">${esc(last.ref)}</div><p class="hint">${esc(brName(last))} · <bdi>${num(last.loaves)}</bdi> ${t("loavesH")} · ${num(last.price)} ${t("egp")}</p></div>` : `<p class="hint">${t("none")}</p>`}`;
+  ${last ? `<div class="out"><div class="ref">${esc(last.ref)}</div><p class="hint">${esc(brName(last))} · <bdi>${num(last.loaves)}</bdi> ${t("loavesH")} · ${num(last.price)}</p></div>` : `<p class="hint">${t("none")}</p>`}`;
 }
 function ordersPage() {
   const l = orders().slice().reverse();
   return `<p class="kicker">${t("kicker")}</p>
   <h1>${t("navorders")}</h1>
   <div class="tw"><table><thead><tr><th>${t("thref")}</th><th>${t("thbread")}</th><th>${t("thcount")}</th><th>${t("thweight")}</th><th>${t("thprice")}</th></tr></thead><tbody>
-  ${l.length ? l.map((x) => `<tr><td data-label="${t("thref")}"><b class="ref">${esc(x.ref)}</b></td><td data-label="${t("thbread")}">${esc(brName(x))}</td><td data-label="${t("thcount")}"><bdi>${num(x.loaves)}</bdi></td><td data-label="${t("thweight")}"><bdi>${FMT.dec(x.weight, lang, 1)}</bdi> ${t("kg")}</td><td data-label="${t("thprice")}"><bdi>${num(x.price)}</bdi> ${t("egp")}</td></tr>`).join("") : `<tr><td colspan="5">${t("none")}</td></tr>`}
+  ${l.length ? l.map((x) => `<tr><td data-label="${t("thref")}"><b class="ref">${esc(x.ref)}</b></td><td data-label="${t("thbread")}">${esc(brName(x))}</td><td data-label="${t("thcount")}"><bdi>${num(x.loaves)}</bdi></td><td data-label="${t("thweight")}"><bdi>${FMT.dec(x.weight, lang, 1)}</bdi> ${t("kg")}</td><td data-label="${t("thprice")}"><bdi>${num(x.price)}</bdi></td></tr>`).join("") : `<tr><td colspan="5">${t("none")}</td></tr>`}
   </tbody></table></div>`;
 }
 const brName = (x) => { const f = BREADS.find((b) => b.id === x.breadId); return f ? L(f) : (x.breadName || ""); };
@@ -90,7 +90,7 @@ function bind() {
     const v = Number(toLatin(lv.value).replace(/[^0-9]/g, ""));
     if (Number.isFinite(v) && v > 0) { loaves = v; localStorage.setItem("furn.loaves", String(loaves)); }
     const bs = document.querySelectorAll(".facts b");
-    if (bs.length === 3) { bs[0].textContent = `${FMT.dec(weightKg(loaves), lang, 1)} ${t("kg")}`; bs[1].textContent = `${num(priceOf(loaves))} ${t("egp")}`; bs[2].textContent = num(bags(loaves)); }
+    if (bs.length === 3) { bs[0].textContent = `${FMT.dec(weightKg(loaves), lang, 1)} ${t("kg")}`; bs[1].textContent = `${num(priceOf(loaves))}`; bs[2].textContent = num(bags(loaves)); }
   });
   const w = document.getElementById("write");
   if (w) w.addEventListener("click", () => {

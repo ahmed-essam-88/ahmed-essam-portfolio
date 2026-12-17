@@ -13,11 +13,11 @@ const UI = {
   garmentH: ["The garment", "القطعة"],
   measureH: ["The measurements", "القياسات"],
   cm: ["cm", "سم"],
-  priceH: ["Price", "السعر"],
+  priceH: ["Price (EGP)", "السعر (جنيه)"],
   order: ["Write the order", "اكتب الأوردر"],
   ordersH: ["The order", "الأوردر"],
   none: ["No order yet. Write one and it stays in this browser.", "مفيش أوردر لسه. اكتب واحد وهيفضل في المتصفح ده."],
-  thref: ["Order", "الأوردر"], thgar: ["Garment", "القطعة"], thprice: ["Price", "السعر"], thdate: ["Written", "اتكتب"],
+  thref: ["Order", "الأوردر"], thgar: ["Garment", "القطعة"], thprice: ["Price (EGP)", "السعر (جنيه)"], thdate: ["Written", "اتكتب"],
   errField: ["Write a number inside the range printed under the field.", "اكتب رقم جوه المدى المكتوب تحت الخانة."],
   tick: ["✓", "✓"],
   valid: ["All six measurements are in range.", "الست قياسات كلها في المدى."],
@@ -57,8 +57,8 @@ function cardPage() {
   <div class="err" id="e_form"></div>
   <div class="act"><button class="btn" id="write" type="button">${t("order")}</button></div>
   <div class="foot-block">
-    <div class="row"><span>${t("priceH")}</span><b>${num(price())} ${lang === "ar" ? "جنيه" : "EGP"}</b></div>
-    ${last ? `<div class="out"><div class="ref">${esc(last.ref)}</div><p class="hint">${esc(last.garmentName)} · <bdi>${num(last.price)}</bdi> ${lang === "ar" ? "جنيه" : "EGP"}</p></div>` : `<p class="hint">${t("none")}</p>`}
+    <div class="row"><span>${t("priceH")}</span><b>${num(price())}</b></div>
+    ${last ? `<div class="out"><div class="ref">${esc(last.ref)}</div><p class="hint">${esc(last.garmentName)} · <bdi>${num(last.price)}</bdi></p></div>` : `<p class="hint">${t("none")}</p>`}
   </div>`;
 }
 function ordersPage() {
@@ -66,7 +66,7 @@ function ordersPage() {
   return `<p class="kicker">${t("kicker")}</p>
   <h1>${t("ordersH")}</h1>
   <div class="tw"><table><thead><tr><th>${t("thref")}</th><th>${t("thgar")}</th><th>${t("thprice")}</th><th>${t("thdate")}</th></tr></thead><tbody>
-  ${l.length ? l.map((x) => `<tr><td data-label="${t("thref")}"><b class="ref">${esc(x.ref)}</b></td><td data-label="${t("thgar")}">${esc(garName(x))}</td><td data-label="${t("thprice")}"><bdi>${num(x.price)}</bdi> ${lang === "ar" ? "جنيه" : "EGP"}</td><td data-label="${t("thdate")}"><bdi>${esc(x.at)}</bdi></td></tr>`).join("") : `<tr><td colspan="4">${t("none")}</td></tr>`}
+  ${l.length ? l.map((x) => `<tr><td data-label="${t("thref")}"><b class="ref">${esc(x.ref)}</b></td><td data-label="${t("thgar")}">${esc(garName(x))}</td><td data-label="${t("thprice")}"><bdi>${num(x.price)}</bdi></td><td data-label="${t("thdate")}"><bdi>${esc(x.at)}</bdi></td></tr>`).join("") : `<tr><td colspan="4">${t("none")}</td></tr>`}
   </tbody></table></div>`;
 }
 const garName = (x) => { const f = GARMENTS.find((g) => g.id === x.garmentId); return f ? L(f) : (x.garmentName || ""); };

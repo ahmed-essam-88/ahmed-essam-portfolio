@@ -26,7 +26,7 @@ const UI = {
   startp: ["Name the thing and its price, then answer honestly. SAFQA scores the answers and gives you one of three verdicts. Nothing leaves this browser.",
            "اكتب الحاجة وسعرها، وجاوب بصراحة. سفقة بتحسب الإجابات وتديك واحد من تلات قرارات. ومفيش حاجة بتطلع من المتصفح ده."],
   name: ["What are you about to buy?", "هتشتري إيه؟"],
-  price: ["Price in EGP", "السعر بالجنيه"],
+  price: ["Price (EGP)", "السعر (جنيه)"],
   begin: ["Start the deck", "ابدأ الكوتشينة"],
   yes: ["Yes", "أيوه"],
   no: ["No", "لأ"],
@@ -80,8 +80,8 @@ function renderStart() {
       </div>
     </div>
     <section class="history">
-      <h3>${t("history")} · ${t("saved")}: ${FMT.int(saved, lang)} ${lang === "ar" ? "جنيه" : "EGP"}</h3>
-      ${list.length ? list.slice(0, 8).map((h) => `<div class="hrow"><span><b>${esc(h.name)}</b> · ${h.price} EGP</span><span class="tag ${h.verdict}">${t(h.verdict)}</span></div>`).join("") : `<p class="empty">${t("empty")}</p>`}
+      <h3>${t("history")} · ${t("saved")}: ${FMT.int(saved, lang)}</h3>
+      ${list.length ? list.slice(0, 8).map((h) => `<div class="hrow"><span><b>${esc(h.name)}</b> · ${h.price}</span><span class="tag ${h.verdict}">${t(h.verdict)}</span></div>`).join("") : `<p class="empty">${t("empty")}</p>`}
       ${list.length ? `<p style="margin-top:14px"><button class="btn ghost" id="clear" type="button">${t("restart")}</button></p>` : ""}
     </section>`;
   document.getElementById("begin").addEventListener("click", () => {
@@ -128,7 +128,7 @@ function renderVerdict() {
   saveHist(list);
   document.getElementById("app").innerHTML = `
     <div class="card verdict">
-      <p class="kicker">${esc(item.name)} · ${item.price} EGP</p>
+      <p class="kicker">${esc(item.name)} · ${item.price}</p>
       <div class="score">${Math.round(score)}</div>
       <span class="tag ${v}">${t(v)}</span>
       <h2>${t(v)}</h2>

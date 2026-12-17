@@ -16,7 +16,7 @@ const UI = {
   rxH: ["The prescription", "الروشتة"],
   eyeR: ["Right eye", "العين اليمين"], eyeL: ["Left eye", "العين الشمال"],
   sph: ["SPH", "الكروي"], cyl: ["CYL", "الأسطواني"],
-  priceH: ["Total", "الإجمالي"],
+  priceH: ["Total (EGP)", "الإجمالي (جنيه)"],
   egp: ["EGP", "جنيه"],
   order: ["Write the order", "اكتب الأوردر"],
   none: ["No order yet. Write one and it stays in this browser.", "مفيش أوردر لسه. اكتب واحد وهيفضل في المتصفح ده."],
@@ -81,16 +81,16 @@ function quotePage() {
     <span class="eye1">${t("eyeR")} <b>${rxFrac(rx.sphR)}</b> / <b>${rxFrac(rx.cylR)}</b></span>
     <span class="eye2">${t("eyeL")} <b>${rxFrac(rx.sphL)}</b> / <b>${rxFrac(rx.cylL)}</b></span>
   </div>
-  <div class="sum"><span>${t("priceH")}</span><b>${num(total())} ${t("egp")}</b></div>
+  <div class="sum"><span>${t("priceH")}</span><b>${num(total())}</b></div>
   <div class="act"><button class="btn" id="write" type="button">${t("order")}</button></div>
-  ${last ? `<div class="out"><div class="ref">${esc(last.ref)}</div><p class="hint">${esc(frameName(last))} · ${esc(lensName(last))} · ${num(last.total)} ${t("egp")}</p></div>` : `<p class="hint">${t("none")}</p>`}`;
+  ${last ? `<div class="out"><div class="ref">${esc(last.ref)}</div><p class="hint">${esc(frameName(last))} · ${esc(lensName(last))} · ${num(last.total)}</p></div>` : `<p class="hint">${t("none")}</p>`}`;
 }
 function ordersPage() {
   const l = orders().slice().reverse();
   return `<p class="kicker">${t("kicker")}</p>
   <h1>${t("navorders")}</h1>
   <div class="tw"><table><thead><tr><th>${t("thref")}</th><th>${t("thframe")}</th><th>${t("thlens")}</th><th>${t("thtotal")}</th></tr></thead><tbody>
-  ${l.length ? l.map((x) => `<tr><td data-label="${t("thref")}"><b class="ref">${esc(x.ref)}</b></td><td data-label="${t("thframe")}">${esc(frameName(x))}</td><td data-label="${t("thlens")}">${esc(lensName(x))}</td><td data-label="${t("thtotal")}"><bdi>${num(x.total)}</bdi> ${t("egp")}</td></tr>`).join("") : `<tr><td colspan="4">${t("none")}</td></tr>`}
+  ${l.length ? l.map((x) => `<tr><td data-label="${t("thref")}"><b class="ref">${esc(x.ref)}</b></td><td data-label="${t("thframe")}">${esc(frameName(x))}</td><td data-label="${t("thlens")}">${esc(lensName(x))}</td><td data-label="${t("thtotal")}"><bdi>${num(x.total)}</bdi></td></tr>`).join("") : `<tr><td colspan="4">${t("none")}</td></tr>`}
   </tbody></table></div>`;
 }
 const frameName = (x) => { const f = FRAMES.find((y) => y.id === x.frameId); return f ? L(f) : ""; };

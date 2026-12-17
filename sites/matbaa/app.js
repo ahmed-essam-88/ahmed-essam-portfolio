@@ -18,13 +18,13 @@ const UI = {
   paper: ["Paper", "الورق"],
   plates: ["Plates", "الأقلام"],
   setup: ["Make-ready", "التجهيز"],
-  total: ["Total", "الإجمالي"],
+  total: ["Total (EGP)", "الإجمالي (جنيه)"],
   ticketH: ["The ticket", "التذكرة"],
   ref: ["Reference", "الرقم"],
   none: ["No ticket yet. Write one and it stays in this browser.", "مفيش تذكرة لسه. اكتب واحدة وهتفضل في المتصفح ده."],
   stocksH: ["What is on the shelf", "اللي على الرف"],
   stocksP: ["Five stocks, weighed in grams and priced by the hundred sheets.", "خمس أنواع ورق، بالجرام، وسعرها لكل مية فرخ."],
-  thstock: ["Stock", "النوع"], thgsm: ["Weight", "الوزن"], thsize: ["Sheet", "الفرخ"], thprice: ["Per 100", "لكل ١٠٠"],
+  thstock: ["Stock", "النوع"], thgsm: ["Weight", "الوزن"], thsize: ["Sheet", "الفرخ"], thprice: ["Per 100 (EGP)", "لكل ١٠٠ (جنيه)"],
   empty: ["—", "—"],
   gsm: ["g/m²", "جم/م²"],
   footguide: ["How to use MATBA'A (PDF)", "طريقة استخدام مطبعة (PDF)"],
@@ -86,7 +86,7 @@ function quotePage() {
         <dt>${t("plates")} <small>${num(PRESS.plateCount)} × ${num(PRESS.plateCost)}</small></dt><dd>${num(q.plates)} ${egp()}</dd>
         <dt>${t("setup")}</dt><dd>${num(q.setup)} ${egp()}</dd>
       </dl>
-      <p class="sum"><span>${t("total")}</span><b>${num(q.total)} ${egp()}</b></p>
+      <p class="sum"><span>${t("total")}</span><b>${num(q.total)}</b></p>
       <h2><i>05</i>${t("ticketH")}</h2>
       ${last ? `<div class="out"><div class="ref">${esc(last.ref)}</div><p class="hint">${esc(jobName(last))} · ${esc(stockName(last))} · <bdi>${num(last.qty)}</bdi> ${t("qtyH")} · ${num(last.total)} ${egp()}</p></div>` : `<p class="hint">${t("none")}</p>`}
     </aside>
@@ -98,7 +98,7 @@ function stocksPage() {
   <h1>${t("stocksH")}</h1>
   <p class="lead">${t("stocksP")}</p>
   <div class="tw"><table><thead><tr><th>${t("thstock")}</th><th>${t("thgsm")}</th><th>${t("thsize")}</th><th>${t("thprice")}</th></tr></thead><tbody>
-  ${STOCKS.map((s) => `<tr><td data-label="${t("thstock")}"><b>${esc(L(s))}</b></td><td data-label="${t("thgsm")}"><bdi>${num(s.gsm)}</bdi> ${t("gsm")}</td><td data-label="${t("thsize")}"><bdi>${num(s.w)} × ${num(s.h)}</bdi> ${lang === "ar" ? "سم" : "cm"}</td><td data-label="${t("thprice")}"><bdi>${num(s.price)}</bdi> ${egp()}</td></tr>`).join("")}
+  ${STOCKS.map((s) => `<tr><td data-label="${t("thstock")}"><b>${esc(L(s))}</b></td><td data-label="${t("thgsm")}"><bdi>${num(s.gsm)}</bdi> ${t("gsm")}</td><td data-label="${t("thsize")}"><bdi>${num(s.w)} × ${num(s.h)}</bdi> ${lang === "ar" ? "سم" : "cm"}</td><td data-label="${t("thprice")}"><bdi>${num(s.price)}</bdi></td></tr>`).join("")}
   </tbody></table></div>`;
 }
 

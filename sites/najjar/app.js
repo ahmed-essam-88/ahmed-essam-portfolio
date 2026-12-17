@@ -23,7 +23,7 @@ const UI = {
   name: ["Your name", "اسمك"],
   phone: ["Phone", "التليفون"],
   place: ["Place the order", "اعمل الطلب"],
-  price: ["Estimated price", "السعر التقديري"],
+  price: ["Estimated price (EGP)", "السعر التقديري (جنيه)"],
   ref: ["Reference", "الرقم"],
   stage: ["Stage", "المرحلة"],
   trackH: ["Track an order", "تابع طلب"],
@@ -87,7 +87,7 @@ function renderHome(app) {
       <h2>${t("pieces")}</h2>
       <div class="pieces">${PIECES.map((x) => `<a class="piece" href="#/piece/${x.id}">
         <h3>${esc(x[lang].name)}</h3><p>${esc(x[lang].note)}</p>
-        <p class="price">${t("from")} ${money(x.base)} EGP · ${x.days} ${t("days")}</p></a>`).join("")}</div>
+        <p class="price">${t("from")} ${money(x.base)} · ${x.days} ${t("days")}</p></a>`).join("")}</div>
     </section>`;
 }
 
@@ -106,7 +106,7 @@ function renderPiece(app, id) {
           <label>${t("name")}<input name="name" required maxlength="50"></label>
           <label>${t("phone")}<input name="phone" required maxlength="20" inputmode="tel"></label>
         </div>
-        <p class="note">${t("price")}: <b id="est">${money(x.base)}</b> EGP</p>
+        <p class="note">${t("price")}: <b id="est">${money(x.base)}</b></p>
         <button class="btn" type="submit">${t("place")}</button>
       </form>
       <div id="out"></div>
@@ -127,7 +127,7 @@ function renderPiece(app, id) {
     save(l);
     e.target.style.display = "none";
     document.getElementById("out").innerHTML = `<div class="ticket"><p class="code">${ref}</p>
-      <p>${esc(x[lang].name)} · ${money(total)} EGP · ${t("stage")}: <b>${stageName("cut")}</b></p>
+      <p>${esc(x[lang].name)} · ${money(total)} · ${t("stage")}: <b>${stageName("cut")}</b></p>
       <p class="note" style="margin-bottom:0">${t("sample")}</p>
       <p><a class="btn ghost" href="#/track">${t("trackH")}</a></p></div>`;
   });
@@ -140,7 +140,7 @@ function renderTrack(app) {
       const x = piece(o.piece) || { [lang]: { name: o.piece } };
       return `<div class="ticket">
         <p class="code">${esc(o.ref)}</p>
-        <p>${esc(x[lang].name)} · ${money(o.total)} EGP · ${t("when")}: ${esc(o.at)}</p>
+        <p>${esc(x[lang].name)} · ${money(o.total)} · ${t("when")}: ${esc(o.at)}</p>
         <div class="steps">${STAGES.map((s, i) => {
           const idx = STAGES.findIndex((y) => y[0] === o.stage);
           return `<span class="step ${i === idx ? "on" : i < idx ? "done" : ""}">${s[lang === "ar" ? 2 : 1]}</span>`;
