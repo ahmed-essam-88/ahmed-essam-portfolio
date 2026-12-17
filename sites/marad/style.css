@@ -66,7 +66,7 @@ input:focus,select:focus,textarea:focus{outline:0;border-bottom-color:var(--red)
 textarea{resize:vertical;min-height:38px}
 .err{font:400 10.5px/1.4 "ar-digits", ui-monospace,Consolas,monospace;color:var(--red);min-height:0}
 .done{border:1px solid var(--ink);padding:14px;margin-top:18px}
-.done .ref{font:400 22px/1 "ar-digits", ui-monospace,Consolas,monospace;letter-spacing:.02em}
+.done .ref{font:400 22px/1 "ar-digits", ui-monospace,Consolas,monospace;}
 .notes{list-style:none;margin:0;padding:0}
 .notes li{padding:12px 0;border-bottom:1px solid var(--shadow);font:400 13px/1.5 "ar-digits", Georgia,serif}
 .notes li b{font:400 15px/1.4 "ar-digits", Georgia,serif}

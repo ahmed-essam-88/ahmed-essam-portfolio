@@ -39,7 +39,7 @@ h2{font:600 11px/1 "ar-digits",ui-monospace,monospace;letter-spacing:.18em;text-
 .foot-block .row span{font:600 10px/1 "ar-digits",ui-monospace,monospace;letter-spacing:.18em;text-transform:uppercase;color:var(--chalk)}
 .foot-block .row b{font:700 24px/1 "ar-digits",ui-monospace,monospace}
 .out{margin-top:10px;background:var(--chalk);color:#F7F4EC;padding:11px 13px}
-.out .ref{font:700 18px/1.2 "ar-digits",ui-monospace,monospace;letter-spacing:.06em}
+.out .ref{font:700 18px/1.2 "ar-digits",ui-monospace,monospace;}
 .out .hint{color:#E4EBF1}
 .tw{overflow-x:auto;margin:6px 0 8px}
 table{width:100%;border-collapse:collapse;font-size:13.5px}

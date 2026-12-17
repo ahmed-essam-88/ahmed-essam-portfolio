@@ -41,7 +41,7 @@ input:focus,select:focus{outline:2px solid var(--green);outline-offset:0}
 .tag .perf{grid-column:1/4;border-top:1px dashed var(--edge);margin-top:6px}
 .empty{border:1px dashed var(--edge);background:#F7EFE0;padding:14px;font:400 12.5px/1.6 "ar-digits", ui-monospace,Consolas,monospace;color:#5F5747}
 .out{margin-top:12px;border:2px solid var(--green);background:var(--stock);padding:12px 14px}
-.out .ref{font:700 20px/1 "ar-digits", ui-monospace,Consolas,monospace;letter-spacing:.02em;color:var(--green)}
+.out .ref{font:700 20px/1 "ar-digits", ui-monospace,Consolas,monospace;color:var(--green)}
 .note{font:400 12px/1.6 "ar-digits", ui-monospace,Consolas,monospace;color:#5F5747}
 footer{border-top:2px solid var(--ink);margin-top:18px;padding:14px 18px 34px;font:400 11px/1.7 "ar-digits", ui-monospace,Consolas,monospace;color:#6B6252;max-width:860px;margin-inline:auto}
 footer a{color:var(--ink);text-decoration:underline;text-underline-offset:4px}

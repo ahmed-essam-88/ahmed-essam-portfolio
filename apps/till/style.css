@@ -35,7 +35,7 @@ input:focus,select:focus{outline:1px solid var(--ink)}
 .btn:hover{background:var(--ink);color:var(--paper)}
 .act{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
 .out{border-top:1px dashed var(--line);margin-top:12px;padding-top:10px}
-.out .ref{font:700 17px/1 "ar-digits", ui-monospace,monospace;letter-spacing:.04em}
+.out .ref{font:700 17px/1 "ar-digits", ui-monospace,monospace;}
 .slips{list-style:none;margin:0;padding:0}
 .slips li{border-bottom:1px dashed var(--line);padding:9px 0;font-size:11.5px;display:flex;justify-content:space-between;gap:10px}
 .slips b{font-size:12px}

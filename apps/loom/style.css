@@ -54,7 +54,7 @@ input,select{font:400 15px/1.4 "ar-digits", "Trebuchet MS",system-ui,sans-serif;
 input:focus,select:focus{outline:2px solid var(--terra);outline-offset:0}
 .err{font:400 11px/1.4 "ar-digits", ui-monospace,Consolas,monospace;color:#A5371E;min-height:0}
 .out{margin-top:12px;border:1px solid var(--pine);background:#FBF8F2;padding:12px 14px}
-.out .ref{font:700 20px/1 "ar-digits", ui-monospace,Consolas,monospace;letter-spacing:.02em;color:var(--pine)}
+.out .ref{font:700 20px/1 "ar-digits", ui-monospace,Consolas,monospace;color:var(--pine)}
 .note{font:400 12px/1.6 "ar-digits", ui-monospace,Consolas,monospace;color:#5E5B50}
 footer{border-top:2px solid var(--pine);margin-top:18px;padding:14px 20px 36px;font:400 11px/1.7 "ar-digits", ui-monospace,Consolas,monospace;color:#6C6A5E;max-width:880px;margin-inline:auto}
 footer a{color:var(--pine);text-decoration:underline;text-underline-offset:4px}

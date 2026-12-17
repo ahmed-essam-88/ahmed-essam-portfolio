@@ -44,7 +44,7 @@ h2{font:600 11px/1 "ar-digits",ui-monospace,monospace;letter-spacing:.2em;text-t
 .btn:active{transform:translateY(1px)}
 .ticket{border:1px solid #33362A;background:var(--panel);padding:14px 16px}
 .out{border:1px dashed #3C4032;padding:11px 12px;margin-top:8px}
-.ref{font:700 19px/1.2 "ar-digits",ui-monospace,monospace;color:var(--amber);letter-spacing:.06em}
+.ref{font:700 19px/1.2 "ar-digits",ui-monospace,monospace;color:var(--amber);}
 .tw{overflow-x:auto;margin:6px 0 8px}
 table{width:100%;border-collapse:collapse;font-size:13px}
 th,td{border-bottom:1px solid #2A2C22;padding:9px 8px;text-align:start}

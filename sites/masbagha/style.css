@@ -26,7 +26,7 @@ html[dir="rtl"] h2{letter-spacing:0;text-transform:none;font-size:17px}
 .lead{font-size:15px;max-width:60ch;margin:0 0 14px}
 .sample{background:var(--card);border-inline-start:3px solid var(--peg);padding:11px 14px;font-size:13px;color:var(--mute);max-width:66ch;margin:0 0 6px}
 .stub{position:relative;display:flex;align-items:center;justify-content:space-between;gap:10px;background:var(--card);border:1px dashed var(--rule);border-radius:3px;padding:12px 16px;margin:0 0 12px}
-.stub .ref{font-family:"ar-digits",ui-monospace,monospace;font-size:19px;letter-spacing:.08em;color:var(--stitch)}
+.stub .ref{font-family:"ar-digits",ui-monospace,monospace;font-size:19px;color:var(--stitch)}
 .stub .tear{flex:1;height:1px;background:repeating-linear-gradient(90deg,var(--rule) 0 6px,transparent 6px 12px)}
 .wire{display:flex;flex-direction:column;gap:0;border:1px solid var(--rule);border-radius:3px;overflow:hidden;background:var(--card)}
 .wire .hd,.tag{display:grid;grid-template-columns:1.5fr 1.4fr .7fr .8fr;align-items:center;gap:10px;padding:10px 14px}
@@ -51,7 +51,7 @@ html[dir="rtl"] .tag.foot .nm{letter-spacing:0;text-transform:none;font-size:14p
 .btn{font-family:"ar-digits",ui-monospace,monospace;font-size:12px;letter-spacing:.14em;text-transform:uppercase;background:var(--ink);color:var(--rinse);border:0;border-radius:2px;padding:12px 20px;cursor:pointer}
 html[dir="rtl"] .btn{letter-spacing:0;text-transform:none;font-size:14.5px;font-family:"ar-digits","Segoe UI",Tahoma,Arial,sans-serif}
 .out{margin-top:14px;background:var(--card);border:1px solid var(--rule);border-radius:3px;padding:12px 15px}
-.out .ref{font-family:"ar-digits",ui-monospace,monospace;font-size:18px;color:var(--stitch);letter-spacing:.08em}
+.out .ref{font-family:"ar-digits",ui-monospace,monospace;font-size:18px;color:var(--stitch);}
 .hint{font-size:13.5px;color:var(--mute);margin:6px 0 0}
 .ledger{width:100%;border-collapse:collapse;margin-top:12px;font-size:14px}
 .ledger th,.ledger td{border-bottom:1px solid var(--rule);padding:9px 10px;text-align:start}
