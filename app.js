@@ -227,9 +227,17 @@ const num=String(i+1).padStart(2,'0');
 const th=isApp?`<div class="thumb app"><img src="assets/icons/${repo}.png" alt="${n} icon" loading="lazy" width="96" height="96"></div>`:`<a class="thumb" href="${live}" target="_blank" rel="noopener" aria-label="${n}"><div class="bar"><i></i><i></i><i></i><em>${live.replace('https://','')}</em></div><img src="assets/shots/${repo}.jpg" alt="${n} first page" loading="lazy" width="800" height="500"></a>`;
 d.innerHTML=th+`<div class="cbody"><div class="ctop"><h3>${n}</h3><span class="num">${num}</span></div><p data-en="${en.replace(/"/g,"&quot;")}" data-ar="${ar.replace(/"/g,"&quot;")}"></p><div class="tags">${tags.map(t=>`<span>${t}</span>`).join('')}</div><div class="links">${live?`<a class="live" href="${live}" target="_blank" rel="noopener"><span data-k="live"></span>${arrow}</a>`:''}<a href="${GH}${repo}" target="_blank" rel="noopener" data-k="code"></a>${isApp?`<a href="${apkHref(repo)}" target="_blank" rel="noopener" data-k="apk"></a>`:''}<a href="assets/pdf/${repo}.pdf" target="_blank" rel="noopener" data-k="pdf"></a></div></div>`;return d}
 const pg=$('#webGrid'),ag=$('#appGrid');
-platforms.forEach((p,i)=>pg.append(card(p[0],p[1],p[2],p[3],p[4],p[5],false,i)));
-labs.forEach((l,i)=>pg.append(labCard(l[0],l[1],l[2],l[3],l[4],l[5],i+platforms.length,l[6])));
-apps.forEach((a,i)=>ag.append(card(a[0],a[1],null,a[2],a[3],a[4],true,i)));
+const isBatch=(a)=>Array.isArray(a)&&a.length>=7&&typeof a[6]==='string'&&/^(sites|apps)\/[a-z0-9-]+$/.test(a[6]);
+const allRows=[].concat(platforms,labs,apps);
+const batchRows=allRows.filter(isBatch);
+const platRows=platforms.filter(a=>!isBatch(a)), labRows=labs.filter(a=>!isBatch(a)), androidRows=apps.filter(a=>!isBatch(a));
+const siteRows=batchRows.filter(a=>String(a[2]).indexOf('/sites/')===0), appRowsB=batchRows.filter(a=>String(a[2]).indexOf('/apps/')===0);
+const sg=$('#siteGrid'), bg=$('#batchGrid');
+platRows.forEach((p,i)=>pg.append(card(p[0],p[1],p[2],p[3],p[4],p[5],false,i)));
+labRows.forEach((l,i)=>pg.append(labCard(l[0],l[1],l[2],l[3],l[4],l[5],i+platRows.length,l[6])));
+siteRows.forEach((a,i)=>sg.append(labCard(a[0],a[1],a[2],a[3],a[4],a[5],i,a[6])));
+appRowsB.forEach((a,i)=>bg.append(labCard(a[0],a[1],a[2],a[3],a[4],a[5],i,a[6])));
+androidRows.forEach((a,i)=>ag.append(card(a[0],a[1],null,a[2],a[3],a[4],true,i)));
 function apply(){const t=T[lang];document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
 $$('[data-i18n]').forEach(e=>e.textContent=t[e.dataset.i18n]);
 $$('[data-k]').forEach(e=>e.textContent=t[e.dataset.k]);
@@ -263,18 +271,18 @@ const glow=$('#glow');if(glow&&matchMedia('(hover:hover)').matches)addEventListe
     const a=document.createElement('a'); a.href='#'+x[1];
     a.innerHTML='<i>'+String(i+1).padStart(2,'0')+'</i><span></span>';
     a.querySelector('span').textContent=x[0]; li.append(a); host.append(li); }); };
-  const webTotal = platforms.length + labs.length;
+  const webTotal = platRows.length + labRows.length + batchRows.length;
   mk(dw, platforms.concat(labs));
-  mk(da, apps);
+  mk(da, androidRows);
   const wb = document.getElementById('dirWebN'), ab = document.getElementById('dirAppsN');
   if (wb) wb.textContent = webTotal;
-  if (ab) ab.textContent = apps.length;
+  if (ab) ab.textContent = androidRows.length;
 })();
 
 /* One source of truth for every count on the page: the project arrays. */
 (function () {
-  var webN = (typeof platforms !== 'undefined' ? platforms.length : 0) + (typeof labs !== 'undefined' ? labs.length : 0);
-  var appN = (typeof apps !== 'undefined' ? apps.length : 0);
+  var webN = platRows.length + labRows.length + batchRows.length;
+  var appN = androidRows.length;
   var pill = document.querySelectorAll('.live-pill b');
   if (pill[0]) pill[0].textContent = webN;
   if (pill[1]) pill[1].textContent = appN;
