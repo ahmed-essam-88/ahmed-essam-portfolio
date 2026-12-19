@@ -292,6 +292,8 @@ const glow=$('#glow');if(glow&&matchMedia('(hover:hover)').matches)addEventListe
   var st = document.querySelectorAll('.hero-stats li b');
   if (st[0]) { st[0].dataset.n = webN; st[0].textContent = webN; }
   if (st[1]) { st[1].dataset.n = appN; st[1].textContent = appN; }
+  var sc = document.querySelector('#sites .count b'); if (sc) sc.textContent = siteRows.length;
+  var bc = document.querySelector('#webbatch .count b'); if (bc) bc.textContent = appRowsB.length;
   var dw = document.getElementById('dirWebN'), da = document.getElementById('dirAppsN');
   if (dw) dw.textContent = webN;
   if (da) da.textContent = appN;
