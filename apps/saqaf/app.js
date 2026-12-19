@@ -28,6 +28,7 @@ const UI = {
   fnote: ["Sample dial: the cap and the expenses are demo records kept on this device. No payment is taken and no bank is connected.",
           "قرص نموذجي: السقف والمصاريف سجلات تجريبية على الجهاز ده. مفيش فلوس بتتحصل ومفيش بنك متوصل."],
   footlang: ["Offline · Arabic and English", "بدون إنترنت · عربي وإنجليزي"],
+  langBtn: ["العربية", "English"],
   egp: ["EGP", "جنيه"]
 };
 const K = "saqaf.v1";
@@ -55,6 +56,19 @@ function render() {
     const el = document.getElementById(id); if (el) el.textContent = t(id);
   });
   document.getElementById("footguide").textContent = t("footguide");
+  const lb = document.getElementById("langbtn");
+  if (lb) {
+    lb.textContent = t("langBtn");
+    lb.setAttribute("aria-label", t("langF"));
+    if (!lb.dataset.bound) {
+      lb.dataset.bound = "1";
+      lb.addEventListener("click", () => {
+        lang = lang === "ar" ? "en" : "ar";
+        localStorage.setItem("saqaf.lang", lang);
+        render();
+      });
+    }
+  }
   const r = Math.min(1.35, Math.max(0, ratio()));
   const mirror = lang === "ar" ? -1 : 1;
   const angle = (-120 + r * 240) * mirror;    // -120deg empty, +120deg at 135% of cap; mirrored in Arabic

@@ -11,6 +11,7 @@ body{
   font-variant-numeric:tabular-nums;
 }
 a{color:var(--teal);text-decoration:none}
+.strip #langbtn{margin-inline-start:auto;background:transparent;color:#FFB020;border:1px solid #3C454F;border-radius:8px;padding:6px 12px;font:700 13px/1 Inter,sans-serif;cursor:pointer}
 .strip{
   display:flex;gap:8px;justify-content:center;align-items:center;
   font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);
