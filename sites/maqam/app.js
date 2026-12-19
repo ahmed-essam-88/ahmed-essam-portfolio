@@ -43,7 +43,15 @@ const money = (n) => (lang === "ar" ? num(n) + " " + SCHOOL.currency.ar : num(n)
 const course = (id) => COURSES.find((c) => c.id === id);
 const teacher = (id) => TEACHERS.find((x) => x.id === id);
 const KEY = "maqam.trials.v1";
-const trials = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } };
+const onList = (x) => !!x && COURSES.some((c) => c.id === x.course) && Number.isInteger(x.day) && x.day >= 0 && x.day < DAYS.length;
+const trials = () => {
+  let raw;
+  try { raw = JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; }
+  if (!Array.isArray(raw)) return [];
+  const kept = raw.filter(onList);
+  if (kept.length !== raw.length) { try { localStorage.setItem(KEY, JSON.stringify(kept)); } catch (e) {} }
+  return kept;
+};
 const dayName = (i) => L(DAYS[i]);
 function applyLang() {
   document.documentElement.lang = lang;
@@ -109,8 +117,8 @@ function bind() {
     const errs = {};
     if (name.length < 3) errs.tname = t("eName");
     if (!/^01[0125][0-9]{8}$/.test(phone)) errs.tphone = t("ePhone");
-    if (!cid) errs.tcourse = t("eCourse");
-    if (dRaw === "") errs.tday = t("eDay");
+    if (!cid || !COURSES.some((c) => c.id === cid)) errs.tcourse = t("eCourse");
+    if (dRaw === "" || !Number.isInteger(Number(dRaw)) || Number(dRaw) < 0 || Number(dRaw) >= DAYS.length) errs.tday = t("eDay");
     ["tname","tphone","tcourse","tday"].forEach((k) => { const el = document.getElementById("e_" + k); if (el) el.innerHTML = errs[k] || ""; });
     if (Object.keys(errs).length) return;
     const l = trials();
